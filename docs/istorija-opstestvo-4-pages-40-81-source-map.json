@@ -1,0 +1,1688 @@
+{
+  "sourceFile": "istorija_opstestvo_4_mak.pdf",
+  "sourceTitle": "Историја и општество – 4 одделение",
+  "authors": [
+    "Анита Ангеловска",
+    "Гликерија Илиоска"
+  ],
+  "editionYear": 2022,
+  "sourceSha256": "fe945de9bf4c2f50319ffcb8afa2f8f9e31e07832e44a87d9ad15e3efa1901b3",
+  "topic": "Средината во која живеам",
+  "printedPages": [
+    40,
+    81
+  ],
+  "pdfPages": [
+    40,
+    81
+  ],
+  "quizFile": "public/data/istorija_opstestvo_4_tema2_40_81_questions.json",
+  "categoryId": "sredinata-vo-koja-ziveam-4-do-81",
+  "selectionPolicy": "Only printed questions, introductory questions and exercises from pages 40–81 whose correct answers are supported by those pages. No new scenarios, example data, research-method questions, inferred current facts or questions generated merely from unasked facts.",
+  "notes": [
+    "Printed and PDF page numbers agree in this supplied file. All source quotations and page references were checked against a fresh extraction of pages 40–81.",
+    "This strict 52-question pool replaces the former 100-question generated pool. The old filename with 100_questions is removed to avoid leaving an unsupported bank accessible.",
+    "Every item below records the original printed prompt and its answer evidence. Changes to question wording are limited to four-choice formatting, making printed context explicit and splitting parts of compound questions or matching exercises.",
+    "True/false items are converted into four choices; the page 60 all-of-the-above item is converted into one complete responsibilities answer. Distractors use only concepts and figures present in the requested pages.",
+    "The original pie chart, municipal coats of arms, blank map, photographs and map signs are used. Image panels only arrange original page 75 crops and their original sign numbers; they introduce no new symbols or data.",
+    "Some printed exercises require personal observations, interviews or external research, or lack a unique answer supported here. They are excluded rather than rewritten as different questions; see the omission lists.",
+    "The answer to the peak-name subquestion is printed on page 78. Its numeric height is not given in the requested range and is not tested.",
+    "Correct positions are shuffled with exactly 13 answers in each of OptionA, OptionB, OptionC and OptionD. Distractor order is shuffled independently.",
+    "This file is a question pool. Existing app session length and the separate full-topic quiz remain unchanged."
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "question": "Што значи зборот население?",
+      "correctAnswer": "Број на луѓе на одредена територија.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 41,
+        "quote": "Да откриеме што значи зборот население!"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 41,
+          "quote": "Население означува број на луѓе на одредена територија."
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "question": "Зошто бројот на населението постојано се менува?",
+      "correctAnswer": "Луѓето се раѓаат, се преселуваат, стареат и умираат.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 42,
+        "quote": "Што мислите, зошто бројот на населението постојано се менува?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 46,
+          "quote": "Луѓето се раѓаат, се преселуваат, стареат, умираат."
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "question": "На кој начин може да се дознае бројот на населението?",
+      "correctAnswer": "Со организирање попис.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 42,
+        "quote": "На кој начин може да се дознае бројот на населението?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 41,
+          "quote": "Бројот на населението во државата се утврдува со организирање попис."
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "question": "Подреди ги градовите од дадениот графикон според бројот на население, почнувајќи од поголемо кон помало население.",
+      "correctAnswer": "Скопје, Битола, Тетово, Охрид, Струмица, Дебар.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 42,
+        "quote": "Разгледај го дадениот графикон и подреди ги градовите според бројот на население почнувајќи од поголемо до помало население."
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 42,
+          "description": "Printed pie chart: Скопје 70%, Битола 10%, Тетово 7%, Охрид 6%, Струмица 5%, Дебар 2%."
+        }
+      ],
+      "imageKey": "population-chart"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Кој град има најмногу население според дадениот графикон?",
+      "correctAnswer": "Скопје.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 42,
+        "quote": "Кој град има најмногу население според дадениот графикон?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 42,
+          "description": "Printed pie chart: Скопје 70%, Битола 10%, Тетово 7%, Охрид 6%, Струмица 5%, Дебар 2%."
+        }
+      ],
+      "imageKey": "population-chart"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Кој град има најмалку население според дадениот графикон?",
+      "correctAnswer": "Дебар.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 42,
+        "quote": "Кој град има најмалку население?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 42,
+          "description": "Printed pie chart: Скопје 70%, Битола 10%, Тетово 7%, Охрид 6%, Струмица 5%, Дебар 2%."
+        }
+      ],
+      "imageKey": "population-chart"
+    },
+    {
+      "questionNumber": 7,
+      "question": "Што ни прикажува структурата на населението?",
+      "correctAnswer": "Разновидноста на населението според возраст, пол, етничка припадност и образование.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 47,
+        "quote": "Што ни прикажува структурата на населението?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 44,
+          "quote": "Структурата на населението ни ја прикажува разновидноста на населението во светот, државата, регионот, градот, селото... Тоа може да се разликува според: • возраст, • пол, • етничка припадност, • образование и друго."
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "question": "Која структура го прикажува соодносот меѓу младото, зрелото и старото население?",
+      "correctAnswer": "Возрасната структура.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 47,
+        "quote": "Структурата на население која ни кажува каков е соодносот меѓу младото, зрелото и старото население ја прикажува:"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 44,
+          "quote": "Возрасната структура ни кажува каков е соодносот меѓу возрасните групи"
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "question": "Дополни: Структурата на населението е променлива во зависност од __________.",
+      "correctAnswer": "раѓањето, преселувањето, стареењето и умирањето на луѓето",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 47,
+        "quote": "Структурата на населението е променлива во зависност од"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 46,
+          "quote": "Луѓето се раѓаат, се преселуваат, стареат, умираат."
+        },
+        {
+          "kind": "text",
+          "page": 46,
+          "quote": "Сето тоа придонесува бројот на жители и структурата на населението да не биде нешто постојано и статично, туку променливо."
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "question": "Општината е единица на локална самоуправа. Што претставува таа?",
+      "correctAnswer": "Заедница на жители на одредено подрачје со заедничка администрација и градоначалник/градоначалничка.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 52,
+        "quote": "Општина е единица на локална самоуправа и е заедница на жители на одредено подрачје."
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "Општина е заедница на жители на одредено подрачје со која управува заедничка администрација и градоначалник/градоначалничка."
+        }
+      ]
+    },
+    {
+      "questionNumber": 11,
+      "question": "Од што е составена општината?",
+      "correctAnswer": "Од едно или повеќе населени места.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 52,
+        "quote": "Општината е составена од:"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "Општината е составена од повеќе населени места"
+        },
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "но може да биде и составена од едно населено место."
+        }
+      ]
+    },
+    {
+      "questionNumber": 12,
+      "question": "Кој може да биде жител на една општина?",
+      "correctAnswer": "Граѓанин со постојано живеалиште на подрачјето на општината.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 52,
+        "quote": "Кој може да биде жител на една општина?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "Граѓаните кои имаат постојано живеалиште на подрачјето на една општина, се жители на таа општина."
+        }
+      ]
+    },
+    {
+      "questionNumber": 13,
+      "question": "На кој начин жителите учествуваат во работата на општината?",
+      "correctAnswer": "Даваат предлози за значајни прашања во општината.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 52,
+        "quote": "На кој начин жителите учествуваат во работата на општината?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "Жителите на општината имаат право да даваат предлози до општината кои се однесуваат на значајни прашања"
+        }
+      ]
+    },
+    {
+      "questionNumber": 14,
+      "question": "Разгледај го прикажаниот грб на Град Скопје. Кои обележја се прикажани?",
+      "correctAnswer": "Мост, водна површина и градби.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 54,
+        "quote": "Разгледај ги следните примери на симболи на некои општини и објасни кои обележја се карактеристични за тие oпштини!",
+        "part": "Град Скопје"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 54,
+          "description": "The printed Skopje coat of arms visibly contains a bridge over water and buildings."
+        }
+      ],
+      "imageKey": "skopje-coat"
+    },
+    {
+      "questionNumber": 15,
+      "question": "Разгледај го прикажаниот грб на Општина Охрид. Кои обележја се прикажани?",
+      "correctAnswer": "Тврдина и брод на водна површина.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 54,
+        "quote": "Разгледај ги следните примери на симболи на некои општини и објасни кои обележја се карактеристични за тие oпштини!",
+        "part": "Општина Охрид"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 54,
+          "description": "The printed Ohrid coat of arms visibly contains a fortress and a boat on water."
+        }
+      ],
+      "imageKey": "ohrid-coat"
+    },
+    {
+      "questionNumber": 16,
+      "question": "Разгледај го прикажаниот грб на Општина Гевгелија. Кои обележја се прикажани во средишниот дел?",
+      "correctAnswer": "Планински врвови и водни бранови.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 54,
+        "quote": "Разгледај ги следните примери на симболи на некои општини и објасни кои обележја се карактеристични за тие oпштини!",
+        "part": "Општина Гевгелија"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 54,
+          "description": "The middle of the printed Gevgelija coat of arms contains blue mountain peaks and waves."
+        }
+      ],
+      "imageKey": "gevgelija-coat"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Разгледај го прикажаниот грб на Општина Гостивар. Кои обележја се прикажани?",
+      "correctAnswer": "Часовникова кула, планини и водни бранови.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 54,
+        "quote": "Разгледај ги следните примери на симболи на некои општини и објасни кои обележја се карактеристични за тие oпштини!",
+        "part": "Општина Гостивар, продолжение на стр. 55"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 55,
+          "description": "The printed Gostivar coat of arms contains a clock tower, mountains and waves."
+        }
+      ],
+      "imageKey": "gostivar-coat"
+    },
+    {
+      "questionNumber": 18,
+      "question": "Каде и кога се користат симболите на општината?",
+      "correctAnswer": "Грбот во општинските документи; знамето на општинската зграда, општинските институции и општинските манифестации.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 56,
+        "quote": "Каде и кога се користат симболите на општината?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 56,
+          "quote": "Грбот се користи во општинските документи."
+        },
+        {
+          "kind": "text",
+          "page": 56,
+          "quote": "Знамето се поставува на општинската зграда и на другите институции кои се основани од општината."
+        },
+        {
+          "kind": "text",
+          "page": 56,
+          "quote": "Се истакнува на празнични денови, на културно-уметнички, спортски, политички, научни и други манифестации"
+        }
+      ]
+    },
+    {
+      "questionNumber": 19,
+      "question": "Грбот и знамето на општината се:",
+      "correctAnswer": "Симболи на општината.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 56,
+        "quote": "Грбот и знамето на општината се:"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 53,
+          "quote": "Знамето е симбол на општината. Исто така и грбот е симбол на општината."
+        }
+      ]
+    },
+    {
+      "questionNumber": 20,
+      "question": "Дополни: На грбот и знамето на општината се прикажани __________ со кои се одликува општината.",
+      "correctAnswer": "најважните обележја",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 56,
+        "quote": "На грбот и знамето на општината се прикажани"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 53,
+          "quote": "На нив се прикажани најважните обележја за таа општина."
+        }
+      ]
+    },
+    {
+      "questionNumber": 21,
+      "question": "Дали секоја општина има градоначалник или градоначалничка?",
+      "correctAnswer": "Да, секоја општина има градоначалник или градоначалничка.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 57,
+        "quote": "Дали секоја општина има градоначалничка?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 57,
+          "quote": "Да, секоја општина има градоначалник или градоначалничка"
+        }
+      ]
+    },
+    {
+      "questionNumber": 22,
+      "question": "За што е одговорен градоначалникот/градоначалничката според наведеното во проверката на знаењето?",
+      "correctAnswer": "За решавање проблеми и унапредување на животот, потпишување документи и изградба на патишта.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 60,
+        "quote": "Градоначалникот/градоначалничката е одговорен/одговорна за:"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 60,
+          "quote": "а) решавањето на проблемите во општината и унапредување на животот во неа б) потпишување на документи в) изградба на патишта г) сѐ од наведеното"
+        }
+      ]
+    },
+    {
+      "questionNumber": 23,
+      "question": "Кои жители на општината можат да го остварат своето право на гласање?",
+      "correctAnswer": "Жителите на општината кои наполниле 18 години.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 60,
+        "quote": "Кои жители на општината можат да го остварат своето право на гласање?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 58,
+          "quote": "Право на гласање имаат сите жители на општината кои наполниле 18 години."
+        }
+      ]
+    },
+    {
+      "questionNumber": 24,
+      "question": "Марија сака да провери за кого гласа Менсур. Дали со тоа го нарушува правото на тајно гласање на Менсур?",
+      "correctAnswer": "Да, никој нема право да знае за кого гласал гласачот.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 60,
+        "quote": "Дали со тоа Марија го нарушува правото на тајно гласање на Менсур?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 58,
+          "quote": "Гласањето е тајно и слободно што значи никој нема право да се меша во изборот на граѓанинот или да знае за кого гласал гласачот/гласачката."
+        }
+      ]
+    },
+    {
+      "questionNumber": 25,
+      "question": "Што треба да содржи програмата на градоначалникот/градоначалничката кога се кандидира на избори?",
+      "correctAnswer": "Решавање на проблемите и унапредување на квалитетот на животот во општината.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 60,
+        "quote": "Што треба да содржи програмата на градоначалникот/градоначаничката кога се кандидира на избори?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 58,
+          "quote": "Во таа програма тој/таа им нуди на граѓаните решавање на проблемите, но и унапредување на квалитетот на животот во општината."
+        }
+      ]
+    },
+    {
+      "questionNumber": 26,
+      "question": "Која група ги опфаќа областите за кои општината е должна да се грижи?",
+      "correctAnswer": "Животна средина, здравје, образование, поддршка на лицата со попреченост, старите и сиромашните, култура и спорт.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 63,
+        "quote": "Општината е должна да се грижи за животната средина, здравјето, образованието, да дава поддршка на лицата со попреченост, старите и сиромашните, културата и спортот во општината."
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 63,
+          "quote": "Општината е должна да се грижи за животната средина, здравјето, образованието, да дава поддршка на лицата со попреченост, старите и сиромашните, културата и спортот во општината."
+        }
+      ]
+    },
+    {
+      "questionNumber": 27,
+      "question": "Во паркот корпата е преполна, а отпадоци се фрлаат покрај неа и во тревата. Кој е одговорен за насобраниот отпад?",
+      "correctAnswer": "Општината и жителите.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 63,
+        "quote": "Кој е одговорен за насобраниот отпад?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 63,
+          "quote": "в) општината и жителите"
+        },
+        {
+          "kind": "text",
+          "page": 48,
+          "quote": "Жителите на општината имаат право да даваат предлози до општината"
+        }
+      ]
+    },
+    {
+      "questionNumber": 28,
+      "question": "Харис користи количка, но тротоарите се блокирани со паркирани возила. Кој е одговорен за оваа ситуација?",
+      "correctAnswer": "Општината и жителите.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 63,
+        "quote": "Кој е одговорен за оваа ситуација?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 63,
+          "quote": "в) општината и жителите"
+        },
+        {
+          "kind": "text",
+          "page": 63,
+          "quote": "Харис е дете кое користи количка за да може да се движи."
+        }
+      ]
+    },
+    {
+      "questionNumber": 29,
+      "question": "Што е културно-историско наследство?",
+      "correctAnswer": "Материјални и нематеријални остатоци од минатото наследени од нашите предци.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 64,
+        "quote": "Што е тоа културно-историско наследство?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 64,
+          "quote": "Културно наследство се материјални и нематеријални остатоци од минатото што се наследени од нашите предци"
+        }
+      ]
+    },
+    {
+      "questionNumber": 30,
+      "question": "Како предлагаат Алмедин, Оливера и Арбер да откријат со какво културно-историско наследство е богата нивната општина?",
+      "correctAnswer": "Преку наставници и интернет, кустос во музеј и разговор со баба и дедо.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 66,
+        "quote": "Како ќе го направиме тоа?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 66,
+          "quote": "Јас предлагам да го прашаме наставникот по историја и наставничката по ликовно"
+        },
+        {
+          "kind": "text",
+          "page": 66,
+          "quote": "а потоа и да истражиме на интернет"
+        },
+        {
+          "kind": "text",
+          "page": 66,
+          "quote": "да го замолиме кустосот да ни објасни за старите предмети и уметничките дела"
+        },
+        {
+          "kind": "text",
+          "page": 66,
+          "quote": "ќе ги прашам баба и дедо за обичаите и преданијата"
+        }
+      ]
+    },
+    {
+      "questionNumber": 31,
+      "question": "Зошто треба да се грижиме за културно-историското наследство?",
+      "correctAnswer": "Тоа е белег на еден народ преку кој се идентификува.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 68,
+        "quote": "Зошто треба да се грижиме за културно-историското наследство?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 66,
+          "quote": "Културно-историското наследство е белег на некој народ кој преку него се идентификува."
+        }
+      ]
+    },
+    {
+      "questionNumber": 32,
+      "question": "Зошто на Леон, Виолета и Зејне им се потребни географската карта и компасот при нивното планинарење?",
+      "correctAnswer": "За полесно да се ориентираат.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 69,
+        "quote": "Зошто на Леон, Виолета и Зејне им се потребни географската карта и компасот при нивното планинарење?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 71,
+          "quote": "Освен главните страни, има и споредни страни кои ни помагаат полесно да се ориентираме."
+        }
+      ]
+    },
+    {
+      "questionNumber": 33,
+      "question": "Што прикажува легендата на географската карта?",
+      "correctAnswer": "Симболите со кои се обележани географските објекти на картата.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 72,
+        "quote": "Што прикажува легендата на географската карта?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 72,
+          "quote": "Легендата на географската карта ни ги покажува симболите со кои се обележани географските објекти на картата."
+        }
+      ]
+    },
+    {
+      "questionNumber": 34,
+      "question": "Кои елементи ги содржи географската карта?",
+      "correctAnswer": "Име на државата или областа, легенда и размер.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 73,
+        "quote": "Кои елементи ги содржи географската карта?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 72,
+          "quote": "Тоа се име на државата или територијата која е прикажана на географската карта, размер и легенда."
+        }
+      ]
+    },
+    {
+      "questionNumber": 35,
+      "question": "На немата карта треба да се запишат главните страни на светот. Кој е точниот редослед: горе, десно, долу, лево?",
+      "correctAnswer": "Север, исток, југ, запад.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 73,
+        "quote": "На „немата“ карта запиши ги главните и споредните страни на светот.",
+        "part": "Главни страни на светот"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 71,
+          "quote": "главни страни на светот се: исток, запад, север и југ."
+        },
+        {
+          "kind": "figure",
+          "page": 71,
+          "description": "Printed compass rose: north at top, east at right, south at bottom, west at left."
+        }
+      ],
+      "imageKey": "blank-directions-map"
+    },
+    {
+      "questionNumber": 36,
+      "question": "На немата карта треба да се запишат споредните страни на светот. Кој е точниот редослед: горе десно, долу десно, долу лево, горе лево?",
+      "correctAnswer": "Североисток, југоисток, југозапад, северозапад.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 73,
+        "quote": "На „немата“ карта запиши ги главните и споредните страни на светот.",
+        "part": "Споредни страни на светот"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 71,
+          "description": "Printed compass rose labels СИ, ЈИ, ЈЗ, СЗ in clockwise order starting at the upper-right diagonal."
+        }
+      ],
+      "imageKey": "blank-directions-map"
+    },
+    {
+      "questionNumber": 37,
+      "question": "Зошто е потребно да ги знаеме страните на светот при читање на географската карта?",
+      "correctAnswer": "За полесно да се ориентираме.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 73,
+        "quote": "Зошто е потребно да ги знаеме страните на светот при читање на географската карта?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 71,
+          "quote": "Освен главните страни, има и споредни страни кои ни помагаат полесно да се ориентираме."
+        }
+      ]
+    },
+    {
+      "questionNumber": 38,
+      "question": "Како знаеше Леон каде да ја најде планината Баба на географската карта?",
+      "correctAnswer": "Со познавање на картографските знаци дадени во легендата.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 74,
+        "quote": "Како знаеше Леон каде да ја најде планината Баба на географската карта?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 74,
+          "quote": "За полесно да ја читаме географската карта, потребно е да ги познаваме и разликуваме картографските знаци кои се дадени во легендата на географската карта."
+        }
+      ]
+    },
+    {
+      "questionNumber": 39,
+      "question": "Поврзи ја сликата „а“ со соодветниот картографски знак.",
+      "correctAnswer": "Знак 4.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 75,
+        "quote": "Поврзи ги соодветните слики со картографските знаци.",
+        "part": "Слика а"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 75,
+          "description": "The motorway photograph а matches the yellow/red road sign numbered 4."
+        }
+      ],
+      "imageKey": "matching-а"
+    },
+    {
+      "questionNumber": 40,
+      "question": "Поврзи ја сликата „б“ со соодветниот картографски знак.",
+      "correctAnswer": "Знак 1.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 75,
+        "quote": "Поврзи ги соодветните слики со картографските знаци.",
+        "part": "Слика б"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 75,
+          "description": "The airport photograph б matches the aircraft sign numbered 1."
+        }
+      ],
+      "imageKey": "matching-б"
+    },
+    {
+      "questionNumber": 41,
+      "question": "Поврзи ја сликата „в“ со соодветниот картографски знак.",
+      "correctAnswer": "Знак 2.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 75,
+        "quote": "Поврзи ги соодветните слики со картографските знаци.",
+        "part": "Слика в"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 75,
+          "description": "The railway photograph в matches the black-and-white railway sign numbered 2."
+        }
+      ],
+      "imageKey": "matching-в"
+    },
+    {
+      "questionNumber": 42,
+      "question": "Поврзи ја сликата „г“ со соодветниот картографски знак.",
+      "correctAnswer": "Знак 5.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 75,
+        "quote": "Поврзи ги соодветните слики со картографските знаци.",
+        "part": "Слика г"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 75,
+          "description": "The church photograph г matches the cross-topped sign numbered 5."
+        }
+      ],
+      "imageKey": "matching-г"
+    },
+    {
+      "questionNumber": 43,
+      "question": "Поврзи ја сликата „д“ со соодветниот картографски знак.",
+      "correctAnswer": "Знак 3.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 75,
+        "quote": "Поврзи ги соодветните слики со картографските знаци.",
+        "part": "Слика д"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 75,
+          "description": "The mosque photograph д matches the crescent-topped sign numbered 3."
+        }
+      ],
+      "imageKey": "matching-д"
+    },
+    {
+      "questionNumber": 44,
+      "question": "Како се вика врвот на Баба Планина на кој сакаа да се искачат Леон, Виолета и Зејне?",
+      "correctAnswer": "Пелистер.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 76,
+        "quote": "Откриј како се вика и колку е висок врвот на кој сакаа да се искачат Леон, Виолета и Зејне.",
+        "part": "Само името на врвот; висината не е дадена во овие страници."
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 78,
+          "quote": "Искачувајќи се на врвот Пелистер на Баба Планина"
+        }
+      ]
+    },
+    {
+      "questionNumber": 45,
+      "question": "Што содржи легендата на географската карта?",
+      "correctAnswer": "Картографски знаци, картографски бои и други елементи според намената на картата.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 77,
+        "quote": "Што содржи легендата на географската карта?"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 72,
+          "quote": "Легендата на географската карта содржи картографски знаци, картографски бои и други елементи во зависност од тоа за што е наменета картата."
+        }
+      ]
+    },
+    {
+      "questionNumber": 46,
+      "question": "Што означува прикажаниот картографски знак?",
+      "correctAnswer": "Брана со вештачко езеро.",
+      "correctAnswerKey": "OptionC",
+      "printedQuestion": {
+        "page": 77,
+        "quote": "Запиши под секој картографски знак што означува.",
+        "part": "Горниот знак со водна површина"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 77,
+          "description": "The first sign in review item 2 is the blue reservoir/dam symbol."
+        }
+      ],
+      "imageKey": "reservoir"
+    },
+    {
+      "questionNumber": 47,
+      "question": "Што означува прикажаниот картографски знак?",
+      "correctAnswer": "Рудник.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 77,
+        "quote": "Запиши под секој картографски знак што означува.",
+        "part": "Долниот лев знак со вкрстени алатки"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 77,
+          "description": "The lower-left sign in review item 2 is the crossed mining-tools symbol."
+        }
+      ],
+      "imageKey": "mine"
+    },
+    {
+      "questionNumber": 48,
+      "question": "Што означува прикажаниот картографски знак?",
+      "correctAnswer": "Железничка пруга.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 77,
+        "quote": "Запиши под секој картографски знак што означува.",
+        "part": "Долниот десен црно-бел знак"
+      },
+      "answerEvidence": [
+        {
+          "kind": "figure",
+          "page": 77,
+          "description": "The lower-right sign in review item 2 is the railway symbol, also matched to the railway photograph in the page 75 exercise."
+        }
+      ],
+      "imageKey": "railway"
+    },
+    {
+      "questionNumber": 49,
+      "question": "За кои населени места велиме дека се градови?",
+      "correctAnswer": "За големите населени места.",
+      "correctAnswerKey": "OptionA",
+      "printedQuestion": {
+        "page": 81,
+        "quote": "За кои населени места велиме дека се градови, за кои села, а за кои населби?",
+        "part": "Градови"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 79,
+          "quote": "Населените места ги препознаваме како градови (големи населени места) и села (помали населени места)."
+        }
+      ]
+    },
+    {
+      "questionNumber": 50,
+      "question": "За кои населени места велиме дека се села?",
+      "correctAnswer": "За помалите населени места.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 81,
+        "quote": "За кои населени места велиме дека се градови, за кои села, а за кои населби?",
+        "part": "Села"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 79,
+          "quote": "Населените места ги препознаваме како градови (големи населени места) и села (помали населени места)."
+        }
+      ]
+    },
+    {
+      "questionNumber": 51,
+      "question": "За кои места велиме дека се населби?",
+      "correctAnswer": "За деловите од градот.",
+      "correctAnswerKey": "OptionB",
+      "printedQuestion": {
+        "page": 81,
+        "quote": "За кои населени места велиме дека се градови, за кои села, а за кои населби?",
+        "part": "Населби"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 79,
+          "quote": "Постојат и населби кои се делови од градот."
+        }
+      ]
+    },
+    {
+      "questionNumber": 52,
+      "question": "Дали сите градови се градени на рамници?",
+      "correctAnswer": "Не; некои зафаќаат дел од рид или планина и дел од рамнина.",
+      "correctAnswerKey": "OptionD",
+      "printedQuestion": {
+        "page": 81,
+        "quote": "Сите градови се градени на рамници:"
+      },
+      "answerEvidence": [
+        {
+          "kind": "text",
+          "page": 79,
+          "quote": "Понекогаш и градовите зафаќаат дел од некој рид или планина и дел од рамнината."
+        }
+      ]
+    }
+  ],
+  "reviewQuestionCoverage": [
+    {
+      "printedPage": 47,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        7
+      ]
+    },
+    {
+      "printedPage": 47,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        8
+      ]
+    },
+    {
+      "printedPage": 47,
+      "number": 3,
+      "status": "included",
+      "questionNumbers": [
+        9
+      ]
+    },
+    {
+      "printedPage": 52,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        10
+      ]
+    },
+    {
+      "printedPage": 52,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        11
+      ]
+    },
+    {
+      "printedPage": 52,
+      "number": 3,
+      "status": "included",
+      "questionNumbers": [
+        12
+      ]
+    },
+    {
+      "printedPage": 52,
+      "number": 4,
+      "status": "included",
+      "questionNumbers": [
+        13
+      ]
+    },
+    {
+      "printedPage": 56,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        19
+      ]
+    },
+    {
+      "printedPage": 56,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        20
+      ]
+    },
+    {
+      "printedPage": 56,
+      "number": 3,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "The text does not specify whether the international contestants represent their municipality or the country. The former bank added a national-delegation premise that is not printed."
+    },
+    {
+      "printedPage": 60,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        22
+      ]
+    },
+    {
+      "printedPage": 60,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        23
+      ]
+    },
+    {
+      "printedPage": 60,
+      "number": 3,
+      "status": "included",
+      "questionNumbers": [
+        24
+      ]
+    },
+    {
+      "printedPage": 60,
+      "number": 4,
+      "status": "included",
+      "questionNumbers": [
+        25
+      ]
+    },
+    {
+      "printedPage": 63,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        26
+      ]
+    },
+    {
+      "printedPage": 63,
+      "number": 2,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Open problem-solving response; no specific solution is printed. The previous generated waste-disposal solution is removed."
+    },
+    {
+      "printedPage": 63,
+      "number": 3,
+      "status": "included",
+      "questionNumbers": [
+        27
+      ]
+    },
+    {
+      "printedPage": 63,
+      "number": 4,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Open problem-solving response; no specific solution is printed. The previous generated vehicle-removal solution is removed."
+    },
+    {
+      "printedPage": 63,
+      "number": 5,
+      "status": "included",
+      "questionNumbers": [
+        28
+      ]
+    },
+    {
+      "printedPage": 68,
+      "number": 1,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Depends on the student's municipality; no universal answer is supplied."
+    },
+    {
+      "printedPage": 68,
+      "number": 2,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Depends on personal holiday knowledge; the requested celebrations are not described on these pages."
+    },
+    {
+      "printedPage": 68,
+      "number": 3,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Depends on the student's own visits; no visit scenario is invented."
+    },
+    {
+      "printedPage": 68,
+      "number": 4,
+      "status": "included",
+      "questionNumbers": [
+        31
+      ]
+    },
+    {
+      "printedPage": 73,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        34
+      ]
+    },
+    {
+      "printedPage": 73,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        35,
+        36
+      ],
+      "reason": "The printed compound task is split into cardinal and intermediate directions, using the original blank map and the page 71 compass rose."
+    },
+    {
+      "printedPage": 73,
+      "number": 3,
+      "status": "included",
+      "questionNumbers": [
+        37
+      ]
+    },
+    {
+      "printedPage": 77,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        45
+      ]
+    },
+    {
+      "printedPage": 77,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        46,
+        47,
+        48
+      ],
+      "reason": "The three original signs are presented individually."
+    },
+    {
+      "printedPage": 77,
+      "number": 3,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Depends on the student's hometown and local objects; the former fictional local map is removed."
+    },
+    {
+      "printedPage": 81,
+      "number": 1,
+      "status": "included",
+      "questionNumbers": [
+        49,
+        50,
+        51
+      ],
+      "reason": "The three definitions requested by the printed compound question are presented individually."
+    },
+    {
+      "printedPage": 81,
+      "number": 2,
+      "status": "included",
+      "questionNumbers": [
+        52
+      ]
+    },
+    {
+      "printedPage": 81,
+      "number": 3,
+      "status": "excluded",
+      "questionNumbers": [],
+      "reason": "Depends on the student's own visits; the former generated travel table is removed."
+    }
+  ],
+  "excludedPrompts": [
+    {
+      "printedPages": [
+        42
+      ],
+      "prompt": "Причина за густината на населението.",
+      "reason": "No specific explanation is supplied in the requested pages; no new living-conditions scenario is added."
+    },
+    {
+      "printedPages": [
+        43,
+        45
+      ],
+      "prompt": "Набљудување во училишниот двор и Одделенски попис.",
+      "reason": "Requires real classroom observations and collected data. All invented census counts and conclusions are removed."
+    },
+    {
+      "printedPages": [
+        46,
+        47
+      ],
+      "prompt": "Најнаселена/најмалку населена земја, светски број на жители, неписменост пред 50 години, локални структури и најбрза промена.",
+      "reason": "Research answers are not supplied. No external statistics, invented literacy course or replacement research-plan question is included."
+    },
+    {
+      "printedPages": [
+        50,
+        51,
+        52
+      ],
+      "prompt": "Сопствена општина, населени места, големина, граници, јазици и најголема/најмала општина.",
+      "reason": "Requires local or external data. All invented municipality names, areas and neighbour diagrams are removed."
+    },
+    {
+      "printedPages": [
+        55,
+        56
+      ],
+      "prompt": "Сопствени симболи, лични набљудувања и цртање за општината Сонце.",
+      "reason": "Open creative/personal tasks without a supplied unique answer."
+    },
+    {
+      "printedPages": [
+        58,
+        59
+      ],
+      "prompt": "Актуелен градоначалник, промени во сопствената општина и симулација на избори.",
+      "reason": "No local/current facts or simulation outcome is given. Generated policy proposals and candidate scenarios are removed."
+    },
+    {
+      "printedPages": [
+        61,
+        62
+      ],
+      "prompt": "Прашања и одговори од посета на општината.",
+      "reason": "The six interview questions are printed but their answers must be collected during a visit; they are not replaced with newly generated classification questions."
+    },
+    {
+      "printedPages": [
+        71
+      ],
+      "prompt": "Какви карти ќе им бидат потребни при планинарењето?",
+      "reason": "Open selection can have several useful maps; no new route-planning constraints or uniquely prescribed answer is supplied."
+    },
+    {
+      "printedPages": [
+        72
+      ],
+      "prompt": "Размер и релјеф; најблизок град до сопственото место.",
+      "reason": "The recall prompts refer to prior natural-science lessons and do not give their answers here. The closest town depends on the student's location. No definition or fictional town-distance task is added."
+    },
+    {
+      "printedPages": [
+        73
+      ],
+      "prompt": "Пронајди го своето место на живеење.",
+      "reason": "Depends on the student's location; the generated southeast-location scenario is removed."
+    },
+    {
+      "printedPages": [
+        76
+      ],
+      "prompt": "Висина на Пелистер, локални објекти, број на жители според знак и сопствено место на нема карта.",
+      "reason": "Only the peak-name subquestion is retained because page 78 supplies Пелистер. No numeric height, invented population legend or fictional local map is supplied."
+    },
+    {
+      "printedPages": [
+        78
+      ],
+      "prompt": "Знаци за село и град и населени места околу Баба Планина.",
+      "reason": "The contextual map exercise does not supply a unique complete answer set; no substitute recognition question is generated."
+    },
+    {
+      "printedPages": [
+        80
+      ],
+      "prompt": "Класифицирање на шесте фотографии според местоположба.",
+      "reason": "No written classifications or answer key is supplied; no real-world terrain classifications, added descriptions or different replacement questions are asserted."
+    },
+    {
+      "printedPages": [
+        81
+      ],
+      "prompt": "Сопствена надморска висина, број на жители, блиски места и посетени градови.",
+      "reason": "Depends on local research or personal experience. No made-up values or visit scenarios are included."
+    }
+  ],
+  "images": {
+    "population-chart": {
+      "kind": "textbook-crop",
+      "printedPage": 42,
+      "pdfPage": 42,
+      "renderScale": 1.5,
+      "crop": [
+        82,
+        717,
+        332,
+        350
+      ]
+    },
+    "skopje-coat": {
+      "kind": "textbook-crop",
+      "printedPage": 54,
+      "pdfPage": 54,
+      "renderScale": 1.5,
+      "crop": [
+        84,
+        260,
+        201,
+        199
+      ]
+    },
+    "ohrid-coat": {
+      "kind": "textbook-crop",
+      "printedPage": 54,
+      "pdfPage": 54,
+      "renderScale": 1.5,
+      "crop": [
+        84,
+        527,
+        199,
+        222
+      ]
+    },
+    "gevgelija-coat": {
+      "kind": "textbook-crop",
+      "printedPage": 54,
+      "pdfPage": 54,
+      "renderScale": 1.5,
+      "crop": [
+        108,
+        809,
+        145,
+        200
+      ]
+    },
+    "gostivar-coat": {
+      "kind": "textbook-crop",
+      "printedPage": 55,
+      "pdfPage": 55,
+      "renderScale": 1.5,
+      "crop": [
+        98,
+        116,
+        186,
+        260
+      ]
+    },
+    "blank-directions-map": {
+      "kind": "textbook-crop",
+      "printedPage": 73,
+      "pdfPage": 73,
+      "renderScale": 1.5,
+      "crop": [
+        235,
+        520,
+        424,
+        349
+      ]
+    },
+    "matching-а": {
+      "kind": "textbook-exercise-panel",
+      "printedPages": [
+        75
+      ],
+      "photo": "photo-а",
+      "signs": [
+        "sign-1",
+        "sign-2",
+        "sign-3",
+        "sign-4"
+      ],
+      "note": "Original photograph and original numbered signs only; four of the five printed signs are arranged to fit the four-choice interface. No new scene, sign or data is introduced."
+    },
+    "matching-б": {
+      "kind": "textbook-exercise-panel",
+      "printedPages": [
+        75
+      ],
+      "photo": "photo-б",
+      "signs": [
+        "sign-1",
+        "sign-2",
+        "sign-3",
+        "sign-5"
+      ],
+      "note": "Original photograph and original numbered signs only; four of the five printed signs are arranged to fit the four-choice interface. No new scene, sign or data is introduced."
+    },
+    "matching-в": {
+      "kind": "textbook-exercise-panel",
+      "printedPages": [
+        75
+      ],
+      "photo": "photo-в",
+      "signs": [
+        "sign-1",
+        "sign-2",
+        "sign-4",
+        "sign-5"
+      ],
+      "note": "Original photograph and original numbered signs only; four of the five printed signs are arranged to fit the four-choice interface. No new scene, sign or data is introduced."
+    },
+    "matching-г": {
+      "kind": "textbook-exercise-panel",
+      "printedPages": [
+        75
+      ],
+      "photo": "photo-г",
+      "signs": [
+        "sign-1",
+        "sign-3",
+        "sign-4",
+        "sign-5"
+      ],
+      "note": "Original photograph and original numbered signs only; four of the five printed signs are arranged to fit the four-choice interface. No new scene, sign or data is introduced."
+    },
+    "matching-д": {
+      "kind": "textbook-exercise-panel",
+      "printedPages": [
+        75
+      ],
+      "photo": "photo-д",
+      "signs": [
+        "sign-1",
+        "sign-2",
+        "sign-3",
+        "sign-5"
+      ],
+      "note": "Original photograph and original numbered signs only; four of the five printed signs are arranged to fit the four-choice interface. No new scene, sign or data is introduced."
+    },
+    "reservoir": {
+      "kind": "textbook-crop",
+      "printedPage": 77,
+      "pdfPage": 77,
+      "renderScale": 1.5,
+      "crop": [
+        352,
+        433,
+        172,
+        108
+      ]
+    },
+    "mine": {
+      "kind": "textbook-crop",
+      "printedPage": 77,
+      "pdfPage": 77,
+      "renderScale": 1.5,
+      "crop": [
+        163,
+        588,
+        130,
+        128
+      ]
+    },
+    "railway": {
+      "kind": "textbook-crop",
+      "printedPage": 77,
+      "pdfPage": 77,
+      "renderScale": 1.5,
+      "crop": [
+        537,
+        658,
+        198,
+        38
+      ]
+    }
+  },
+  "imageComponents": {
+    "sign-1": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        654,
+        232,
+        96,
+        102
+      ]
+    },
+    "sign-2": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        625,
+        440,
+        150,
+        30
+      ]
+    },
+    "sign-3": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        671,
+        591,
+        62,
+        102
+      ]
+    },
+    "sign-4": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        625,
+        789,
+        155,
+        31
+      ]
+    },
+    "sign-5": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        664,
+        911,
+        75,
+        117
+      ]
+    },
+    "photo-а": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        97,
+        195,
+        241,
+        174
+      ]
+    },
+    "photo-б": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        97,
+        380,
+        241,
+        160
+      ]
+    },
+    "photo-в": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        97,
+        552,
+        241,
+        160
+      ]
+    },
+    "photo-г": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        97,
+        725,
+        241,
+        160
+      ]
+    },
+    "photo-д": {
+      "kind": "textbook-crop",
+      "printedPage": 75,
+      "pdfPage": 75,
+      "renderScale": 1.5,
+      "crop": [
+        97,
+        895,
+        241,
+        160
+      ]
+    }
+  },
+  "validation": {
+    "questionCount": 52,
+    "numberedReviewPrompts": 32,
+    "includedNumberedReviewPrompts": 24,
+    "excludedNumberedReviewPrompts": 8,
+    "imageQuestionCount": 17,
+    "uniqueQuestionImages": 14,
+    "correctAnswerCounts": {
+      "OptionA": 13,
+      "OptionB": 13,
+      "OptionC": 13,
+      "OptionD": 13
+    },
+    "printedPromptQuotesVerified": true,
+    "textAnswerQuotesVerified": true,
+    "figureEvidenceVisuallyReviewed": true
+  }
+}

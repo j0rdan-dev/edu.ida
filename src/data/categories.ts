@@ -631,6 +631,14 @@ export const grades: Grade[] = [
             color: "120 65% 45%",
           },
           {
+            id: "sredinata-vo-koja-ziveam-4-do-81",
+            label: "2. Средината во која живеам",
+            description: "Страници 40–81 · Прашања од учебникот",
+            file: `${import.meta.env.BASE_URL}data/istorija_opstestvo_4_tema2_40_81_questions.json`,
+            icon: TreePine,
+            color: "120 65% 45%",
+          },
+          {
             id: "mojata-drzava-4",
             label: "3. Мојата држава",
             description: "Цела тема",
