@@ -1,0 +1,819 @@
+{
+  "source": "matematika_5.pdf",
+  "pageNumbering": "Printed pages; PDF page number is printed page + 1.",
+  "requestedPages": [
+    93,
+    112
+  ],
+  "usedPages": [
+    95,
+    112
+  ],
+  "scope": "3Д-форми, координати и местоположба. Pages 93–94 revise earlier planar geometry and are excluded from this focused pool.",
+  "pool": "public/data/matematika_5_geometrija_93_112_100_analytics_with_images.json",
+  "groups": [
+    {
+      "questions": [
+        1,
+        35
+      ],
+      "topic": "3Д-форми и мрежи"
+    },
+    {
+      "questions": [
+        36,
+        60
+      ],
+      "topic": "Координати и темиња на многуаголници"
+    },
+    {
+      "questions": [
+        61,
+        75
+      ],
+      "topic": "Осна симетрија"
+    },
+    {
+      "questions": [
+        76,
+        85
+      ],
+      "topic": "Ротација и насоки"
+    },
+    {
+      "questions": [
+        86,
+        100
+      ],
+      "topic": "Транслација и план на движење"
+    }
+  ],
+  "questions": [
+    {
+      "question": 1,
+      "pages": [
+        96
+      ],
+      "answer": "60 cm"
+    },
+    {
+      "question": 2,
+      "pages": [
+        96
+      ],
+      "answer": "64 cm"
+    },
+    {
+      "question": 3,
+      "pages": [
+        96
+      ],
+      "answer": "7 cm"
+    },
+    {
+      "question": 4,
+      "pages": [
+        96
+      ],
+      "answer": "4 cm"
+    },
+    {
+      "question": 5,
+      "pages": [
+        96
+      ],
+      "answer": "24 cm"
+    },
+    {
+      "question": 6,
+      "pages": [
+        96
+      ],
+      "answer": "Потребна им е еднаква должина жица."
+    },
+    {
+      "question": 7,
+      "pages": [
+        96,
+        97
+      ],
+      "answer": "3"
+    },
+    {
+      "question": 8,
+      "pages": [
+        97,
+        98
+      ],
+      "answer": "Триаголна призма."
+    },
+    {
+      "question": 9,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "Триаголници."
+    },
+    {
+      "question": 10,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "6 топчиња и 9 стапчиња."
+    },
+    {
+      "question": 11,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "Една четириаголна основа."
+    },
+    {
+      "question": 12,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "4"
+    },
+    {
+      "question": 13,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "6 стапчиња и 4 топчиња."
+    },
+    {
+      "question": 14,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "3"
+    },
+    {
+      "question": 15,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "5"
+    },
+    {
+      "question": 16,
+      "pages": [
+        101
+      ],
+      "answer": "Два еднакви шестаголника."
+    },
+    {
+      "question": 17,
+      "pages": [
+        101
+      ],
+      "answer": "1 петаголник и 5 триаголници."
+    },
+    {
+      "question": 18,
+      "pages": [
+        101
+      ],
+      "answer": "Седумаголна призма."
+    },
+    {
+      "question": 19,
+      "pages": [
+        101
+      ],
+      "answer": "7"
+    },
+    {
+      "question": 20,
+      "pages": [
+        101
+      ],
+      "answer": "Призмата има 8, а пирамидата 7 ѕидови."
+    },
+    {
+      "question": 21,
+      "pages": [
+        96,
+        100
+      ],
+      "answer": "Уште еден круг со иста големина."
+    },
+    {
+      "question": 22,
+      "pages": [
+        96,
+        100
+      ],
+      "answer": "Таа е закривена и во мрежата е прикажана со правоаголник."
+    },
+    {
+      "question": 23,
+      "pages": [
+        96,
+        97
+      ],
+      "answer": "Конусот."
+    },
+    {
+      "question": 24,
+      "pages": [
+        96,
+        97
+      ],
+      "answer": "Топка."
+    },
+    {
+      "question": 25,
+      "pages": [
+        99,
+        100
+      ],
+      "answer": "5"
+    },
+    {
+      "question": 26,
+      "pages": [
+        99,
+        100
+      ],
+      "answer": "Квадратот 7."
+    },
+    {
+      "question": 27,
+      "pages": [
+        99,
+        102
+      ],
+      "answer": "36 cm"
+    },
+    {
+      "question": 28,
+      "pages": [
+        99,
+        100
+      ],
+      "answer": "Квадратот 3."
+    },
+    {
+      "question": 29,
+      "pages": [
+        100
+      ],
+      "answer": "Еден круг."
+    },
+    {
+      "question": 30,
+      "pages": [
+        100,
+        101
+      ],
+      "answer": "1"
+    },
+    {
+      "question": 31,
+      "pages": [
+        100,
+        101
+      ],
+      "answer": "Еден соодветен триаголник."
+    },
+    {
+      "question": 32,
+      "pages": [
+        101
+      ],
+      "answer": "7"
+    },
+    {
+      "question": 33,
+      "pages": [
+        101
+      ],
+      "answer": "Шестаголна пирамида."
+    },
+    {
+      "question": 34,
+      "pages": [
+        102
+      ],
+      "answer": "Круг."
+    },
+    {
+      "question": 35,
+      "pages": [
+        97,
+        101
+      ],
+      "answer": "За 3 стапчиња."
+    },
+    {
+      "question": 36,
+      "pages": [
+        103,
+        105
+      ],
+      "answer": "(-6, 6)"
+    },
+    {
+      "question": 37,
+      "pages": [
+        103,
+        105
+      ],
+      "answer": "(3, 5)"
+    },
+    {
+      "question": 38,
+      "pages": [
+        103,
+        105
+      ],
+      "answer": "(2, 7)"
+    },
+    {
+      "question": 39,
+      "pages": [
+        103,
+        105
+      ],
+      "answer": "(4, 6)"
+    },
+    {
+      "question": 40,
+      "pages": [
+        103,
+        105
+      ],
+      "answer": "(5, 8)"
+    },
+    {
+      "question": 41,
+      "pages": [
+        103
+      ],
+      "answer": "B е (5, 2) и е 3 квадратчиња десно и 3 надолу од A."
+    },
+    {
+      "question": 42,
+      "pages": [
+        103
+      ],
+      "answer": "B е (7, 3) и е 4 квадратчиња десно и 4 надолу од A."
+    },
+    {
+      "question": 43,
+      "pages": [
+        103
+      ],
+      "answer": "B е (6, 1) и е 5 квадратчиња десно и 5 надолу од A."
+    },
+    {
+      "question": 44,
+      "pages": [
+        103
+      ],
+      "answer": "B е (8, 4) и е 4 квадратчиња десно и 4 надолу од A."
+    },
+    {
+      "question": 45,
+      "pages": [
+        103
+      ],
+      "answer": "B е (8, 2) и е 6 квадратчиња десно и 6 надолу од A."
+    },
+    {
+      "question": 46,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "A"
+    },
+    {
+      "question": 47,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "C"
+    },
+    {
+      "question": 48,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "B"
+    },
+    {
+      "question": 49,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "D"
+    },
+    {
+      "question": 50,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "C"
+    },
+    {
+      "question": 51,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "A"
+    },
+    {
+      "question": 52,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "D"
+    },
+    {
+      "question": 53,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "B"
+    },
+    {
+      "question": 54,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "A"
+    },
+    {
+      "question": 55,
+      "pages": [
+        104,
+        105
+      ],
+      "answer": "B"
+    },
+    {
+      "question": 56,
+      "pages": [
+        106
+      ],
+      "answer": "(-6, 5)"
+    },
+    {
+      "question": 57,
+      "pages": [
+        106
+      ],
+      "answer": "(1, 6)"
+    },
+    {
+      "question": 58,
+      "pages": [
+        106
+      ],
+      "answer": "(-7, 7)"
+    },
+    {
+      "question": 59,
+      "pages": [
+        106
+      ],
+      "answer": "(-3, 5)"
+    },
+    {
+      "question": 60,
+      "pages": [
+        106
+      ],
+      "answer": "(2, 4)"
+    },
+    {
+      "question": 61,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(4, 3)"
+    },
+    {
+      "question": 62,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(6, 5)"
+    },
+    {
+      "question": 63,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(-3, 7)"
+    },
+    {
+      "question": 64,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(4, 6)"
+    },
+    {
+      "question": 65,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(-3, 4)"
+    },
+    {
+      "question": 66,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(2, 2)"
+    },
+    {
+      "question": 67,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(-5, 1)"
+    },
+    {
+      "question": 68,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(3, 3)"
+    },
+    {
+      "question": 69,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(-6, 2)"
+    },
+    {
+      "question": 70,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "(1, 1)"
+    },
+    {
+      "question": 71,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "Да ја помести едно квадратче нагоре."
+    },
+    {
+      "question": 72,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "Да ја помести едно квадратче нагоре."
+    },
+    {
+      "question": 73,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "Да ја помести едно квадратче нагоре."
+    },
+    {
+      "question": 74,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "Да ја помести едно квадратче нагоре."
+    },
+    {
+      "question": 75,
+      "pages": [
+        107,
+        108
+      ],
+      "answer": "Да ја помести едно квадратче нагоре."
+    },
+    {
+      "question": 76,
+      "pages": [
+        109,
+        110
+      ],
+      "answer": "3"
+    },
+    {
+      "question": 77,
+      "pages": [
+        109,
+        110
+      ],
+      "answer": "4"
+    },
+    {
+      "question": 78,
+      "pages": [
+        109,
+        110
+      ],
+      "answer": "5"
+    },
+    {
+      "question": 79,
+      "pages": [
+        109,
+        110
+      ],
+      "answer": "6"
+    },
+    {
+      "question": 80,
+      "pages": [
+        109,
+        110
+      ],
+      "answer": "180°"
+    },
+    {
+      "question": 81,
+      "pages": [
+        110
+      ],
+      "answer": "исток"
+    },
+    {
+      "question": 82,
+      "pages": [
+        110
+      ],
+      "answer": "запад"
+    },
+    {
+      "question": 83,
+      "pages": [
+        110
+      ],
+      "answer": "североисток"
+    },
+    {
+      "question": 84,
+      "pages": [
+        110
+      ],
+      "answer": "исток"
+    },
+    {
+      "question": 85,
+      "pages": [
+        110
+      ],
+      "answer": "исток"
+    },
+    {
+      "question": 86,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(0, 2)"
+    },
+    {
+      "question": 87,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(-1, 3)"
+    },
+    {
+      "question": 88,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(0, 8)"
+    },
+    {
+      "question": 89,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(1, 1)"
+    },
+    {
+      "question": 90,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(-2, 4)"
+    },
+    {
+      "question": 91,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(-2, 4)"
+    },
+    {
+      "question": 92,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(0, 2)"
+    },
+    {
+      "question": 93,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(-3, 7)"
+    },
+    {
+      "question": 94,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(2, 5)"
+    },
+    {
+      "question": 95,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(1, 5)"
+    },
+    {
+      "question": 96,
+      "pages": [
+        112
+      ],
+      "answer": "4 квадратчиња надесно и 3 квадратчиња нагоре"
+    },
+    {
+      "question": 97,
+      "pages": [
+        112
+      ],
+      "answer": "10"
+    },
+    {
+      "question": 98,
+      "pages": [
+        111,
+        112
+      ],
+      "answer": "(2, 3)"
+    },
+    {
+      "question": 99,
+      "pages": [
+        112
+      ],
+      "answer": "(5, 2)"
+    },
+    {
+      "question": 100,
+      "pages": [
+        112
+      ],
+      "answer": "8 квадратчиња налево, потоа 4 квадратчиња надолу."
+    }
+  ]
+}

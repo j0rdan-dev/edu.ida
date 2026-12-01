@@ -734,6 +734,14 @@ export const grades: Grade[] = [
             icon: Compass,
             color: "280 65% 45%",
           },
+                    {
+            id: "geometrija-5-analiza-3d-formi",
+            label: "2. Геометрија III",
+            description: "3D форми, координатен систем и местоположба",
+            file: `${import.meta.env.BASE_URL}data/matematika_5_geometrija_93_112_100_analytics_with_images.json`,
+            icon: Compass,
+            color: "280 65% 45%",
+          },
           {
             id: "operacii-so-broevi-5",
             label: "3. Операции со броеви",
