@@ -18,8 +18,8 @@ export default function MovementDuck({ mode }: { mode: DuckMovement }) {
     <g className="nature-duck-motion">
       {flying && <g transform="translate(101 108)">
         <g className="nature-duck-wing is-far">
-          <path d="M0 3Q6-29 33-70l-2 22 14-11-6 23 15-6Q35-4 5 8Z" fill="hsl(43 22% 77%)" stroke="hsl(37 19% 42%)" strokeWidth="2" strokeLinejoin="round" />
-          <path d="m9-6 24-42m-18 43 24-30" fill="none" stroke="hsl(39 24% 55%)" strokeWidth="2" strokeLinecap="round" />
+          <path d="M0 3Q6-45 33-105l-2 24 14-14-6 27 15-8Q35-4 5 8Z" fill="hsl(43 22% 77%)" stroke="hsl(37 19% 42%)" strokeWidth="2" strokeLinejoin="round" />
+          <path d="m9-6 22-75m-16 76 24-63" fill="none" stroke="hsl(39 24% 55%)" strokeWidth="2" strokeLinecap="round" />
         </g>
       </g>}
       {!flying && <DuckLeg />}
@@ -36,8 +36,8 @@ export default function MovementDuck({ mode }: { mode: DuckMovement }) {
         <path d="m91 146 17-3 6 6m-3-3 19 2-5 5" fill="none" stroke="hsl(31 80% 45%)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
         <g transform="translate(106 115)">
           <g className="nature-duck-wing is-near">
-            <path d="M0 4Q-36-5-60-59l14 8-2-18 15 14 4-19 13 22 5-11Q9-27 7-5Z" fill="hsl(44 29% 83%)" stroke="hsl(37 24% 42%)" strokeWidth="2" strokeLinejoin="round" />
-            <path d="m-7-8-26-47m19 48-32-44m21 41-35-35" stroke="hsl(39 27% 58%)" strokeWidth="2" strokeLinecap="round" />
+            <path d="M0 4Q-42-8-68-78l15 9-3-22 18 16 5-22 13 24 4-13Q9-27 7-5Z" fill="hsl(44 29% 83%)" stroke="hsl(37 24% 42%)" strokeWidth="2" strokeLinejoin="round" />
+            <path d="m-7-8-31-67m24 68-39-62m28 59-43-54" stroke="hsl(39 27% 58%)" strokeWidth="2" strokeLinecap="round" />
             <path d="m-6-7-19-15-8-17 20 20Z" fill="hsl(207 35% 47%)" />
           </g>
         </g>

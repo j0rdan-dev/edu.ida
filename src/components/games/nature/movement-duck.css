@@ -1,7 +1,8 @@
 .nature-duck { display: block; width: 160px; height: 145px; overflow: visible; }
+.nature-moving-animal { --nature-moving-width: 160px; width: var(--nature-moving-width); }
 .nature-duck-leg, .nature-duck-wing { transform-box: view-box; transform-origin: 0 0; }
-.nature-duck-wing.is-near { transform: rotate(30deg); }
-.nature-duck-wing.is-far { transform: rotate(-30deg); }
+.nature-duck-wing.is-near { transform: rotate(-15deg); }
+.nature-duck-wing.is-far { transform: rotate(20deg); }
 .nature-duck-walk .nature-duck-leg { animation: nature-duck-step .7s ease-in-out infinite; }
 .nature-duck-walk .nature-duck-leg.is-back { animation-delay: -.35s; }
 .nature-duck-walk .nature-duck-motion { animation: nature-duck-walk-bob .35s ease-in-out infinite; }
@@ -11,10 +12,11 @@
 .is-swim .nature-moving-animal:has(.nature-duck) { top: 107px; }
 @keyframes nature-duck-step { 0%, 100% { transform: rotate(-24deg); } 50% { transform: rotate(24deg); } }
 @keyframes nature-duck-walk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
-@keyframes nature-duck-near-flap { 0%, 100% { transform: rotate(30deg); } 50% { transform: rotate(-90deg); } }
-@keyframes nature-duck-far-flap { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(85deg); } }
+@keyframes nature-duck-near-flap { 0%, 100% { transform: rotate(-15deg); } 50% { transform: rotate(-105deg); } }
+@keyframes nature-duck-far-flap { 0%, 100% { transform: rotate(20deg); } 50% { transform: rotate(100deg); } }
 @keyframes nature-duck-fly-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 @media (max-width: 580px) {
+  .nature-moving-animal { --nature-moving-width: 125px; }
   .nature-duck { width: 125px; height: 114px; }
   .is-walk .nature-moving-animal:has(.nature-duck) { top: 109px; }
   .is-swim .nature-moving-animal:has(.nature-duck) { top: 125px; }
