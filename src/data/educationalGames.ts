@@ -6,6 +6,7 @@ import { FRACTIONS_ROUND_COUNT, fractionsGameDetails, createFractionRounds, type
 import { MEASUREMENT_ROUND_COUNT, measurementGameDetails, createMeasurementRounds, type MeasurementMission } from "./measurementGame";
 import { DATA_ROUND_COUNT, dataGameDetails, createDataRounds, type DataMission } from "./dataGame";
 import { seededRandom, shuffle } from "./gameRandom";
+import { livingWorldGameDetails, natureTopics, readNatureProgress } from "./natureExplorer";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -47,7 +48,7 @@ const gameDetails: Record<EarthChapterId, { slug: string; name: string; descript
   },
 };
 
-export const educationalGames = [
+export const roundGames = [
   ...earthChapters.map(chapter => ({ ...chapter, ...gameDetails[chapter.id], path: `${GAMES_PATH}${gameDetails[chapter.id].slug}/` })),
   { ...coordinateGameDetails, path: `${GAMES_PATH}${coordinateGameDetails.slug}/` },
   { ...symmetryGameDetails, path: `${GAMES_PATH}${symmetryGameDetails.slug}/` },
@@ -56,7 +57,19 @@ export const educationalGames = [
   { ...measurementGameDetails, path: `${GAMES_PATH}${measurementGameDetails.slug}/` },
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
-export type EducationalGame = typeof educationalGames[number];
+export type EducationalGame = typeof roundGames[number];
+export const educationalGames = [...roundGames, livingWorldGameDetails];
+export type CatalogGame = typeof educationalGames[number];
+export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
+
+export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "living-world") {
+    const saved = readNatureProgress();
+    return { active: !!saved.active && saved.completed.length < natureTopics.length, completed: saved.completed.length === natureTopics.length };
+  }
+  const saved = readGameProgress(game.id);
+  return { active: !!saved.session && saved.session.index < roundCount(saved.session.difficulty, game.id), completed: saved.completedRuns > 0 };
+}
 
 const atlasDiscoveries: { id: string; answer: ContinentId; title: string; clue: string; hint: string; fact: string }[] = [
   { id: "sahara", answer: "africa", title: "Песочна разгледница", clue: "Сахара е огромна пустина. На кој континент ќе ја пронајдеш?", hint: "Овој континент се наоѓа јужно од Европа. Бројот е 4.", fact: "Сахара се наоѓа во северниот дел на Африка. Африка има пустини, савани и тропски шуми." },

@@ -1,6 +1,6 @@
 import { grades, textbooksByGrade } from "../data/categories";
 import { EARTH_GAME_PATH } from "../data/earthExpedition";
-import { educationalGames, GAMES_PATH } from "../data/educationalGames";
+import { educationalGames, gameImagePath, GAMES_PATH } from "../data/educationalGames";
 
 export const SITE_ORIGIN = "https://edu.ida.mk";
 export const SITE_NAME = "EDU.IDA";
@@ -79,7 +79,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     title: `${game.name} | ${game.shortTitle} | Образовна игра | EDU.IDA`,
     description: `${game.description} Образовна игра по ${game.subject.toLocaleLowerCase("mk")} за ${game.gradeLevels.join(" и ")} одделение со задачи и објаснувања.`,
     keywords: keywords(...BASE_KEYWORDS, game.name, game.shortTitle, game.subject, "образовна игра за деца", ...game.gradeLevels.map(grade => `${grade} одделение`)),
-    imagePath: `/images/games/${game.id}.jpg`,
+    imagePath: gameImagePath(game),
     imageAlt: `${game.name} — учење преку игра`,
     breadcrumbs: [homeCrumb, { name: "Игри", url: canonicalUrl(GAMES_PATH) }, { name: game.name, url: base.canonicalUrl }],
   };

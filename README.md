@@ -30,6 +30,16 @@ Each game saves its completed discoveries, current session seed, hints and badge
 
 Content follows the site's Earth geography topic. Teacher references: [NASA — Spheres of Earth](https://ares.jsc.nasa.gov/engagement/activities/spheres-of-earth.cfm) and [NOAA — Climate compared to weather](https://www.climate.gov/climate-and-energy-topics/climate-compared-weather). The illustrated world map uses approximate continent shapes and the island is fictional.
 
+## Living world explorer — Тајните на живиот свет
+
+`/games/living-world/` is a separate visual science game for grade 4, based on the 15 lessons on printed pages 46–79 of *Природни науки за IV одделение*. It uses a nature field station with freely selectable activities, rather than timed question rounds.
+
+The screens cover shared life processes, breathing, animal and plant movement, plant nutrition, animal diets, senses, animal reproduction, germination, flowering plant life cycles, backbones, identification keys, vertebrate groups, animal representatives, and seedless/seed plants. Students manipulate models, compare specimens, follow life cycle stages and classify examples. Correctly completed activities earn discoveries in a field journal. Progress is validated and saved independently under `edu-ida-living-world-v1`; storage failures leave the game playable.
+
+`src/data/natureExplorer.ts` contains lesson titles, textbook page references, summaries and progress validation. `src/pages/LivingWorld.tsx` supplies navigation and the journal; the activities and SVG diagrams are in `src/components/games/nature/`. `roundGames` remains the registry for the existing round engine, while `educationalGames` includes all catalog entries. The new route is included in static HTML generation, metadata and the sitemap.
+
+After starting `npm run dev`, run `npm run check:nature` to complete all 15 activities in Chrome and verify retries, persistence, catalog completion, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. It saves screenshots to the OS temporary directory. `NATURE_TEST_URL`, `PLAYWRIGHT_CHANNEL`, and `NATURE_SCREENSHOT_DIR` can override the defaults.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.

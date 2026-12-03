@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, ChevronDown, Gamepad2, Play, Search, Sparkles } from "lucide-react";
-import { educationalGames, readGameProgress, roundCount } from "@/data/educationalGames";
+import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
 import "@/components/games/games-catalog.css";
 
 export default function Games() {
   const [query, setQuery] = useState("");
   const [subject, setSubject] = useState("");
   const [grade, setGrade] = useState("");
-  const [progress] = useState(() => Object.fromEntries(educationalGames.map(game => [game.id, readGameProgress(game.id)])));
+  const [progress] = useState(() => Object.fromEntries(educationalGames.map(game => [game.id, readCatalogGameProgress(game)])));
   const subjects = [...new Set(educationalGames.map(game => game.subject))];
   const grades = [...new Set(educationalGames.flatMap(game => game.gradeLevels))].sort((a, b) => a - b);
   const search = query.trim().toLocaleLowerCase("mk");
@@ -54,13 +54,12 @@ export default function Games() {
         <section className="games-catalog-grid" aria-label="Достапни игри">
           {visibleGames.map(game => {
             const saved = progress[game.id];
-            const active = saved.session && saved.session.index < roundCount(saved.session.difficulty, game.id);
-            const completed = saved.completedRuns > 0;
+            const { active, completed } = saved;
             return (
               <article key={game.id} className={`games-catalog-card games-catalog-tone-${game.color}`}>
                 <Link to={game.path} className="games-catalog-card-link" aria-label={`${active ? "Продолжи" : "Играј"}: ${game.name}`}>
                   <div className="games-catalog-card-art">
-                    <img src={`/images/games/${game.id}.jpg`} alt="" width="720" height="480" loading="lazy" decoding="async" />
+                    <img src={gameImagePath(game)} alt="" width="720" height="480" loading="lazy" decoding="async" />
                     <span className="games-catalog-topic">{game.shortTitle}</span>
                     {active ? <span className="games-catalog-status">Во тек</span> : completed ? <span className="games-catalog-status is-complete"><Check aria-hidden="true" />Завршена</span> : null}
                   </div>
