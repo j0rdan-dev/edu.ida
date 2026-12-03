@@ -40,6 +40,14 @@ The screens cover shared life processes, breathing, animal and plant movement, p
 
 After starting `npm run dev`, run `npm run check:nature` to complete all 15 activities in Chrome and verify retries, persistence, catalog completion, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. It saves screenshots to the OS temporary directory. `NATURE_TEST_URL`, `PLAYWRIGHT_CHANNEL`, and `NATURE_SCREENSHOT_DIR` can override the defaults.
 
+## Matter laboratory — Лабораторија на промените
+
+`/games/matter-lab/` is a visual laboratory for grade 4 covering printed pages 82–102 of *Природни науки за IV одделение*. Its ten freely selectable screens cover classification of the three states, particle behavior and containers, melting/freezing, evaporation/condensation, thermometer readings, a chocolate water bath, three controlled evaporation comparisons, water states, the natural water cycle, and a miniature cycle in a jar. Students manipulate conditions and record conclusions in a laboratory journal.
+
+`src/data/matterLab.ts` holds the topic catalog and validated device progress under `edu-ida-matter-lab-v1`. `src/data/matterModels.ts` supplies the scientific models; activities and native SVG diagrams are in `src/components/games/matter/`. The melting model holds at 0 °C during the change. Particle counts remain constant; vapor dots are explicitly a model of invisible gas. Evaporation comparisons are illustrative, with equal starting amounts and one changed condition. The route automatically receives catalog metadata, a static entry page and a sitemap entry.
+
+After starting `npm run dev`, run `npm run check:matter` for a complete Chrome playthrough of all ten experiments, retries, persistence, catalog progress, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. Screenshots go to the OS temporary directory. Override defaults with `MATTER_TEST_URL`, `PLAYWRIGHT_CHANNEL` or `MATTER_SCREENSHOT_DIR`.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.

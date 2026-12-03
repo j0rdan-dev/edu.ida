@@ -7,6 +7,7 @@ import { MEASUREMENT_ROUND_COUNT, measurementGameDetails, createMeasurementRound
 import { DATA_ROUND_COUNT, dataGameDetails, createDataRounds, type DataMission } from "./dataGame";
 import { seededRandom, shuffle } from "./gameRandom";
 import { livingWorldGameDetails, natureTopics, readNatureProgress } from "./natureExplorer";
+import { matterLabGameDetails, matterTopics, readMatterProgress } from "./matterLab";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -58,11 +59,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "matter-lab") {
+    const saved = readMatterProgress();
+    return { active: !!saved.active && saved.completed.length < matterTopics.length, completed: saved.completed.length === matterTopics.length };
+  }
   if (game.id === "living-world") {
     const saved = readNatureProgress();
     return { active: !!saved.active && saved.completed.length < natureTopics.length, completed: saved.completed.length === natureTopics.length };
