@@ -52,6 +52,32 @@ describe("living world explorer", () => {
     expect(earned).toHaveBeenCalledTimes(1);
   });
 
+  it("shows and animates the breathing organs for every animal, including the dolphin", () => {
+    const view = render(<NatureActivity topic="breathing" onDiscover={vi.fn()} />);
+    expect(view.container.querySelector(".nature-lungs")).not.toBeInTheDocument();
+    click("Следи го здивот");
+    expect(screen.getByRole("button", { name: "Скриј го органот" })).toHaveAttribute("aria-pressed", "true");
+    expect(view.container.querySelector(".nature-breathing")).toHaveClass("is-breathing");
+    expect(view.container.querySelector(".nature-lungs")).toBeInTheDocument();
+    click(/Пастрмка/);
+    expect(view.container.querySelector(".nature-gills")).toBeInTheDocument();
+    expect(view.container.querySelector(".nature-breathing")).toHaveClass("is-breathing");
+    click(/Делфин/);
+    expect(screen.getByRole("img", { name: /Делфин со бели дробови/ })).toBeInTheDocument();
+    expect(view.container.querySelector(".nature-lungs")).toBeInTheDocument();
+    expect(view.container.querySelector(".nature-airway")).toBeInTheDocument();
+    expect(view.container.querySelector(".nature-breath-intake")).toBeInTheDocument();
+    expect(view.container.querySelector(".nature-breathing")).toHaveClass("is-breathing");
+    click("Запри го приказот");
+    expect(view.container.querySelector(".nature-breathing")).not.toHaveClass("is-breathing");
+    expect(view.container.querySelector(".nature-lungs")).toBeInTheDocument();
+    click("Скриј го органот");
+    expect(view.container.querySelector(".nature-lungs")).not.toBeInTheDocument();
+    expect(view.container.querySelector(".nature-breath-intake")).not.toBeInTheDocument();
+    click("Покажи го органот");
+    expect(view.container.querySelector(".nature-lungs")).toBeInTheDocument();
+  });
+
   it("requires all food-making inputs, without treating soil as ready-made food", () => {
     const earned = vi.fn();
     render(<NatureActivity topic="nutrition" onDiscover={earned} />);

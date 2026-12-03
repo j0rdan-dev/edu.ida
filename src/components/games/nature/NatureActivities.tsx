@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Check, Droplets, Eye, Leaf, RotateCcw, Sun, Wind } from "lucide-react";
 import type { NatureTopicId } from "@/data/natureExplorer";
-import { BreathingDiagram, LifeStageDiagram, PlantDiagram, PlantGroupDiagram, ResponsivePlantDiagram, Specimen, SpineDiagram } from "./NatureArtwork";
+import { LifeStageDiagram, PlantDiagram, PlantGroupDiagram, ResponsivePlantDiagram, Specimen, SpineDiagram } from "./NatureArtwork";
+import BreathingDiagram, { type BreathingAnimal } from "./BreathingDiagram";
 
 type ActivityProps = { onDiscover: () => void };
 type Option = { label: string; correct?: boolean; explanation?: string };
@@ -40,18 +41,18 @@ function Properties({ onDiscover }: ActivityProps) {
 }
 
 function Breathing({ onDiscover }: ActivityProps) {
-  const [animal, setAnimal] = useState("rabbit");
+  const [animal, setAnimal] = useState<BreathingAnimal>("rabbit");
   const [show, setShow] = useState(false);
   const [breathe, setBreathe] = useState(false);
   const { visited, visit } = useVisited<string>();
-  const choices = [{ id: "rabbit", label: "Зајак", emoji: "🐇" }, { id: "fish", label: "Пастрмка", emoji: "🐟" }, { id: "dolphin", label: "Делфин", emoji: "🐬" }];
+  const choices = [{ id: "rabbit", label: "Зајак", emoji: "🐇" }, { id: "fish", label: "Пастрмка", emoji: "🐟" }, { id: "dolphin", label: "Делфин", emoji: "🐬" }] as const;
   return <><div className="nature-tabs" aria-label="Животно за набљудување">{choices.map(a => <button type="button" key={a.id} aria-pressed={animal === a.id} onClick={() => { setAnimal(a.id); if (show) visit(a.id); }}><span aria-hidden="true">{a.emoji}</span>{a.label}{visited.includes(a.id) && <Check aria-hidden="true" />}</button>)}</div>
     <div className={`nature-diagram nature-habitat-${animal === "rabbit" ? "land" : "water"}`}>
       <span className="nature-scene-label">{animal === "rabbit" ? "ВО ВОЗДУХОТ" : "ВО ВОДАТА"}</span>
-      {animal === "dolphin" ? <div className="nature-dolphin"><Specimen emoji="🐬" label="Делфин што излегува на површина" large />{show && <p className="nature-organ-label">Бели дробови · излегува на површина за воздух</p>}</div> : <BreathingDiagram fish={animal === "fish"} show={show} breathe={breathe} />}
+      <BreathingDiagram animal={animal} show={show} breathe={breathe} />
     </div>
-    <div className="nature-tools"><button type="button" aria-pressed={show} onClick={() => { setShow(!show); if (!show) visit(animal); }}><Eye aria-hidden="true" />{show ? "Скриј го органот" : "Покажи го органот"}</button><button type="button" aria-pressed={breathe} onClick={() => setBreathe(!breathe)}><Wind aria-hidden="true" />{breathe ? "Запри го приказот" : "Следи го здивот"}</button></div>
-    <p className="nature-caption">{animal === "fish" ? "Водата поминува преку жабрите. Растворениот кислород преминува во телото на рибата." : animal === "dolphin" ? "Делфинот живее во вода, но е цицач. Мора да излегува на површина за да вдише воздух." : "Зајакот вдишува воздух со кислород. Во белите дробови кислородот преминува во крвта."}</p>
+    <div className="nature-tools"><button type="button" aria-pressed={show} onClick={() => { setShow(!show); if (show) setBreathe(false); else visit(animal); }}><Eye aria-hidden="true" />{show ? "Скриј го органот" : "Покажи го органот"}</button><button type="button" aria-pressed={breathe} onClick={() => { setBreathe(!breathe); if (!breathe) { setShow(true); visit(animal); } }}><Wind aria-hidden="true" />{breathe ? "Запри го приказот" : "Следи го здивот"}</button></div>
+    <p className="nature-caption">{animal === "fish" ? "Водата влегува низ устата и поминува преку жабрите. Растворениот кислород преминува во телото на рибата." : animal === "dolphin" ? "Делфинот живее во вода, но е цицач. Излегува на површина и вдишува воздух преку дишниот отвор на врвот на главата. Воздухот стигнува до белите дробови." : "Зајакот вдишува воздух со кислород преку носот. Во белите дробови кислородот преминува во крвта."}</p>
     <Question question="Делфинот живее во вода. Со што дише?" ready={visited.length === 3} options={[{ label: "Со жабри" }, { label: "Со бели дробови", correct: true, explanation: "Точно! Живеалиштето само по себе не го одредува органот за дишење. Делфинот дише воздух со бели дробови." }]} onDiscover={onDiscover} /></>;
 }
 
