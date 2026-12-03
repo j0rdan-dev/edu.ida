@@ -3,6 +3,7 @@ import { Check, Droplets, Eye, Leaf, RotateCcw, Sun, Wind } from "lucide-react";
 import type { NatureTopicId } from "@/data/natureExplorer";
 import { LifeStageDiagram, PlantDiagram, PlantGroupDiagram, ResponsivePlantDiagram, Specimen, SpineDiagram } from "./NatureArtwork";
 import BreathingDiagram, { type BreathingAnimal } from "./BreathingDiagram";
+import MovementDuck, { type DuckMovement } from "./MovementDuck";
 
 type ActivityProps = { onDiscover: () => void };
 type Option = { label: string; correct?: boolean; explanation?: string };
@@ -57,11 +58,11 @@ function Breathing({ onDiscover }: ActivityProps) {
 }
 
 function AnimalMovement({ onDiscover }: ActivityProps) {
-  const [mode, setMode] = useState("walk");
+  const [mode, setMode] = useState<DuckMovement | "penguin">("walk");
   const [distance, setDistance] = useState(15);
   const { visited, visit } = useVisited(["walk"]);
-  return <><div className="nature-tabs">{[{ id: "walk", label: "Одење", icon: "🐾" }, { id: "fly", label: "Летање", icon: "🪽" }, { id: "swim", label: "Пливање", icon: "🌊" }, { id: "penguin", label: "Пингвин", icon: "🐧" }].map(m => <button type="button" key={m.id} aria-pressed={mode === m.id} onClick={() => { setMode(m.id); visit(m.id); }}><span aria-hidden="true">{m.icon}</span>{m.label}</button>)}</div>
-    <div className={`nature-movement-scene is-${mode}`}><span className="nature-sun" aria-hidden="true">☀️</span><div className="nature-hills" /><div className="nature-water" /><div className="nature-moving-animal" style={{ left: `${10 + distance * .65}%` }}><Specimen emoji={mode === "penguin" ? "🐧" : "🦆"} label={mode === "penguin" ? "Пингвин" : "Патка"} large /></div><span className="nature-ground-label">{mode === "fly" ? "КРИЛЈА" : mode === "swim" || mode === "penguin" ? "ПЛИВАЊЕ" : "НОЗЕ"}</span></div>
+  return <><div className="nature-tabs">{([{ id: "walk", label: "Одење", icon: "🐾" }, { id: "fly", label: "Летање", icon: "🪽" }, { id: "swim", label: "Пливање", icon: "🌊" }, { id: "penguin", label: "Пингвин", icon: "🐧" }] as const).map(m => <button type="button" key={m.id} aria-pressed={mode === m.id} onClick={() => { setMode(m.id); visit(m.id); }}><span aria-hidden="true">{m.icon}</span>{m.label}</button>)}</div>
+    <div className={`nature-movement-scene is-${mode}`}><span className="nature-sun" aria-hidden="true">☀️</span><div className="nature-hills" /><div className="nature-water" /><div className="nature-moving-animal" style={{ left: `${10 + distance * .65}%` }}>{mode === "penguin" ? <Specimen emoji="🐧" label="Пингвин" large /> : <MovementDuck mode={mode} />}</div><span className="nature-ground-label">{mode === "fly" ? "КРИЛЈА" : mode === "swim" || mode === "penguin" ? "ПЛИВАЊЕ" : "НОЗЕ"}</span></div>
     <label className="nature-slider">Придвижи го животното<input type="range" min="0" max="100" value={distance} onChange={e => setDistance(Number(e.target.value))} /></label>
     <p className="nature-caption">{mode === "penguin" ? "Пингвинот е птица што не лета. Неговите крилја му помагаат да плива. И нојот е птица што не лета: тој трча со силни нозе." : mode === "fly" ? "Патката лета со крилја. И лилјакот лета, но тој е цицач!" : mode === "swim" ? "Патката плива со нозете со пловни кожички. Рибите пливаат со помош на перките и движењата на телото." : "Патката оди со две нозе. Зајакот скока, змијата лази, а полжавот ползи."}</p>
     <Question question="Кои движења ги забележа кај патката?" ready={visited.length === 4} options={[{ label: "Само летање" }, { label: "Одење, летање и пливање", correct: true }, { label: "Само пливање" }]} onDiscover={onDiscover} /></>;
