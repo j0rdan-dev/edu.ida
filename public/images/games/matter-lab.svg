@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+<defs><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0v42" stroke="#7181c5" opacity=".18"/></pattern><linearGradient id="liquid" x2="0" y2="1"><stop stop-color="#84e1f1"/><stop offset="1" stop-color="#438ad5"/></linearGradient></defs>
+<path fill="#202b54" d="M0 0h1200v760H0z"/><path fill="url(#grid)" d="M0 0h1200v760H0z"/>
+<circle cx="611" cy="350" r="258" stroke="#7184c0" stroke-dasharray="5 12" opacity=".5"/>
+<ellipse cx="600" cy="612" rx="452" ry="33" fill="#101b3c"/>
+<path d="M148 252v302q0 25 25 25h196q25 0 25-25V252m-259 0h26m220 0h26" stroke="#c3d6f3" stroke-width="10" stroke-linecap="round"/>
+<path d="m192 428 90-27 64 42-90 29Z" fill="#d6f3fc" stroke="#70b8d9" stroke-width="3"/><path d="m192 428 64 44v80l-64-38Z" fill="#83c8e7" stroke="#70b8d9" stroke-width="3"/><path d="m256 472 90-29v80l-90 29Z" fill="#a9e2f4" stroke="#70b8d9" stroke-width="3"/><path d="m211 446 28 17m32-34 28-8m-30 64v37" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M476 223v332q0 24 24 24h198q24 0 24-24V223m-259 0h26m220 0h26" stroke="#c3d6f3" stroke-width="10" stroke-linecap="round"/>
+<path d="M481 391q61-22 122 0t114 0v162q0 20-23 20H504q-23 0-23-20Z" fill="url(#liquid)"/>
+<path d="M519 449h17m116 43h17m-129 46h17" stroke="#c9f6ff" stroke-width="6" stroke-linecap="round"/>
+<g fill="#a3d9f8"><circle cx="547" cy="327" r="10"/><circle cx="638" cy="294" r="8"/><circle cx="581" cy="236" r="7"/></g>
+<path d="M804 253v302q0 24 24 24h196q24 0 24-24V253m-255-3h266" stroke="#c3d6f3" stroke-width="10" stroke-linecap="round"/>
+<g fill="#bdabf4" stroke="#e6ddff" stroke-width="3"><circle cx="847" cy="311" r="10"/><circle cx="938" cy="303" r="10"/><circle cx="1005" cy="345" r="10"/><circle cx="886" cy="390" r="10"/><circle cx="983" cy="423" r="10"/><circle cx="842" cy="478" r="10"/><circle cx="937" cy="511" r="10"/><circle cx="1005" cy="545" r="10"/></g>
+<g stroke="#8f82bd" stroke-width="3" stroke-linecap="round"><path d="m848 334 10 17m85-28 16 9m-94 164 16-13m94-42 15-7"/></g>
+<g font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="4"><text x="270" y="666" fill="#a9e2f4">ЦВРСТА</text><text x="600" y="666" fill="#84e1f1">ТЕЧНА</text><text x="930" y="666" fill="#c6b4ff">ГАСОВИТА</text></g>
+<circle cx="1050" cy="142" r="46" fill="#f9b17a"/><path d="M1050 116v27l16 12" stroke="#49334e" stroke-width="6" stroke-linecap="round"/>
+<path d="m430 106 11-24 12 24 24 11-24 12-12 24-11-24-24-12Z" fill="#b6d98f"/>
+<g fill="#7b8bc3"><circle cx="161" cy="143" r="5"/><circle cx="105" cy="655" r="4"/><circle cx="1138" cy="430" r="5"/></g>
+</svg>

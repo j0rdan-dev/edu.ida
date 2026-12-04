@@ -30,6 +30,40 @@ Each game saves its completed discoveries, current session seed, hints and badge
 
 Content follows the site's Earth geography topic. Teacher references: [NASA — Spheres of Earth](https://ares.jsc.nasa.gov/engagement/activities/spheres-of-earth.cfm) and [NOAA — Climate compared to weather](https://www.climate.gov/climate-and-energy-topics/climate-compared-weather). The illustrated world map uses approximate continent shapes and the island is fictional.
 
+## Living world explorer — Тајните на живиот свет
+
+`/games/living-world/` is a separate visual science game for grade 4, based on the 15 lessons on printed pages 46–79 of *Природни науки за IV одделение*. It uses a nature field station with freely selectable activities, rather than timed question rounds.
+
+The screens cover shared life processes, breathing, animal and plant movement, plant nutrition, animal diets, senses, animal reproduction, germination, flowering plant life cycles, backbones, identification keys, vertebrate groups, animal representatives, and seedless/seed plants. Students manipulate models, compare specimens, follow life cycle stages and classify examples. Correctly completed activities earn discoveries in a field journal. Progress is validated and saved independently under `edu-ida-living-world-v1`; storage failures leave the game playable.
+
+`src/data/natureExplorer.ts` contains lesson titles, textbook page references, summaries and progress validation. `src/pages/LivingWorld.tsx` supplies navigation and the journal; the activities and SVG diagrams are in `src/components/games/nature/`. `roundGames` remains the registry for the existing round engine, while `educationalGames` includes all catalog entries. The new route is included in static HTML generation, metadata and the sitemap.
+
+After starting `npm run dev`, run `npm run check:nature` to complete all 15 activities in Chrome and verify retries, persistence, catalog completion, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. It saves screenshots to the OS temporary directory. `NATURE_TEST_URL`, `PLAYWRIGHT_CHANNEL`, and `NATURE_SCREENSHOT_DIR` can override the defaults.
+
+## Matter laboratory — Лабораторија на промените
+
+`/games/matter-lab/` is a visual laboratory for grade 4 covering printed pages 82–102 of *Природни науки за IV одделение*. Its ten freely selectable screens cover classification of the three states, particle behavior and containers, melting/freezing, evaporation/condensation, thermometer readings, a chocolate water bath, three controlled evaporation comparisons, water states, the natural water cycle, and a miniature cycle in a jar. Students manipulate conditions and record conclusions in a laboratory journal.
+
+`src/data/matterLab.ts` holds the topic catalog and validated device progress under `edu-ida-matter-lab-v1`. `src/data/matterModels.ts` supplies the scientific models; activities and native SVG diagrams are in `src/components/games/matter/`. The melting model holds at 0 °C during the change. Particle counts remain constant; vapor dots are explicitly a model of invisible gas. Evaporation comparisons are illustrative, with equal starting amounts and one changed condition. The route automatically receives catalog metadata, a static entry page and a sitemap entry.
+
+After starting `npm run dev`, run `npm run check:matter` for a complete Chrome playthrough of all ten experiments, retries, persistence, catalog progress, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. Screenshots go to the OS temporary directory. Override defaults with `MATTER_TEST_URL`, `PLAYWRIGHT_CHANNEL` or `MATTER_SCREENSHOT_DIR`.
+
+## Sound studio — Студио за звуци
+
+`/games/sound-studio/` is a grade-4 visual studio based on printed pages 104–119 of *Природни науки за IV одделение*. Ten freely selectable stations cover vibrating sources, visible vibration experiments, hearing, transmission through materials and vacuum, a cup telephone, sound reduction and gaps, example decibel readings, pitch, loudness, and homemade instruments. It uses a record-studio style with a playlist and a discovery journal. Completed discoveries and the last station are validated and saved separately under `edu-ida-sound-studio-v1`.
+
+`src/data/soundStudio.ts` defines the lessons; `src/data/soundModels.ts` provides the illustrative models. Native SVG scenes, activities and audio are in `src/components/games/sound/`. Particle animations oscillate around fixed positions; pitch and amplitude are independent. Bottle examples use blowing across the opening. Noise levels and material transmission values are illustrative, not microphone measurements. Exercise buttons start local Web Audio illustrations: distinct percussion, plucked strings, ruler buzz, tuning fork, blown bottle, message patterns and environmental sound illustrations. Sound is enabled initially, but loading the page is silent and creates no audio context. Global mute is respected. Source demonstrations repeat until stopped; other examples are brief. Insulation comparisons play the same signal before and after attenuation. Playback is bounded, stale pending requests are cancelled, and leaving closes the audio context. All activities work without audio or storage.
+
+After starting `npm run dev`, run `npm run check:sound` for a complete Chrome playthrough, retry/progress checks, audio activation/cleanup, keyboard use, reduced motion and five responsive layouts. Screenshots go to the OS temporary directory. Override the server or output with `SOUND_TEST_URL`, `SOUND_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
+
+## Spark workshop — Градот на искрите
+
+`/games/spark-workshop/` is a grade-4 visual game based on printed pages 122–145 of *Природни науки за IV одделение*. Its twelve stations cover components and symbols, terminal-based circuit construction, switches and exhausted batteries, series brightness comparisons, charge and energy views, everyday appliances, electrical safety, magnetic poles, magnetic materials, force/distance/barrier comparisons, dividing magnets and compass behavior/applications. The game uses a dark city map with energy and magnet districts, freely selectable stations and a discovery book.
+
+`src/data/sparkWorkshop.ts` contains topic references and validated independent progress under `edu-ida-spark-workshop-v1`. `src/data/sparkModels.ts` validates circuit connections and supplies qualitative series/magnetic models; native SVG illustrations and activities live in `src/components/games/spark/`. A complete circuit requires both distinct bulb contacts and both battery poles, while a wire-only bypass is rejected. Electron drift is shown separately from energy transfer; open circuits stop directed flow. Brightness and magnetic action are illustrative comparisons, not numerical predictions. The compass needle remains independent of case rotation and deflects near another magnet. All circuit construction is virtual and uses small classroom batteries.
+
+Start the development server, then run `npm run check:spark` to complete all twelve stations in Chrome and check retries, valid circuit connections, independent progress, catalog completion, keyboard controls, reduced motion and five responsive sizes. Previews go to the OS temporary directory. Override defaults with `SPARK_TEST_URL`, `SPARK_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.

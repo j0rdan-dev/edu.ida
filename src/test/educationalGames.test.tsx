@@ -7,7 +7,7 @@ import EducationalGame from "@/pages/EducationalGame";
 import Header from "@/components/Header";
 import MissionActivity from "@/components/games/earth/MissionActivity";
 import { EARTH_GAME_PATH, EARTH_PROGRESS_KEY, earthMissions, type EarthMission } from "@/data/earthExpedition";
-import { createGameRounds, educationalGames, gameProgressKey, GAMES_PATH, readGameProgress, roundCount, type GameId, type GameSession, type GameMission } from "@/data/educationalGames";
+import { createGameRounds, educationalGames, roundGames, gameProgressKey, GAMES_PATH, readGameProgress, roundCount, type GameId, type GameSession, type GameMission } from "@/data/educationalGames";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 import { axisLabels } from "@/data/symmetryGame";
 import { faceLabels } from "@/data/shapesGeometry";
@@ -128,7 +128,7 @@ function solve(mission: GameMission) {
 }
 
 describe("varied educational game sessions", () => {
-  it.each(educationalGames)("generates reproducible, varied and non-repeating rounds for $id", game => {
+  it.each(roundGames)("generates reproducible, varied and non-repeating rounds for $id", game => {
     const signatures = new Set<string>();
     for (const difficulty of ["explorer", "challenge"] as const) {
       for (let seed = 1; seed <= 40; seed++) {
@@ -214,7 +214,7 @@ describe("varied educational game sessions", () => {
     expect(screen.getByRole("link", { name: `Продолжи: ${coordinates.name}` })).toHaveTextContent("Во тек");
   });
 
-  it.each(educationalGames)("finishes $id independently, explains answers, saves a badge and replays with new tasks", game => {
+  it.each(roundGames)("finishes $id independently, explains answers, saves a badge and replays with new tasks", game => {
     const rounds = seedGame(game.id);
     renderGame(game.slug);
     expect(screen.getByRole("heading", { name: "Мала лекција за големи откритија" })).toBeVisible();
@@ -232,7 +232,7 @@ describe("varied educational game sessions", () => {
     expect(screen.getByRole("heading", { name: new RegExp(`Браво, ${game.badge.toLocaleLowerCase("mk")}`) })).toHaveFocus();
     expect(readGameProgress(game.id).completedRuns).toBe(1);
     expect(readGameProgress(game.id).bestFirstTry).toBe(rounds.length);
-    expect(educationalGames.filter(other => other.id !== game.id).every(other => readGameProgress(other.id).completedRuns === 0)).toBe(true);
+    expect(roundGames.filter(other => other.id !== game.id).every(other => readGameProgress(other.id).completedRuns === 0)).toBe(true);
     click("Играј со нови задачи");
     expect(savedSession(game.id).seed).not.toBe(42);
     expect(savedSession(game.id).results).toHaveLength(0);

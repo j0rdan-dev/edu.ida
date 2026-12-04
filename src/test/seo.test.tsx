@@ -4,7 +4,7 @@ import { Link, MemoryRouter } from "react-router-dom";
 import RouteMetadata from "@/components/RouteMetadata";
 import QuizApp from "@/components/quiz/QuizApp";
 import { grades } from "@/data/categories";
-import { educationalGames } from "@/data/educationalGames";
+import { educationalGames, gameImagePath } from "@/data/educationalGames";
 import { canonicalUrl, getIndexablePaths, getPageMetadata, getStaticPaths, getStructuredData, SITE_ORIGIN } from "@/lib/seo";
 
 const originalHead = document.head.innerHTML;
@@ -23,7 +23,7 @@ describe("page SEO", () => {
     for (const game of educationalGames) {
       for (const path of [game.path, game.path.slice(0, -1), `${game.path}?utm_source=share#results`]) {
         const metadata = getPageMetadata(path);
-        expect(metadata.imagePath).toBe(`/images/games/${game.id}.jpg`);
+        expect(metadata.imagePath).toBe(gameImagePath(game));
         expect(metadata.imageAlt).toContain(game.name);
       }
     }

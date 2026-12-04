@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c9eee4"/><stop offset="1" stop-color="#ecf6c7"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#4e9574"/><stop offset="1" stop-color="#1a5747"/></linearGradient>
+ <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#174d40" opacity=".1"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v720H0z"/><path fill="url(#dots)" d="M0 0h1200v720H0z"/>
+<circle cx="895" cy="155" r="76" fill="#f5dc68"/><circle cx="895" cy="155" r="102" stroke="#f5dc68" opacity=".35"/>
+<path d="M0 360Q170 210 400 360T850 320t350 10v390H0" fill="#99bf82"/>
+<path d="M0 476Q230 325 520 440t680-55v335H0" fill="url(#hill)"/>
+<path d="M520 720q65-88 218-120t165-91q54-24 116-18-90 56-113 108t-84 121" fill="#a0d6cb"/>
+<path d="M670 720q74-73 175-91" stroke="#dbf4dd" stroke-width="4" stroke-linecap="round"/>
+<!-- A layered woodland canopy -->
+<path d="M250 484 263 248h33l23 236" fill="#a97240"/><path d="m278 342-58-73m69 42 55-71" stroke="#a97240" stroke-width="18" stroke-linecap="round"/>
+<circle cx="207" cy="208" r="91" fill="#24624b"/><circle cx="310" cy="160" r="99" fill="#347d57"/><circle cx="359" cy="239" r="81" fill="#4b9161"/><circle cx="255" cy="272" r="85" fill="#3b8053"/>
+<path d="m202 181 17-10m100-44 20 8m-86 98 17 6m69 3 14-8" stroke="#83b773" stroke-width="7" stroke-linecap="round"/>
+<!-- Fox -->
+<ellipse cx="480" cy="573" rx="105" ry="16" fill="#103c32" opacity=".25"/>
+<path d="M476 553q74 22 91-20 17-43 53-37-10 89-101 82" fill="#d88d45"/><path d="M594 507q9-12 26-11-4 31-20 48l-21-17" fill="#f4e4bd"/>
+<path d="m440 497 71-5 15 68h-100Z" fill="#dc9349"/><path d="m430 559-8 22h26l8-23m48 1 8 22h25l-12-23" fill="#223f37"/>
+<path d="m406 453 4-57 44 36 47-24 12 52-43 54Z" fill="#e9a35c"/>
+<path d="m411 410 2 33 22-9m49 1 11-13 7 25" fill="#724d40"/><path d="m410 462 48 9 47-7-35 50Z" fill="#f5ead0"/>
+<path d="m455 481 17 1-8 11Z" fill="#203f37"/><circle cx="432" cy="453" r="4" fill="#203f37"/><circle cx="483" cy="451" r="4" fill="#203f37"/>
+<!-- Wild flowers and ferns -->
+<g stroke="#b6ce7b" stroke-width="5" stroke-linecap="round"><path d="M125 650V545m-5 56-36-31m42 10 33-32M1050 590V430m0 110-45-30m45-10 40-40M980 625v-91m0 45-31-22"/></g>
+<g fill="#e9d873"><circle cx="125" cy="540" r="23"/><circle cx="1050" cy="425" r="27"/><circle cx="980" cy="529" r="18"/></g><g fill="#9f673f"><circle cx="125" cy="540" r="8"/><circle cx="1050" cy="425" r="9"/><circle cx="980" cy="529" r="6"/></g>
+<path d="M750 480q-24-55 4-100 15 48-4 100m0-4q15-62 57-60-15 46-57 60m-2 6q-48-6-59-43 45-4 59 43" fill="#a3c77c"/>
+<!-- Butterfly -->
+<g transform="translate(666 240) rotate(-12)"><path d="M0 0q-67-69-74-15-3 24 37 28-47 33-13 49Q-14 70 0 14" fill="#e9b9a3"/><path d="M0 0q67-69 74-15 3 24-37 28 47 33 13 49Q14 70 0 14" fill="#efcc76"/><path d="M0-5v35m0-34-12-16m12 16 12-16" stroke="#274b3d" stroke-width="6" stroke-linecap="round"/><circle cx="-40" cy="-6" r="10" fill="#f9e8b6"/><circle cx="40" cy="-6" r="10" fill="#d69357"/></g>
+<g fill="#c4dbb5"><ellipse cx="88" cy="674" rx="27" ry="7" transform="rotate(-38 88 674)"/><ellipse cx="157" cy="683" rx="28" ry="8" transform="rotate(22 157 683)"/><ellipse cx="1078" cy="637" rx="31" ry="9" transform="rotate(-27 1078 637)"/></g>
+<path d="m821 312 15-9 15 9m33 21 12-7 12 7" stroke="#3e7153" stroke-width="5" stroke-linecap="round"/>
+</svg>

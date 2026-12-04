@@ -12,6 +12,10 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "check:games": "node scripts/check-game-viewport.mjs",
+    "check:nature": "node scripts/check-nature-explorer.mjs",
+    "check:matter": "node scripts/check-matter-lab.mjs",
+    "check:sound": "node scripts/check-sound-studio.mjs",
+    "check:spark": "node scripts/check-spark-workshop.mjs",
     "check:data": "node scripts/check-quiz-data.mjs"
   },
   "dependencies": {
