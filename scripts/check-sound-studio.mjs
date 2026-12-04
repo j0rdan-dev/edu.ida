@@ -13,8 +13,23 @@ try {
   const page = await browser.newPage({viewport:{width:1366,height:900},reducedMotion:"reduce"});
   await page.addInitScript(()=>{
     window.__soundContexts = [];
+    window.__soundPlays = [];
     const Native = window.AudioContext;
-    if (Native) window.AudioContext = class extends Native {constructor(...args){super(...args);window.__soundContexts.push(this);}};
+    if (Native) window.AudioContext = class extends Native {constructor(...args){
+      super(...args);window.__soundContexts.push(this);
+      const createSource=this.createBufferSource.bind(this);
+      this.createBufferSource=()=>{
+        const source=createSource(),start=source.start.bind(source);
+        source.start=(...parameters)=>{
+          const samples=source.buffer.getChannelData(0);
+          const rms=data=>Math.sqrt(data.reduce((sum,value)=>sum+value*value,0)/data.length);
+          const segment=Math.round((samples.length-source.buffer.sampleRate*.3)/2);
+          window.__soundPlays.push({duration:source.buffer.duration,loop:source.loop,rms:rms(samples),bounded:samples.every(value=>Number.isFinite(value)&&Math.abs(value)<=.9),first:rms(samples.slice(0,segment)),second:rms(samples.slice(segment+Math.round(source.buffer.sampleRate*.3)))});
+          return start(...parameters);
+        };
+        return source;
+      };
+    }};
   });
   const errors = [],failedAssets = [];
   page.on("pageerror",error=>errors.push(error.message));
@@ -37,19 +52,25 @@ try {
   }
   await page.goto(`${base}/games/sound-studio/`);
   await page.locator(".sound-hero").waitFor();
-  assert.equal(await page.evaluate(()=>window.__soundContexts.length),0,"No audio context before opt-in");
+  assert.equal(await page.evaluate(()=>window.__soundContexts.length),0,"Loading the page is silent");
   await page.screenshot({path:join(output,"overview-desktop.png"),fullPage:true});
-  await click("Вклучи звук");
-  await page.getByRole("button",{name:"Исклучи звук",exact:true}).waitFor();
-  assert.equal(await page.evaluate(()=>window.__soundContexts.length),1,"One audio context after opt-in");
+  assert.equal(await button("Исклучи звук").getAttribute("aria-pressed"),"true","Exercise sounds are enabled initially");
 
   await openTopic(0);
   assert.equal(await button("Треперење на изворот").isDisabled(),true);
   for (const name of ["Тапан","Гитара","Звучник"]) {
     await page.locator(".sound-tabs").getByRole("button",{name:new RegExp(`^${name}`)}).click();
+    const before=await page.evaluate(()=>window.__soundPlays.length);
     await click("Создај треперење");
+    await page.waitForFunction(count=>window.__soundPlays.length>count,before);
+    assert.equal(await page.evaluate(()=>window.__soundPlays.at(-1).loop),true,"Source demonstrations repeat until stopped");
     await click("Запри го треперењето");
   }
+  assert.equal(await page.evaluate(()=>window.__soundContexts.length),1,"Exercise actions reuse one audio context");
+  const beforeMute=await page.evaluate(()=>window.__soundPlays.length);
+  await click("Исклучи звук");await click("Создај треперење");await click("Запри го треперењето");
+  assert.equal(await page.evaluate(()=>window.__soundPlays.length),beforeMute,"Muted exercises remain visual and produce no audio");
+  await click("Вклучи звук");
   await click("Само бојата на предметот");
   assert.equal(await page.locator(".sound-discovery.is-earned").count(),0);
   await button("Треперење на изворот").focus();await page.keyboard.press("Enter");
@@ -74,17 +95,28 @@ try {
   await openTopic(3);
   for (const [index,steps] of [3,2,1,1].entries()) {
     await page.locator(".sound-tabs button").nth(index).click();
+    const before=await page.evaluate(()=>window.__soundPlays.length);
     for(let i=0;i<steps;i++)await click("Испрати сигнал");
-    if(index === 3) assert.equal(await page.locator(".sound-air-particle").count(),0,"Vacuum has no medium particles");
+    if(index === 3) {
+      assert.equal(await page.locator(".sound-air-particle").count(),0,"Vacuum has no medium particles");
+      assert.equal(await page.evaluate(()=>window.__soundPlays.length),before,"Vacuum is silent");
+    }
   }
   await click("Во безвоздушен простор без материја");
 
   await openTopic(4);
-  for(let i=0;i<3;i++){await page.locator(".sound-tabs button").nth(i).click();await click("Испрати порака");}
+  for(let i=0;i<3;i++){
+    await page.locator(".sound-tabs button").nth(i).click();
+    const before=await page.evaluate(()=>window.__soundPlays.length);
+    await click("Испрати порака");
+    if(i===2)assert.equal(await page.evaluate(()=>window.__soundPlays.length),before,"The cut string path is silent");
+  }
   await click("Преку треперењето на конецот");
 
   await openTopic(5);
   for(let i=0;i<5;i++){await page.locator(".sound-material-tabs button").nth(i).click();await click("Спореди го сигналот");}
+  const comparison=await page.evaluate(()=>window.__soundPlays.at(-1));
+  assert.ok(comparison.duration>2.5 && comparison.second<comparison.first,"Barrier comparison includes a quieter received signal after the reference");
   const sealed = Number(await page.getByRole("meter").getAttribute("value"));
   await page.getByRole("switch").click();await click("Спореди го сигналот");
   assert.ok(Number(await page.getByRole("meter").getAttribute("value"))>sealed,"An opening admits more sound");
@@ -92,6 +124,7 @@ try {
 
   await openTopic(6);
   for(let i=0;i<4;i++)await page.locator(".sound-place-tabs button").nth(i).click();
+  await click("Слушни го местото");
   await page.screenshot({path:join(output,"noise-desktop.png"),fullPage:true});
   await click("Библиотеката");
 
@@ -126,6 +159,9 @@ try {
   assert.equal(await card.getByText("Завршена",{exact:true}).count(),1);
   await card.click();await click("Продолжи во студиото");
   assert.equal(await page.locator(".sound-discovery.is-earned").count(),1,"Discoveries survive route changes");
+  const playedExamples=await page.evaluate(()=>window.__soundPlays);
+  assert.ok(playedExamples.length>=30,"The playthrough produced exercise audio across the stations");
+  assert.equal(playedExamples.every(sound=>sound.bounded && sound.rms>0),true,"Every played example contains bounded, nonzero samples");
   await page.reload();await click("Продолжи во студиото");
   assert.equal(await page.locator(".sound-discovery.is-earned").count(),1,"Discoveries survive reload");
 
@@ -135,5 +171,5 @@ try {
     await openTopic(8);await page.screenshot({path:join(output,`mixer-${width}.png`),fullPage:true});
   }
   assert.deepEqual(errors,[],"No application errors");assert.deepEqual(failedAssets,[],"All local assets load");
-  console.log(`Passed: all 10 stations, retries, progress, audio opt-in/cleanup, keyboard, motion preferences and 5 responsive sizes. Previews: ${output}`);
+  console.log(`Passed: all 10 stations, distinct exercise sounds, mute, silent paths, comparisons, cleanup, keyboard and 5 responsive sizes. Previews: ${output}`);
 } finally {await browser.close();}

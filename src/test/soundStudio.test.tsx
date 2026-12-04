@@ -3,6 +3,7 @@ import { act, cleanup, fireEvent, render, renderHook, screen } from "@testing-li
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import SoundActivity from "@/components/games/sound/SoundActivities";
 import { useStudioAudio } from "@/components/games/sound/useStudioAudio";
+import { renderSoundCue, type SoundTimbre } from "@/components/games/sound/soundAudio";
 import SoundStudio from "@/pages/SoundStudio";
 import EducationalGame from "@/pages/EducationalGame";
 import { SOUND_PATH, SOUND_PROGRESS_KEY, readSoundProgress, soundTopics } from "@/data/soundStudio";
@@ -111,9 +112,8 @@ describe("sound studio activities and integration",()=>{
     vi.stubGlobal("AudioContext",undefined);
     render(<MemoryRouter><SoundStudio /></MemoryRouter>);
     expect(screen.getByText(/Зачувувањето не е достапно/)).toBeVisible();
-    await act(async()=>click("Вклучи звук"));
-    expect(screen.getByText(/Звукот не е достапен/)).toBeVisible();
     click("Отвори го студиото");click("Создај треперење");
+    expect(screen.getByText(/Звучниот пример не може да се пушти/)).toBeVisible();
     expect(screen.getByText("Затегнатата мембрана трепери.")).toBeVisible();
   });
 
@@ -131,44 +131,110 @@ describe("sound studio activities and integration",()=>{
   });
 });
 
-describe("optional audio lifecycle",()=>{
-  function mockAudio(resume=vi.fn().mockResolvedValue(undefined)) {
-    const oscillators:{frequency:{value:number};stop:ReturnType<typeof vi.fn>;disconnect:ReturnType<typeof vi.fn>;onended:(()=>void)|null}[]=[];
-    const gains:{gain:{setValueAtTime:ReturnType<typeof vi.fn>;linearRampToValueAtTime:ReturnType<typeof vi.fn>};disconnect:ReturnType<typeof vi.fn>}[]=[];
-    const context={state:"running",currentTime:0,destination:{},resume,close:vi.fn().mockResolvedValue(undefined),
-      createOscillator:vi.fn(()=>{const oscillator={frequency:{value:0},type:"",connect:vi.fn(),start:vi.fn(),stop:vi.fn(),disconnect:vi.fn(),onended:null};oscillators.push(oscillator);return oscillator;}),
-      createGain:vi.fn(()=>{const gain={gain:{setValueAtTime:vi.fn(),linearRampToValueAtTime:vi.fn()},connect:vi.fn(),disconnect:vi.fn()};gains.push(gain);return gain;}),
+describe("exercise sounds",()=>{
+  const rms=(samples:Float32Array)=>Math.sqrt(samples.reduce((sum,value)=>sum+value*value,0)/samples.length);
+  const strength=(samples:Float32Array,frequency:number,rate=22050)=>{
+    let real=0,imaginary=0;
+    for(let i=0;i<samples.length;i++){const phase=2*Math.PI*frequency*i/rate;real+=samples[i]*Math.cos(phase);imaginary+=samples[i]*Math.sin(phase);}
+    return Math.hypot(real,imaginary)/samples.length;
+  };
+  it("renders distinct instruments and environments as finite, bounded local samples",()=>{
+    const timbres:SoundTimbre[]=["tone","speaker","drum","guitar","ruler","tuning-fork","bottle","rubber-band","message","room","conversation","mower","music"];
+    for(const timbre of timbres){
+      const cue=renderSoundCue({timbre},22050);
+      expect(cue.duration).toBeGreaterThan(.5);
+      expect(cue.duration).toBeLessThanOrEqual(2);
+      expect(rms(cue.samples)).toBeGreaterThan(0);
+      expect(cue.samples.every(value=>Number.isFinite(value) && Math.abs(value)<=.9)).toBe(true);
+    }
+    expect(rms(renderSoundCue({timbre:"room"},22050).samples)).toBeLessThan(rms(renderSoundCue({timbre:"mower"},22050).samples)/10);
+    const tone=renderSoundCue({timbre:"tone",frequency:330},22050).samples;
+    const guitar=renderSoundCue({timbre:"guitar",frequency:330},22050).samples;
+    expect(strength(guitar,660)).toBeGreaterThan(strength(tone,660)*10);
+  });
+  it("changes audible pitch independently from loudness",()=>{
+    const low=renderSoundCue({timbre:"tone",frequency:220,amplitude:.2},22050);
+    const high=renderSoundCue({timbre:"tone",frequency:660,amplitude:.2},22050);
+    const loud=renderSoundCue({timbre:"tone",frequency:220,amplitude:.8},22050);
+    expect(strength(low.samples,220)).toBeGreaterThan(strength(low.samples,660)*20);
+    expect(strength(high.samples,660)).toBeGreaterThan(strength(high.samples,220)*20);
+    expect(rms(low.samples)).toBeCloseTo(rms(high.samples),3);
+    expect(loud.samples).toEqual(low.samples);
+    expect(loud.amplitude/low.amplitude).toBe(4);
+  });
+  it("plays the identical reference signal before an attenuated copy, and supports complete silence",()=>{
+    const original=renderSoundCue({timbre:"message"},22050);
+    const comparison=renderSoundCue({timbre:"message",compare:true,transmission:.4},22050);
+    const gap=Math.round(22050*.3),offset=original.samples.length+gap;
+    expect(comparison.samples.slice(0,original.samples.length)).toEqual(original.samples);
+    expect(rms(comparison.samples.slice(original.samples.length,offset))).toBe(0);
+    const received=comparison.samples.slice(offset);
+    expect(rms(received)/rms(original.samples)).toBeCloseTo(.4,6);
+    for(let i=0;i<received.length;i+=100)expect(received[i]).toBeCloseTo(original.samples[i]*.4,7);
+    expect(rms(renderSoundCue({timbre:"message",transmission:0},22050).samples)).toBe(0);
+  });
+  it("connects source and environmental choices to their appropriate cues",()=>{
+    const play=vi.fn();
+    const view=render(<SoundActivity topic="vibrations" onComplete={vi.fn()} play={play} stop={vi.fn()} />);
+    click("Создај треперење");expect(play).toHaveBeenLastCalledWith(expect.objectContaining({timbre:"drum",loop:true}));
+    click("Запри го треперењето");click("Гитара");click("Создај треперење");
+    expect(play).toHaveBeenLastCalledWith(expect.objectContaining({timbre:"guitar",loop:true}));
+    view.unmount();
+    render(<SoundActivity topic="noise-map" onComplete={vi.fn()} play={play} stop={vi.fn()} />);
+    click("Косилка");expect(play).toHaveBeenLastCalledWith(expect.objectContaining({timbre:"mower"}));
+    click("Концерт");expect(play).toHaveBeenLastCalledWith(expect.objectContaining({timbre:"music"}));
+  });
+});
+
+describe("exercise audio lifecycle",()=>{
+  function mockAudio(state="running",resume=vi.fn().mockResolvedValue(undefined)) {
+    const sources:{loop:boolean;start:ReturnType<typeof vi.fn>;stop:ReturnType<typeof vi.fn>;disconnect:ReturnType<typeof vi.fn>;onended:(()=>void)|null}[]=[];
+    const buffers:Float32Array[]=[];
+    const gains:{gain:{value:number;setValueAtTime:ReturnType<typeof vi.fn>;linearRampToValueAtTime:ReturnType<typeof vi.fn>;cancelScheduledValues:ReturnType<typeof vi.fn>};disconnect:ReturnType<typeof vi.fn>}[]=[];
+    const context={state,sampleRate:22050,currentTime:0,destination:{},resume,close:vi.fn().mockResolvedValue(undefined),
+      createBuffer:vi.fn((_channels:number,length:number)=>{const samples=new Float32Array(length);buffers.push(samples);return {getChannelData:()=>samples};}),
+      createBufferSource:vi.fn(()=>{const source={loop:false,buffer:null,connect:vi.fn(),start:vi.fn(),stop:vi.fn(),disconnect:vi.fn(),onended:null};sources.push(source);return source;}),
+      createGain:vi.fn(()=>{const gain={gain:{value:.1,setValueAtTime:vi.fn(),linearRampToValueAtTime:vi.fn(),cancelScheduledValues:vi.fn()},connect:vi.fn(),disconnect:vi.fn()};gains.push(gain);return gain;}),
     };
     const factory=vi.fn(function(){return context;});vi.stubGlobal("AudioContext",factory);
-    return {context,factory,oscillators,gains};
+    return {context,factory,sources,gains,buffers};
   }
-  it("creates audio only on opt-in, bounds tones, stops previous sources and closes on unmount",async()=>{
-    const mock=mockAudio();const view=renderHook(useStudioAudio);
-    act(()=>view.result.current.play());expect(mock.factory).not.toHaveBeenCalled();
-    await act(async()=>view.result.current.toggle());expect(mock.factory).toHaveBeenCalledTimes(1);
-    act(()=>view.result.current.play(-100,100));
-    expect(mock.oscillators[0].frequency.value).toBe(110);
-    expect(mock.gains[0].gain.linearRampToValueAtTime).toHaveBeenCalledWith(.045,.025);
-    act(()=>view.result.current.play(10000,.2));
-    expect(mock.oscillators[0].stop).toHaveBeenCalledWith();
-    expect(mock.oscillators[0].disconnect).toHaveBeenCalled();
-    expect(mock.oscillators[1].frequency.value).toBe(880);
-    await act(async()=>view.result.current.toggle());
-    expect(view.result.current.enabled).toBe(false);
-    expect(mock.oscillators[1].stop).toHaveBeenCalledWith();
+  it("starts on an exercise gesture, fades replaced sources, respects mute and closes on unmount",()=>{
+    const mock=mockAudio(),view=renderHook(useStudioAudio);
+    expect(mock.factory).not.toHaveBeenCalled();expect(view.result.current.enabled).toBe(true);
+    act(()=>view.result.current.play({timbre:"drum",amplitude:100,loop:true}));
+    expect(mock.factory).toHaveBeenCalledTimes(1);expect(mock.sources[0].loop).toBe(true);
+    expect(mock.buffers[0].some(value=>value!==0)).toBe(true);
+    expect(mock.gains[0].gain.linearRampToValueAtTime).toHaveBeenCalledWith(.16,.015);
+    act(()=>view.result.current.play({timbre:"bottle"}));
+    expect(mock.sources[0].stop).toHaveBeenCalledWith(.03);
+    expect(mock.sources[0].disconnect).not.toHaveBeenCalled();
+    act(()=>mock.sources[0].onended?.());expect(mock.sources[0].disconnect).toHaveBeenCalled();
+    act(()=>view.result.current.toggle());expect(view.result.current.enabled).toBe(false);
+    act(()=>view.result.current.play({timbre:"guitar"}));expect(mock.sources).toHaveLength(2);
+    act(()=>view.result.current.toggle());expect(mock.sources).toHaveLength(2);
+    act(()=>view.result.current.play({timbre:"guitar"}));expect(mock.sources).toHaveLength(3);
     view.unmount();expect(mock.context.close).toHaveBeenCalledTimes(1);
-    expect(mock.factory).toHaveBeenCalledTimes(1);
+    expect(mock.sources[2].disconnect).toHaveBeenCalled();expect(mock.factory).toHaveBeenCalledTimes(1);
   });
-  it("does not enable audio when an outstanding resume resolves after navigation away",async()=>{
+  it.each(["stop","mute","unmount"])("cancels pending playback on %s",async(action)=>{
     let resolveResume:()=>void;
     const pending=new Promise<void>(resolve=>{resolveResume=resolve;});
-    const mock=mockAudio(vi.fn().mockReturnValue(pending));
+    const mock=mockAudio("suspended",vi.fn().mockReturnValue(pending));
     const view=renderHook(useStudioAudio);
-    let operation:Promise<void>;
-    act(()=>{operation=view.result.current.toggle();});
-    view.unmount();
-    await act(async()=>{resolveResume!();await operation;});
-    expect(mock.context.close).toHaveBeenCalledTimes(1);
-    expect(mock.context.createOscillator).not.toHaveBeenCalled();
+    act(()=>view.result.current.play({timbre:"guitar"}));
+    if(action==="unmount")view.unmount();else act(()=>action==="mute" ? view.result.current.toggle() : view.result.current.stop());
+    await act(async()=>{resolveResume!();await pending;});
+    expect(mock.context.createBufferSource).not.toHaveBeenCalled();
+    if(action==="unmount")expect(mock.context.close).toHaveBeenCalledTimes(1);
+  });
+  it("plays only the latest request when rapid clicks share a pending context resume",async()=>{
+    let resolveResume:()=>void;
+    const pending=new Promise<void>(resolve=>{resolveResume=resolve;});
+    const mock=mockAudio("suspended",vi.fn().mockReturnValue(pending)),view=renderHook(useStudioAudio);
+    act(()=>{view.result.current.play({timbre:"drum"});view.result.current.play({timbre:"bottle"});});
+    await act(async()=>{resolveResume!();await pending;});
+    expect(mock.factory).toHaveBeenCalledTimes(1);expect(mock.sources).toHaveLength(1);
+    expect(mock.buffers[0].length).toBe(renderSoundCue({timbre:"bottle"},22050).samples.length);
   });
 });
