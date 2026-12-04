@@ -1,0 +1,850 @@
+{
+  "title": "Местото во кое живеам",
+  "source": {
+    "book": "opstestvo_1.pdf",
+    "year": 2023,
+    "printedPages": "71–88"
+  },
+  "Questions": [
+    {
+      "Question": "Каде учат децата?",
+      "OptionA": "Училиште",
+      "OptionB": "Болница",
+      "OptionC": "Продавница",
+      "OptionD": "Парк",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4bca4b6a88fdab27.png",
+      "imageAlt": "Каде учат децата?",
+      "audio": "audio/grade1/72457bc8f0ad280b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionB": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionC": "illustrations/grade1/cc5b8dcbe1c1eeae.png",
+        "OptionD": "illustrations/grade1/014b343711d63961.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 74
+      }
+    },
+    {
+      "Question": "Каде одиш кога ти треба лекар?",
+      "OptionA": "Училиште",
+      "OptionB": "Болница",
+      "OptionC": "Продавница",
+      "OptionD": "Парк",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/837d5638c7ca398a.png",
+      "imageAlt": "Каде одиш кога ти треба лекар?",
+      "audio": "audio/grade1/afdef0009315d785.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionB": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionC": "illustrations/grade1/cc5b8dcbe1c1eeae.png",
+        "OptionD": "illustrations/grade1/014b343711d63961.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 74
+      }
+    },
+    {
+      "Question": "Каде купуваме леб?",
+      "OptionA": "Болница",
+      "OptionB": "Училиште",
+      "OptionC": "Продавница",
+      "OptionD": "Парк",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/eaec20f2f4547ff6.png",
+      "imageAlt": "Каде купуваме леб?",
+      "audio": "audio/grade1/ec20c16b5f61add3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionB": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionC": "illustrations/grade1/cc5b8dcbe1c1eeae.png",
+        "OptionD": "illustrations/grade1/014b343711d63961.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 74
+      }
+    },
+    {
+      "Question": "Каде играме на лулашка?",
+      "OptionA": "Болница",
+      "OptionB": "Продавница",
+      "OptionC": "Училиште",
+      "OptionD": "Парк",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/406da320cb08c8ae.png",
+      "imageAlt": "Каде играме на лулашка?",
+      "audio": "audio/grade1/2f7b9122a9183045.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionB": "illustrations/grade1/cc5b8dcbe1c1eeae.png",
+        "OptionC": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionD": "illustrations/grade1/014b343711d63961.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Кој работи со книги и ученици?",
+      "OptionA": "Наставник",
+      "OptionB": "Готвач",
+      "OptionC": "Лекар",
+      "OptionD": "Пожарникар",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/eb83f55ab22da7ea.png",
+      "imageAlt": "Кој работи со книги и ученици?",
+      "audio": "audio/grade1/13570ff0a0e69712.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionB": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionC": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionD": "illustrations/grade1/91896642579ba36a.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој се грижи за болни?",
+      "OptionA": "Наставник",
+      "OptionB": "Лекар",
+      "OptionC": "Земјоделец",
+      "OptionD": "Готвач",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/314c5364992af58f.png",
+      "imageAlt": "Кој се грижи за болни?",
+      "audio": "audio/grade1/e9431a925e8225dc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionB": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionC": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionD": "illustrations/grade1/9eb64920e664690b.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој гасне пожар?",
+      "OptionA": "Лекар",
+      "OptionB": "Наставник",
+      "OptionC": "Пожарникар",
+      "OptionD": "Готвач",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9f758f9116d6b924.png",
+      "imageAlt": "Кој гасне пожар?",
+      "audio": "audio/grade1/c471e2895d340b58.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionB": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionC": "illustrations/grade1/91896642579ba36a.png",
+        "OptionD": "illustrations/grade1/9eb64920e664690b.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој одгледува зеленчук?",
+      "OptionA": "Наставник",
+      "OptionB": "Лекар",
+      "OptionC": "Готвач",
+      "OptionD": "Земјоделец",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8b3895f440e8e867.png",
+      "imageAlt": "Кој одгледува зеленчук?",
+      "audio": "audio/grade1/fd4eb86a824afa47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionB": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionC": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionD": "illustrations/grade1/e1aab5266f478afa.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој ни подготвува храна?",
+      "OptionA": "Готвач",
+      "OptionB": "Земјоделец",
+      "OptionC": "Наставник",
+      "OptionD": "Полицаец",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0fffdd1412d13ca5.png",
+      "imageAlt": "Кој ни подготвува храна?",
+      "audio": "audio/grade1/890556b18c7eb4db.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionB": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionC": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionD": "illustrations/grade1/7360678d41011c6e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој помага во сообраќајот?",
+      "OptionA": "Земјоделец",
+      "OptionB": "Полицаец",
+      "OptionC": "Готвач",
+      "OptionD": "Наставник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/7a674c5331b666ad.png",
+      "imageAlt": "Кој помага во сообраќајот?",
+      "audio": "audio/grade1/fd845538384dafc0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionB": "illustrations/grade1/7360678d41011c6e.png",
+        "OptionC": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionD": "illustrations/grade1/88700679ca17a95c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кое возило носи болни до болница?",
+      "OptionA": "Автобус",
+      "OptionB": "Автомобил",
+      "OptionC": "Брза помош",
+      "OptionD": "Противпожарно возило",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6df76821927eaf67.png",
+      "imageAlt": "Кое возило носи болни до болница?",
+      "audio": "audio/grade1/79bdb62097ba281e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionB": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionC": "illustrations/grade1/7a108cf70f88f5c1.png",
+        "OptionD": "illustrations/grade1/a7dda4fb7d2bc86a.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кое возило носи пожарникари?",
+      "OptionA": "Автомобил",
+      "OptionB": "Автобус",
+      "OptionC": "Брза помош",
+      "OptionD": "Противпожарно возило",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/12e048f8cf201182.png",
+      "imageAlt": "Кое возило носи пожарникари?",
+      "audio": "audio/grade1/084f3ebdffd5912d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionB": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionC": "illustrations/grade1/7a108cf70f88f5c1.png",
+        "OptionD": "illustrations/grade1/a7dda4fb7d2bc86a.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кое возило користи полицијата?",
+      "OptionA": "Полициско возило",
+      "OptionB": "Автобус",
+      "OptionC": "Автомобил",
+      "OptionD": "Брза помош",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/171312009e3273c0.png",
+      "imageAlt": "Кое возило користи полицијата?",
+      "audio": "audio/grade1/2850b8ccdd26511c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/31a4fdd78619a2c1.png",
+        "OptionB": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionC": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionD": "illustrations/grade1/7a108cf70f88f5c1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кое возило превезува многу патници?",
+      "OptionA": "Автомобил",
+      "OptionB": "Автобус",
+      "OptionC": "Возам велосипед",
+      "OptionD": "Полициско возило",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a2bee4a7b7e7ca14.png",
+      "imageAlt": "Кое возило превезува многу патници?",
+      "audio": "audio/grade1/22055c6966f056d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionB": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionC": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionD": "illustrations/grade1/31a4fdd78619a2c1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "На која боја чекаме?",
+      "OptionA": "Зелено",
+      "OptionB": "Сино",
+      "OptionC": "Црвено",
+      "OptionD": "Жолто",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c752a6d6e2de3152.png",
+      "imageAlt": "На која боја чекаме?",
+      "audio": "audio/grade1/26ba66c1f6c4934b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8db6597604568e4c.png",
+        "OptionB": "illustrations/grade1/cb8bda91aa153d00.png",
+        "OptionC": "illustrations/grade1/e96e4416f64dba50.png",
+        "OptionD": "illustrations/grade1/9e456f134ba756a4.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "На која боја пешакот смее да тргне по проверка?",
+      "OptionA": "Црвено",
+      "OptionB": "Жолто",
+      "OptionC": "Сино",
+      "OptionD": "Зелено",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c97caa6a86bf1460.png",
+      "imageAlt": "На која боја пешакот смее да тргне по проверка?",
+      "audio": "audio/grade1/b6437b5f58cef490.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e96e4416f64dba50.png",
+        "OptionB": "illustrations/grade1/9e456f134ba756a4.png",
+        "OptionC": "illustrations/grade1/cb8bda91aa153d00.png",
+        "OptionD": "illustrations/grade1/8db6597604568e4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Каде ја преминуваме улицата со возрасен?",
+      "OptionA": "Пешачки премин",
+      "OptionB": "Коловоз",
+      "OptionC": "Парк",
+      "OptionD": "Училиште",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/be74b83957548212.png",
+      "imageAlt": "Каде ја преминуваме улицата со возрасен?",
+      "audio": "audio/grade1/e8f21aaf409c9545.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ede3ebb545ab56d3.png",
+        "OptionB": "illustrations/grade1/15ba0fffa05ac920.png",
+        "OptionC": "illustrations/grade1/014b343711d63961.png",
+        "OptionD": "illustrations/grade1/aad799dc4a82eeed.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Каде одиме покрај улицата?",
+      "OptionA": "Коловоз",
+      "OptionB": "Тротоар",
+      "OptionC": "Продавница",
+      "OptionD": "Болница",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/282dad0d4c5d2300.png",
+      "imageAlt": "Каде одиме покрај улицата?",
+      "audio": "audio/grade1/be988396242c5113.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15ba0fffa05ac920.png",
+        "OptionB": "illustrations/grade1/5f6ac732a0611554.png",
+        "OptionC": "illustrations/grade1/cc5b8dcbe1c1eeae.png",
+        "OptionD": "illustrations/grade1/df89e290b3d57105.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Каде безбедно играме со топка?",
+      "OptionA": "Коловоз",
+      "OptionB": "Пешачки премин",
+      "OptionC": "Игралиште",
+      "OptionD": "Тротоар",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4df78317a1e6bdb8.png",
+      "imageAlt": "Каде безбедно играме со топка?",
+      "audio": "audio/grade1/8b6e350414e7b630.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15ba0fffa05ac920.png",
+        "OptionB": "illustrations/grade1/ede3ebb545ab56d3.png",
+        "OptionC": "illustrations/grade1/beca69bf8fed5343.png",
+        "OptionD": "illustrations/grade1/5f6ac732a0611554.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Што носиме на глава кога возиме велосипед?",
+      "OptionA": "Капа",
+      "OptionB": "Роденденска капа",
+      "OptionC": "Круна",
+      "OptionD": "Шлем",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/163f85cf8bad20b6.png",
+      "imageAlt": "Што носиме на глава кога возиме велосипед?",
+      "audio": "audio/grade1/78926e288d699b98.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b3900ad7a54bfad0.png",
+        "OptionB": "illustrations/grade1/ffbc4d2e9890243c.png",
+        "OptionC": "illustrations/grade1/65dfebbb06ea06ef.png",
+        "OptionD": "illustrations/grade1/b0d53a9dec751265.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Како се движиме со возрасен?",
+      "OptionA": "Споделуваме",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Само за мене",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/869763220a003890.png",
+      "imageAlt": "Како се движиме со возрасен?",
+      "audio": "audio/grade1/d8a89ea74bdb3ff9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdbdd0cc01db3eec.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Кое место има многу високи згради?",
+      "OptionA": "Куќа",
+      "OptionB": "Зграда",
+      "OptionC": "Шатор",
+      "OptionD": "Парк",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/07d7d28285d1aa6b.png",
+      "imageAlt": "Кое место има многу високи згради?",
+      "audio": "audio/grade1/326fd1a95446c3bc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3ba737c4536a1b66.png",
+        "OptionB": "illustrations/grade1/e36bd9e4bda65bab.png",
+        "OptionC": "illustrations/grade1/4f8c56a92df69d9e.png",
+        "OptionD": "illustrations/grade1/014b343711d63961.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој предмет припаѓа во парк?",
+      "OptionA": "Када",
+      "OptionB": "Кревет",
+      "OptionC": "Играм со топка",
+      "OptionD": "Линијар",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/5e3033b92c74c3f1.png",
+      "imageAlt": "Кој предмет припаѓа во парк?",
+      "audio": "audio/grade1/2a0c81436c5ce511.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aaf1d438eae0fc14.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/42b87637e7871425.png",
+        "OptionD": "illustrations/grade1/f6040f27fad99eb1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Кој ги чита правилата за игра заедно?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Викам",
+      "OptionC": "Само за мене",
+      "OptionD": "Слушам",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5f30442d3700da40.png",
+      "imageAlt": "Кој ги чита правилата за игра заедно?",
+      "audio": "audio/grade1/187bb02ecc4dc412.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/a7ee4bd58410c773.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Што правиме на црвено светло?",
+      "OptionA": "Чекам ред",
+      "OptionB": "Трчам",
+      "OptionC": "Туркам другарче",
+      "OptionD": "Возам велосипед",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ff4df0eae5559a91.png",
+      "imageAlt": "Што правиме на црвено светло?",
+      "audio": "audio/grade1/c12a86b705fe1bc6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15eead74329de372.png",
+        "OptionB": "illustrations/grade1/7e94df5c3232b485.png",
+        "OptionC": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionD": "illustrations/grade1/7ffd3f20d4240df4.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Што правиме со отпадот во парк?",
+      "OptionA": "На подот",
+      "OptionB": "Корпа за отпад",
+      "OptionC": "Кревет",
+      "OptionD": "Клупа",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/31fb31233ff444e8.png",
+      "imageAlt": "Што правиме со отпадот во парк?",
+      "audio": "audio/grade1/f2005e3db65c7d43.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c331786c96022548.png",
+        "OptionB": "illustrations/grade1/e38a8556831ae7da.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/ed9cc93d6e4a7923.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Како се однесуваме со соседите?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Викам",
+      "OptionC": "Помагам",
+      "OptionD": "Само за мене",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/98a008c2dbafe090.png",
+      "imageAlt": "Како се однесуваме со соседите?",
+      "audio": "audio/grade1/681e5fe1e6407fba.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/96661ebbc11daa45.png",
+        "OptionD": "illustrations/grade1/2e7c56a9ab8b4a5c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Каде ја враќаме позајмената книга?",
+      "OptionA": "Спортска сала",
+      "OptionB": "Тоалет",
+      "OptionC": "Училишен двор",
+      "OptionD": "Библиотека",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b1b7257275f2a76b.png",
+      "imageAlt": "Каде ја враќаме позајмената книга?",
+      "audio": "audio/grade1/d4bbf229bdfdc11e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/182ff4d5dbb87fd7.png",
+        "OptionB": "illustrations/grade1/ca2cae097e4113c2.png",
+        "OptionC": "illustrations/grade1/36cdd40c1add5189.png",
+        "OptionD": "illustrations/grade1/aa86aa1218112dee.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 74
+      }
+    },
+    {
+      "Question": "Кој ни помага да сме здрави?",
+      "OptionA": "Лекар",
+      "OptionB": "Земјоделец",
+      "OptionC": "Готвач",
+      "OptionD": "Наставник",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/b484853bf992804b.png",
+      "imageAlt": "Кој ни помага да сме здрави?",
+      "audio": "audio/grade1/78cc13c3b52ef931.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionB": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionC": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionD": "illustrations/grade1/88700679ca17a95c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој ни помага да учиме?",
+      "OptionA": "Полицаец",
+      "OptionB": "Наставник",
+      "OptionC": "Земјоделец",
+      "OptionD": "Готвач",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/dcebc5985edf356c.png",
+      "imageAlt": "Кој ни помага да учиме?",
+      "audio": "audio/grade1/abc5596c8213696d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7360678d41011c6e.png",
+        "OptionB": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionC": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionD": "illustrations/grade1/9eb64920e664690b.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој работи со противпожарно возило?",
+      "OptionA": "Наставник",
+      "OptionB": "Лекар",
+      "OptionC": "Пожарникар",
+      "OptionD": "Земјоделец",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/02007fcd370261d1.png",
+      "imageAlt": "Кој работи со противпожарно возило?",
+      "audio": "audio/grade1/7bfc4f93bfa47f32.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionB": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionC": "illustrations/grade1/91896642579ba36a.png",
+        "OptionD": "illustrations/grade1/e1aab5266f478afa.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кој сади на нива?",
+      "OptionA": "Готвач",
+      "OptionB": "Наставник",
+      "OptionC": "Лекар",
+      "OptionD": "Земјоделец",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a45e4cded0223a8d.png",
+      "imageAlt": "Кој сади на нива?",
+      "audio": "audio/grade1/087789e75f743d52.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9eb64920e664690b.png",
+        "OptionB": "illustrations/grade1/88700679ca17a95c.png",
+        "OptionC": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionD": "illustrations/grade1/e1aab5266f478afa.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Во која насока е паркот?",
+      "OptionA": "Лево",
+      "OptionB": "Десно",
+      "OptionC": "Горе",
+      "OptionD": "Долу",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/b0007537d6f66487.png",
+      "imageAlt": "Во која насока е паркот?",
+      "audio": "audio/grade1/bf8835f8bdc236e9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/91bd1d5179a104ca.png",
+        "OptionD": "illustrations/grade1/3c81558fed674290.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Во која насока е паркот?",
+      "OptionA": "Лево",
+      "OptionB": "Десно",
+      "OptionC": "Горе",
+      "OptionD": "Долу",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/7dac0c3c98de87ac.png",
+      "imageAlt": "Во која насока е паркот?",
+      "audio": "audio/grade1/bf8835f8bdc236e9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/91bd1d5179a104ca.png",
+        "OptionD": "illustrations/grade1/3c81558fed674290.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Во која насока е паркот?",
+      "OptionA": "Лево",
+      "OptionB": "Десно",
+      "OptionC": "Горе",
+      "OptionD": "Долу",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/f24c9f5f2875e3ab.png",
+      "imageAlt": "Во која насока е паркот?",
+      "audio": "audio/grade1/bf8835f8bdc236e9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/91bd1d5179a104ca.png",
+        "OptionD": "illustrations/grade1/3c81558fed674290.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Во која насока е паркот?",
+      "OptionA": "Лево",
+      "OptionB": "Десно",
+      "OptionC": "Горе",
+      "OptionD": "Долу",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/25690168ee78f28f.png",
+      "imageAlt": "Во која насока е паркот?",
+      "audio": "audio/grade1/bf8835f8bdc236e9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/91bd1d5179a104ca.png",
+        "OptionD": "illustrations/grade1/3c81558fed674290.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Кое е знамето на нашата држава?",
+      "OptionA": "Сонце на црвено",
+      "OptionB": "Сино знаме",
+      "OptionC": "Зелено знаме",
+      "OptionD": "Бело знаме",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/21b9816677fe9354.png",
+      "imageAlt": "Кое е знамето на нашата држава?",
+      "audio": "audio/grade1/f5ead0c06d230b7b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/21b9816677fe9354.png",
+        "OptionB": "illustrations/grade1/1bb92de8df6aae01.png",
+        "OptionC": "illustrations/grade1/e992cadda1e0f4e7.png",
+        "OptionD": "illustrations/grade1/e94692a2ddb1e42d.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 73
+      }
+    },
+    {
+      "Question": "Кое возило доаѓа за брза медицинска помош?",
+      "OptionA": "Автобус",
+      "OptionB": "Брза помош",
+      "OptionC": "Противпожарно возило",
+      "OptionD": "Полициско возило",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ab0cfbb102107bdb.png",
+      "imageAlt": "Кое возило доаѓа за брза медицинска помош?",
+      "audio": "audio/grade1/8041d074bf17d2d0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionB": "illustrations/grade1/7a108cf70f88f5c1.png",
+        "OptionC": "illustrations/grade1/a7dda4fb7d2bc86a.png",
+        "OptionD": "illustrations/grade1/31a4fdd78619a2c1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кое возило доаѓа при пожар?",
+      "OptionA": "Автобус",
+      "OptionB": "Автомобил",
+      "OptionC": "Противпожарно возило",
+      "OptionD": "Брза помош",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7419e27691488aaf.png",
+      "imageAlt": "Кое возило доаѓа при пожар?",
+      "audio": "audio/grade1/d515d9aec67c69e0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b20880d5baab79c1.png",
+        "OptionB": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionC": "illustrations/grade1/a7dda4fb7d2bc86a.png",
+        "OptionD": "illustrations/grade1/7a108cf70f88f5c1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Каде безбедно се лизгаме по лизгалка?",
+      "OptionA": "Коловоз",
+      "OptionB": "Пешачки премин",
+      "OptionC": "Тротоар",
+      "OptionD": "Игралиште",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/406da320cb08c8ae.png",
+      "imageAlt": "Каде безбедно се лизгаме по лизгалка?",
+      "audio": "audio/grade1/c70e56752984e923.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15ba0fffa05ac920.png",
+        "OptionB": "illustrations/grade1/ede3ebb545ab56d3.png",
+        "OptionC": "illustrations/grade1/5f6ac732a0611554.png",
+        "OptionD": "illustrations/grade1/beca69bf8fed5343.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 78
+      }
+    }
+  ]
+}

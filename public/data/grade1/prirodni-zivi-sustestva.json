@@ -1,0 +1,850 @@
+{
+  "title": "Живи суштества",
+  "source": {
+    "book": "prirodni_1.pdf",
+    "year": 2022,
+    "printedPages": "37–58"
+  },
+  "Questions": [
+    {
+      "Question": "Кое е живо?",
+      "OptionA": "Дрво",
+      "OptionB": "Топка",
+      "OptionC": "Стол",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/aa828588ff2c11a4.png",
+      "imageAlt": "Кое е живо?",
+      "audio": "audio/grade1/f79db87313db87b3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aa3345a2ff2144b3.png",
+        "OptionB": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionC": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Кое се храни и расте?",
+      "OptionA": "Автомобил",
+      "OptionB": "Куче",
+      "OptionC": "Книга",
+      "OptionD": "Коцка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/d0b913a3054ce546.png",
+      "imageAlt": "Кое се храни и расте?",
+      "audio": "audio/grade1/61ec3ca9b917b62e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionB": "illustrations/grade1/2f738ea02061949b.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/2288c767e993cb45.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Кое растение расте?",
+      "OptionA": "Лажица",
+      "OptionB": "Чаша",
+      "OptionC": "Цвеќе",
+      "OptionD": "Чевел",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/1dcfc899ea7c514d.png",
+      "imageAlt": "Кое растение расте?",
+      "audio": "audio/grade1/bca0f07acd42baf2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionC": "illustrations/grade1/1f45544ce24e598c.png",
+        "OptionD": "illustrations/grade1/6edde3eea8dfac46.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кое животно расте?",
+      "OptionA": "Топка",
+      "OptionB": "Стол",
+      "OptionC": "Молив",
+      "OptionD": "Пиле",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/22013e8fc0802f7a.png",
+      "imageAlt": "Кое животно расте?",
+      "audio": "audio/grade1/7f0a3191bfc95a07.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdfe49cb842b69c2.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionD": "illustrations/grade1/ef1ce3ce5cbe5608.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кое е неживо?",
+      "OptionA": "Камен",
+      "OptionB": "Риба",
+      "OptionC": "Пеперутка",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/65ebce97fe51820b.png",
+      "imageAlt": "Кое е неживо?",
+      "audio": "audio/grade1/35b329d49b4dc19e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionC": "illustrations/grade1/a2fcfa50a17842d0.png",
+        "OptionD": "illustrations/grade1/aa3345a2ff2144b3.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Што му треба на овенатото цвеќе?",
+      "OptionA": "Бонбони",
+      "OptionB": "Вода",
+      "OptionC": "Чевли",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8dd7c002877fae1e.png",
+      "imageAlt": "Што му треба на овенатото цвеќе?",
+      "audio": "audio/grade1/154afaeb032b45a8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/75df992f1d005463.png",
+        "OptionB": "illustrations/grade1/e6b14477f4be51d1.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 42
+      }
+    },
+    {
+      "Question": "Каде има светлина за цвеќето?",
+      "OptionA": "Во кутија",
+      "OptionB": "Во фиока",
+      "OptionC": "До светол прозорец",
+      "OptionD": "Под ќебе",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c9cb5f81f483bb98.png",
+      "imageAlt": "Каде има светлина за цвеќето?",
+      "audio": "audio/grade1/96371648bcdfa0a7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a2fe6839bbabe811.png",
+        "OptionB": "illustrations/grade1/bfe7ac58c73a14bb.png",
+        "OptionC": "illustrations/grade1/f7fe6ac450dd598b.png",
+        "OptionD": "illustrations/grade1/b38ecfc60c5d05e8.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 42
+      }
+    },
+    {
+      "Question": "Во што садиме семе?",
+      "OptionA": "Празна чинија",
+      "OptionB": "Чевел",
+      "OptionC": "Книга",
+      "OptionD": "Почва",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8b423481cc684962.png",
+      "imageAlt": "Во што садиме семе?",
+      "audio": "audio/grade1/e39a5dafb8c06142.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b5ef4ef410557ab8.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionD": "illustrations/grade1/0aabad4c285cfb33.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 41
+      }
+    },
+    {
+      "Question": "Кој се грижи за растението?",
+      "OptionA": "Полева",
+      "OptionB": "Гази",
+      "OptionC": "Кине",
+      "OptionD": "Го покрива",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/bf1b676bce602c86.png",
+      "imageAlt": "Кој се грижи за растението?",
+      "audio": "audio/grade1/51f70069e4ec3006.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ca83c35819018fb5.png",
+        "OptionB": "illustrations/grade1/b754cd42ecd6bc5a.png",
+        "OptionC": "illustrations/grade1/c7c6c62342cb8211.png",
+        "OptionD": "illustrations/grade1/a2fe6839bbabe811.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Што му недостига во темнината?",
+      "OptionA": "Бонбони",
+      "OptionB": "Светлина",
+      "OptionC": "Чевел",
+      "OptionD": "Телефон",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/26e9071ce235e4ec.png",
+      "imageAlt": "Што му недостига во темнината?",
+      "audio": "audio/grade1/31d0353f5e4bfb86.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fea5dec56fa81c4b.png",
+        "OptionB": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/7eee964ab6886ac2.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 42
+      }
+    },
+    {
+      "Question": "Каде расте јаболкото?",
+      "OptionA": "На облак",
+      "OptionB": "Во езеро",
+      "OptionC": "На јаболкница",
+      "OptionD": "На камен",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b8d2da8600a328d5.png",
+      "imageAlt": "Каде расте јаболкото?",
+      "audio": "audio/grade1/ec1ebf2f0180adab.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/21e1cd7b3eb056ad.png",
+        "OptionB": "illustrations/grade1/c4ab88015528c171.png",
+        "OptionC": "illustrations/grade1/e7c13919856a6ad4.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Од што расте растение?",
+      "OptionA": "Лажица",
+      "OptionB": "Стаклена топка",
+      "OptionC": "Камен",
+      "OptionD": "Семе",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/1e16cc663d9db8d4.png",
+      "imageAlt": "Од што расте растение?",
+      "audio": "audio/grade1/f0debc676714197e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/a96dd92e25b5d21d.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/adb8ece061decb46.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 41
+      }
+    },
+    {
+      "Question": "Најди го листот.",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Плод",
+      "OptionD": "Семе",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0c2a7093a90aac03.png",
+      "imageAlt": "Најди го листот.",
+      "audio": "audio/grade1/fd2b940ba0bbd612.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e5a63a60d309b6ac.png",
+        "OptionB": "illustrations/grade1/02a7cc4ac8d11a4e.png",
+        "OptionC": "illustrations/grade1/0fecb4c9bd5d7dbc.png",
+        "OptionD": "illustrations/grade1/adb8ece061decb46.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Најди го цветот.",
+      "OptionA": "Плод",
+      "OptionB": "Цвет",
+      "OptionC": "Лист",
+      "OptionD": "Семе",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/bf7513c38a652a19.png",
+      "imageAlt": "Најди го цветот.",
+      "audio": "audio/grade1/2b25f2d2b6e1d84f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/37073d2c78da5213.png",
+        "OptionB": "illustrations/grade1/dc01880f7a31c96e.png",
+        "OptionC": "illustrations/grade1/e5a63a60d309b6ac.png",
+        "OptionD": "illustrations/grade1/adb8ece061decb46.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој е плод?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Круша",
+      "OptionD": "Гранка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4cc103afc9f08f9e.png",
+      "imageAlt": "Кој е плод?",
+      "audio": "audio/grade1/31f80d80ef90ae1d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e5a63a60d309b6ac.png",
+        "OptionB": "illustrations/grade1/02a7cc4ac8d11a4e.png",
+        "OptionC": "illustrations/grade1/37073d2c78da5213.png",
+        "OptionD": "illustrations/grade1/e520fc8cd48ea43e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Каде живее рибата?",
+      "OptionA": "Гнездо",
+      "OptionB": "Пустина",
+      "OptionC": "Дрво",
+      "OptionD": "Вода",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f70b447e0c69823e.png",
+      "imageAlt": "Каде живее рибата?",
+      "audio": "audio/grade1/93646652b0a0e66b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15947d1d30bbfcc3.png",
+        "OptionB": "illustrations/grade1/d70b87f0a63166c3.png",
+        "OptionC": "illustrations/grade1/aa3345a2ff2144b3.png",
+        "OptionD": "illustrations/grade1/2f64562a7198e0b6.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Каде птицата чува јајца?",
+      "OptionA": "Гнездо",
+      "OptionB": "Езеро",
+      "OptionC": "Мраз",
+      "OptionD": "Кревет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/3250ece3380fc492.png",
+      "imageAlt": "Каде птицата чува јајца?",
+      "audio": "audio/grade1/c9147b092db8899f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/15947d1d30bbfcc3.png",
+        "OptionB": "illustrations/grade1/2f64562a7198e0b6.png",
+        "OptionC": "illustrations/grade1/14b25d9a6570b75c.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Каде живее кравата?",
+      "OptionA": "Морско дно",
+      "OptionB": "Фарма",
+      "OptionC": "Гнездо",
+      "OptionD": "Мраз",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/39ecda4b5d39e0ea.png",
+      "imageAlt": "Каде живее кравата?",
+      "audio": "audio/grade1/65283e2994a9a5de.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11dea81438c45eb8.png",
+        "OptionB": "illustrations/grade1/1e6cadda704b286d.png",
+        "OptionC": "illustrations/grade1/15947d1d30bbfcc3.png",
+        "OptionD": "illustrations/grade1/14b25d9a6570b75c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Каде живее поларната мечка?",
+      "OptionA": "Пустина",
+      "OptionB": "Топла плажа",
+      "OptionC": "Снег и мраз",
+      "OptionD": "Гнездо",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/52fccc97c0fd40c8.png",
+      "imageAlt": "Каде живее поларната мечка?",
+      "audio": "audio/grade1/bc541b2bbc77d6cd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d70b87f0a63166c3.png",
+        "OptionB": "illustrations/grade1/d10b06de0786787d.png",
+        "OptionC": "illustrations/grade1/32f060b9a4b09dd2.png",
+        "OptionD": "illustrations/grade1/15947d1d30bbfcc3.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Каде живее шумската лисица?",
+      "OptionA": "Морско дно",
+      "OptionB": "Аквариум",
+      "OptionC": "Гнездо",
+      "OptionD": "Шума",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/45b7c4d673e57524.png",
+      "imageAlt": "Каде живее шумската лисица?",
+      "audio": "audio/grade1/7bc2672d511bfda8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11dea81438c45eb8.png",
+        "OptionB": "illustrations/grade1/4c3d2e73af4037a4.png",
+        "OptionC": "illustrations/grade1/15947d1d30bbfcc3.png",
+        "OptionD": "illustrations/grade1/47d8a56f7a24c153.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Што јаде зајакот?",
+      "OptionA": "Морков",
+      "OptionB": "Камен",
+      "OptionC": "Пластика",
+      "OptionD": "Чевел",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7d149432e095b8f8.png",
+      "imageAlt": "Што јаде зајакот?",
+      "audio": "audio/grade1/54b313d800721baf.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/748829cd0f0a1665.png",
+        "OptionB": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionC": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionD": "illustrations/grade1/6edde3eea8dfac46.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Што пасе кравата?",
+      "OptionA": "Риба",
+      "OptionB": "Трева",
+      "OptionC": "Топка",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b45e2a1118ba9640.png",
+      "imageAlt": "Што пасе кравата?",
+      "audio": "audio/grade1/1ff9de2f8c5cac57.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/5196a1954d0c5553.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде пеперутката наоѓа нектар?",
+      "OptionA": "На камен",
+      "OptionB": "Во чевел",
+      "OptionC": "Во цвет",
+      "OptionD": "На стол",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/cfb8f544c5083800.png",
+      "imageAlt": "Каде пеперутката наоѓа нектар?",
+      "audio": "audio/grade1/04a743fc976a15f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/02a7cc4ac8d11a4e.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Што јаде малата птица?",
+      "OptionA": "Стакло",
+      "OptionB": "Метална лажица",
+      "OptionC": "Пластична коцка",
+      "OptionD": "Семиња",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/ea3c2170b63b47bd.png",
+      "imageAlt": "Што јаде малата птица?",
+      "audio": "audio/grade1/edc4f132eade0ecc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionB": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionC": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionD": "illustrations/grade1/44e014c1d1ff003a.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Што ѝ треба на жедната мачка?",
+      "OptionA": "Сад со вода",
+      "OptionB": "Кутија",
+      "OptionC": "Песок",
+      "OptionD": "Бонбони",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/185d4151f118231d.png",
+      "imageAlt": "Што ѝ треба на жедната мачка?",
+      "audio": "audio/grade1/801d5d6ea3a52945.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ce9556d0a9ab65c0.png",
+        "OptionB": "illustrations/grade1/34f1123b95dfe5dd.png",
+        "OptionC": "illustrations/grade1/29625d80bce5b26d.png",
+        "OptionD": "illustrations/grade1/75df992f1d005463.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Која е мајката на пилето?",
+      "OptionA": "Мачка",
+      "OptionB": "Кокошка",
+      "OptionC": "Крава",
+      "OptionD": "Куче",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ef15ba56af522a39.png",
+      "imageAlt": "Која е мајката на пилето?",
+      "audio": "audio/grade1/e097a363fd01a33d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionB": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionC": "illustrations/grade1/0d14ca7913b5eaae.png",
+        "OptionD": "illustrations/grade1/898fa49575f37e26.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која е мајката на мачето?",
+      "OptionA": "Кокошка",
+      "OptionB": "Овца",
+      "OptionC": "Мачка",
+      "OptionD": "Коза",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d746c77fbfc28895.png",
+      "imageAlt": "Која е мајката на мачето?",
+      "audio": "audio/grade1/75072ff535a27ce6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionB": "illustrations/grade1/9b903cddd2dc3288.png",
+        "OptionC": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionD": "illustrations/grade1/cbeffef4bf7aedc3.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која е мајката на кученцето?",
+      "OptionA": "Крава",
+      "OptionB": "Мачка",
+      "OptionC": "Кокошка",
+      "OptionD": "Куче",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e5cde6b432810274.png",
+      "imageAlt": "Која е мајката на кученцето?",
+      "audio": "audio/grade1/64c6f048ecebd75a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0d14ca7913b5eaae.png",
+        "OptionB": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionC": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionD": "illustrations/grade1/898fa49575f37e26.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која е мајката на телето?",
+      "OptionA": "Крава",
+      "OptionB": "Кокошка",
+      "OptionC": "Мачка",
+      "OptionD": "Патка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/17b95534d76a3910.png",
+      "imageAlt": "Која е мајката на телето?",
+      "audio": "audio/grade1/62c418ddc2fa8b39.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0d14ca7913b5eaae.png",
+        "OptionB": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionC": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionD": "illustrations/grade1/7ad81f8bb2529a43.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која е мајката на јагнето?",
+      "OptionA": "Патка",
+      "OptionB": "Овца",
+      "OptionC": "Мачка",
+      "OptionD": "Кокошка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/577418808a22687e.png",
+      "imageAlt": "Која е мајката на јагнето?",
+      "audio": "audio/grade1/9238a9350fc59423.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ad81f8bb2529a43.png",
+        "OptionB": "illustrations/grade1/9b903cddd2dc3288.png",
+        "OptionC": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionD": "illustrations/grade1/7de5702038d55dfa.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Што следува по никулецот?",
+      "OptionA": "Чевел",
+      "OptionB": "Камен",
+      "OptionC": "Поголемо растение",
+      "OptionD": "Лажица",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/abd4bd1b86771d5b.png",
+      "imageAlt": "Што следува по никулецот?",
+      "audio": "audio/grade1/63013ef1f2a54389.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionB": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionC": "illustrations/grade1/90c8bfe12b5413f9.png",
+        "OptionD": "illustrations/grade1/1e3f400deeb13741.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Што излегува од кокошкино јајце?",
+      "OptionA": "Риба",
+      "OptionB": "Маче",
+      "OptionC": "Пеперутка",
+      "OptionD": "Пиле",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8a45540a3ca08875.png",
+      "imageAlt": "Што излегува од кокошкино јајце?",
+      "audio": "audio/grade1/b96a1211e7de9aa1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionC": "illustrations/grade1/a2fcfa50a17842d0.png",
+        "OptionD": "illustrations/grade1/745b24cbc015fb4e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Во што расте пилето?",
+      "OptionA": "Кокошка",
+      "OptionB": "Мачка",
+      "OptionC": "Риба",
+      "OptionD": "Зајак",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0089d41b957d52f7.png",
+      "imageAlt": "Во што расте пилето?",
+      "audio": "audio/grade1/fe407a30bdb0a226.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionB": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionC": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionD": "illustrations/grade1/e9dc624ff372ac7d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Во што се претвора гасеницата?",
+      "OptionA": "Риба",
+      "OptionB": "Пеперутка",
+      "OptionC": "Мачка",
+      "OptionD": "Полжав",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/5aaffd65f638ebac.png",
+      "imageAlt": "Во што се претвора гасеницата?",
+      "audio": "audio/grade1/7985ca7ccda6c974.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/a2fcfa50a17842d0.png",
+        "OptionC": "illustrations/grade1/3a991ef7bbc3d2e8.png",
+        "OptionD": "illustrations/grade1/364bfb2d92a19f6c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Кој расте во возрасен човек?",
+      "OptionA": "Камен",
+      "OptionB": "Кукла",
+      "OptionC": "Дете",
+      "OptionD": "Стол",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c942a7d75f046d69.png",
+      "imageAlt": "Кој расте во возрасен човек?",
+      "audio": "audio/grade1/0592a978eb6a3bec.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionC": "illustrations/grade1/66a9c88587d0de0f.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Кој лета?",
+      "OptionA": "Риба",
+      "OptionB": "Полжав",
+      "OptionC": "Крава",
+      "OptionD": "Птица",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/55f151fef3e15d5d.png",
+      "imageAlt": "Кој лета?",
+      "audio": "audio/grade1/69b4449995d16406.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/364bfb2d92a19f6c.png",
+        "OptionC": "illustrations/grade1/0d14ca7913b5eaae.png",
+        "OptionD": "illustrations/grade1/46c2bd4c0590c90d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој плива со перки?",
+      "OptionA": "Риба",
+      "OptionB": "Кокошка",
+      "OptionC": "Крава",
+      "OptionD": "Мачка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/261189e10e5f038c.png",
+      "imageAlt": "Кој плива со перки?",
+      "audio": "audio/grade1/b7c12829bdd3d0d4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/7de5702038d55dfa.png",
+        "OptionC": "illustrations/grade1/0d14ca7913b5eaae.png",
+        "OptionD": "illustrations/grade1/3a991ef7bbc3d2e8.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој скока покрај езерцето?",
+      "OptionA": "Полжав",
+      "OptionB": "Жаба",
+      "OptionC": "Риба",
+      "OptionD": "Крава",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/c2219740408ec4ef.png",
+      "imageAlt": "Кој скока покрај езерцето?",
+      "audio": "audio/grade1/9465d391fe3c3786.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/364bfb2d92a19f6c.png",
+        "OptionB": "illustrations/grade1/1ebe6254773ff893.png",
+        "OptionC": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionD": "illustrations/grade1/0d14ca7913b5eaae.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Како го чуваме цветот?",
+      "OptionA": "Го газиме",
+      "OptionB": "Го кинеме",
+      "OptionC": "Го полеваме",
+      "OptionD": "Го фрламе",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/620e0a8e18f7bb60.png",
+      "imageAlt": "Како го чуваме цветот?",
+      "audio": "audio/grade1/f6fde5548d1b0e61.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b754cd42ecd6bc5a.png",
+        "OptionB": "illustrations/grade1/6f29150b62d6ae2f.png",
+        "OptionC": "illustrations/grade1/75a19de51360d553.png",
+        "OptionD": "illustrations/grade1/e3bc95d3ec37aea4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Што му треба на жедното куче?",
+      "OptionA": "Книга",
+      "OptionB": "Камен",
+      "OptionC": "Чевел",
+      "OptionD": "Чиста вода",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/6ce665597c9a99d1.png",
+      "imageAlt": "Што му треба на жедното куче?",
+      "audio": "audio/grade1/d186374a05197bf2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/614814af059b2386.png",
+        "OptionB": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/ce9556d0a9ab65c0.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 50
+      }
+    }
+  ]
+}

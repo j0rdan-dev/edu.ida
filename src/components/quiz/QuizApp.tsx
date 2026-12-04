@@ -468,6 +468,7 @@ const QuizApp = () => {
       return (
         <ModeSelect
           quizTitle={selectedCategory.label}
+          pictureBased={selectedGrade.id === "grade1"}
           jokerLimit={jokerLimit}
           onSelect={(mode) => navigate(pathForQuiz(selectedGrade.id, selectedSubject.id, selectedCategory.id, mode))}
           onBack={() => navigate(pathForSubject(selectedGrade.id, selectedSubject.id))}
@@ -488,6 +489,7 @@ const QuizApp = () => {
           questionNumber={currentIndex + 1}
           totalQuestions={quizQuestions.length}
           timeLimit={getTimeLimitForCategory(selectedCategory)}
+          untimed={selectedCategory.untimed}
           onAnswer={handleAnswer}
           onRestart={handleRestartQuiz}
           onHome={handleHome}

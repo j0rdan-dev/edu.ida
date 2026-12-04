@@ -68,8 +68,9 @@ describe("page SEO", () => {
       if (subject) expect(metadata.keywords).toContain(subject.label.toLocaleLowerCase("mk"));
     }
     expect(getPageMetadata(quizPath).keywords).toContain("броеви и броење");
-    expect(getPageMetadata("/grade/grade1/").description).toContain("Учебници");
-    expect(getPageMetadata("/grade/grade1/").title).not.toContain("Квизови");
+    expect(getPageMetadata("/grade/grade1/").description).toContain("Квизови");
+    expect(getPageMetadata("/grade/grade1/").title).toContain("Квизови");
+    expect(getPageMetadata("/grade/grade2/").title).toContain("Учебници");
   });
 
   it("canonicalizes both quiz modes and tracking URLs to their public page", () => {

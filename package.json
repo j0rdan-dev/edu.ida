@@ -16,7 +16,11 @@
     "check:matter": "node scripts/check-matter-lab.mjs",
     "check:sound": "node scripts/check-sound-studio.mjs",
     "check:spark": "node scripts/check-spark-workshop.mjs",
-    "check:data": "node scripts/check-quiz-data.mjs"
+    "check:data": "node scripts/check-quiz-data.mjs",
+    "generate:grade1": "node scripts/generate-grade1.mjs",
+    "check:grade1": "node scripts/check-grade1.mjs",
+    "plan:grade1-audio": "node scripts/generate-grade1-audio.mjs",
+    "check:grade1-audio": "node scripts/check-grade1-audio.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

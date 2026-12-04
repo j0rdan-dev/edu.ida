@@ -1,0 +1,850 @@
+{
+  "title": "Медиумска писменост и медиумска култура",
+  "source": {
+    "book": "makedonski_1.pdf",
+    "year": 2022,
+    "printedPages": "119, 129, 132, 138, 139, 142"
+  },
+  "Questions": [
+    {
+      "Question": "Со што разговараме со баба далеку?",
+      "OptionA": "Телефон",
+      "OptionB": "Чинија",
+      "OptionC": "Топка",
+      "OptionD": "Четка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4deae3969dd73f63.png",
+      "imageAlt": "Со што разговараме со баба далеку?",
+      "audio": "audio/grade1/26b46f70cbc0fc41.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7eee964ab6886ac2.png",
+        "OptionB": "illustrations/grade1/b5ef4ef410557ab8.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/984912eb24805544.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Со што го слушаме разговорот?",
+      "OptionA": "Чевел",
+      "OptionB": "Уво",
+      "OptionC": "Колено",
+      "OptionD": "Капа",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/02b57a13e62573ab.png",
+      "imageAlt": "Со што го слушаме разговорот?",
+      "audio": "audio/grade1/9eb6fe7720b21231.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionB": "illustrations/grade1/6bd605abcebda82f.png",
+        "OptionC": "illustrations/grade1/07a693526219fde9.png",
+        "OptionD": "illustrations/grade1/b3900ad7a54bfad0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Со кој поздрав почнуваме?",
+      "OptionA": "Добро утро",
+      "OptionB": "Лека ноќ",
+      "OptionC": "Здраво",
+      "OptionD": "Довидување",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/a34008303e818963.png",
+      "imageAlt": "Со кој поздрав почнуваме?",
+      "audio": "audio/grade1/0c3cf801d7f39094.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionB": "illustrations/grade1/78619494fdf0a02e.png",
+        "OptionC": "illustrations/grade1/472712d349a1f2e6.png",
+        "OptionD": "illustrations/grade1/547e51bc0add39e0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Со кој поздрав завршуваме?",
+      "OptionA": "Добро утро",
+      "OptionB": "Лека ноќ",
+      "OptionC": "Здраво",
+      "OptionD": "Довидување",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c07db951ae6b1066.png",
+      "imageAlt": "Со кој поздрав завршуваме?",
+      "audio": "audio/grade1/b2d7c9d5d7a488f3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionB": "illustrations/grade1/78619494fdf0a02e.png",
+        "OptionC": "illustrations/grade1/472712d349a1f2e6.png",
+        "OptionD": "illustrations/grade1/547e51bc0add39e0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Баба зборува. Што прави детето?",
+      "OptionA": "Слуша",
+      "OptionB": "Спие",
+      "OptionC": "Трча",
+      "OptionD": "Вика",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/2a5db89a817b5932.png",
+      "imageAlt": "Баба зборува. Што прави детето?",
+      "audio": "audio/grade1/55abf174952a9d87.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/18f7e66cc553d860.png",
+        "OptionB": "illustrations/grade1/133d71a6e302b732.png",
+        "OptionC": "illustrations/grade1/6b0843953eb99aa1.png",
+        "OptionD": "illustrations/grade1/711b0789299b840a.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Телефонот ѕвони на час. Што правиме?",
+      "OptionA": "Погласно",
+      "OptionB": "Го стишуваме",
+      "OptionC": "Го фрламе",
+      "OptionD": "Го удираме",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a777a0c67c761038.png",
+      "imageAlt": "Телефонот ѕвони на час. Што правиме?",
+      "audio": "audio/grade1/b7007764497aedf3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d6a24e5780fb4998.png",
+        "OptionB": "illustrations/grade1/3b24cadac3951163.png",
+        "OptionC": "illustrations/grade1/cc0c02a8e8640f2f.png",
+        "OptionD": "illustrations/grade1/7744e8550e985d2b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Кој уред е за видеоразговор?",
+      "OptionA": "Лажица",
+      "OptionB": "Чевел",
+      "OptionC": "Телефон со камера",
+      "OptionD": "Перница",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/32bc0c86290c9193.png",
+      "imageAlt": "Кој уред е за видеоразговор?",
+      "audio": "audio/grade1/80406268a572d62a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/b478cca675cf3176.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Не знаеш кој се јавува. Кој помага?",
+      "OptionA": "Играчка",
+      "OptionB": "Маче",
+      "OptionC": "Топка",
+      "OptionD": "Родител",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c16242c1388008f0.png",
+      "imageAlt": "Не знаеш кој се јавува. Кој помага?",
+      "audio": "audio/grade1/2736e48cc17b5be3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionB": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/69261d2a86e371d1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "На што гледаме цртан филм?",
+      "OptionA": "Телевизор",
+      "OptionB": "Тава",
+      "OptionC": "Чинија",
+      "OptionD": "Четка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f5ea2dfe61297dbf.png",
+      "imageAlt": "На што гледаме цртан филм?",
+      "audio": "audio/grade1/72e7cd554827c75b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/62fd894e7e5257b2.png",
+        "OptionB": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionC": "illustrations/grade1/b5ef4ef410557ab8.png",
+        "OptionD": "illustrations/grade1/984912eb24805544.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кој лик е измислен?",
+      "OptionA": "Куче трча",
+      "OptionB": "Маче суперхерој",
+      "OptionC": "Дете чита",
+      "OptionD": "Птица лета",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/92af08bcb41312c0.png",
+      "imageAlt": "Кој лик е измислен?",
+      "audio": "audio/grade1/1b95ef2adbee0dc1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5ff542bf888bdbe3.png",
+        "OptionB": "illustrations/grade1/2ad9d93fea168813.png",
+        "OptionC": "illustrations/grade1/154827b4ff48a49f.png",
+        "OptionD": "illustrations/grade1/7edb32da334b781b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Звукот е прегласен. Што намалуваме?",
+      "OptionA": "Светлото",
+      "OptionB": "Бројот на столици",
+      "OptionC": "Гласноста",
+      "OptionD": "Водата",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/523dbbffc154bb4d.png",
+      "imageAlt": "Звукот е прегласен. Што намалуваме?",
+      "audio": "audio/grade1/43445db29cd7c47f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/84e4fa534b48ef2e.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/cd777e27e3bc046f.png",
+        "OptionD": "illustrations/grade1/0e3a0d79c5e31908.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Филмот заврши. Што избираме?",
+      "OptionA": "Уште екрани",
+      "OptionB": "Седење цел ден",
+      "OptionC": "Спиење пред екран",
+      "OptionD": "Движење и игра",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b5c96c8e9e017539.png",
+      "imageAlt": "Филмот заврши. Што избираме?",
+      "audio": "audio/grade1/314d0fd751ce8b01.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e8149b4fcc96c308.png",
+        "OptionB": "illustrations/grade1/c2d74ca6da4fb8c2.png",
+        "OptionC": "illustrations/grade1/72797ce54cf0e13c.png",
+        "OptionD": "illustrations/grade1/46f3fa247d2c2d5d.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кое копче го паузира филмот?",
+      "OptionA": "Пауза",
+      "OptionB": "Стоп",
+      "OptionC": "Повтори",
+      "OptionD": "Пушти",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/1100694f0cf748bd.png",
+      "imageAlt": "Кое копче го паузира филмот?",
+      "audio": "audio/grade1/1bf22ced9040a109.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2fa731f0948ce40a.png",
+        "OptionB": "illustrations/grade1/c78dd8446a490791.png",
+        "OptionC": "illustrations/grade1/88277a01029291b7.png",
+        "OptionD": "illustrations/grade1/a7821b139a61bf86.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кое копче го пушта филмот?",
+      "OptionA": "Повтори",
+      "OptionB": "Пушти",
+      "OptionC": "Пауза",
+      "OptionD": "Стоп",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ad96872ce3ebc208.png",
+      "imageAlt": "Кое копче го пушта филмот?",
+      "audio": "audio/grade1/c1e2b5e69ff7a7a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88277a01029291b7.png",
+        "OptionB": "illustrations/grade1/a7821b139a61bf86.png",
+        "OptionC": "illustrations/grade1/2fa731f0948ce40a.png",
+        "OptionD": "illustrations/grade1/c78dd8446a490791.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кое копче го запира филмот?",
+      "OptionA": "Пушти",
+      "OptionB": "Пауза",
+      "OptionC": "Стоп",
+      "OptionD": "Повтори",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/edc4ccb88bab8757.png",
+      "imageAlt": "Кое копче го запира филмот?",
+      "audio": "audio/grade1/b34ef46b9058726a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7821b139a61bf86.png",
+        "OptionB": "illustrations/grade1/2fa731f0948ce40a.png",
+        "OptionC": "illustrations/grade1/c78dd8446a490791.png",
+        "OptionD": "illustrations/grade1/88277a01029291b7.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кој знак е за повторно гледање?",
+      "OptionA": "Пушти",
+      "OptionB": "Пауза",
+      "OptionC": "Стоп",
+      "OptionD": "Повтори",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7b7a0ca45190d677.png",
+      "imageAlt": "Кој знак е за повторно гледање?",
+      "audio": "audio/grade1/33062141e5af66e5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7821b139a61bf86.png",
+        "OptionB": "illustrations/grade1/2fa731f0948ce40a.png",
+        "OptionC": "illustrations/grade1/c78dd8446a490791.png",
+        "OptionD": "illustrations/grade1/88277a01029291b7.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кој лик постапува другарски?",
+      "OptionA": "Мече помага",
+      "OptionB": "Лисица турка",
+      "OptionC": "Маче се потсмева",
+      "OptionD": "Куче бега",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/3961581f070271fe.png",
+      "imageAlt": "Кој лик постапува другарски?",
+      "audio": "audio/grade1/faacf23fe1ff7e68.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a04efddb2158d308.png",
+        "OptionB": "illustrations/grade1/3208b299905ed45b.png",
+        "OptionC": "illustrations/grade1/f531b2bb6e876483.png",
+        "OptionD": "illustrations/grade1/5ff542bf888bdbe3.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Кој може вака да лета без крилја?",
+      "OptionA": "Секое дете",
+      "OptionB": "Измислениот лик",
+      "OptionC": "Вистинско мече",
+      "OptionD": "Домашно маче",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/967889c8dcecf803.png",
+      "imageAlt": "Кој може вака да лета без крилја?",
+      "audio": "audio/grade1/7ee223a69ce8eca7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d353a24c18323369.png",
+        "OptionB": "illustrations/grade1/4e98b8345359eae3.png",
+        "OptionC": "illustrations/grade1/271a9ade54a2f13c.png",
+        "OptionD": "illustrations/grade1/553700d89074035b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 129
+      }
+    },
+    {
+      "Question": "Што се бара на плакатот?",
+      "OptionA": "Изгубена книга",
+      "OptionB": "Изгубен чадор",
+      "OptionC": "Изгубено куче",
+      "OptionD": "Изгубена топка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/bb3dc22a90398f9b.png",
+      "imageAlt": "Што се бара на плакатот?",
+      "audio": "audio/grade1/34a4f72ae2382e2e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9b419e5ea37632f9.png",
+        "OptionB": "illustrations/grade1/d863ce9c4db21c81.png",
+        "OptionC": "illustrations/grade1/9488a1345ffe1490.png",
+        "OptionD": "illustrations/grade1/9aae0043df614309.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Каков настан е на плакатот?",
+      "OptionA": "Фудбал",
+      "OptionB": "Претстава",
+      "OptionC": "Роденден",
+      "OptionD": "Книги",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7415ba1e9298eac8.png",
+      "imageAlt": "Каков настан е на плакатот?",
+      "audio": "audio/grade1/d1e69614ca358f92.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5afe85e75e48d14a.png",
+        "OptionB": "illustrations/grade1/0d1cec139ba5dce2.png",
+        "OptionC": "illustrations/grade1/b4590c8f1b13ed17.png",
+        "OptionD": "illustrations/grade1/57725a69ce420f72.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 142
+      }
+    },
+    {
+      "Question": "Кој настан го покажува плакатот?",
+      "OptionA": "Фудбал",
+      "OptionB": "Претстава",
+      "OptionC": "Роденден",
+      "OptionD": "Книги",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7a36c11bf1b1ea4d.png",
+      "imageAlt": "Кој настан го покажува плакатот?",
+      "audio": "audio/grade1/3b5495b39c7b4328.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5afe85e75e48d14a.png",
+        "OptionB": "illustrations/grade1/0d1cec139ba5dce2.png",
+        "OptionC": "illustrations/grade1/b4590c8f1b13ed17.png",
+        "OptionD": "illustrations/grade1/57725a69ce420f72.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Што најавува плакатот со маски?",
+      "OptionA": "Фудбал",
+      "OptionB": "Претстава",
+      "OptionC": "Роденден",
+      "OptionD": "Книги",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/4ce91e8bee074f65.png",
+      "imageAlt": "Што најавува плакатот со маски?",
+      "audio": "audio/grade1/46d69b8ef6493750.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5afe85e75e48d14a.png",
+        "OptionB": "illustrations/grade1/0d1cec139ba5dce2.png",
+        "OptionC": "illustrations/grade1/b4590c8f1b13ed17.png",
+        "OptionD": "illustrations/grade1/57725a69ce420f72.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Каде ставаме училишно известување?",
+      "OptionA": "На под",
+      "OptionB": "Во чинија",
+      "OptionC": "На огласна табла",
+      "OptionD": "Во мијалник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2404d7df4fc91740.png",
+      "imageAlt": "Каде ставаме училишно известување?",
+      "audio": "audio/grade1/2910cc62d45f60c3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8ec59ee5cb34a61d.png",
+        "OptionB": "illustrations/grade1/9ae499494f65738f.png",
+        "OptionC": "illustrations/grade1/fa73d5f62357f487.png",
+        "OptionD": "illustrations/grade1/afe0d2b5397605e6.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Што кажува овој знак?",
+      "OptionA": "Да пееме",
+      "OptionB": "Да тропаме",
+      "OptionC": "Да викаме",
+      "OptionD": "Да бидеме тивки",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/020d7f700e771acf.png",
+      "imageAlt": "Што кажува овој знак?",
+      "audio": "audio/grade1/c248e076fb77d2ab.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e5be68499cf21fbe.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/e8900168b6563631.png",
+        "OptionD": "illustrations/grade1/b89c93dfff85b8af.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Што порачува сликата?",
+      "OptionA": "Да миеме раце",
+      "OptionB": "Да јадеме",
+      "OptionC": "Да спиеме",
+      "OptionD": "Да цртаме",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c93fa3f8f530949a.png",
+      "imageAlt": "Што порачува сликата?",
+      "audio": "audio/grade1/f81d0a7e3d6fbfcc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/51315a647ccafb89.png",
+        "OptionB": "illustrations/grade1/b5ef4ef410557ab8.png",
+        "OptionC": "illustrations/grade1/f1fa1798cea6623c.png",
+        "OptionD": "illustrations/grade1/e77321e9521a8b49.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Што порачува овој плакат?",
+      "OptionA": "Отпад на под",
+      "OptionB": "Отпад во корпа",
+      "OptionC": "Кинење книги",
+      "OptionD": "Газење цвеќиња",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/74d5fa0715f6e23b.png",
+      "imageAlt": "Што порачува овој плакат?",
+      "audio": "audio/grade1/9a6dec0dd3d90170.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3466da81576607ac.png",
+        "OptionB": "illustrations/grade1/fee1e3a97542ff19.png",
+        "OptionC": "illustrations/grade1/d0158c2cd914a631.png",
+        "OptionD": "illustrations/grade1/87851e41e6de304c.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Каде ја испраќаме честитката?",
+      "OptionA": "Во фрижидер",
+      "OptionB": "Во кутија",
+      "OptionC": "Во поштенско сандаче",
+      "OptionD": "Во чевел",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ce6433e6ae4f735f.png",
+      "imageAlt": "Каде ја испраќаме честитката?",
+      "audio": "audio/grade1/f969312f9accc989.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/14b25d9a6570b75c.png",
+        "OptionB": "illustrations/grade1/d8afe5d3a7c13f61.png",
+        "OptionC": "illustrations/grade1/1e733c72be797b94.png",
+        "OptionD": "illustrations/grade1/6edde3eea8dfac46.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој знак е за место со книги?",
+      "OptionA": "Леб",
+      "OptionB": "Болница",
+      "OptionC": "Фудбал",
+      "OptionD": "Библиотека",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/093704f69562d4dc.png",
+      "imageAlt": "Кој знак е за место со книги?",
+      "audio": "audio/grade1/bbd70633893aaa0d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/eddf565454adca8b.png",
+        "OptionB": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/3c8da808d7ca83dd.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој знак е за преминување улица?",
+      "OptionA": "Пешачки премин",
+      "OptionB": "Храна",
+      "OptionC": "Музика",
+      "OptionD": "Пошта",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ebc2942bfdec792d.png",
+      "imageAlt": "Кој знак е за преминување улица?",
+      "audio": "audio/grade1/5f6e3248c76ca66c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/95fb4a24a52821dd.png",
+        "OptionB": "illustrations/grade1/b5ef4ef410557ab8.png",
+        "OptionC": "illustrations/grade1/da3eb6a947ed27da.png",
+        "OptionD": "illustrations/grade1/dfa1cf16e078e750.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Што помага да го најдеме патот?",
+      "OptionA": "Перница",
+      "OptionB": "Карта",
+      "OptionC": "Тава",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/89228dc2714cfa29.png",
+      "imageAlt": "Што помага да го најдеме патот?",
+      "audio": "audio/grade1/d4b5571c189cc836.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionB": "illustrations/grade1/441f28875e191ab2.png",
+        "OptionC": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој знак е за болница?",
+      "OptionA": "Продавница",
+      "OptionB": "Библиотека",
+      "OptionC": "Болница",
+      "OptionD": "Игралиште",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/22da70912888ed8f.png",
+      "imageAlt": "Кој знак е за болница?",
+      "audio": "audio/grade1/1f6cf0e070e62c91.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ba82cd0b382fdc71.png",
+        "OptionB": "illustrations/grade1/3c8da808d7ca83dd.png",
+        "OptionC": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionD": "illustrations/grade1/3e8fd74d3d8b355b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој знак е за пекарница?",
+      "OptionA": "Книга",
+      "OptionB": "Чевел",
+      "OptionC": "Топка",
+      "OptionD": "Леб",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/94e3847ee6420656.png",
+      "imageAlt": "Кој знак е за пекарница?",
+      "audio": "audio/grade1/a812e34958271587.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/93e0c73423564ae1.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/4ed4f4b804cd5742.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "За што е оваа покана?",
+      "OptionA": "Роденден",
+      "OptionB": "Книги",
+      "OptionC": "Фудбал",
+      "OptionD": "Претстава",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6a2a7e772cc2dd8c.png",
+      "imageAlt": "За што е оваа покана?",
+      "audio": "audio/grade1/a7b1308c459d614d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4590c8f1b13ed17.png",
+        "OptionB": "illustrations/grade1/57725a69ce420f72.png",
+        "OptionC": "illustrations/grade1/5afe85e75e48d14a.png",
+        "OptionD": "illustrations/grade1/0d1cec139ba5dce2.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Пораката покажува дожд. Што носиш?",
+      "OptionA": "Сладолед",
+      "OptionB": "Чадор",
+      "OptionC": "Перница",
+      "OptionD": "Тава",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/10b4521c08b69178.png",
+      "imageAlt": "Пораката покажува дожд. Што носиш?",
+      "audio": "audio/grade1/cd74cf2158022b63.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/76a2f885bd403f87.png",
+        "OptionB": "illustrations/grade1/b09b8bf4e8e5eb0c.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/ae9fda1af1e9a609.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Што кажува оваа порака?",
+      "OptionA": "Топка во чанта",
+      "OptionB": "Книга во корпа",
+      "OptionC": "Книга во чанта",
+      "OptionD": "Чанта во кревет",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d5833ae923b6062c.png",
+      "imageAlt": "Што кажува оваа порака?",
+      "audio": "audio/grade1/2cc484a685814a67.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ca9fc8b04825fc55.png",
+        "OptionB": "illustrations/grade1/452dcce728d2e533.png",
+        "OptionC": "illustrations/grade1/f1ffe6c817af75a9.png",
+        "OptionD": "illustrations/grade1/8f243ad7f6165cdc.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Не ја разбираш пораката. Кој помага?",
+      "OptionA": "Играчка",
+      "OptionB": "Маче",
+      "OptionC": "Топка",
+      "OptionD": "Родител",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f529182de71d820d.png",
+      "imageAlt": "Не ја разбираш пораката. Кој помага?",
+      "audio": "audio/grade1/0fed0e433561fa59.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionB": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/69261d2a86e371d1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Кое лице е за честитка за победа?",
+      "OptionA": "Весело",
+      "OptionB": "Тажно",
+      "OptionC": "Исплашено",
+      "OptionD": "Луто",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7339afbf5bf29f1d.png",
+      "imageAlt": "Кое лице е за честитка за победа?",
+      "audio": "audio/grade1/7768e0d062f3bc17.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11316fbdf99cea78.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionD": "illustrations/grade1/4dbb3d7f1c26617b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Кој ја добива пораката?",
+      "OptionA": "Момчето",
+      "OptionB": "Бабата",
+      "OptionC": "Мачето",
+      "OptionD": "Наставникот",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/fd6b96ba78a8a4b1.png",
+      "imageAlt": "Кој ја добива пораката?",
+      "audio": "audio/grade1/06cc6bc9494fc0d7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7bad6b788416cce0.png",
+        "OptionB": "illustrations/grade1/14c89b9563bd4719.png",
+        "OptionC": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionD": "illustrations/grade1/88700679ca17a95c.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Која порака е за роденден?",
+      "OptionA": "Книга во чанта",
+      "OptionB": "Лека ноќ",
+      "OptionC": "Торта и балони",
+      "OptionD": "Дожд и чадор",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/982e9f801a3bf757.png",
+      "imageAlt": "Која порака е за роденден?",
+      "audio": "audio/grade1/9b5f28f55a7ec385.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/381af3ed25530096.png",
+        "OptionB": "illustrations/grade1/78619494fdf0a02e.png",
+        "OptionC": "illustrations/grade1/b4590c8f1b13ed17.png",
+        "OptionD": "illustrations/grade1/8262b995cdcac83e.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 138
+      }
+    },
+    {
+      "Question": "Кој медиум е печатен?",
+      "OptionA": "Телефон",
+      "OptionB": "Телевизор",
+      "OptionC": "Радио",
+      "OptionD": "Весник",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/322343a4a18ed807.png",
+      "imageAlt": "Кој медиум е печатен?",
+      "audio": "audio/grade1/c732d2825d6a9d56.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7eee964ab6886ac2.png",
+        "OptionB": "illustrations/grade1/62fd894e7e5257b2.png",
+        "OptionC": "illustrations/grade1/83b43a5649e1b046.png",
+        "OptionD": "illustrations/grade1/24950b37cf44b6c0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    }
+  ]
+}

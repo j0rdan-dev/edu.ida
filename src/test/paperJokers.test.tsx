@@ -87,7 +87,7 @@ describe("paper quiz jokers", () => {
     expect(screen.getByText("Преостанати џокери: 1")).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Џокерот е искористен" })).toBeDisabled();
 
-    tick(44000);
+    tick(59000);
     expect(screen.getByText("Прашање 1 од 3")).toBeInTheDocument();
     tick(1000);
     expect(screen.getByText("Точен одговор", { exact: true })).toBeInTheDocument();

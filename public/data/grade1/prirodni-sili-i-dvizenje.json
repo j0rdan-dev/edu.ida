@@ -1,0 +1,850 @@
+{
+  "title": "Сили и движење",
+  "source": {
+    "book": "prirodni_1.pdf",
+    "year": 2022,
+    "printedPages": "75–86"
+  },
+  "Questions": [
+    {
+      "Question": "Што прави детето?",
+      "OptionA": "Турка",
+      "OptionB": "Влече",
+      "OptionC": "Крева",
+      "OptionD": "Врти",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6ae9c2b3332b056b.png",
+      "imageAlt": "Што прави детето?",
+      "audio": "audio/grade1/a8203df5f805d7f8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da7ef0b89ebb6d22.png",
+        "OptionB": "illustrations/grade1/72bf4dc657b1a7b3.png",
+        "OptionC": "illustrations/grade1/d324509c7e530a85.png",
+        "OptionD": "illustrations/grade1/ec66d9faa6cbd08c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што прави детето?",
+      "OptionA": "Турка",
+      "OptionB": "Влече",
+      "OptionC": "Крева",
+      "OptionD": "Врти",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f7938a30b1a781e4.png",
+      "imageAlt": "Што прави детето?",
+      "audio": "audio/grade1/a8203df5f805d7f8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da7ef0b89ebb6d22.png",
+        "OptionB": "illustrations/grade1/72bf4dc657b1a7b3.png",
+        "OptionC": "illustrations/grade1/d324509c7e530a85.png",
+        "OptionD": "illustrations/grade1/ec66d9faa6cbd08c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што прават рацете?",
+      "OptionA": "Турка",
+      "OptionB": "Влече",
+      "OptionC": "Крева",
+      "OptionD": "Врти",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d324509c7e530a85.png",
+      "imageAlt": "Што прават рацете?",
+      "audio": "audio/grade1/ec86900c98929114.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da7ef0b89ebb6d22.png",
+        "OptionB": "illustrations/grade1/72bf4dc657b1a7b3.png",
+        "OptionC": "illustrations/grade1/d324509c7e530a85.png",
+        "OptionD": "illustrations/grade1/ec66d9faa6cbd08c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што прават рацете?",
+      "OptionA": "Турка",
+      "OptionB": "Влече",
+      "OptionC": "Крева",
+      "OptionD": "Врти",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/ec66d9faa6cbd08c.png",
+      "imageAlt": "Што прават рацете?",
+      "audio": "audio/grade1/ec86900c98929114.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da7ef0b89ebb6d22.png",
+        "OptionB": "illustrations/grade1/72bf4dc657b1a7b3.png",
+        "OptionC": "illustrations/grade1/d324509c7e530a85.png",
+        "OptionD": "illustrations/grade1/ec66d9faa6cbd08c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што прави со кутијата?",
+      "OptionA": "Турка",
+      "OptionB": "Влече",
+      "OptionC": "Крева",
+      "OptionD": "Врти",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/1b7594e436ec1957.png",
+      "imageAlt": "Што прави со кутијата?",
+      "audio": "audio/grade1/9f62d044c95a66f3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da7ef0b89ebb6d22.png",
+        "OptionB": "illustrations/grade1/72bf4dc657b1a7b3.png",
+        "OptionC": "illustrations/grade1/d324509c7e530a85.png",
+        "OptionD": "illustrations/grade1/ec66d9faa6cbd08c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Каде оди топката?",
+      "OptionA": "Надолу",
+      "OptionB": "Надесно",
+      "OptionC": "Налево",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b8cccd5979aaec18.png",
+      "imageAlt": "Каде оди топката?",
+      "audio": "audio/grade1/36fd1a56bc92017d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionD": "illustrations/grade1/91bd1d5179a104ca.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Каде оди топката?",
+      "OptionA": "Надолу",
+      "OptionB": "Надесно",
+      "OptionC": "Налево",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/56b6dafe04dab75c.png",
+      "imageAlt": "Каде оди топката?",
+      "audio": "audio/grade1/36fd1a56bc92017d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionD": "illustrations/grade1/91bd1d5179a104ca.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Каде се крева балонот?",
+      "OptionA": "Надолу",
+      "OptionB": "Надесно",
+      "OptionC": "Налево",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e17daca370bac1ff.png",
+      "imageAlt": "Каде се крева балонот?",
+      "audio": "audio/grade1/a12dd3407f1badad.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionD": "illustrations/grade1/91bd1d5179a104ca.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Каде паѓа јаболкото?",
+      "OptionA": "Надолу",
+      "OptionB": "Надесно",
+      "OptionC": "Налево",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/642c311c0e92a5a7.png",
+      "imageAlt": "Каде паѓа јаболкото?",
+      "audio": "audio/grade1/b05ae63493a911b4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionD": "illustrations/grade1/91bd1d5179a104ca.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Каде оди количката?",
+      "OptionA": "Надолу",
+      "OptionB": "Надесно",
+      "OptionC": "Налево",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/61f3f4d9f312cb5c.png",
+      "imageAlt": "Каде оди количката?",
+      "audio": "audio/grade1/1abb3f510e676816.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionC": "illustrations/grade1/ec620dba1497e11c.png",
+        "OptionD": "illustrations/grade1/91bd1d5179a104ca.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Што се тркала?",
+      "OptionA": "Торба",
+      "OptionB": "Чевел",
+      "OptionC": "Топка",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2340190f74661118.png",
+      "imageAlt": "Што се тркала?",
+      "audio": "audio/grade1/264a20dd32247a5d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef60e3471d2c0d07.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/653d8540c46c6e9e.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Што лизга по снегот?",
+      "OptionA": "Книга",
+      "OptionB": "Стол",
+      "OptionC": "Камен",
+      "OptionD": "Санка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/16fd36885ca8f71d.png",
+      "imageAlt": "Што лизга по снегот?",
+      "audio": "audio/grade1/c3f6806ccd948387.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/614814af059b2386.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/c3154586cd2f0096.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Што лета на ветер?",
+      "OptionA": "Змеј",
+      "OptionB": "Книга",
+      "OptionC": "Тула",
+      "OptionD": "Стол",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/49dae3638ab6bf39.png",
+      "imageAlt": "Што лета на ветер?",
+      "audio": "audio/grade1/941f28da0fb7df79.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/10ad68e8beb44b3d.png",
+        "OptionB": "illustrations/grade1/614814af059b2386.png",
+        "OptionC": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Што се движи со перки?",
+      "OptionA": "Куче",
+      "OptionB": "Риба",
+      "OptionC": "Зајак",
+      "OptionD": "Птица",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/12009994a647bfd8.png",
+      "imageAlt": "Што се движи со перки?",
+      "audio": "audio/grade1/5a8a96e6ddd342f2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/898fa49575f37e26.png",
+        "OptionB": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionC": "illustrations/grade1/e9dc624ff372ac7d.png",
+        "OptionD": "illustrations/grade1/46c2bd4c0590c90d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Кој дел на велосипедот се врти?",
+      "OptionA": "Ѕвонче",
+      "OptionB": "Кошница",
+      "OptionC": "Тркало",
+      "OptionD": "Седиште",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e6dedd2f4385e744.png",
+      "imageAlt": "Кој дел на велосипедот се врти?",
+      "audio": "audio/grade1/4792d6b4e806c804.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a250ea03d2f518ec.png",
+        "OptionB": "illustrations/grade1/61eb2bf32af0b428.png",
+        "OptionC": "illustrations/grade1/245b7434165b6eed.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Кој стигнал подалеку?",
+      "OptionA": "Вториот",
+      "OptionB": "Исто",
+      "OptionC": "Никој",
+      "OptionD": "Првиот",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/ea7348da90310f9a.png",
+      "imageAlt": "Кој стигнал подалеку?",
+      "audio": "audio/grade1/a2f76a3d6eed523d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/12ee06d6f927cd09.png",
+        "OptionB": "illustrations/grade1/6edc77a1e46da9ac.png",
+        "OptionC": "illustrations/grade1/0544973a7fbeae00.png",
+        "OptionD": "illustrations/grade1/e9dc624ff372ac7d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој стигнал подалеку?",
+      "OptionA": "Првиот",
+      "OptionB": "Вториот",
+      "OptionC": "Исто",
+      "OptionD": "Никој",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/055bdc755550a68c.png",
+      "imageAlt": "Кој стигнал подалеку?",
+      "audio": "audio/grade1/a2f76a3d6eed523d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionB": "illustrations/grade1/786ab4d921abbf68.png",
+        "OptionC": "illustrations/grade1/6edc77a1e46da9ac.png",
+        "OptionD": "illustrations/grade1/0544973a7fbeae00.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој стигнал подалеку?",
+      "OptionA": "Првиот",
+      "OptionB": "Вториот",
+      "OptionC": "Исто",
+      "OptionD": "Никој",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8c9f19a879e7d5f4.png",
+      "imageAlt": "Кој стигнал подалеку?",
+      "audio": "audio/grade1/a2f76a3d6eed523d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/364bfb2d92a19f6c.png",
+        "OptionB": "illustrations/grade1/898fa49575f37e26.png",
+        "OptionC": "illustrations/grade1/6edc77a1e46da9ac.png",
+        "OptionD": "illustrations/grade1/0544973a7fbeae00.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој стигнал подалеку?",
+      "OptionA": "Исто",
+      "OptionB": "Никој",
+      "OptionC": "Првиот",
+      "OptionD": "Вториот",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e2999c94ac27bd3d.png",
+      "imageAlt": "Кој стигнал подалеку?",
+      "audio": "audio/grade1/a2f76a3d6eed523d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edc77a1e46da9ac.png",
+        "OptionB": "illustrations/grade1/0544973a7fbeae00.png",
+        "OptionC": "illustrations/grade1/aa6a412958dc1519.png",
+        "OptionD": "illustrations/grade1/786ab4d921abbf68.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој стигнал подалеку?",
+      "OptionA": "Никој",
+      "OptionB": "Првиот",
+      "OptionC": "Вториот",
+      "OptionD": "Исто",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/157b95ec4c51e7f1.png",
+      "imageAlt": "Кој стигнал подалеку?",
+      "audio": "audio/grade1/a2f76a3d6eed523d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0544973a7fbeae00.png",
+        "OptionB": "illustrations/grade1/e96e4416f64dba50.png",
+        "OptionC": "illustrations/grade1/cb8bda91aa153d00.png",
+        "OptionD": "illustrations/grade1/6edc77a1e46da9ac.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој плод лесно се тркала?",
+      "OptionA": "Портокал",
+      "OptionB": "Банана",
+      "OptionC": "Грозд",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/fbfa0a12d6ade2ca.png",
+      "imageAlt": "Кој плод лесно се тркала?",
+      "audio": "audio/grade1/5b166cb6544ee067.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1de3f4afc83546e6.png",
+        "OptionB": "illustrations/grade1/33db62cdaf2b01fc.png",
+        "OptionC": "illustrations/grade1/7057fc3de7839f42.png",
+        "OptionD": "illustrations/grade1/e5a63a60d309b6ac.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Која играчка се тркала?",
+      "OptionA": "Кукла",
+      "OptionB": "Џамлија",
+      "OptionC": "Книга",
+      "OptionD": "Коцка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e79df27637d90d0d.png",
+      "imageAlt": "Која играчка се тркала?",
+      "audio": "audio/grade1/54b9857d3a9394f5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionB": "illustrations/grade1/cb8bda91aa153d00.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/2288c767e993cb45.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Што му помага на автомобилот?",
+      "OptionA": "Книга",
+      "OptionB": "Перница",
+      "OptionC": "Тркала",
+      "OptionD": "Чинија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2cad077d5b436782.png",
+      "imageAlt": "Што му помага на автомобилот?",
+      "audio": "audio/grade1/7af8e280550cd28f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/614814af059b2386.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/bc0fd5bdc0f89270.png",
+        "OptionD": "illustrations/grade1/b5ef4ef410557ab8.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Што ја придвижува топката?",
+      "OptionA": "Гледање",
+      "OptionB": "Спиење",
+      "OptionC": "Читање",
+      "OptionD": "Удар со нога",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/aa2b3427befa7e92.png",
+      "imageAlt": "Што ја придвижува топката?",
+      "audio": "audio/grade1/62686a9581449124.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f982e494a0c928df.png",
+        "OptionB": "illustrations/grade1/c984e5550da9fc40.png",
+        "OptionC": "illustrations/grade1/ece2d54cba79c2c3.png",
+        "OptionD": "illustrations/grade1/efc412bc1a2d3022.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што ја запира топката?",
+      "OptionA": "Рака ја фаќа",
+      "OptionB": "Око гледа",
+      "OptionC": "Уво слуша",
+      "OptionD": "Облак",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a41f864103870428.png",
+      "imageAlt": "Што ја запира топката?",
+      "audio": "audio/grade1/5f12efa7e866351e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f5337dda2951f55d.png",
+        "OptionB": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionC": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionD": "illustrations/grade1/21e1cd7b3eb056ad.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Кој удар оди подалеку?",
+      "OptionA": "Слаб",
+      "OptionB": "Посилен",
+      "OptionC": "Без допир",
+      "OptionD": "Без удар",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/5967984a26aa2826.png",
+      "imageAlt": "Кој удар оди подалеку?",
+      "audio": "audio/grade1/398035190c827043.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aad4fb06efd3e4a6.png",
+        "OptionB": "illustrations/grade1/c57148ea6854c6b6.png",
+        "OptionC": "illustrations/grade1/f982e494a0c928df.png",
+        "OptionD": "illustrations/grade1/53f89c9120075eaa.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Како го доближуваме камиончето?",
+      "OptionA": "Гледаме",
+      "OptionB": "Туркаме подалеку",
+      "OptionC": "Влечеме кон нас",
+      "OptionD": "Читаме",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/df09cfbbb5e0f5b4.png",
+      "imageAlt": "Како го доближуваме камиончето?",
+      "audio": "audio/grade1/be23bf669487f86c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2be872afa6f67d4c.png",
+        "OptionB": "illustrations/grade1/9ecb211f263701bb.png",
+        "OptionC": "illustrations/grade1/9750e2ca8d56f526.png",
+        "OptionD": "illustrations/grade1/c4fe298355044786.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што ја менува насоката на топката?",
+      "OptionA": "Далечна книга",
+      "OptionB": "Облак",
+      "OptionC": "Гледање",
+      "OptionD": "Удар од страна",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/088a70b6176618c4.png",
+      "imageAlt": "Што ја менува насоката на топката?",
+      "audio": "audio/grade1/e571f54cd20b06b4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/614814af059b2386.png",
+        "OptionB": "illustrations/grade1/21e1cd7b3eb056ad.png",
+        "OptionC": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionD": "illustrations/grade1/178fe52eb5412473.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Што го движи змејот?",
+      "OptionA": "Ветер",
+      "OptionB": "Книга",
+      "OptionC": "Камен",
+      "OptionD": "Перница",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a78b49659949cb41.png",
+      "imageAlt": "Што го движи змејот?",
+      "audio": "audio/grade1/608ac5ad5fdbfce5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91c23ff0b8a83534.png",
+        "OptionB": "illustrations/grade1/614814af059b2386.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Што ја движи едрилицата?",
+      "OptionA": "Молив",
+      "OptionB": "Ветер",
+      "OptionC": "Книга",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/83ea0ee43dcf0875.png",
+      "imageAlt": "Што ја движи едрилицата?",
+      "audio": "audio/grade1/75afd55e79cc44c2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionB": "illustrations/grade1/cc2353463a4e8a8b.png",
+        "OptionC": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Што ќе привлече магнетот?",
+      "OptionA": "Јаболко",
+      "OptionB": "Дрво",
+      "OptionC": "Челична спојувалка",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7e128982546722c5.png",
+      "imageAlt": "Што ќе привлече магнетот?",
+      "audio": "audio/grade1/ceb7003e6453f4f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0fecb4c9bd5d7dbc.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/7c1b99f4f0737e07.png",
+        "OptionD": "illustrations/grade1/e5a63a60d309b6ac.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што ќе привлече магнетот?",
+      "OptionA": "Волна",
+      "OptionB": "Хартија",
+      "OptionC": "Цвет",
+      "OptionD": "Железна шајка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/64a3bbd33dc2a4d4.png",
+      "imageAlt": "Што ќе привлече магнетот?",
+      "audio": "audio/grade1/ceb7003e6453f4f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b58739ccb0bd3e15.png",
+        "OptionB": "illustrations/grade1/02564ad2c25da95d.png",
+        "OptionC": "illustrations/grade1/02a7cc4ac8d11a4e.png",
+        "OptionD": "illustrations/grade1/ab6cdd973960a3bf.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што ќе привлече магнетот?",
+      "OptionA": "Челична завртка",
+      "OptionB": "Дрвена коцка",
+      "OptionC": "Гумена топка",
+      "OptionD": "Маичка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7d671822c512bcfa.png",
+      "imageAlt": "Што ќе привлече магнетот?",
+      "audio": "audio/grade1/ceb7003e6453f4f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionB": "illustrations/grade1/d1e25fc27dbd0504.png",
+        "OptionC": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionD": "illustrations/grade1/85e1171435a7f9b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што ќе привлече магнетот?",
+      "OptionA": "Портокал",
+      "OptionB": "Челична безопасна",
+      "OptionC": "Пластика",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/1173ada69af46783.png",
+      "imageAlt": "Што ќе привлече магнетот?",
+      "audio": "audio/grade1/ceb7003e6453f4f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1de3f4afc83546e6.png",
+        "OptionB": "illustrations/grade1/9b8a57f6017496c2.png",
+        "OptionC": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што ќе привлече магнетот?",
+      "OptionA": "Тегла",
+      "OptionB": "Молив",
+      "OptionC": "Челични ножички",
+      "OptionD": "Шал",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e15688a21ff252a7.png",
+      "imageAlt": "Што ќе привлече магнетот?",
+      "audio": "audio/grade1/ceb7003e6453f4f7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionB": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionC": "illustrations/grade1/6cf2276948105a64.png",
+        "OptionD": "illustrations/grade1/a10c0901f6379a42.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што нема да привлече магнетот?",
+      "OptionA": "Челична спојувалка",
+      "OptionB": "Челична завртка",
+      "OptionC": "Челична безопасна",
+      "OptionD": "Дрвена коцка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/dbb3c7bcc65ca3d3.png",
+      "imageAlt": "Што нема да привлече магнетот?",
+      "audio": "audio/grade1/6b198096cf08c37f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7c1b99f4f0737e07.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/9b8a57f6017496c2.png",
+        "OptionD": "illustrations/grade1/d1e25fc27dbd0504.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што нема да привлече магнетот?",
+      "OptionA": "Пластика",
+      "OptionB": "Челична завртка",
+      "OptionC": "Челична спојувалка",
+      "OptionD": "Железна шајка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/1df10dba27c86122.png",
+      "imageAlt": "Што нема да привлече магнетот?",
+      "audio": "audio/grade1/6b198096cf08c37f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/7c1b99f4f0737e07.png",
+        "OptionD": "illustrations/grade1/ab6cdd973960a3bf.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што нема да привлече магнетот?",
+      "OptionA": "Челична завртка",
+      "OptionB": "Лист",
+      "OptionC": "Челична безопасна",
+      "OptionD": "Челична спојувалка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/98f4f3e1f5f091f8.png",
+      "imageAlt": "Што нема да привлече магнетот?",
+      "audio": "audio/grade1/6b198096cf08c37f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionB": "illustrations/grade1/e5a63a60d309b6ac.png",
+        "OptionC": "illustrations/grade1/9b8a57f6017496c2.png",
+        "OptionD": "illustrations/grade1/7c1b99f4f0737e07.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што нема да привлече магнетот?",
+      "OptionA": "Железна шајка",
+      "OptionB": "Челична завртка",
+      "OptionC": "Книга",
+      "OptionD": "Челична спојувалка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6e12df59650580ce.png",
+      "imageAlt": "Што нема да привлече магнетот?",
+      "audio": "audio/grade1/6b198096cf08c37f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ab6cdd973960a3bf.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/7c1b99f4f0737e07.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што нема да привлече магнетот?",
+      "OptionA": "Челични ножички",
+      "OptionB": "Челична безопасна",
+      "OptionC": "Челична спојувалка",
+      "OptionD": "Шал",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f926ee052b13d4ab.png",
+      "imageAlt": "Што нема да привлече магнетот?",
+      "audio": "audio/grade1/6b198096cf08c37f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6cf2276948105a64.png",
+        "OptionB": "illustrations/grade1/9b8a57f6017496c2.png",
+        "OptionC": "illustrations/grade1/7c1b99f4f0737e07.png",
+        "OptionD": "illustrations/grade1/a10c0901f6379a42.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 85
+      }
+    }
+  ]
+}

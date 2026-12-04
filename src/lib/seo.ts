@@ -18,7 +18,7 @@ export interface PageMetadata {
 
 const HOME_TITLE = "Интерактивни тестови и игри за основно образование | EDU.IDA";
 const HOME_DESCRIPTION =
-  "Интерактивни игри и тестови за трето, четврто и петто одделение. Вежбај математика, македонски јазик, природни науки и општество. Учебници за 1–5 одделение.";
+  "Сликовни квизови за прво одделение и интерактивни игри и тестови за трето, четврто и петто одделение. Математика, македонски јазик, природни науки и општество. Учебници за 1–5 одделение.";
 const BASE_KEYWORDS = ["EDU.IDA", "образовни квизови", "тестови за ученици", "основно образование", "учење преку игра"];
 const INDEX = "index, follow, max-image-preview:large";
 const NO_INDEX = "noindex, follow";
@@ -47,7 +47,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
   const base: PageMetadata = {
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    keywords: keywords(...BASE_KEYWORDS, "квизови на македонски", "математика", "македонски јазик", "природни науки", "општество", "трето одделение", "четврто одделение", "петто одделение", "електронски учебници"),
+    keywords: keywords(...BASE_KEYWORDS, "квизови на македонски", "математика", "македонски јазик", "природни науки", "општество", "прво одделение", "сликовни квизови", "трето одделение", "четврто одделение", "петто одделение", "електронски учебници"),
     canonicalUrl: canonicalUrl(path),
     robots: INDEX,
     imagePath: "/og-home.png",

@@ -1,0 +1,850 @@
+{
+  "title": "Материјали",
+  "source": {
+    "book": "prirodni_1.pdf",
+    "year": 2022,
+    "printedPages": "59–74"
+  },
+  "Questions": [
+    {
+      "Question": "Од што е дрвениот стол?",
+      "OptionA": "Дрво",
+      "OptionB": "Метал",
+      "OptionC": "Стакло",
+      "OptionD": "Ткаенина",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/3cbb7f3d133262e0.png",
+      "imageAlt": "Од што е дрвениот стол?",
+      "audio": "audio/grade1/a079987db4dec5c3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionD": "illustrations/grade1/2b1aa7b331afcb3c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Од што е металната лажица?",
+      "OptionA": "Дрво",
+      "OptionB": "Метал",
+      "OptionC": "Стакло",
+      "OptionD": "Ткаенина",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/84ce6cf47295251a.png",
+      "imageAlt": "Од што е металната лажица?",
+      "audio": "audio/grade1/c361b3dddaeedc16.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionD": "illustrations/grade1/2b1aa7b331afcb3c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Од што е стаклената тегла?",
+      "OptionA": "Дрво",
+      "OptionB": "Метал",
+      "OptionC": "Стакло",
+      "OptionD": "Ткаенина",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/111a2bd15f82e339.png",
+      "imageAlt": "Од што е стаклената тегла?",
+      "audio": "audio/grade1/9c8403f9b52d2f5c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionD": "illustrations/grade1/2b1aa7b331afcb3c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Од што е маичката?",
+      "OptionA": "Дрво",
+      "OptionB": "Метал",
+      "OptionC": "Стакло",
+      "OptionD": "Ткаенина",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b0dac32a95a8d69f.png",
+      "imageAlt": "Од што е маичката?",
+      "audio": "audio/grade1/3afbf4286f3ef181.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionB": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionC": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionD": "illustrations/grade1/2b1aa7b331afcb3c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Од што е главата на чеканот?",
+      "OptionA": "Метал",
+      "OptionB": "Стакло",
+      "OptionC": "Ткаенина",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/825ffdbe148f2dc6.png",
+      "imageAlt": "Од што е главата на чеканот?",
+      "audio": "audio/grade1/5c9f0713b7b25f69.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/2b1aa7b331afcb3c.png",
+        "OptionD": "illustrations/grade1/e520fc8cd48ea43e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Што правиме од дрво?",
+      "OptionA": "Метална лажица",
+      "OptionB": "Дрвен стол",
+      "OptionC": "Стаклено шише",
+      "OptionD": "Маичка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/052f08697450d80f.png",
+      "imageAlt": "Што правиме од дрво?",
+      "audio": "audio/grade1/9f06a1696bcd88fd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/6b4e5e947936fd72.png",
+        "OptionD": "illustrations/grade1/85e1171435a7f9b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што правиме од волна?",
+      "OptionA": "Дрвен стол",
+      "OptionB": "Тегла",
+      "OptionC": "Плетен шал",
+      "OptionD": "Клуч",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2884099acadad65d.png",
+      "imageAlt": "Што правиме од волна?",
+      "audio": "audio/grade1/7c810c8c3e64e49e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionB": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionC": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionD": "illustrations/grade1/f1f34b78f8e5e4ee.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што правиме од хартија?",
+      "OptionA": "Ракавици",
+      "OptionB": "Лажица",
+      "OptionC": "Стаклена чаша",
+      "OptionD": "Тетратка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/9e79a1bc459cd346.png",
+      "imageAlt": "Што правиме од хартија?",
+      "audio": "audio/grade1/7f3e612bf5b7b2c8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cb3fae1e0266da5c.png",
+        "OptionB": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionC": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionD": "illustrations/grade1/fe3ca5fff4521bff.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што е направено од гума?",
+      "OptionA": "Автомобилска гума",
+      "OptionB": "Стакло",
+      "OptionC": "Маичка",
+      "OptionD": "Метална лажица",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/2cad077d5b436782.png",
+      "imageAlt": "Што е направено од гума?",
+      "audio": "audio/grade1/f3f47dadd37e8d18.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/245b7434165b6eed.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/85e1171435a7f9b5.png",
+        "OptionD": "illustrations/grade1/1e3f400deeb13741.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што правиме од пластика?",
+      "OptionA": "Стаклен прозорец",
+      "OptionB": "Пластична кофа",
+      "OptionC": "Шал",
+      "OptionD": "Дрвен молив",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/7ced59c9b606bc07.png",
+      "imageAlt": "Што правиме од пластика?",
+      "audio": "audio/grade1/51b562760d373cdf.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionB": "illustrations/grade1/e1d9c70684db7b19.png",
+        "OptionC": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionD": "illustrations/grade1/d6ff40a4a098af59.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што е меко за главата?",
+      "OptionA": "Лажица",
+      "OptionB": "Камен",
+      "OptionC": "Перница",
+      "OptionD": "Тула",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/21bbbddc03bc318e.png",
+      "imageAlt": "Што е меко за главата?",
+      "audio": "audio/grade1/0013d7b1f4c665e3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionC": "illustrations/grade1/a68781dbf57aeaab.png",
+        "OptionD": "illustrations/grade1/2288c767e993cb45.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што е тврдо?",
+      "OptionA": "Перница",
+      "OptionB": "Памук",
+      "OptionC": "Шал",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/2702cbd1e8d8fa2e.png",
+      "imageAlt": "Што е тврдо?",
+      "audio": "audio/grade1/39e36d643b9df618.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a68781dbf57aeaab.png",
+        "OptionB": "illustrations/grade1/21e1cd7b3eb056ad.png",
+        "OptionC": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што е меко за гушкање?",
+      "OptionA": "Плишано мече",
+      "OptionB": "Тула",
+      "OptionC": "Тава",
+      "OptionD": "Тегла",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/fb1c08d8613da253.png",
+      "imageAlt": "Што е меко за гушкање?",
+      "audio": "audio/grade1/cfd239a66160a32d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionB": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionC": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionD": "illustrations/grade1/ef8d7766de9fb20b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што е тврдо под прстите?",
+      "OptionA": "Памук",
+      "OptionB": "Дрвена коцка",
+      "OptionC": "Сунѓер",
+      "OptionD": "Волна",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/4a0b272f19453d05.png",
+      "imageAlt": "Што е тврдо под прстите?",
+      "audio": "audio/grade1/58d52d2f48ee6112.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/21e1cd7b3eb056ad.png",
+        "OptionB": "illustrations/grade1/d1e25fc27dbd0504.png",
+        "OptionC": "illustrations/grade1/3e1747042f4696ce.png",
+        "OptionD": "illustrations/grade1/b58739ccb0bd3e15.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што лесно се притиска?",
+      "OptionA": "Камен",
+      "OptionB": "Тула",
+      "OptionC": "Сунѓер",
+      "OptionD": "Стаклена чаша",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7b1615aafd222647.png",
+      "imageAlt": "Што лесно се притиска?",
+      "audio": "audio/grade1/651a89e654cac44a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionC": "illustrations/grade1/3e1747042f4696ce.png",
+        "OptionD": "illustrations/grade1/5845b87f1b548f98.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Низ што го гледаме дрвото?",
+      "OptionA": "Камен",
+      "OptionB": "Дрвена табла",
+      "OptionC": "Ќебе",
+      "OptionD": "Проѕирно стакло",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/03eee17c7f0e7e66.png",
+      "imageAlt": "Низ што го гледаме дрвото?",
+      "audio": "audio/grade1/d3ba30431b92c51d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/b58739ccb0bd3e15.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Низ што ја гледаме рибата?",
+      "OptionA": "Стакло на аквариум",
+      "OptionB": "Дрвена кутија",
+      "OptionC": "Метална кофа",
+      "OptionD": "Ткаенина",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a0b6b3fcdf8328cd.png",
+      "imageAlt": "Низ што ја гледаме рибата?",
+      "audio": "audio/grade1/99f0075020a866ae.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a6f7eeaf6a4c0aeb.png",
+        "OptionB": "illustrations/grade1/acce87c8a9a43144.png",
+        "OptionC": "illustrations/grade1/060b8a58117c94ba.png",
+        "OptionD": "illustrations/grade1/2b1aa7b331afcb3c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кој сад покажува што има внатре?",
+      "OptionA": "Платнена торба",
+      "OptionB": "Проѕирна тегла",
+      "OptionC": "Метална кутија",
+      "OptionD": "Дрвена кутија",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b8d2da8600a328d5.png",
+      "imageAlt": "Кој сад покажува што има внатре?",
+      "audio": "audio/grade1/84471010cdd27faa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/35d9b5df8b8676ca.png",
+        "OptionB": "illustrations/grade1/db5b80e9ec91047e.png",
+        "OptionC": "illustrations/grade1/5d99c82a4eec36a5.png",
+        "OptionD": "illustrations/grade1/acce87c8a9a43144.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Низ што не гледаме?",
+      "OptionA": "Чиста вода",
+      "OptionB": "Чисто стакло",
+      "OptionC": "Дрвена табла",
+      "OptionD": "Проѕирна тегла",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/a5579f121028b2d6.png",
+      "imageAlt": "Низ што не гледаме?",
+      "audio": "audio/grade1/c891849dce95d5ad.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e6b14477f4be51d1.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionD": "illustrations/grade1/ef8d7766de9fb20b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Што ставаме во прозорската рамка?",
+      "OptionA": "Дрвена табла",
+      "OptionB": "Дебела волна",
+      "OptionC": "Камен",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/370e6e30c4b31fd9.png",
+      "imageAlt": "Што ставаме во прозорската рамка?",
+      "audio": "audio/grade1/248a95d12471daa7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionB": "illustrations/grade1/b58739ccb0bd3e15.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Што нè штити од дожд?",
+      "OptionA": "Водоотпорен чадор",
+      "OptionB": "Хартија",
+      "OptionC": "Волна",
+      "OptionD": "Сунѓер",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/cad016e4f3b4e7c4.png",
+      "imageAlt": "Што нè штити од дожд?",
+      "audio": "audio/grade1/cd5302247f579db3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b09b8bf4e8e5eb0c.png",
+        "OptionB": "illustrations/grade1/02564ad2c25da95d.png",
+        "OptionC": "illustrations/grade1/b58739ccb0bd3e15.png",
+        "OptionD": "illustrations/grade1/3e1747042f4696ce.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Што впива истурена вода?",
+      "OptionA": "Лажица",
+      "OptionB": "Сунѓер",
+      "OptionC": "Камен",
+      "OptionD": "Тегла",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/3b7a2b4bbab0f671.png",
+      "imageAlt": "Што впива истурена вода?",
+      "audio": "audio/grade1/4c977fc88cc33c5a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/3e1747042f4696ce.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/ef8d7766de9fb20b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Со што ги сушиме рацете?",
+      "OptionA": "Тава",
+      "OptionB": "Стакло",
+      "OptionC": "Пешкир",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/de7f18aadba2f125.png",
+      "imageAlt": "Со што ги сушиме рацете?",
+      "audio": "audio/grade1/891489b063487bb8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/51ecffad7427814f.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што ги чува стапалата суви?",
+      "OptionA": "Платнени патики",
+      "OptionB": "Хартиени папучи",
+      "OptionC": "Волнени чорапи",
+      "OptionD": "Гумени чизми",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/161f1a065020bdb6.png",
+      "imageAlt": "Што ги чува стапалата суви?",
+      "audio": "audio/grade1/c39aa85632147afb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionB": "illustrations/grade1/89a20f0bd6346307.png",
+        "OptionC": "illustrations/grade1/358db77d3448c238.png",
+        "OptionD": "illustrations/grade1/57436c512e099373.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Што лесно впива вода?",
+      "OptionA": "Хартиено марамче",
+      "OptionB": "Стакло",
+      "OptionC": "Метална лажица",
+      "OptionD": "Гумена чизма",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f958852258637989.png",
+      "imageAlt": "Што лесно впива вода?",
+      "audio": "audio/grade1/7c43c29445f7b854.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5a68a5b390e16994.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionD": "illustrations/grade1/57436c512e099373.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што лесно се витка?",
+      "OptionA": "Тула",
+      "OptionB": "Јаже",
+      "OptionC": "Камен",
+      "OptionD": "Тегла",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/7f40b4ce5819e99c.png",
+      "imageAlt": "Што лесно се витка?",
+      "audio": "audio/grade1/682380b9a17c7d00.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionB": "illustrations/grade1/dcf4275527c50941.png",
+        "OptionC": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionD": "illustrations/grade1/ef8d7766de9fb20b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Што лесно се превиткува?",
+      "OptionA": "Стаклена чаша",
+      "OptionB": "Дрвена коцка",
+      "OptionC": "Хартија",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/3dec2f22e4b4c107.png",
+      "imageAlt": "Што лесно се превиткува?",
+      "audio": "audio/grade1/9c23128e0af4ab11.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionB": "illustrations/grade1/d1e25fc27dbd0504.png",
+        "OptionC": "illustrations/grade1/02564ad2c25da95d.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Што се растегнува?",
+      "OptionA": "Камен",
+      "OptionB": "Молив",
+      "OptionC": "Лажица",
+      "OptionD": "Ластик",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/43ffde67af72966c.png",
+      "imageAlt": "Што се растегнува?",
+      "audio": "audio/grade1/6b961d8c2a1ddaf8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b36bc4f42a862665.png",
+        "OptionB": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionC": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionD": "illustrations/grade1/7867e30ac36f26e4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Што врзуваме во јазол?",
+      "OptionA": "Врвка",
+      "OptionB": "Тегла",
+      "OptionC": "Тула",
+      "OptionD": "Дрвена табла",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7fbb2ae8940830ce.png",
+      "imageAlt": "Што врзуваме во јазол?",
+      "audio": "audio/grade1/8c86c369337eb48e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4102f43614156fc7.png",
+        "OptionB": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionC": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionD": "illustrations/grade1/e520fc8cd48ea43e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Што се витка околу вратот?",
+      "OptionA": "Тава",
+      "OptionB": "Мек шал",
+      "OptionC": "Стакло",
+      "OptionD": "Дрвена табла",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a9259cd0ac4bdbe9.png",
+      "imageAlt": "Што се витка околу вратот?",
+      "audio": "audio/grade1/144ca64a8f8f841e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionB": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionC": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionD": "illustrations/grade1/e520fc8cd48ea43e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Од што плетеме топол шал?",
+      "OptionA": "Метал",
+      "OptionB": "Стакло",
+      "OptionC": "Волна",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/5a6023c7f324150a.png",
+      "imageAlt": "Од што плетеме топол шал?",
+      "audio": "audio/grade1/393d2345c999d2cb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionB": "illustrations/grade1/bb897affe0808a88.png",
+        "OptionC": "illustrations/grade1/b58739ccb0bd3e15.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Од што правиме проѕирен прозорец?",
+      "OptionA": "Ткаенина",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e375729ba59c17ba.png",
+      "imageAlt": "Од што правиме проѕирен прозорец?",
+      "audio": "audio/grade1/b2cda398578e0319.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2b1aa7b331afcb3c.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Од што шиеме маичка?",
+      "OptionA": "Ткаенина",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c2b7a7886cb80732.png",
+      "imageAlt": "Од што шиеме маичка?",
+      "audio": "audio/grade1/a3891cd543de7f54.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2b1aa7b331afcb3c.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој материјал е за дрвена маса?",
+      "OptionA": "Ткаенина",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ba203d900ec883bb.png",
+      "imageAlt": "Кој материјал е за дрвена маса?",
+      "audio": "audio/grade1/fd37ecc6fc8e93d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2b1aa7b331afcb3c.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Од што е металното тенџере?",
+      "OptionA": "Ткаенина",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9b9ce64833407f15.png",
+      "imageAlt": "Од што е металното тенџере?",
+      "audio": "audio/grade1/aa8c4a36d649a145.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2b1aa7b331afcb3c.png",
+        "OptionB": "illustrations/grade1/e520fc8cd48ea43e.png",
+        "OptionC": "illustrations/grade1/b45091ec923aa3e3.png",
+        "OptionD": "illustrations/grade1/bb897affe0808a88.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Што оди со дрвениот стол?",
+      "OptionA": "Лажица",
+      "OptionB": "Тегла",
+      "OptionC": "Шал",
+      "OptionD": "Дрвена маса",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/07ee1320b11dce63.png",
+      "imageAlt": "Што оди со дрвениот стол?",
+      "audio": "audio/grade1/26c18b8d29d50f6c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionB": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionC": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionD": "illustrations/grade1/5c1ce517ad6309b9.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Што оди со металната лажица?",
+      "OptionA": "Метална виљушка",
+      "OptionB": "Маичка",
+      "OptionC": "Стаклена чаша",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/83acc6feefe7d53a.png",
+      "imageAlt": "Што оди со металната лажица?",
+      "audio": "audio/grade1/feda0dc0cb39dc93.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f8441cdb46087f7d.png",
+        "OptionB": "illustrations/grade1/85e1171435a7f9b5.png",
+        "OptionC": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Што оди со стаклената тегла?",
+      "OptionA": "Тетратка",
+      "OptionB": "Стаклено шише",
+      "OptionC": "Плетена капа",
+      "OptionD": "Дрвен стол",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f89d1f63d4f6072a.png",
+      "imageAlt": "Што оди со стаклената тегла?",
+      "audio": "audio/grade1/8ca949ead2eb99b5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fe3ca5fff4521bff.png",
+        "OptionB": "illustrations/grade1/6b4e5e947936fd72.png",
+        "OptionC": "illustrations/grade1/210028445cda1db2.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Што оди со хартиената тетратка?",
+      "OptionA": "Тегла",
+      "OptionB": "Клуч",
+      "OptionC": "Хартиена книга",
+      "OptionD": "Гумена топка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/f26dbb206c4a358c.png",
+      "imageAlt": "Што оди со хартиената тетратка?",
+      "audio": "audio/grade1/a230c958063d5a80.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionB": "illustrations/grade1/f1f34b78f8e5e4ee.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Што оди со волнениот шал?",
+      "OptionA": "Дрвен стол",
+      "OptionB": "Стаклена чаша",
+      "OptionC": "Лажица",
+      "OptionD": "Плетени ракавици",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/75cce64a749e5a2c.png",
+      "imageAlt": "Што оди со волнениот шал?",
+      "audio": "audio/grade1/2137a8da05e3464a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionB": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionC": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionD": "illustrations/grade1/cb3fae1e0266da5c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 71
+      }
+    }
+  ]
+}

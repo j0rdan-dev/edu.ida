@@ -1,0 +1,850 @@
+{
+  "title": "Броеви и броење",
+  "source": {
+    "book": "matematika_1.pdf",
+    "year": 2022,
+    "printedPages": "40–84; 101–123"
+  },
+  "Questions": [
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "0",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/72ddb106599fea75.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionB": "illustrations/grade1/be597948c1201002.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "3",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "0",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e965486ed8ee14d2.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/be597948c1201002.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/91f2a09294d1e1b7.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "1",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ea57c5dab3cac950.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/be597948c1201002.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/49e2d462d793af72.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/5c1e87f6e39fe66a.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8a40a002c47ab43c.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "6",
+      "OptionB": "9",
+      "OptionC": "7",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/70ae24bd71e934dc.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/47e577e91378025a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Колку јаболка има?",
+      "OptionA": "10",
+      "OptionB": "8",
+      "OptionC": "7",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f19f5d11c26e84f8.png",
+      "imageAlt": "Колку јаболка има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Каде има толку јаболка?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "0",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a9da121358cb1dd2.png",
+      "imageAlt": "Каде има толку јаболка?",
+      "audio": "audio/grade1/56f6398995dd4b47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ea57c5dab3cac950.png",
+        "OptionB": "illustrations/grade1/49e2d462d793af72.png",
+        "OptionC": "illustrations/grade1/72ddb106599fea75.png",
+        "OptionD": "illustrations/grade1/8a40a002c47ab43c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде има толку јаболка?",
+      "OptionA": "1",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/3150e8412a979314.png",
+      "imageAlt": "Каде има толку јаболка?",
+      "audio": "audio/grade1/56f6398995dd4b47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e965486ed8ee14d2.png",
+        "OptionB": "illustrations/grade1/5c1e87f6e39fe66a.png",
+        "OptionC": "illustrations/grade1/8a40a002c47ab43c.png",
+        "OptionD": "illustrations/grade1/ea57c5dab3cac950.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде има толку јаболка?",
+      "OptionA": "4",
+      "OptionB": "3",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/36d99f8d1ed2bfb7.png",
+      "imageAlt": "Каде има толку јаболка?",
+      "audio": "audio/grade1/56f6398995dd4b47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5c1e87f6e39fe66a.png",
+        "OptionB": "illustrations/grade1/49e2d462d793af72.png",
+        "OptionC": "illustrations/grade1/2cd3f96a7019cd4a.png",
+        "OptionD": "illustrations/grade1/70ae24bd71e934dc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде има толку јаболка?",
+      "OptionA": "9",
+      "OptionB": "6",
+      "OptionC": "5",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/be2eebbcf71b57b5.png",
+      "imageAlt": "Каде има толку јаболка?",
+      "audio": "audio/grade1/56f6398995dd4b47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f19f5d11c26e84f8.png",
+        "OptionB": "illustrations/grade1/2cd3f96a7019cd4a.png",
+        "OptionC": "illustrations/grade1/8a40a002c47ab43c.png",
+        "OptionD": "illustrations/grade1/2aff17d2a2c8ed99.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде има толку јаболка?",
+      "OptionA": "10",
+      "OptionB": "9",
+      "OptionC": "8",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/e8d8102e0c48535a.png",
+      "imageAlt": "Каде има толку јаболка?",
+      "audio": "audio/grade1/56f6398995dd4b47.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ddbd5a7cc3dabf60.png",
+        "OptionB": "illustrations/grade1/f19f5d11c26e84f8.png",
+        "OptionC": "illustrations/grade1/2aff17d2a2c8ed99.png",
+        "OptionD": "illustrations/grade1/70ae24bd71e934dc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/2288f84599cfd2bc.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/be597948c1201002.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9d5d4711de1f5512.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/00aaaeace887d027.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/47e577e91378025a.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "8",
+      "OptionB": "9",
+      "OptionC": "7",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/68e95e4d842bd7a7.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/47e577e91378025a.png",
+        "OptionB": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/9aa24ba2d499f031.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "14",
+      "OptionB": "12",
+      "OptionC": "13",
+      "OptionD": "11",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/acfab2457daae4ca.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/580ce047447b6c72.png",
+        "OptionB": "illustrations/grade1/622f35ba6b6c94b3.png",
+        "OptionC": "illustrations/grade1/3c667fa9c2d1b1df.png",
+        "OptionD": "illustrations/grade1/b8a9b70efb422db7.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 104
+      }
+    },
+    {
+      "Question": "Кој број недостига?",
+      "OptionA": "18",
+      "OptionB": "21",
+      "OptionC": "19",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/61cd41ad4e52e401.png",
+      "imageAlt": "Кој број недостига?",
+      "audio": "audio/grade1/12262101d18e8f97.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8630fde7f047a641.png",
+        "OptionB": "illustrations/grade1/fe26ccf2c7c39c04.png",
+        "OptionC": "illustrations/grade1/f597296fab3ba556.png",
+        "OptionD": "illustrations/grade1/904f911c0609da0f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 104
+      }
+    },
+    {
+      "Question": "Кој број е најголем?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/40abebf5948fe71a.png",
+      "imageAlt": "Кој број е најголем?",
+      "audio": "audio/grade1/13c3875f9047bb24.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/be597948c1201002.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/47e577e91378025a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој број е најмал?",
+      "OptionA": "4",
+      "OptionB": "9",
+      "OptionC": "7",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/83850a59ebcb4dae.png",
+      "imageAlt": "Кој број е најмал?",
+      "audio": "audio/grade1/b1a268cfd97501f6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој број е најголем?",
+      "OptionA": "11",
+      "OptionB": "18",
+      "OptionC": "12",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/01a6c4a3687dc720.png",
+      "imageAlt": "Кој број е најголем?",
+      "audio": "audio/grade1/13c3875f9047bb24.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b8a9b70efb422db7.png",
+        "OptionB": "illustrations/grade1/8630fde7f047a641.png",
+        "OptionC": "illustrations/grade1/622f35ba6b6c94b3.png",
+        "OptionD": "illustrations/grade1/166b408064d3a07a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 111
+      }
+    },
+    {
+      "Question": "Кој број е најмал?",
+      "OptionA": "16",
+      "OptionB": "20",
+      "OptionC": "13",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/a0a7a5d8f6358ebe.png",
+      "imageAlt": "Кој број е најмал?",
+      "audio": "audio/grade1/b1a268cfd97501f6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/39f89e90afaaa32f.png",
+        "OptionB": "illustrations/grade1/904f911c0609da0f.png",
+        "OptionC": "illustrations/grade1/3c667fa9c2d1b1df.png",
+        "OptionD": "illustrations/grade1/1243da8a6c890e05.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 111
+      }
+    },
+    {
+      "Question": "Кој број е најголем?",
+      "OptionA": "23",
+      "OptionB": "21",
+      "OptionC": "25",
+      "OptionD": "29",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c02d9a7b5ae619ff.png",
+      "imageAlt": "Кој број е најголем?",
+      "audio": "audio/grade1/13c3875f9047bb24.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/73b6f3060d4ccb4a.png",
+        "OptionB": "illustrations/grade1/fe26ccf2c7c39c04.png",
+        "OptionC": "illustrations/grade1/4366c9f2a3df40d6.png",
+        "OptionD": "illustrations/grade1/37636adb68d725f7.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 111
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "10",
+      "OptionB": "11",
+      "OptionC": "9",
+      "OptionD": "12",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/9205c2941926b918.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionB": "illustrations/grade1/b8a9b70efb422db7.png",
+        "OptionC": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionD": "illustrations/grade1/622f35ba6b6c94b3.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "13",
+      "OptionB": "11",
+      "OptionC": "12",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b58c99ffc8706140.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c667fa9c2d1b1df.png",
+        "OptionB": "illustrations/grade1/b8a9b70efb422db7.png",
+        "OptionC": "illustrations/grade1/622f35ba6b6c94b3.png",
+        "OptionD": "illustrations/grade1/9aa24ba2d499f031.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "11",
+      "OptionB": "14",
+      "OptionC": "12",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c889a51587cadf9f.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b8a9b70efb422db7.png",
+        "OptionB": "illustrations/grade1/580ce047447b6c72.png",
+        "OptionC": "illustrations/grade1/622f35ba6b6c94b3.png",
+        "OptionD": "illustrations/grade1/3c667fa9c2d1b1df.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "16",
+      "OptionB": "14",
+      "OptionC": "17",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8399410b32ea488d.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/39f89e90afaaa32f.png",
+        "OptionB": "illustrations/grade1/580ce047447b6c72.png",
+        "OptionC": "illustrations/grade1/1243da8a6c890e05.png",
+        "OptionD": "illustrations/grade1/166b408064d3a07a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "18",
+      "OptionB": "19",
+      "OptionC": "17",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/66352b7177276515.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8630fde7f047a641.png",
+        "OptionB": "illustrations/grade1/f597296fab3ba556.png",
+        "OptionC": "illustrations/grade1/1243da8a6c890e05.png",
+        "OptionD": "illustrations/grade1/904f911c0609da0f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "22",
+      "OptionB": "20",
+      "OptionC": "21",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/c972a51f3376b064.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da4a33fbc13aebf3.png",
+        "OptionB": "illustrations/grade1/904f911c0609da0f.png",
+        "OptionC": "illustrations/grade1/fe26ccf2c7c39c04.png",
+        "OptionD": "illustrations/grade1/f597296fab3ba556.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "23",
+      "OptionB": "26",
+      "OptionC": "24",
+      "OptionD": "25",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/f4eff562f69663f2.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/73b6f3060d4ccb4a.png",
+        "OptionB": "illustrations/grade1/ffda9cb2d1be3a49.png",
+        "OptionC": "illustrations/grade1/50e4cc610ce8ee1c.png",
+        "OptionD": "illustrations/grade1/4366c9f2a3df40d6.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Колку стапчиња и точки има?",
+      "OptionA": "29",
+      "OptionB": "28",
+      "OptionC": "27",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/ffecce4ec6f2d415.png",
+      "imageAlt": "Колку стапчиња и точки има?",
+      "audio": "audio/grade1/2bc4f69e9b37b735.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/37636adb68d725f7.png",
+        "OptionB": "illustrations/grade1/1c296fa366c3fe39.png",
+        "OptionC": "illustrations/grade1/ad29eeae72de1561.png",
+        "OptionD": "illustrations/grade1/deb2b471787dd2d3.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Изброј ги десетките.",
+      "OptionA": "40",
+      "OptionB": "30",
+      "OptionC": "50",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/2eeb94bd641648ab.png",
+      "imageAlt": "Изброј ги десетките.",
+      "audio": "audio/grade1/896cfac2ce7270d9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b1328c000164279c.png",
+        "OptionB": "illustrations/grade1/deb2b471787dd2d3.png",
+        "OptionC": "illustrations/grade1/6e79e01fdaabe972.png",
+        "OptionD": "illustrations/grade1/904f911c0609da0f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 121
+      }
+    },
+    {
+      "Question": "Изброј ги десетките.",
+      "OptionA": "40",
+      "OptionB": "60",
+      "OptionC": "50",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/776731c29dc6a7e2.png",
+      "imageAlt": "Изброј ги десетките.",
+      "audio": "audio/grade1/896cfac2ce7270d9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b1328c000164279c.png",
+        "OptionB": "illustrations/grade1/749570eaa34f578a.png",
+        "OptionC": "illustrations/grade1/6e79e01fdaabe972.png",
+        "OptionD": "illustrations/grade1/4b4a9d92bffdbfb6.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 121
+      }
+    },
+    {
+      "Question": "Изброј ги десетките.",
+      "OptionA": "90",
+      "OptionB": "60",
+      "OptionC": "80",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/14438237c33b9422.png",
+      "imageAlt": "Изброј ги десетките.",
+      "audio": "audio/grade1/896cfac2ce7270d9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cb8af1a72167b832.png",
+        "OptionB": "illustrations/grade1/749570eaa34f578a.png",
+        "OptionC": "illustrations/grade1/a40814426a306a23.png",
+        "OptionD": "illustrations/grade1/4b4a9d92bffdbfb6.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 121
+      }
+    },
+    {
+      "Question": "Изброј ги десетките.",
+      "OptionA": "90",
+      "OptionB": "80",
+      "OptionC": "70",
+      "OptionD": "100",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/df927609ba28e4dd.png",
+      "imageAlt": "Изброј ги десетките.",
+      "audio": "audio/grade1/896cfac2ce7270d9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cb8af1a72167b832.png",
+        "OptionB": "illustrations/grade1/a40814426a306a23.png",
+        "OptionC": "illustrations/grade1/4b4a9d92bffdbfb6.png",
+        "OptionD": "illustrations/grade1/4968fa2b4cc8d2b2.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 121
+      }
+    },
+    {
+      "Question": "Пополнѝ го празното место.",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c9c2d1afb132e699.png",
+      "imageAlt": "Пополнѝ го празното место.",
+      "audio": "audio/grade1/7435b8103778623c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Пополнѝ го празното место.",
+      "OptionA": "13",
+      "OptionB": "11",
+      "OptionC": "12",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/af2f24bc45245195.png",
+      "imageAlt": "Пополнѝ го празното место.",
+      "audio": "audio/grade1/7435b8103778623c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c667fa9c2d1b1df.png",
+        "OptionB": "illustrations/grade1/b8a9b70efb422db7.png",
+        "OptionC": "illustrations/grade1/622f35ba6b6c94b3.png",
+        "OptionD": "illustrations/grade1/9aa24ba2d499f031.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Пополнѝ го празното место.",
+      "OptionA": "17",
+      "OptionB": "20",
+      "OptionC": "18",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/fadee0a03f6a6049.png",
+      "imageAlt": "Пополнѝ го празното место.",
+      "audio": "audio/grade1/7435b8103778623c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1243da8a6c890e05.png",
+        "OptionB": "illustrations/grade1/904f911c0609da0f.png",
+        "OptionC": "illustrations/grade1/8630fde7f047a641.png",
+        "OptionD": "illustrations/grade1/f597296fab3ba556.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 119
+      }
+    },
+    {
+      "Question": "Пополнѝ го празното место.",
+      "OptionA": "29",
+      "OptionB": "28",
+      "OptionC": "27",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d3a5f03e38bb3df6.png",
+      "imageAlt": "Пополнѝ го празното место.",
+      "audio": "audio/grade1/7435b8103778623c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/37636adb68d725f7.png",
+        "OptionB": "illustrations/grade1/1c296fa366c3fe39.png",
+        "OptionC": "illustrations/grade1/ad29eeae72de1561.png",
+        "OptionD": "illustrations/grade1/deb2b471787dd2d3.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 119
+      }
+    }
+  ]
+}

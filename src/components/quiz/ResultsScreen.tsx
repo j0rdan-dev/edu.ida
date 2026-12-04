@@ -3,6 +3,7 @@ import { AnswerRecord, OptionKey, QuizQuestion, QuizMode } from "@/types/quiz";
 import { Check, X, RotateCcw, Trophy, Target, Clock, Brain, PencilLine, Sparkles } from "lucide-react";
 import { DEFAULT_JOKERS_PER_QUIZ } from "@/lib/quizConfig";
 import ShareButtons from "@/components/ShareButtons";
+import { getQuizImageSrc } from "@/lib/quizImages";
 
 function getAiAssistantUrl(question: QuizQuestion) {
   const query = `На ученик од основно одделение му е потребна помош со следново прашање и темата на којашто припаѓа прашањето:
@@ -139,6 +140,7 @@ const ResultsScreen = ({ answers, timeElapsed, onRestart, onRestartQuiz, quizTit
                   <p className="text-sm font-medium text-foreground leading-relaxed mb-1.5">
                     {record.question.Question}
                   </p>
+                  {record.question.optionImages && record.question.image && <img src={getQuizImageSrc(record.question.image)!} alt={record.question.imageAlt || "Сликовна задача"} loading="lazy" className="mb-2 max-h-32 max-w-full rounded-lg" />}
                   {isPaper && record.usedJoker && (
                     <span className="mb-2 inline-flex items-center gap-1.5 rounded-lg bg-primary/10 px-2 py-1 text-xs font-semibold text-foreground">
                       <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
@@ -158,6 +160,7 @@ const ResultsScreen = ({ answers, timeElapsed, onRestart, onRestartQuiz, quizTit
                   <p className="text-xs text-muted-foreground">
                     Точен одговор: <span className="text-success font-medium">{!isPaper && `${optionLabels[record.question.CorrectAnswer]} — `}{record.question[record.question.CorrectAnswer]}</span>
                   </p>
+                  {record.question.optionImages?.[record.question.CorrectAnswer] && <img src={getQuizImageSrc(record.question.optionImages[record.question.CorrectAnswer])!} alt={record.question[record.question.CorrectAnswer]} loading="lazy" className="mt-2 h-24 rounded-lg border-2 border-success/30" />}
                   {isPaper && (
                     <div role="group" aria-label={`Проверка на прашање ${i + 1}`} className="mt-3 flex flex-wrap gap-2">
                       <button

@@ -1,0 +1,850 @@
+{
+  "title": "Јас сум дете",
+  "source": {
+    "book": "opstestvo_1.pdf",
+    "year": 2023,
+    "printedPages": "5–32"
+  },
+  "Questions": [
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a7ff08863c43bceb.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/4a42eb86dca4ad70.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ab8fc13de5584a32.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4f3cbc16782fdcfb.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4ec8a4f941b06064.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/22b4bdd514d78bbc.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/76be7c39a104501a.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го истото чувство.",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c9dbb88da219dd57.png",
+      "imageAlt": "Најди го истото чувство.",
+      "audio": "audio/grade1/f05ec92a225d3aaa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Што користиме за цртање?",
+      "OptionA": "Молив",
+      "OptionB": "Играм со топка",
+      "OptionC": "Кревет",
+      "OptionD": "Сапун",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/14fe189a9359c4dd.png",
+      "imageAlt": "Што користиме за цртање?",
+      "audio": "audio/grade1/55cccdf074af21e7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionB": "illustrations/grade1/42b87637e7871425.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/57560626d33f7afd.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Со што играме фудбал?",
+      "OptionA": "Книга",
+      "OptionB": "Играм со топка",
+      "OptionC": "Четка за сликање",
+      "OptionD": "Када",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/fbf6ad1a317c0a94.png",
+      "imageAlt": "Со што играме фудбал?",
+      "audio": "audio/grade1/2842b3e3ee3451c6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionB": "illustrations/grade1/42b87637e7871425.png",
+        "OptionC": "illustrations/grade1/58e95e5c7bb576e3.png",
+        "OptionD": "illustrations/grade1/aaf1d438eae0fc14.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Со што свириме?",
+      "OptionA": "Линијар",
+      "OptionB": "Кревет",
+      "OptionC": "Свирaм",
+      "OptionD": "Училишна чанта",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/bcf3789aefdcc14b.png",
+      "imageAlt": "Со што свириме?",
+      "audio": "audio/grade1/ece4d83079b78c90.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f6040f27fad99eb1.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/9f1606e74a133ca8.png",
+        "OptionD": "illustrations/grade1/ef60e3471d2c0d07.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Што ни треба за читање?",
+      "OptionA": "Играм со топка",
+      "OptionB": "Сапун",
+      "OptionC": "Возам велосипед",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/6bef952246d1dc95.png",
+      "imageAlt": "Што ни треба за читање?",
+      "audio": "audio/grade1/bb510079ca5a9387.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42b87637e7871425.png",
+        "OptionB": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionC": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionD": "illustrations/grade1/f765a1eaf30f00cd.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Најди го пливањето.",
+      "OptionA": "Пливам",
+      "OptionB": "Цртам",
+      "OptionC": "Читам",
+      "OptionD": "Играм со топка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/24e80e0c965c106c.png",
+      "imageAlt": "Најди го пливањето.",
+      "audio": "audio/grade1/48537f6e7995b78b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ca660fa8ba51de0e.png",
+        "OptionB": "illustrations/grade1/9677bdf7919723fa.png",
+        "OptionC": "illustrations/grade1/a125070ef64f1e67.png",
+        "OptionD": "illustrations/grade1/42b87637e7871425.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Најди го возењето.",
+      "OptionA": "Читам",
+      "OptionB": "Возам велосипед",
+      "OptionC": "Свирaм",
+      "OptionD": "Цртам",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/69d9d942bdd03238.png",
+      "imageAlt": "Најди го возењето.",
+      "audio": "audio/grade1/c16ef2d7148fb787.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a125070ef64f1e67.png",
+        "OptionB": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionC": "illustrations/grade1/9f1606e74a133ca8.png",
+        "OptionD": "illustrations/grade1/9677bdf7919723fa.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Што било детето порано?",
+      "OptionA": "Возрасен",
+      "OptionB": "Постар човек",
+      "OptionC": "Бебе",
+      "OptionD": "Наставник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d8dda8f7031a8607.png",
+      "imageAlt": "Што било детето порано?",
+      "audio": "audio/grade1/bc56b2bedf0b54a7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionB": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionC": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionD": "illustrations/grade1/88700679ca17a95c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој расте по бебето?",
+      "OptionA": "Постар човек",
+      "OptionB": "Возрасен",
+      "OptionC": "Лекар",
+      "OptionD": "Дете",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c415e07cc70a92f6.png",
+      "imageAlt": "Кој расте по бебето?",
+      "audio": "audio/grade1/58304ead5374de3f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionB": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionC": "illustrations/grade1/8fc3172a81189cf1.png",
+        "OptionD": "illustrations/grade1/66a9c88587d0de0f.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Што следува по детството?",
+      "OptionA": "Возрасен",
+      "OptionB": "Бебе",
+      "OptionC": "Играм со топка",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6a1d8174ba42b12f.png",
+      "imageAlt": "Што следува по детството?",
+      "audio": "audio/grade1/74cc9914db464b08.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionB": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionC": "illustrations/grade1/42b87637e7871425.png",
+        "OptionD": "illustrations/grade1/f765a1eaf30f00cd.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Најди го најмладиот.",
+      "OptionA": "Дете",
+      "OptionB": "Бебе",
+      "OptionC": "Возрасен",
+      "OptionD": "Постар човек",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Најди го најмладиот.",
+      "audio": "audio/grade1/233062e199bce0f2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/66a9c88587d0de0f.png",
+        "OptionB": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionC": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionD": "illustrations/grade1/2da99e54ebea311d.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Најди го најстариот.",
+      "OptionA": "Бебе",
+      "OptionB": "Дете",
+      "OptionC": "Постар човек",
+      "OptionD": "Возрасен",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Најди го најстариот.",
+      "audio": "audio/grade1/1cb8dac007332622.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionB": "illustrations/grade1/66a9c88587d0de0f.png",
+        "OptionC": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionD": "illustrations/grade1/2af8b935255b9cb4.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е дете како тебе?",
+      "OptionA": "Постар човек",
+      "OptionB": "Возрасен",
+      "OptionC": "Бебе",
+      "OptionD": "Дете",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Кој е дете како тебе?",
+      "audio": "audio/grade1/6802edfc3b10e5e5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionB": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionC": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionD": "illustrations/grade1/66a9c88587d0de0f.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 6
+      }
+    },
+    {
+      "Question": "Што ставаме на роденденската торта?",
+      "OptionA": "Свеќички",
+      "OptionB": "Линијар",
+      "OptionC": "Сапун",
+      "OptionD": "Чешел",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/9298258a1b51ac32.png",
+      "imageAlt": "Што ставаме на роденденската торта?",
+      "audio": "audio/grade1/b4310ec05d94e54f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/786b19ba978c2454.png",
+        "OptionB": "illustrations/grade1/f6040f27fad99eb1.png",
+        "OptionC": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionD": "illustrations/grade1/d97bd352a46c6c20.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што носиме како роденденско изненадување?",
+      "OptionA": "Метам",
+      "OptionB": "Подарок",
+      "OptionC": "Када",
+      "OptionD": "Клупа",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a9fb62a284b207d5.png",
+      "imageAlt": "Што носиме како роденденско изненадување?",
+      "audio": "audio/grade1/52e63c17a2fd494b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionB": "illustrations/grade1/14ab958238f79dab.png",
+        "OptionC": "illustrations/grade1/aaf1d438eae0fc14.png",
+        "OptionD": "illustrations/grade1/ed9cc93d6e4a7923.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што надувуваме за роденден?",
+      "OptionA": "Книга",
+      "OptionB": "Кревет",
+      "OptionC": "Балон",
+      "OptionD": "Линијар",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2bba188f9f1d06a3.png",
+      "imageAlt": "Што надувуваме за роденден?",
+      "audio": "audio/grade1/9adf6c4b83e449ac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/7324eedb1a70ccc8.png",
+        "OptionD": "illustrations/grade1/f6040f27fad99eb1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што делиме на роденден?",
+      "OptionA": "Сапун",
+      "OptionB": "Училишна чанта",
+      "OptionC": "Чешел",
+      "OptionD": "Торта",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5b51645c4ae94356.png",
+      "imageAlt": "Што делиме на роденден?",
+      "audio": "audio/grade1/c15b744732bce465.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionB": "illustrations/grade1/ef60e3471d2c0d07.png",
+        "OptionC": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionD": "illustrations/grade1/dc7fdb8c8d4cd9a2.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како играме заедно?",
+      "OptionA": "Споделуваме",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Само за мене",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6753c7a81b790f18.png",
+      "imageAlt": "Како играме заедно?",
+      "audio": "audio/grade1/ef9c2cbce41404a1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdbdd0cc01db3eec.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Другарчето зборува. Што правиме?",
+      "OptionA": "Викам",
+      "OptionB": "Слушам",
+      "OptionC": "Туркам другарче",
+      "OptionD": "Само за мене",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8adf65dd58cf631f.png",
+      "imageAlt": "Другарчето зборува. Што правиме?",
+      "audio": "audio/grade1/d9dce131f8bf5485.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionB": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionC": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionD": "illustrations/grade1/2e7c56a9ab8b4a5c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Како му помагаме на постар човек?",
+      "OptionA": "Само за мене",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Помагам",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/bcd7dba29c3897d8.png",
+      "imageAlt": "Како му помагаме на постар човек?",
+      "audio": "audio/grade1/865b2a8b172f14f6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/96661ebbc11daa45.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Како покажуваме љубов?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Викам",
+      "OptionC": "Кинам",
+      "OptionD": "Прегратка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/85bb0f652f743885.png",
+      "imageAlt": "Како покажуваме љубов?",
+      "audio": "audio/grade1/3807b2f7a800be92.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionD": "illustrations/grade1/acb95e819716b1b0.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Другарче нема играчка. Што избираме?",
+      "OptionA": "Споделуваме",
+      "OptionB": "Само за мене",
+      "OptionC": "Туркам другарче",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/8afbd22ad4938e23.png",
+      "imageAlt": "Другарче нема играчка. Што избираме?",
+      "audio": "audio/grade1/eaea281d3360abcc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdbdd0cc01db3eec.png",
+        "OptionB": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionC": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Другарче паднало. Што избираме?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Помагам",
+      "OptionC": "Само за мене",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/0ca8f76896539694.png",
+      "imageAlt": "Другарче паднало. Што избираме?",
+      "audio": "audio/grade1/96e03cbfd8ff8830.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/96661ebbc11daa45.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Другарче е тажно. Што избираме?",
+      "OptionA": "Викам",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Прегратка",
+      "OptionD": "Само за мене",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/924e4dc29665994b.png",
+      "imageAlt": "Другарче е тажно. Што избираме?",
+      "audio": "audio/grade1/ef2db6fcf0a21470.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/acb95e819716b1b0.png",
+        "OptionD": "illustrations/grade1/2e7c56a9ab8b4a5c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 24
+      }
+    },
+    {
+      "Question": "Како се договараме за игра?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Кинам",
+      "OptionC": "Викам",
+      "OptionD": "Слушам",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5f30442d3700da40.png",
+      "imageAlt": "Како се договараме за игра?",
+      "audio": "audio/grade1/156e9eb9d41a6a1c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionC": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionD": "illustrations/grade1/a7ee4bd58410c773.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Што правиме со играчките по игра?",
+      "OptionA": "Средувам играчки",
+      "OptionB": "Кинам",
+      "OptionC": "Туркам другарче",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6b7848e9c1682fab.png",
+      "imageAlt": "Што правиме со играчките по игра?",
+      "audio": "audio/grade1/425637539362facc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f7bbfa388c093855.png",
+        "OptionB": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionC": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Што користиме за миење раце?",
+      "OptionA": "Молив",
+      "OptionB": "Сапун",
+      "OptionC": "Книга",
+      "OptionD": "Играм со топка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/06065026e9cbbff6.png",
+      "imageAlt": "Што користиме за миење раце?",
+      "audio": "audio/grade1/2562544ab99f836b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionB": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionC": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionD": "illustrations/grade1/42b87637e7871425.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Што избираме за заедничка игра?",
+      "OptionA": "Само за мене",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Споделуваме",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b69b0b37f197cabe.png",
+      "imageAlt": "Што избираме за заедничка игра?",
+      "audio": "audio/grade1/79248c02be7f1a6d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/fdbdd0cc01db3eec.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Како го слушаме другарчето?",
+      "OptionA": "Викам",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Кинам",
+      "OptionD": "Слушам",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7b7584de0d5c4ddb.png",
+      "imageAlt": "Како го слушаме другарчето?",
+      "audio": "audio/grade1/ffec60d1af4c4c4b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionD": "illustrations/grade1/a7ee4bd58410c773.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Која слика покажува радост?",
+      "OptionA": "Радост",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/cc9a3ad011327b18.png",
+      "imageAlt": "Која слика покажува радост?",
+      "audio": "audio/grade1/8d6c156c8d6b2c5a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/bf383b19fcee2a63.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 24
+      }
+    },
+    {
+      "Question": "Најди ја тагата.",
+      "OptionA": "Лутина",
+      "OptionB": "Тага",
+      "OptionC": "Радост",
+      "OptionD": "Изненадување",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/4a42eb86dca4ad70.png",
+      "imageAlt": "Најди ја тагата.",
+      "audio": "audio/grade1/2f1fb3bd248dc69f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/81251dceefbf5a0c.png",
+        "OptionD": "illustrations/grade1/a830e1487b9b3f6d.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди го изненадувањето.",
+      "OptionA": "Смиреност",
+      "OptionB": "Лутина",
+      "OptionC": "Изненадување",
+      "OptionD": "Тага",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c689234c407095c4.png",
+      "imageAlt": "Најди го изненадувањето.",
+      "audio": "audio/grade1/9c2b19fee024a01b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/76d5c97184bd39bc.png",
+        "OptionB": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionC": "illustrations/grade1/a830e1487b9b3f6d.png",
+        "OptionD": "illustrations/grade1/7a5f2bb74fc1a66f.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Најди ја смиреноста.",
+      "OptionA": "Страв",
+      "OptionB": "Тага",
+      "OptionC": "Лутина",
+      "OptionD": "Смиреност",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/09c5b3a4886d4052.png",
+      "imageAlt": "Најди ја смиреноста.",
+      "audio": "audio/grade1/c6b4c00212be8181.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/4dbb3d7f1c26617b.png",
+        "OptionD": "illustrations/grade1/76d5c97184bd39bc.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 22
+      }
+    }
+  ]
+}

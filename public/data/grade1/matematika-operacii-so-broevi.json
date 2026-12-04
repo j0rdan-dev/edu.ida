@@ -1,0 +1,850 @@
+{
+  "title": "Операции со броеви",
+  "source": {
+    "book": "matematika_1.pdf",
+    "year": 2022,
+    "printedPages": "40–100; 124–137"
+  },
+  "Questions": [
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6a88be7a3a88356d.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/54641ff5d32188a1.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/aae397a7d819cae5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b13d0cb15b468541.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e3de0f698a6dd70a.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/87435415d888ee88.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/7ac30173362a053c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "9",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/db8ae820ac750c8d.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionB": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionC": "illustrations/grade1/47e577e91378025a.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "7",
+      "OptionB": "10",
+      "OptionC": "8",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e7e8f806cbe6a98c.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionC": "illustrations/grade1/47e577e91378025a.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку има вкупно?",
+      "OptionA": "9",
+      "OptionB": "8",
+      "OptionC": "7",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/912dbcb5cb172d1d.png",
+      "imageAlt": "Колку има вкупно?",
+      "audio": "audio/grade1/d5937528dfc4829b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/9aa24ba2d499f031.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ae564c667a43ba85.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/9a06484729beefd3.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/be597948c1201002.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/915bed5dce8ab671.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/04ff51a8f43ae141.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c951389b7abea6c6.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/7ac30173362a053c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/1c3faf4b33bfe903.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "5",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9b9d3dc44ffe34a9.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/7ac30173362a053c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Колку јаболка останаа?",
+      "OptionA": "9",
+      "OptionB": "7",
+      "OptionC": "10",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/0a318fa14ad3a38e.png",
+      "imageAlt": "Колку јаболка останаа?",
+      "audio": "audio/grade1/bc348ad5ee86e513.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionB": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionC": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionD": "illustrations/grade1/47e577e91378025a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Уште колку јагоди треба?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4db30aea3f31f771.png",
+      "imageAlt": "Уште колку јагоди треба?",
+      "audio": "audio/grade1/644c0a1367e8c0aa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Уште колку јагоди треба?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/cfe21c22fa111cd5.png",
+      "imageAlt": "Уште колку јагоди треба?",
+      "audio": "audio/grade1/644c0a1367e8c0aa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/aae397a7d819cae5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Уште колку јагоди треба?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/df96ac67d66251f9.png",
+      "imageAlt": "Уште колку јагоди треба?",
+      "audio": "audio/grade1/644c0a1367e8c0aa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Уште колку јагоди треба?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b16dc25a8b8768b1.png",
+      "imageAlt": "Уште колку јагоди треба?",
+      "audio": "audio/grade1/644c0a1367e8c0aa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/47e577e91378025a.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "На кој број стигна жабата?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/e52428d172086a0c.png",
+      "imageAlt": "На кој број стигна жабата?",
+      "audio": "audio/grade1/a621a96b577b191a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "На кој број стигна жабата?",
+      "OptionA": "8",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ad26fc54bcecfd02.png",
+      "imageAlt": "На кој број стигна жабата?",
+      "audio": "audio/grade1/a621a96b577b191a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/47e577e91378025a.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "На кој број стигна жабата?",
+      "OptionA": "16",
+      "OptionB": "19",
+      "OptionC": "17",
+      "OptionD": "18",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/637e528613922cb7.png",
+      "imageAlt": "На кој број стигна жабата?",
+      "audio": "audio/grade1/a621a96b577b191a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/39f89e90afaaa32f.png",
+        "OptionB": "illustrations/grade1/f597296fab3ba556.png",
+        "OptionC": "illustrations/grade1/1243da8a6c890e05.png",
+        "OptionD": "illustrations/grade1/8630fde7f047a641.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "На кој број стигна жабата?",
+      "OptionA": "15",
+      "OptionB": "13",
+      "OptionC": "16",
+      "OptionD": "14",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/74d9d32d0d6e09c8.png",
+      "imageAlt": "На кој број стигна жабата?",
+      "audio": "audio/grade1/a621a96b577b191a.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/166b408064d3a07a.png",
+        "OptionB": "illustrations/grade1/3c667fa9c2d1b1df.png",
+        "OptionC": "illustrations/grade1/39f89e90afaaa32f.png",
+        "OptionD": "illustrations/grade1/580ce047447b6c72.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Колку денари има?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/37adf4d70d2cebec.png",
+      "imageAlt": "Колку денари има?",
+      "audio": "audio/grade1/0ccbbaee26fc7aff.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Колку денари има?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e98b0cbb83b24e77.png",
+      "imageAlt": "Колку денари има?",
+      "audio": "audio/grade1/0ccbbaee26fc7aff.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Колку денари има?",
+      "OptionA": "7",
+      "OptionB": "10",
+      "OptionC": "8",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9423832849be8e46.png",
+      "imageAlt": "Колку денари има?",
+      "audio": "audio/grade1/0ccbbaee26fc7aff.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionC": "illustrations/grade1/47e577e91378025a.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Колку денари има?",
+      "OptionA": "18",
+      "OptionB": "16",
+      "OptionC": "19",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/71498a4beca6712a.png",
+      "imageAlt": "Колку денари има?",
+      "audio": "audio/grade1/0ccbbaee26fc7aff.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8630fde7f047a641.png",
+        "OptionB": "illustrations/grade1/39f89e90afaaa32f.png",
+        "OptionC": "illustrations/grade1/f597296fab3ba556.png",
+        "OptionD": "illustrations/grade1/1243da8a6c890e05.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку јагоди има во двете чинии?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/31983978597bd330.png",
+      "imageAlt": "Колку јагоди има во двете чинии?",
+      "audio": "audio/grade1/d22fbce4424b1154.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Колку јагоди има во двете чинии?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/89de06a9fa033ac4.png",
+      "imageAlt": "Колку јагоди има во двете чинии?",
+      "audio": "audio/grade1/d22fbce4424b1154.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Колку јагоди има во двете чинии?",
+      "OptionA": "5",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/8627784229089af8.png",
+      "imageAlt": "Колку јагоди има во двете чинии?",
+      "audio": "audio/grade1/d22fbce4424b1154.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/7ac30173362a053c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Колку јагоди има во двете чинии?",
+      "OptionA": "9",
+      "OptionB": "8",
+      "OptionC": "7",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/16d9ce03e3319c17.png",
+      "imageAlt": "Колку јагоди има во двете чинии?",
+      "audio": "audio/grade1/d22fbce4424b1154.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/9aa24ba2d499f031.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Подели еднакво. Колку во една чинија?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f0d8cd2801158ae3.png",
+      "imageAlt": "Подели еднакво. Колку во една чинија?",
+      "audio": "audio/grade1/0aaf068ee9da97f9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Подели еднакво. Колку во една чинија?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8f410e7110a4a8b3.png",
+      "imageAlt": "Подели еднакво. Колку во една чинија?",
+      "audio": "audio/grade1/0aaf068ee9da97f9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/aae397a7d819cae5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Подели еднакво. Колку во една чинија?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e1ace85d6f3924bf.png",
+      "imageAlt": "Подели еднакво. Колку во една чинија?",
+      "audio": "audio/grade1/0aaf068ee9da97f9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Подели еднакво. Колку во една чинија?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a32040c719ab62da.png",
+      "imageAlt": "Подели еднакво. Колку во една чинија?",
+      "audio": "audio/grade1/0aaf068ee9da97f9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Каде сите имаат пар?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "7",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/39fb0640030543e5.png",
+      "imageAlt": "Каде сите имаат пар?",
+      "audio": "audio/grade1/266fe1dbc67ee3a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8e11ad825e612686.png",
+        "OptionB": "illustrations/grade1/06ac1348b98a4588.png",
+        "OptionC": "illustrations/grade1/3ab484471e4873c1.png",
+        "OptionD": "illustrations/grade1/649d31501d2e3322.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Каде сите имаат пар?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "9",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/9c103bcb1eef4c8a.png",
+      "imageAlt": "Каде сите имаат пар?",
+      "audio": "audio/grade1/266fe1dbc67ee3a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/649d31501d2e3322.png",
+        "OptionB": "illustrations/grade1/26b23b5169827a46.png",
+        "OptionC": "illustrations/grade1/b911db167ef1738c.png",
+        "OptionD": "illustrations/grade1/cde3de88cc8958b5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Каде едно топче нема пар?",
+      "OptionA": "2",
+      "OptionB": "4",
+      "OptionC": "7",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4d332740f6d0cf94.png",
+      "imageAlt": "Каде едно топче нема пар?",
+      "audio": "audio/grade1/1bbb189c9452dba4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c91688c38d90751a.png",
+        "OptionB": "illustrations/grade1/8e11ad825e612686.png",
+        "OptionC": "illustrations/grade1/3ab484471e4873c1.png",
+        "OptionD": "illustrations/grade1/6ed9cbf705e2b082.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Каде едно топче нема пар?",
+      "OptionA": "6",
+      "OptionB": "8",
+      "OptionC": "2",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/3e1168773cb030b8.png",
+      "imageAlt": "Каде едно топче нема пар?",
+      "audio": "audio/grade1/1bbb189c9452dba4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/26b23b5169827a46.png",
+        "OptionB": "illustrations/grade1/27186f4cad138762.png",
+        "OptionC": "illustrations/grade1/c91688c38d90751a.png",
+        "OptionD": "illustrations/grade1/06ac1348b98a4588.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 96
+      }
+    }
+  ]
+}

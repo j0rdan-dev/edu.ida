@@ -1,0 +1,850 @@
+{
+  "title": "Мојот дом",
+  "source": {
+    "book": "opstestvo_1.pdf",
+    "year": 2023,
+    "printedPages": "53–70"
+  },
+  "Questions": [
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/658f8c4b98952b38.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/70034705497bfd53.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7f49313a44f4902b.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a9e001e5dad328c2.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/b14e6bee0e2c6a54.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/21bbbddc03bc318e.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4118ca075f65da6a.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Во која просторија припаѓа?",
+      "OptionA": "Кујна",
+      "OptionB": "Спална соба",
+      "OptionC": "Бања",
+      "OptionD": "Дневна соба",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/83e833ea2124c84e.png",
+      "imageAlt": "Во која просторија припаѓа?",
+      "audio": "audio/grade1/46464afd50ee977d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42dd81e7e259fe45.png",
+        "OptionB": "illustrations/grade1/3c54482c0ee73a1c.png",
+        "OptionC": "illustrations/grade1/0915ca130bc2a65d.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Со што ги миеме забите?",
+      "OptionA": "Четка за заби",
+      "OptionB": "Чешел",
+      "OptionC": "Линијар",
+      "OptionD": "Сапун",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/5d6d972e9caec70f.png",
+      "imageAlt": "Со што ги миеме забите?",
+      "audio": "audio/grade1/3a258ad2f2149283.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/984912eb24805544.png",
+        "OptionB": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionC": "illustrations/grade1/f6040f27fad99eb1.png",
+        "OptionD": "illustrations/grade1/57560626d33f7afd.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Со што ги миеме рацете?",
+      "OptionA": "Играм со топка",
+      "OptionB": "Сапун",
+      "OptionC": "Чешел",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/06065026e9cbbff6.png",
+      "imageAlt": "Со што ги миеме рацете?",
+      "audio": "audio/grade1/ee12b2bc65c1f977.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/42b87637e7871425.png",
+        "OptionB": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionC": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionD": "illustrations/grade1/f765a1eaf30f00cd.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Со што ја чешламе косата?",
+      "OptionA": "Линијар",
+      "OptionB": "Сапун",
+      "OptionC": "Чешел",
+      "OptionD": "Четка за сликање",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d5baa4d421d58c6f.png",
+      "imageAlt": "Со што ја чешламе косата?",
+      "audio": "audio/grade1/3fc76bfb75e78a17.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f6040f27fad99eb1.png",
+        "OptionB": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionC": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionD": "illustrations/grade1/58e95e5c7bb576e3.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Што правиме по миењето?",
+      "OptionA": "Водата тече",
+      "OptionB": "Викам",
+      "OptionC": "Туркам другарче",
+      "OptionD": "Ја затворам чешмата",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8ec486ac393da769.png",
+      "imageAlt": "Што правиме по миењето?",
+      "audio": "audio/grade1/6ae21c62da8c3fd8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/372d99f0ad5625a3.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionD": "illustrations/grade1/6a7b9a1282a63a00.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Кој помага да биде чист подот?",
+      "OptionA": "Метам",
+      "OptionB": "Кинам",
+      "OptionC": "Само за мене",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/3a0348bd4b337218.png",
+      "imageAlt": "Кој помага да биде чист подот?",
+      "audio": "audio/grade1/b78e4abed19f8648.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionB": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Што правиме со играчките?",
+      "OptionA": "Викам",
+      "OptionB": "Средувам играчки",
+      "OptionC": "Кинам",
+      "OptionD": "Туркам другарче",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f207f7e7d622005d.png",
+      "imageAlt": "Што правиме со играчките?",
+      "audio": "audio/grade1/df2cdcbef5b3292b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionB": "illustrations/grade1/f7bbfa388c093855.png",
+        "OptionC": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionD": "illustrations/grade1/c5bbb9103e8770b7.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Како помагаме пред ручек?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Кинам",
+      "OptionC": "Поставувам маса",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/147839fbe3d96ad4.png",
+      "imageAlt": "Како помагаме пред ручек?",
+      "audio": "audio/grade1/f08e3c5aebcd42d7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionC": "illustrations/grade1/7a11ee3bff8dc0f7.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Како покажуваме почит?",
+      "OptionA": "Викам",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Само за мене",
+      "OptionD": "Слушам",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/36715f4d9064a23f.png",
+      "imageAlt": "Како покажуваме почит?",
+      "audio": "audio/grade1/abcbd6399605426b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/a7ee4bd58410c773.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Како помагаме со тешка торба?",
+      "OptionA": "Помагам",
+      "OptionB": "Туркам другарче",
+      "OptionC": "Викам",
+      "OptionD": "Само за мене",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/bcd7dba29c3897d8.png",
+      "imageAlt": "Како помагаме со тешка торба?",
+      "audio": "audio/grade1/6dd5df9b32f01342.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/96661ebbc11daa45.png",
+        "OptionB": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionC": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionD": "illustrations/grade1/2e7c56a9ab8b4a5c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Како покажуваме грижа за семејството?",
+      "OptionA": "Туркам другарче",
+      "OptionB": "Прегратка",
+      "OptionC": "Само за мене",
+      "OptionD": "Викам",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f772d570a24b7a87.png",
+      "imageAlt": "Како покажуваме грижа за семејството?",
+      "audio": "audio/grade1/9f3443cd794f8d8b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c5bbb9103e8770b7.png",
+        "OptionB": "illustrations/grade1/acb95e819716b1b0.png",
+        "OptionC": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionD": "illustrations/grade1/da0fb2f03f30ab4c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Како ја делиме играчката дома?",
+      "OptionA": "Само за мене",
+      "OptionB": "Викам",
+      "OptionC": "Споделуваме",
+      "OptionD": "Туркам другарче",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6753c7a81b790f18.png",
+      "imageAlt": "Како ја делиме играчката дома?",
+      "audio": "audio/grade1/3047061d696dba9d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2e7c56a9ab8b4a5c.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/fdbdd0cc01db3eec.png",
+        "OptionD": "illustrations/grade1/c5bbb9103e8770b7.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Што користиме за пиење?",
+      "OptionA": "Сапун",
+      "OptionB": "Чешел",
+      "OptionC": "Молив",
+      "OptionD": "Вода",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/778a008deceaf548.png",
+      "imageAlt": "Што користиме за пиење?",
+      "audio": "audio/grade1/7c51e18ca0142232.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/57560626d33f7afd.png",
+        "OptionB": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionC": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionD": "illustrations/grade1/e6b14477f4be51d1.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Кога се будиме?",
+      "OptionA": "Утро",
+      "OptionB": "Вечер",
+      "OptionC": "Пладне",
+      "OptionD": "Ноќ",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c2997529b1161311.png",
+      "imageAlt": "Кога се будиме?",
+      "audio": "audio/grade1/444cc9ed947c4572.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7d55b37d712b80ed.png",
+        "OptionB": "illustrations/grade1/4b7d2756d2c35a27.png",
+        "OptionC": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionD": "illustrations/grade1/29273d379433abf0.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога е сонцето високо?",
+      "OptionA": "Вечер",
+      "OptionB": "Пладне",
+      "OptionC": "Утро",
+      "OptionD": "Ноќ",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a101b52f526a2111.png",
+      "imageAlt": "Кога е сонцето високо?",
+      "audio": "audio/grade1/edf6cfac9359736d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4b7d2756d2c35a27.png",
+        "OptionB": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionC": "illustrations/grade1/7d55b37d712b80ed.png",
+        "OptionD": "illustrations/grade1/29273d379433abf0.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога се гледаат ѕвездите?",
+      "OptionA": "Пладне",
+      "OptionB": "Вечер",
+      "OptionC": "Ноќ",
+      "OptionD": "Утро",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4d7d800b3d07ff6c.png",
+      "imageAlt": "Кога се гледаат ѕвездите?",
+      "audio": "audio/grade1/6b12334ef2568ef6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionB": "illustrations/grade1/4b7d2756d2c35a27.png",
+        "OptionC": "illustrations/grade1/29273d379433abf0.png",
+        "OptionD": "illustrations/grade1/7d55b37d712b80ed.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога сонцето заоѓа?",
+      "OptionA": "Утро",
+      "OptionB": "Ноќ",
+      "OptionC": "Пладне",
+      "OptionD": "Вечер",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4b7d2756d2c35a27.png",
+      "imageAlt": "Кога сонцето заоѓа?",
+      "audio": "audio/grade1/3c9f299190d3efc8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7d55b37d712b80ed.png",
+        "OptionB": "illustrations/grade1/29273d379433abf0.png",
+        "OptionC": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionD": "illustrations/grade1/4b7d2756d2c35a27.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што правиме во кревет навечер?",
+      "OptionA": "Спијам",
+      "OptionB": "Метам",
+      "OptionC": "Возам велосипед",
+      "OptionD": "Играм со топка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4ba72e8ff55861d6.png",
+      "imageAlt": "Што правиме во кревет навечер?",
+      "audio": "audio/grade1/4c3c97c35047808f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5f4baf267506d27c.png",
+        "OptionB": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionC": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionD": "illustrations/grade1/42b87637e7871425.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што правиме пред спиење?",
+      "OptionA": "Метам",
+      "OptionB": "Мијам заби",
+      "OptionC": "Возам велосипед",
+      "OptionD": "Играм со топка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/27ba30a717c515a8.png",
+      "imageAlt": "Што правиме пред спиење?",
+      "audio": "audio/grade1/afb3477a04c93617.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionB": "illustrations/grade1/acfdd39e8d477698.png",
+        "OptionC": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionD": "illustrations/grade1/42b87637e7871425.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што правиме пред јадење?",
+      "OptionA": "Возам велосипед",
+      "OptionB": "Играм со топка",
+      "OptionC": "Мијам раце",
+      "OptionD": "Спијам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/aadd8d851ef4c06b.png",
+      "imageAlt": "Што правиме пред јадење?",
+      "audio": "audio/grade1/e450a2608e0ab673.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ffd3f20d4240df4.png",
+        "OptionB": "illustrations/grade1/42b87637e7871425.png",
+        "OptionC": "illustrations/grade1/3f208a5a098b5b67.png",
+        "OptionD": "illustrations/grade1/5f4baf267506d27c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Кој отпад е хартија?",
+      "OptionA": "Стакло",
+      "OptionB": "Пластика",
+      "OptionC": "Остатоци од храна",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/9e79a1bc459cd346.png",
+      "imageAlt": "Кој отпад е хартија?",
+      "audio": "audio/grade1/4a42690de9fd1f2e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionB": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionC": "illustrations/grade1/dc5bbb32485220e7.png",
+        "OptionD": "illustrations/grade1/2642084c8cf41e1c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој отпад е стакло?",
+      "OptionA": "Стакло",
+      "OptionB": "Хартија",
+      "OptionC": "Остатоци од храна",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/111a2bd15f82e339.png",
+      "imageAlt": "Кој отпад е стакло?",
+      "audio": "audio/grade1/229bb275ed3614bb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionB": "illustrations/grade1/2642084c8cf41e1c.png",
+        "OptionC": "illustrations/grade1/dc5bbb32485220e7.png",
+        "OptionD": "illustrations/grade1/fdfbb03c206d5703.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој отпад е пластика?",
+      "OptionA": "Хартија",
+      "OptionB": "Пластика",
+      "OptionC": "Стакло",
+      "OptionD": "Остатоци од храна",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/7ced59c9b606bc07.png",
+      "imageAlt": "Кој отпад е пластика?",
+      "audio": "audio/grade1/51c9b770e15d3c79.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2642084c8cf41e1c.png",
+        "OptionB": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionC": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionD": "illustrations/grade1/dc5bbb32485220e7.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кои се остатоци од храна?",
+      "OptionA": "Стакло",
+      "OptionB": "Пластика",
+      "OptionC": "Остатоци од храна",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/a34fa15cba0b3e33.png",
+      "imageAlt": "Кои се остатоци од храна?",
+      "audio": "audio/grade1/627888569eae020d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ef8d7766de9fb20b.png",
+        "OptionB": "illustrations/grade1/fdfbb03c206d5703.png",
+        "OptionC": "illustrations/grade1/dc5bbb32485220e7.png",
+        "OptionD": "illustrations/grade1/2642084c8cf41e1c.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој дом е куќа?",
+      "OptionA": "Зграда",
+      "OptionB": "Училиште",
+      "OptionC": "Болница",
+      "OptionD": "Куќа",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/76e496dce6088481.png",
+      "imageAlt": "Кој дом е куќа?",
+      "audio": "audio/grade1/8b0250aac3d3396c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e36bd9e4bda65bab.png",
+        "OptionB": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionC": "illustrations/grade1/df89e290b3d57105.png",
+        "OptionD": "illustrations/grade1/3ba737c4536a1b66.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Во кој дом има многу станови?",
+      "OptionA": "Зграда",
+      "OptionB": "Шатор",
+      "OptionC": "Училиште",
+      "OptionD": "Куќа",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/5a7b97511c80ccb6.png",
+      "imageAlt": "Во кој дом има многу станови?",
+      "audio": "audio/grade1/99d1e5d805e35ea5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e36bd9e4bda65bab.png",
+        "OptionB": "illustrations/grade1/4f8c56a92df69d9e.png",
+        "OptionC": "illustrations/grade1/aad799dc4a82eeed.png",
+        "OptionD": "illustrations/grade1/3ba737c4536a1b66.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Најди го најмладиот член.",
+      "OptionA": "Возрасен",
+      "OptionB": "Бебе",
+      "OptionC": "Дете",
+      "OptionD": "Постар човек",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Најди го најмладиот член.",
+      "audio": "audio/grade1/8174fe653b56ffc6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionB": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionC": "illustrations/grade1/66a9c88587d0de0f.png",
+        "OptionD": "illustrations/grade1/2da99e54ebea311d.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Најди го најстариот член.",
+      "OptionA": "Бебе",
+      "OptionB": "Возрасен",
+      "OptionC": "Постар човек",
+      "OptionD": "Дете",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Најди го најстариот член.",
+      "audio": "audio/grade1/037ee7da95167802.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionB": "illustrations/grade1/2af8b935255b9cb4.png",
+        "OptionC": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionD": "illustrations/grade1/66a9c88587d0de0f.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Што можеме да правиме во слободно време?",
+      "OptionA": "Мијам раце",
+      "OptionB": "Метам",
+      "OptionC": "Спијам",
+      "OptionD": "Цртам",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/74ee6a8bc9c343e7.png",
+      "imageAlt": "Што можеме да правиме во слободно време?",
+      "audio": "audio/grade1/8a69d09f367c0fb5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3f208a5a098b5b67.png",
+        "OptionB": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionC": "illustrations/grade1/5f4baf267506d27c.png",
+        "OptionD": "illustrations/grade1/9677bdf7919723fa.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Што следува по играта дома?",
+      "OptionA": "Средувам играчки",
+      "OptionB": "Викам",
+      "OptionC": "Кинам",
+      "OptionD": "Туркам другарче",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ded9077407b8bbfc.png",
+      "imageAlt": "Што следува по играта дома?",
+      "audio": "audio/grade1/13f384cce9317a57.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f7bbfa388c093855.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/951330ceb25f1e76.png",
+        "OptionD": "illustrations/grade1/c5bbb9103e8770b7.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Како се грижиме за чистите заби?",
+      "OptionA": "Мијам раце",
+      "OptionB": "Мијам заби",
+      "OptionC": "Метам",
+      "OptionD": "Чешел",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/4e50de300eba6622.png",
+      "imageAlt": "Како се грижиме за чистите заби?",
+      "audio": "audio/grade1/253026f2f284f592.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3f208a5a098b5b67.png",
+        "OptionB": "illustrations/grade1/acfdd39e8d477698.png",
+        "OptionC": "illustrations/grade1/595cce2b0b3c604f.png",
+        "OptionD": "illustrations/grade1/d97bd352a46c6c20.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Како штедиме вода?",
+      "OptionA": "Трчам",
+      "OptionB": "Викам",
+      "OptionC": "Ја затворам чешмата",
+      "OptionD": "Водата тече",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6cd3b7eccb4a1dff.png",
+      "imageAlt": "Како штедиме вода?",
+      "audio": "audio/grade1/c8398ed4508a9424.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7e94df5c3232b485.png",
+        "OptionB": "illustrations/grade1/da0fb2f03f30ab4c.png",
+        "OptionC": "illustrations/grade1/6a7b9a1282a63a00.png",
+        "OptionD": "illustrations/grade1/372d99f0ad5625a3.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Кој член на семејството е возрасен?",
+      "OptionA": "Постар човек",
+      "OptionB": "Бебе",
+      "OptionC": "Дете",
+      "OptionD": "Возрасен",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d8c03d010a1f019b.png",
+      "imageAlt": "Кој член на семејството е возрасен?",
+      "audio": "audio/grade1/e35f574b6e5ba6e2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2da99e54ebea311d.png",
+        "OptionB": "illustrations/grade1/578e0d52ed142f75.png",
+        "OptionC": "illustrations/grade1/66a9c88587d0de0f.png",
+        "OptionD": "illustrations/grade1/2af8b935255b9cb4.png"
+      },
+      "source": {
+        "book": "opstestvo_1.pdf",
+        "page": 59
+      }
+    }
+  ]
+}
