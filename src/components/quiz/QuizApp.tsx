@@ -490,6 +490,7 @@ const QuizApp = () => {
           totalQuestions={quizQuestions.length}
           timeLimit={getTimeLimitForCategory(selectedCategory)}
           untimed={selectedCategory.untimed}
+          firstGrade={selectedGrade?.id === "grade1"}
           onAnswer={handleAnswer}
           onRestart={handleRestartQuiz}
           onHome={handleHome}

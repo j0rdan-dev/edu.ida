@@ -5,6 +5,7 @@ import { getQuizImageSrc } from "@/lib/quizImages";
 import { useBuddy } from "@/context/BuddyContext";
 import PaperJokerHelp from "./PaperJokerHelp";
 import QuestionNarration from "./QuestionNarration";
+import "./first-grade-quiz.css";
 
 interface QuestionCardProps {
   question: QuizQuestion;
@@ -20,6 +21,7 @@ interface QuestionCardProps {
   jokersRemaining?: number;
   onUseJoker?: () => void;
   untimed?: boolean;
+  firstGrade?: boolean;
 }
 
 const optionLabels: Record<OptionKey, string> = {
@@ -32,19 +34,24 @@ const optionLabels: Record<OptionKey, string> = {
 const optionKeys: OptionKey[] = ["OptionA", "OptionB", "OptionC", "OptionD"];
 
 const PAPER_REVEAL_SECONDS = 2;
+const PICTURE_REVEAL_SECONDS = 3;
 
-const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onAnswer, onRestart, onHome, quizTitle, mode = "multiple-choice", jokerUsed = false, jokersRemaining = 0, onUseJoker, untimed = false }: QuestionCardProps) => {
+const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onAnswer, onRestart, onHome, quizTitle, mode = "multiple-choice", jokerUsed = false, jokersRemaining = 0, onUseJoker, untimed = false, firstGrade = false }: QuestionCardProps) => {
   const [selected, setSelected] = useState<OptionKey | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [timeLeft, setTimeLeft] = useState(timeLimit);
   const [revealTimeLeft, setRevealTimeLeft] = useState(PAPER_REVEAL_SECONDS);
   const isPaper = mode === "paper";
+  const autoAdvance = firstGrade && !isPaper;
   const pictureAnswers = Boolean(question.optionImages);
   const questionImageSrc = useMemo(() => getQuizImageSrc(question.image), [question.image]);
   const [showImage, setShowImage] = useState(Boolean(questionImageSrc));
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const hasAnswered = useRef(false);
   const hasSubmitted = useRef(false);
+  const correctSound = useRef<HTMLAudioElement>(null);
+  const incorrectSound = useRef<HTMLAudioElement>(null);
+  const activeSound = useRef<HTMLAudioElement | null>(null);
   const { triggerCelebrate, triggerDissatisfied } = useBuddy();
 
   const stopTimer = useCallback(() => {
@@ -53,6 +60,16 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
       timerRef.current = null;
     }
   }, []);
+
+  const stopFeedback = useCallback(() => {
+    if (activeSound.current) {
+      activeSound.current.pause();
+      activeSound.current.currentTime = 0;
+      activeSound.current = null;
+    }
+  }, []);
+
+  useEffect(() => stopFeedback, [stopFeedback]);
 
   const revealAnswer = useCallback((answer: OptionKey | null) => {
     if (hasAnswered.current) return;
@@ -85,9 +102,13 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
   }, [timeLeft, isPaper, revealAnswer, stopTimer, onAnswer, untimed]);
 
   useEffect(() => {
-    if (!revealed || untimed) return;
+    if (!revealed || (untimed && !autoAdvance)) return;
 
-    const advanceTimeout = setTimeout(() => onAnswer(selected), isPaper ? PAPER_REVEAL_SECONDS * 1000 : 1400);
+    const advanceTimeout = setTimeout(() => {
+      if (hasSubmitted.current) return;
+      hasSubmitted.current = true;
+      onAnswer(selected);
+    }, autoAdvance ? PICTURE_REVEAL_SECONDS * 1000 : isPaper ? PAPER_REVEAL_SECONDS * 1000 : 1400);
     const revealTimer = isPaper
       ? setInterval(() => setRevealTimeLeft((prev) => Math.max(0, prev - 1)), 1000)
       : null;
@@ -96,7 +117,7 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
       clearTimeout(advanceTimeout);
       if (revealTimer) clearInterval(revealTimer);
     };
-  }, [revealed, isPaper, selected, onAnswer, untimed]);
+  }, [revealed, isPaper, selected, onAnswer, untimed, autoAdvance]);
 
   useEffect(() => {
     setShowImage(Boolean(questionImageSrc));
@@ -105,6 +126,15 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
   const handleSelect = (key: OptionKey) => {
     if (revealed || hasAnswered.current) return;
     revealAnswer(key);
+    if (firstGrade) {
+      stopFeedback();
+      const player = key === question.CorrectAnswer ? correctSound.current : incorrectSound.current;
+      if (player) {
+        activeSound.current = player;
+        // Start directly in the answer click so desktop and mobile allow playback.
+        try { void player.play()?.catch(() => {}); } catch { /* Visual feedback remains available. */ }
+      }
+    }
     if (key === question.CorrectAnswer) {
       triggerCelebrate();
     } else {
@@ -163,15 +193,19 @@ ${question.Question}
   }, [question.Question]);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen px-4 py-8">
-      <div className="w-full max-w-lg opacity-0 animate-fade-up">
+    <div className={`flex flex-col items-center justify-center min-h-screen px-4 py-8 ${firstGrade ? "first-grade-question" : ""}`}>
+      {firstGrade && <>
+        <audio ref={correctSound} src={`${import.meta.env.BASE_URL}audio/quiz/correct.wav`} preload="auto" data-feedback="correct" />
+        <audio ref={incorrectSound} src={`${import.meta.env.BASE_URL}audio/quiz/incorrect.wav`} preload="auto" data-feedback="incorrect" />
+      </>}
+      <div className="question-content w-full max-w-lg opacity-0 animate-fade-up">
         {/* Quiz Title */}
-        <div className="mb-6">
+        <div className="question-title mb-6">
           <h3 className="text-center text-sm font-semibold text-primary uppercase tracking-wider">{quizTitle}</h3>
         </div>
 
         {/* Progress + Timer row */}
-        <div className="mb-8">
+        <div className="question-progress mb-8">
           <div className="flex justify-between items-center text-sm text-muted-foreground mb-2">
             <span>Прашање {questionNumber} од {totalQuestions}</span>
             {untimed ? <span className="font-semibold text-primary">Со свое темпо 🌱</span> : <span className={`inline-flex items-center gap-1.5 font-semibold tabular-nums ${isUrgent ? "text-destructive" : "text-muted-foreground"}`}>
@@ -196,14 +230,16 @@ ${question.Question}
         </div>
 
         {/* Question */}
-        <h2 className="text-xl font-semibold text-foreground mb-6 leading-relaxed" style={{ textWrap: "balance" }}>
-          {question.Question}
-        </h2>
+        <div className="question-prompt">
+          <h2 className="text-xl font-semibold text-foreground mb-6 leading-relaxed" style={{ textWrap: "balance" }}>
+            {question.Question}
+          </h2>
 
-        {pictureAnswers && <QuestionNarration text={question.Question} audio={question.audio} />}
+          {pictureAnswers && <QuestionNarration text={question.Question} audio={question.audio} disabled={revealed} />}
+        </div>
 
         {questionImageSrc && showImage && (
-          <div className="mb-6 flex justify-center overflow-hidden rounded-xl border border-border/70 bg-card/70 p-2">
+          <div className="question-picture mb-6 flex justify-center overflow-hidden rounded-xl border border-border/70 bg-card/70 p-2">
             <img
               src={questionImageSrc}
               alt={question.imageAlt || `Илустрација за прашање ${questionNumber}`}
@@ -250,7 +286,7 @@ ${question.Question}
             </button>
           </div>
         ) : (
-        <div className={pictureAnswers ? "grid grid-cols-2 gap-3" : "flex flex-col gap-3"}>
+        <div className={`question-options ${pictureAnswers ? "grid grid-cols-2 gap-3" : "flex flex-col gap-3"}`}>
           {optionKeys.map((key) => (
             <button
               key={key}
@@ -258,7 +294,7 @@ ${question.Question}
               disabled={revealed}
               className={getOptionClasses(key)}
             >
-              <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-semibold text-muted-foreground transition-colors group-hover:bg-primary/10 group-hover:text-primary ${pictureAnswers ? "self-start" : ""}`}>
+              <span className={`option-badge flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-muted text-sm font-semibold text-muted-foreground transition-colors group-hover:bg-primary/10 group-hover:text-primary ${pictureAnswers ? "self-start" : ""}`}>
                 {revealed && isCorrect(key) ? (
                   <Check className="h-4 w-4 text-success" />
                 ) : revealed && selected === key && !isCorrect(key) ? (
@@ -268,7 +304,7 @@ ${question.Question}
                 )}
               </span>
               {question.optionImages?.[key] && <img src={getQuizImageSrc(question.optionImages[key])!} alt="" className="h-24 w-full object-contain sm:h-28" />}
-              <span className="pt-1 text-foreground overflow-wrap-break-word">
+              <span className="option-label pt-1 text-foreground overflow-wrap-break-word">
                 {question[key]}
               </span>
             </button>
@@ -276,13 +312,17 @@ ${question.Question}
         </div>
         )}
 
-        {untimed && !isPaper && revealed && <div className="mt-4">
+        {autoAdvance && <div className="answer-feedback" role={revealed ? "status" : undefined} aria-live="polite">
+          {revealed ? <><span className="font-semibold">{selected === question.CorrectAnswer ? "Браво! 🌟" : "Погледни ја зелената слика 🌱"}</span><span className="text-xs text-muted-foreground">{questionNumber === totalQuestions ? "Резултати" : "Следно прашање"} за {PICTURE_REVEAL_SECONDS} секунди</span></> : <span className="text-sm text-muted-foreground">Допри ја точната слика 👆</span>}
+        </div>}
+
+        {untimed && !isPaper && !autoAdvance && revealed && <div className="mt-4">
           <p role="status" className="mb-3 text-center font-semibold">{selected === question.CorrectAnswer ? "Браво! 🌟" : "Погледни ја зелената слика 🌱"}</p>
           <button onClick={handleContinue} className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary p-3 font-semibold text-primary-foreground">Продолжи <ArrowRight className="h-5 w-5" /></button>
         </div>}
 
         {/* Navigation buttons */}
-        <div className="flex flex-col sm:flex-row gap-2 justify-center mt-8">
+        <div className="question-navigation flex flex-col sm:flex-row gap-2 justify-center mt-8">
           <button
             onClick={onHome}
             className="px-4 py-2 text-base rounded-md bg-blue-500 text-white hover:bg-blue-600 transition-colors font-medium"

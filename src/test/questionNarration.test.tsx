@@ -60,6 +60,21 @@ describe('question narration', () => {
     expect(screen.queryByRole('status')).not.toBeInTheDocument();
   });
 
+  it('stops narration and ignores late playback errors once an answer is selected', async () => {
+    let reject: (reason: Error) => void;
+    play.mockImplementationOnce(() => new Promise<void>((_, rejectPlay) => { reject = rejectPlay; }));
+    const { container, rerender } = render(<QuestionNarration text="Прво." audio={recording} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Слушни' }));
+    const audio = container.querySelector('audio')!;
+    audio.currentTime = 1;
+    rerender(<QuestionNarration text="Прво." audio={recording} disabled />);
+    expect(audio.currentTime).toBe(0);
+    expect(screen.getByRole('button', { name: 'Слушни' })).toBeDisabled();
+    await act(async () => reject!(new DOMException('Old playback', 'NotAllowedError')));
+    expect(screen.queryByRole('status')).not.toBeInTheDocument();
+    expect(synth.speak).not.toHaveBeenCalled();
+  });
+
   it('allows retry after a browser playback rejection', async () => {
     play.mockRejectedValueOnce(new DOMException('Gesture required', 'NotAllowedError'));
     render(<QuestionNarration text="Број." audio={recording} />);

@@ -5,9 +5,10 @@ import { getQuizImageSrc } from '@/lib/quizImages';
 interface QuestionNarrationProps {
   text: string;
   audio?: string;
+  disabled?: boolean;
 }
 
-export default function QuestionNarration({ text, audio }: QuestionNarrationProps) {
+export default function QuestionNarration({ text, audio, disabled = false }: QuestionNarrationProps) {
   const player = useRef<HTMLAudioElement>(null);
   const activePlayer = useRef<HTMLAudioElement | null>(null);
   const utterance = useRef<SpeechSynthesisUtterance | null>(null);
@@ -44,6 +45,13 @@ export default function QuestionNarration({ text, audio }: QuestionNarrationProp
     window.speechSynthesis?.getVoices();
     return cancel;
   }, [source, text, cancel]);
+
+  useEffect(() => {
+    if (!disabled) return;
+    cancel();
+    setPlaying(false);
+    setMessage('');
+  }, [disabled, cancel]);
 
   const readNative = (request: number) => {
     const synth = window.speechSynthesis;
@@ -126,9 +134,9 @@ export default function QuestionNarration({ text, audio }: QuestionNarrationProp
     try { void element.play()?.catch(failure); } catch { failure(); }
   };
 
-  return <div className="mb-4">
+  return <div className="question-narration mb-4">
     {source && <audio ref={player} src={source} preload="none" />}
-    <button onClick={toggle} aria-pressed={playing} className="inline-flex min-h-11 items-center gap-2 rounded-xl border-2 border-primary/20 bg-primary/5 px-4 py-2 font-semibold text-primary">
+    <button onClick={toggle} disabled={disabled} aria-pressed={playing} className="inline-flex min-h-11 items-center gap-2 rounded-xl border-2 border-primary/20 bg-primary/5 px-4 py-2 font-semibold text-primary disabled:opacity-50">
       {playing ? <Square className="h-5 w-5" aria-hidden="true" /> : <Volume2 className="h-5 w-5" aria-hidden="true" />}
       {playing ? 'Стоп' : 'Слушни'}
     </button>
