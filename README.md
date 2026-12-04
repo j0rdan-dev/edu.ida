@@ -56,6 +56,14 @@ After starting `npm run dev`, run `npm run check:matter` for a complete Chrome p
 
 After starting `npm run dev`, run `npm run check:sound` for a complete Chrome playthrough, retry/progress checks, audio activation/cleanup, keyboard use, reduced motion and five responsive layouts. Screenshots go to the OS temporary directory. Override the server or output with `SOUND_TEST_URL`, `SOUND_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
 
+## Spark workshop — Градот на искрите
+
+`/games/spark-workshop/` is a grade-4 visual game based on printed pages 122–145 of *Природни науки за IV одделение*. Its twelve stations cover components and symbols, terminal-based circuit construction, switches and exhausted batteries, series brightness comparisons, charge and energy views, everyday appliances, electrical safety, magnetic poles, magnetic materials, force/distance/barrier comparisons, dividing magnets and compass behavior/applications. The game uses a dark city map with energy and magnet districts, freely selectable stations and a discovery book.
+
+`src/data/sparkWorkshop.ts` contains topic references and validated independent progress under `edu-ida-spark-workshop-v1`. `src/data/sparkModels.ts` validates circuit connections and supplies qualitative series/magnetic models; native SVG illustrations and activities live in `src/components/games/spark/`. A complete circuit requires both distinct bulb contacts and both battery poles, while a wire-only bypass is rejected. Electron drift is shown separately from energy transfer; open circuits stop directed flow. Brightness and magnetic action are illustrative comparisons, not numerical predictions. The compass needle remains independent of case rotation and deflects near another magnet. All circuit construction is virtual and uses small classroom batteries.
+
+Start the development server, then run `npm run check:spark` to complete all twelve stations in Chrome and check retries, valid circuit connections, independent progress, catalog completion, keyboard controls, reduced motion and five responsive sizes. Previews go to the OS temporary directory. Override defaults with `SPARK_TEST_URL`, `SPARK_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.

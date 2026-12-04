@@ -9,6 +9,7 @@ import { seededRandom, shuffle } from "./gameRandom";
 import { livingWorldGameDetails, natureTopics, readNatureProgress } from "./natureExplorer";
 import { matterLabGameDetails, matterTopics, readMatterProgress } from "./matterLab";
 import { soundStudioGameDetails, soundTopics, readSoundProgress } from "./soundStudio";
+import { sparkWorkshopGameDetails, sparkTopics, readSparkProgress } from "./sparkWorkshop";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -60,11 +61,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "spark-workshop") {
+    const saved = readSparkProgress();
+    return { active: !!saved.active && saved.completed.length < sparkTopics.length, completed: saved.completed.length === sparkTopics.length };
+  }
   if (game.id === "sound-studio") {
     const saved = readSoundProgress();
     return { active: !!saved.active && saved.completed.length < soundTopics.length, completed: saved.completed.length === soundTopics.length };
