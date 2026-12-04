@@ -12,6 +12,7 @@ import "@/components/games/educational-games.css";
 
 const LivingWorld = lazy(() => import("./LivingWorld"));
 const MatterLab = lazy(() => import("./MatterLab"));
+const SoundStudio = lazy(() => import("./SoundStudio"));
 
 function StandaloneGame({ game }: { game: EducationalGame }) {
   const [progress, setProgress] = useState(() => readGameProgress(game.id));
@@ -112,6 +113,7 @@ function StandaloneGame({ game }: { game: EducationalGame }) {
 export default function EducationalGame() {
   const { slug } = useParams();
   const game = educationalGames.find(item => item.slug === slug);
+  if (game?.id === "sound-studio") return <Suspense fallback={<div role="status">Звучното студио се подготвува...</div>}><SoundStudio /></Suspense>;
   if (game?.id === "matter-lab") return <Suspense fallback={<div role="status">Лабораторијата се подготвува...</div>}><MatterLab /></Suspense>;
   if (game?.id === "living-world") return <Suspense fallback={<div role="status">Природонаучната станица се подготвува...</div>}><LivingWorld /></Suspense>;
   return game ? <StandaloneGame key={game.id} game={game} /> : <NotFound />;

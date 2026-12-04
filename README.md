@@ -48,6 +48,14 @@ After starting `npm run dev`, run `npm run check:nature` to complete all 15 acti
 
 After starting `npm run dev`, run `npm run check:matter` for a complete Chrome playthrough of all ten experiments, retries, persistence, catalog progress, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. Screenshots go to the OS temporary directory. Override defaults with `MATTER_TEST_URL`, `PLAYWRIGHT_CHANNEL` or `MATTER_SCREENSHOT_DIR`.
 
+## Sound studio — Студио за звуци
+
+`/games/sound-studio/` is a grade-4 visual studio based on printed pages 104–119 of *Природни науки за IV одделение*. Ten freely selectable stations cover vibrating sources, visible vibration experiments, hearing, transmission through materials and vacuum, a cup telephone, sound reduction and gaps, example decibel readings, pitch, loudness, and homemade instruments. It uses a record-studio style with a playlist and a discovery journal. Completed discoveries and the last station are validated and saved separately under `edu-ida-sound-studio-v1`.
+
+`src/data/soundStudio.ts` defines the lessons; `src/data/soundModels.ts` provides the illustrative models. Native SVG scenes, activities and optional audio are in `src/components/games/sound/`. Particle animations oscillate around fixed positions; pitch and amplitude are independent. Bottle examples use blowing across the opening. Noise levels and material transmission values are illustrative, not microphone measurements. Sound is off initially: explicit opt-in creates one Web Audio context, tones are brief and bounded, and leaving the studio stops and closes audio. All activities work without sound or storage.
+
+After starting `npm run dev`, run `npm run check:sound` for a complete Chrome playthrough, retry/progress checks, audio activation/cleanup, keyboard use, reduced motion and five responsive layouts. Screenshots go to the OS temporary directory. Override the server or output with `SOUND_TEST_URL`, `SOUND_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.

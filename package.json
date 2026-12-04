@@ -14,6 +14,7 @@
     "check:games": "node scripts/check-game-viewport.mjs",
     "check:nature": "node scripts/check-nature-explorer.mjs",
     "check:matter": "node scripts/check-matter-lab.mjs",
+    "check:sound": "node scripts/check-sound-studio.mjs",
     "check:data": "node scripts/check-quiz-data.mjs"
   },
   "dependencies": {

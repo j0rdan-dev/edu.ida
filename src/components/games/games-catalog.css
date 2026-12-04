@@ -42,6 +42,7 @@
 .games-catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .games-catalog-card { --card-tone: hsl(149 44% 91%); --card-edge: hsl(149 29% 80%); min-width: 0; overflow: hidden; border: 2px solid hsl(0 0% 100%); border-radius: 25px; background: hsl(0 0% 100%); box-shadow: 0 5px 0 hsl(40 25% 85% / .65), 0 8px 22px hsl(158 20% 25% / .04); transition: transform .2s, box-shadow .2s; }
 .games-catalog-tone-peach { --card-tone: hsl(27 83% 92%); --card-edge: hsl(28 54% 80%); }.games-catalog-tone-yellow { --card-tone: hsl(44 88% 90%); --card-edge: hsl(42 62% 77%); }.games-catalog-tone-lavender { --card-tone: hsl(270 52% 93%); --card-edge: hsl(270 33% 83%); }.games-catalog-tone-sky { --card-tone: hsl(195 61% 92%); --card-edge: hsl(195 34% 80%); }
+.games-catalog-tone-teal { --card-tone: hsl(168 27% 90%); --card-edge: hsl(168 24% 73%); }
 .games-catalog-card-link { display: flex; flex-direction: column; height: 100%; border-radius: inherit; -webkit-tap-highlight-color: transparent; }
 .games-catalog-card-art { position: relative; aspect-ratio: 3 / 2; overflow: hidden; isolation: isolate; background: var(--card-tone); }
 .games-catalog-card-art > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }

@@ -8,6 +8,7 @@ import { DATA_ROUND_COUNT, dataGameDetails, createDataRounds, type DataMission }
 import { seededRandom, shuffle } from "./gameRandom";
 import { livingWorldGameDetails, natureTopics, readNatureProgress } from "./natureExplorer";
 import { matterLabGameDetails, matterTopics, readMatterProgress } from "./matterLab";
+import { soundStudioGameDetails, soundTopics, readSoundProgress } from "./soundStudio";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -59,11 +60,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "sound-studio") {
+    const saved = readSoundProgress();
+    return { active: !!saved.active && saved.completed.length < soundTopics.length, completed: saved.completed.length === soundTopics.length };
+  }
   if (game.id === "matter-lab") {
     const saved = readMatterProgress();
     return { active: !!saved.active && saved.completed.length < matterTopics.length, completed: saved.completed.length === matterTopics.length };
