@@ -18,7 +18,7 @@ export interface PageMetadata {
 
 const HOME_TITLE = "Интерактивни тестови и игри за основно образование | EDU.IDA";
 const HOME_DESCRIPTION =
-  "Сликовни квизови за прво одделение и интерактивни игри и тестови за трето, четврто и петто одделение. Математика, македонски јазик, природни науки и општество. Учебници за 1–5 одделение.";
+  "Игри и сликовни квизови за прво одделение и интерактивни игри и тестови за трето, четврто и петто одделение. Математика, македонски јазик, природни науки и општество. Учебници за 1–5 одделение.";
 const BASE_KEYWORDS = ["EDU.IDA", "образовни квизови", "тестови за ученици", "основно образование", "учење преку игра"];
 const INDEX = "index, follow, max-image-preview:large";
 const NO_INDEX = "noindex, follow";
@@ -77,7 +77,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
   if (game) return {
     ...base,
     title: `${game.name} | ${game.shortTitle} | Образовна игра | EDU.IDA`,
-    description: `${game.description} Образовна игра по ${game.subject.toLocaleLowerCase("mk")} за ${game.gradeLevels.join(" и ")} одделение со задачи и објаснувања.`,
+    description: `${game.description} Образовна игра по ${game.subject.toLocaleLowerCase("mk")} за ${game.gradeLevels.join(" и ")} одделение${game.gradeLevels.includes(1) ? " со слики, звуци и слободна игра." : " со задачи и објаснувања."}`,
     keywords: keywords(...BASE_KEYWORDS, game.name, game.shortTitle, game.subject, "образовна игра за деца", ...game.gradeLevels.map(grade => `${grade} одделение`)),
     imagePath: gameImagePath(game),
     imageAlt: `${game.name} — учење преку игра`,

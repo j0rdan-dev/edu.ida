@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, BookOpen, Check, RotateCcw, Trophy } from "lucide-react";
-import { createGameRounds, educationalGames, gameProgressKey, GAMES_PATH, newGameSession, readGameProgress, roundCount, type Difficulty, type EducationalGame } from "@/data/educationalGames";
+import { createGameRounds, educationalGames, gameProgressKey, GAMES_PATH, newGameSession, readGameProgress, roundCount, roundGames, type Difficulty, type EducationalGame } from "@/data/educationalGames";
 import GamePlayScreen from "@/components/games/GamePlayScreen";
 import GameIllustration from "@/components/games/GameIllustration";
 import { useBuddy } from "@/context/BuddyContext";
@@ -9,11 +9,13 @@ import NotFound from "./NotFound";
 import ShareButtons from "@/components/ShareButtons";
 import "@/components/games/earth/earth-expedition.css";
 import "@/components/games/educational-games.css";
+import { isFirstGradePlayGame } from "@/data/firstGradePlay";
 
 const LivingWorld = lazy(() => import("./LivingWorld"));
 const MatterLab = lazy(() => import("./MatterLab"));
 const SoundStudio = lazy(() => import("./SoundStudio"));
 const SparkWorkshop = lazy(() => import("./SparkWorkshop"));
+const FirstGradePlayroom = lazy(() => import("./FirstGradePlayroom"));
 
 function StandaloneGame({ game }: { game: EducationalGame }) {
   const [progress, setProgress] = useState(() => readGameProgress(game.id));
@@ -114,9 +116,11 @@ function StandaloneGame({ game }: { game: EducationalGame }) {
 export default function EducationalGame() {
   const { slug } = useParams();
   const game = educationalGames.find(item => item.slug === slug);
+  if (game && isFirstGradePlayGame(game)) return <Suspense fallback={<div role="status">Играчките се подготвуваат...</div>}><FirstGradePlayroom key={game.id} game={game} /></Suspense>;
   if (game?.id === "spark-workshop") return <Suspense fallback={<div role="status">Градот на искрите се подготвува...</div>}><SparkWorkshop /></Suspense>;
   if (game?.id === "sound-studio") return <Suspense fallback={<div role="status">Звучното студио се подготвува...</div>}><SoundStudio /></Suspense>;
   if (game?.id === "matter-lab") return <Suspense fallback={<div role="status">Лабораторијата се подготвува...</div>}><MatterLab /></Suspense>;
   if (game?.id === "living-world") return <Suspense fallback={<div role="status">Природонаучната станица се подготвува...</div>}><LivingWorld /></Suspense>;
-  return game ? <StandaloneGame key={game.id} game={game} /> : <NotFound />;
+  const roundGame = roundGames.find(item => item.id === game?.id);
+  return roundGame ? <StandaloneGame key={roundGame.id} game={roundGame} /> : <NotFound />;
 }

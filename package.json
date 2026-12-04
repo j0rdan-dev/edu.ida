@@ -20,7 +20,8 @@
     "generate:grade1": "node scripts/generate-grade1.mjs",
     "check:grade1": "node scripts/check-grade1.mjs",
     "plan:grade1-audio": "node scripts/generate-grade1-audio.mjs",
-    "check:grade1-audio": "node scripts/check-grade1-audio.mjs"
+    "check:grade1-audio": "node scripts/check-grade1-audio.mjs",
+    "check:grade1-play": "node scripts/check-firstgrade-play.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

@@ -1,5 +1,5 @@
 import { Grade } from "@/data/categories";
-import { ArrowLeft, BookOpen } from "lucide-react";
+import { ArrowLeft, BookOpen, Gamepad2 } from "lucide-react";
 import { Link } from "react-router-dom";
 
 interface SubjectSelectProps {
@@ -51,6 +51,10 @@ const SubjectSelect = ({ grade, onBack }: SubjectSelectProps) => {
           })}
 
           {/* Textbooks Section */}
+          {grade.id === "grade1" && <Link to="/games/?grade=1" className="flex min-h-20 items-center gap-4 rounded-xl border-2 border-amber-300 bg-amber-50 p-5 text-foreground hover:bg-amber-100">
+            <Gamepad2 className="h-10 w-10 shrink-0 text-amber-700" aria-hidden="true" />
+            <span><span className="block font-semibold">Ајде да играме!</span><span className="text-sm text-muted-foreground">Воз, театарче, играчки и весел дом</span></span>
+          </Link>}
           <Link
             to={`/grade/${encodeURIComponent(grade.id)}/textbooks/`}
             className="group flex items-center gap-4 w-full rounded-xl border-2 border-border bg-gradient-to-br from-purple-500/10 to-pink-500/10 p-5 text-left transition-all duration-200 hover:border-purple-400/60 hover:shadow-lg hover:shadow-purple-500/10 hover:-translate-y-0.5 active:scale-[0.98] opacity-0 animate-fade-up mt-2"
