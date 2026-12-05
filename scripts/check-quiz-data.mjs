@@ -1,4 +1,5 @@
 import { readdir, readFile } from "node:fs/promises";
+import { getNarration } from "./grade1/narration.mjs";
 
 const dataDirectory = new URL("../public/data/", import.meta.url);
 const optionKeys = ["OptionA", "OptionB", "OptionC", "OptionD"];
@@ -33,7 +34,8 @@ const errors = [];
 let files = 0;
 let questions = 0;
 let images = 0;
-for (const file of (await readdir(dataDirectory)).filter(file => file.endsWith(".json")).sort()) {
+const checkedAssets = new Set();
+for (const file of (await readdir(dataDirectory, { recursive: true })).filter(file => file.endsWith(".json")).sort()) {
   if (file === "learning_tips.json") continue;
   let data;
   try {
@@ -47,6 +49,9 @@ for (const file of (await readdir(dataDirectory)).filter(file => file.endsWith("
     continue;
   }
   files++;
+  const firstGrade = file.replaceAll("\\", "/").startsWith("grade1/");
+  if (firstGrade && data.Questions.length !== 40) errors.push(`${file}: first-grade quizzes must have exactly 40 questions`);
+  const seenQuestions = new Set();
   for (const [index, question] of data.Questions.entries()) {
     const location = `${file}, question ${index + 1}`;
     questions++;
@@ -88,6 +93,35 @@ for (const file of (await readdir(dataDirectory)).filter(file => file.endsWith("
     if (question.image !== undefined) {
       if (typeof question.image !== "string" || !question.image.trim()) errors.push(`${location}: invalid image`);
       else images++;
+    }
+    if (firstGrade) {
+      const expectedAudio = getNarration(question.Question).file;
+      if (question.audio !== expectedAudio) errors.push(`${location}: missing or outdated narration`);
+      if (question.audio === expectedAudio && !checkedAssets.has(question.audio)) {
+        checkedAssets.add(question.audio);
+        try {
+          const mp3 = await readFile(new URL(`../${question.audio}`, dataDirectory));
+          if (mp3.length < 1000 || !(mp3.subarray(0,3).toString() === 'ID3' || (mp3[0] === 0xff && (mp3[1] & 0xe0) === 0xe0))) errors.push(`${question.audio}: invalid MP3`);
+        } catch { errors.push(`${question.audio}: recording file missing`); }
+      }
+      const signature = `${question.Question}|${question.image}`;
+      if (seenQuestions.has(signature)) errors.push(`${location}: duplicate picture question`);
+      seenQuestions.add(signature);
+      if (!question.imageAlt?.trim()) errors.push(`${location}: missing image alternative`);
+      if (!question.source?.book || !Number.isInteger(question.source?.page)) errors.push(`${location}: missing textbook reference`);
+      const pictures = [question.image, ...optionKeys.map(key => question.optionImages?.[key])];
+      if (new Set(optionKeys.map(key => question.optionImages?.[key])).size !== 4) errors.push(`${location}: answer pictures must be distinct`);
+      for (const picture of pictures) {
+        if (typeof picture !== "string" || !/^illustrations\/grade1\/[a-f0-9]{16}\.png$/.test(picture)) {
+          errors.push(`${location}: missing or invalid local picture`);
+        } else if (!checkedAssets.has(picture)) {
+          checkedAssets.add(picture);
+          try {
+            const png = await readFile(new URL(`../${picture}`, dataDirectory));
+            if (png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || png.readUInt32BE(16) !== 640 || png.readUInt32BE(20) !== 300) errors.push(`${picture}: expected a 640×300 PNG`);
+          } catch { errors.push(`${picture}: picture file missing`); }
+        }
+      }
     }
   }
 }

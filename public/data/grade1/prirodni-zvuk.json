@@ -1,0 +1,850 @@
+{
+  "title": "Звук",
+  "source": {
+    "book": "prirodni_1.pdf",
+    "year": 2022,
+    "printedPages": "87–101"
+  },
+  "Questions": [
+    {
+      "Question": "Што може да ѕвони?",
+      "OptionA": "Ѕвонче",
+      "OptionB": "Перница",
+      "OptionC": "Хартија",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7b74c235d4a9bf4e.png",
+      "imageAlt": "Што може да ѕвони?",
+      "audio": "audio/grade1/81e3aa1389bccfcb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8a6ffe719e36db4e.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/02564ad2c25da95d.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој создава звук?",
+      "OptionA": "Стол",
+      "OptionB": "Куче што лае",
+      "OptionC": "Книга",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f2346f0d19535fc1.png",
+      "imageAlt": "Кој создава звук?",
+      "audio": "audio/grade1/fc17edea992b2641.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionB": "illustrations/grade1/aaf1c46c1c886963.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/b36bc4f42a862665.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој создава звук во лет?",
+      "OptionA": "Мирна топка",
+      "OptionB": "Чевел",
+      "OptionC": "Пчела во лет",
+      "OptionD": "Кутија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7d9df1aed93c9fd8.png",
+      "imageAlt": "Кој создава звук во лет?",
+      "audio": "audio/grade1/ee5cfeccd67d8811.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/47ec8ce60702cf3d.png",
+        "OptionD": "illustrations/grade1/34f1123b95dfe5dd.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој пее на дрвото?",
+      "OptionA": "Чаша",
+      "OptionB": "Стол",
+      "OptionC": "Перница",
+      "OptionD": "Птица",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b44e8b1e70309ce7.png",
+      "imageAlt": "Кој пее на дрвото?",
+      "audio": "audio/grade1/c1925666a02a6f49.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5845b87f1b548f98.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/26f3150933bb763f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Што звучи со дланките?",
+      "OptionA": "Плескање",
+      "OptionB": "Спиење",
+      "OptionC": "Читање во себе",
+      "OptionD": "Цртање",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/c988b1b47bb71f37.png",
+      "imageAlt": "Што звучи со дланките?",
+      "audio": "audio/grade1/4162bb695806f982.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5a19995e8d66c6f2.png",
+        "OptionB": "illustrations/grade1/d36569072dbd9786.png",
+        "OptionC": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionD": "illustrations/grade1/c0610474dab16e7f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Како свириме на тапан?",
+      "OptionA": "Притиска",
+      "OptionB": "Удира",
+      "OptionC": "Дува",
+      "OptionD": "Трза жици",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a0606cb1184f0c7f.png",
+      "imageAlt": "Како свириме на тапан?",
+      "audio": "audio/grade1/0a46c4cd4eda5cbe.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91538c54360e4f7c.png",
+        "OptionB": "illustrations/grade1/26742c5990fdc1b0.png",
+        "OptionC": "illustrations/grade1/bce7d1fd38a7e98c.png",
+        "OptionD": "illustrations/grade1/1ef31a5cf628df5d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Како свириме на флејта?",
+      "OptionA": "Притиска",
+      "OptionB": "Удира",
+      "OptionC": "Дува",
+      "OptionD": "Трза жици",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6586286b6283637e.png",
+      "imageAlt": "Како свириме на флејта?",
+      "audio": "audio/grade1/4fa909789b220278.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91538c54360e4f7c.png",
+        "OptionB": "illustrations/grade1/26742c5990fdc1b0.png",
+        "OptionC": "illustrations/grade1/bce7d1fd38a7e98c.png",
+        "OptionD": "illustrations/grade1/1ef31a5cf628df5d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Како свириме на гитара?",
+      "OptionA": "Притиска",
+      "OptionB": "Удира",
+      "OptionC": "Дува",
+      "OptionD": "Трза жици",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5d19d49850eeff34.png",
+      "imageAlt": "Како свириме на гитара?",
+      "audio": "audio/grade1/4b60d03b607f5b54.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91538c54360e4f7c.png",
+        "OptionB": "illustrations/grade1/26742c5990fdc1b0.png",
+        "OptionC": "illustrations/grade1/bce7d1fd38a7e98c.png",
+        "OptionD": "illustrations/grade1/1ef31a5cf628df5d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Како свириме на пијано?",
+      "OptionA": "Притиска",
+      "OptionB": "Удира",
+      "OptionC": "Дува",
+      "OptionD": "Трза жици",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/54fa831352fc0c0f.png",
+      "imageAlt": "Како свириме на пијано?",
+      "audio": "audio/grade1/b43a39fed7efad61.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91538c54360e4f7c.png",
+        "OptionB": "illustrations/grade1/26742c5990fdc1b0.png",
+        "OptionC": "illustrations/grade1/bce7d1fd38a7e98c.png",
+        "OptionD": "illustrations/grade1/1ef31a5cf628df5d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Што му треба на тапанарот?",
+      "OptionA": "Молив",
+      "OptionB": "Палки",
+      "OptionC": "Четка за заби",
+      "OptionD": "Лажица",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/aa8b9d7184be6a83.png",
+      "imageAlt": "Што му треба на тапанарот?",
+      "audio": "audio/grade1/e3c7077bc536fa66.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/90f70cb4054a0ec2.png",
+        "OptionB": "illustrations/grade1/f9e521c39c27015a.png",
+        "OptionC": "illustrations/grade1/984912eb24805544.png",
+        "OptionD": "illustrations/grade1/722183ed190b5dac.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Во кој инструмент дуваме?",
+      "OptionA": "Пијано",
+      "OptionB": "Тапан",
+      "OptionC": "Флејта",
+      "OptionD": "Гитара",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b5d141e860235770.png",
+      "imageAlt": "Во кој инструмент дуваме?",
+      "audio": "audio/grade1/662442a43fe37418.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e8653b3ea167c2d.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/25206195570f0444.png",
+        "OptionD": "illustrations/grade1/dd12afff86ffa85e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Кој има жици за трзање?",
+      "OptionA": "Пијано",
+      "OptionB": "Тапан",
+      "OptionC": "Флејта",
+      "OptionD": "Гитара",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c1873e14b168efad.png",
+      "imageAlt": "Кој има жици за трзање?",
+      "audio": "audio/grade1/7237442894765f51.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e8653b3ea167c2d.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/25206195570f0444.png",
+        "OptionD": "illustrations/grade1/dd12afff86ffa85e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Кој има клавиши?",
+      "OptionA": "Пијано",
+      "OptionB": "Тапан",
+      "OptionC": "Флејта",
+      "OptionD": "Гитара",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/30553620b40f8057.png",
+      "imageAlt": "Кој има клавиши?",
+      "audio": "audio/grade1/d0326167cbfff6b0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e8653b3ea167c2d.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/25206195570f0444.png",
+        "OptionD": "illustrations/grade1/dd12afff86ffa85e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "По кој удираме со палки?",
+      "OptionA": "Пијано",
+      "OptionB": "Тапан",
+      "OptionC": "Флејта",
+      "OptionD": "Гитара",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b6314ca3b97d26ac.png",
+      "imageAlt": "По кој удираме со палки?",
+      "audio": "audio/grade1/e77da978a5f67347.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1e8653b3ea167c2d.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/25206195570f0444.png",
+        "OptionD": "illustrations/grade1/dd12afff86ffa85e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Кој е музички инструмент?",
+      "OptionA": "Чевел",
+      "OptionB": "Стол",
+      "OptionC": "Труба",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/bcf3789aefdcc14b.png",
+      "imageAlt": "Кој е музички инструмент?",
+      "audio": "audio/grade1/769d2c80cc46272d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionB": "illustrations/grade1/1ed13dd1c697640f.png",
+        "OptionC": "illustrations/grade1/2ae36fca59d0e929.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Бебето спие. Што е тивко?",
+      "OptionA": "Труба",
+      "OptionB": "Тапан",
+      "OptionC": "Ѕвонче",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/bd6f353296826063.png",
+      "imageAlt": "Бебето спие. Што е тивко?",
+      "audio": "audio/grade1/795abec91629e86c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1c60aec3fd66333b.png",
+        "OptionB": "illustrations/grade1/c5413bca5a97bdc7.png",
+        "OptionC": "illustrations/grade1/edbf437bcc064d1b.png",
+        "OptionD": "illustrations/grade1/a125070ef64f1e67.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што е тивко во библиотека?",
+      "OptionA": "Читање во себе",
+      "OptionB": "Плескање",
+      "OptionC": "Тапан",
+      "OptionD": "Викање",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/8f6c747daec14666.png",
+      "imageAlt": "Што е тивко во библиотека?",
+      "audio": "audio/grade1/c07ae68598fa0854.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a125070ef64f1e67.png",
+        "OptionB": "illustrations/grade1/2413a2256065487e.png",
+        "OptionC": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionD": "illustrations/grade1/981428519545b1dc.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Кој зборува тивко?",
+      "OptionA": "Труба",
+      "OptionB": "Шепоти",
+      "OptionC": "Вика",
+      "OptionD": "Тапан",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/bb8f0adaaea02f64.png",
+      "imageAlt": "Кој зборува тивко?",
+      "audio": "audio/grade1/4f6c7707299e7c55.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2ae36fca59d0e929.png",
+        "OptionB": "illustrations/grade1/a0b051114781dcd1.png",
+        "OptionC": "illustrations/grade1/5d0660d3d99c7c2e.png",
+        "OptionD": "illustrations/grade1/c1741b7a13c9e2b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Која игра е тивка?",
+      "OptionA": "Свирче",
+      "OptionB": "Тапан",
+      "OptionC": "Сложувалка",
+      "OptionD": "Плескање",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d43547273a68f9a6.png",
+      "imageAlt": "Која игра е тивка?",
+      "audio": "audio/grade1/6507fc4f306f5b33.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e8900168b6563631.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/a8e5f5b750b1950e.png",
+        "OptionD": "illustrations/grade1/2413a2256065487e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што правиме додека некој одмора?",
+      "OptionA": "Додаваме труба",
+      "OptionB": "Засилуваме",
+      "OptionC": "Додаваме тапан",
+      "OptionD": "Намалуваме",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/2d578500e9893721.png",
+      "imageAlt": "Што правиме додека некој одмора?",
+      "audio": "audio/grade1/83220b37f1e108cd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2ae36fca59d0e929.png",
+        "OptionB": "illustrations/grade1/69cf1aa6d36222fe.png",
+        "OptionC": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionD": "illustrations/grade1/3b90f54e5abf99aa.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што обично е најгласно?",
+      "OptionA": "Грмеж",
+      "OptionB": "Шепот",
+      "OptionC": "Читање во себе",
+      "OptionD": "Перница",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/2c5b0b803c0bf072.png",
+      "imageAlt": "Што обично е најгласно?",
+      "audio": "audio/grade1/3569eb39e49db4d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/80b7efd61e9173ea.png",
+        "OptionB": "illustrations/grade1/b89c93dfff85b8af.png",
+        "OptionC": "illustrations/grade1/f765a1eaf30f00cd.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што обично е најтивко?",
+      "OptionA": "Сирена",
+      "OptionB": "Шепот",
+      "OptionC": "Труба",
+      "OptionD": "Тапан",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e0fd422f7d1f30eb.png",
+      "imageAlt": "Што обично е најтивко?",
+      "audio": "audio/grade1/dcd1e7d7e98556ef.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/04b4ccef3654eeba.png",
+        "OptionB": "illustrations/grade1/b89c93dfff85b8af.png",
+        "OptionC": "illustrations/grade1/2ae36fca59d0e929.png",
+        "OptionD": "illustrations/grade1/c1741b7a13c9e2b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што создава силен звук?",
+      "OptionA": "Сложувалка",
+      "OptionB": "Молчење",
+      "OptionC": "Сирена",
+      "OptionD": "Читање во себе",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/0ff7affa007c15ef.png",
+      "imageAlt": "Што создава силен звук?",
+      "audio": "audio/grade1/4b908c7e81e3e3cb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a8e5f5b750b1950e.png",
+        "OptionB": "illustrations/grade1/1b99c1b8a2c949f5.png",
+        "OptionC": "illustrations/grade1/04b4ccef3654eeba.png",
+        "OptionD": "illustrations/grade1/f765a1eaf30f00cd.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Која слика е тивок звук?",
+      "OptionA": "Тапан",
+      "OptionB": "Труба",
+      "OptionC": "Грмеж",
+      "OptionD": "Шепот",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4e0bff77ab14b5f3.png",
+      "imageAlt": "Која слика е тивок звук?",
+      "audio": "audio/grade1/2c6ca8d09eaa552b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b05a49ff9446ba88.png",
+        "OptionB": "illustrations/grade1/bd52bb6af01beb68.png",
+        "OptionC": "illustrations/grade1/b8b089d7e9f9643f.png",
+        "OptionD": "illustrations/grade1/0fcc42d099228855.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што буди со ѕвонење?",
+      "OptionA": "Будилник",
+      "OptionB": "Перница",
+      "OptionC": "Книга",
+      "OptionD": "Шал",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/be73f30aac26c4c3.png",
+      "imageAlt": "Што буди со ѕвонење?",
+      "audio": "audio/grade1/400b24d24c6a59ab.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/858d6e75c90422d9.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/a10c0901f6379a42.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кое ѕвонче сега ѕвони?",
+      "OptionA": "Перница",
+      "OptionB": "Се ниша",
+      "OptionC": "Мирува",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/9f75a2bd18cce446.png",
+      "imageAlt": "Кое ѕвонче сега ѕвони?",
+      "audio": "audio/grade1/f6ae0be0c0eb81a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionB": "illustrations/grade1/30dac5485b7e9e5d.png",
+        "OptionC": "illustrations/grade1/c5638420a4ee0330.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Кој тапан сега звучи?",
+      "OptionA": "Книга",
+      "OptionB": "Мирува",
+      "OptionC": "Ударен",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/a3fddbd259814293.png",
+      "imageAlt": "Кој тапан сега звучи?",
+      "audio": "audio/grade1/7281a8dfa6820056.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/614814af059b2386.png",
+        "OptionB": "illustrations/grade1/24deba75fb8cce92.png",
+        "OptionC": "illustrations/grade1/dcbb06b8433a240a.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Која гитара сега звучи?",
+      "OptionA": "Топка",
+      "OptionB": "Во кутија",
+      "OptionC": "Мирува",
+      "OptionD": "Трзнати жици",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/ca775c9336e47108.png",
+      "imageAlt": "Која гитара сега звучи?",
+      "audio": "audio/grade1/fad2e2201f42b227.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionB": "illustrations/grade1/3a9d9de2232eb36c.png",
+        "OptionC": "illustrations/grade1/1a6154624312ff64.png",
+        "OptionD": "illustrations/grade1/c0a117ce33daed42.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Кој создава звук со гласот?",
+      "OptionA": "Пее",
+      "OptionB": "Спие",
+      "OptionC": "Молчи",
+      "OptionD": "Чита во себе",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/99a44a04a67bf2ed.png",
+      "imageAlt": "Кој создава звук со гласот?",
+      "audio": "audio/grade1/364c96062da53f31.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/24bdc1640f29306d.png",
+        "OptionB": "illustrations/grade1/d36569072dbd9786.png",
+        "OptionC": "illustrations/grade1/1b99c1b8a2c949f5.png",
+        "OptionD": "illustrations/grade1/a125070ef64f1e67.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Што звучи при ударот?",
+      "OptionA": "Шал",
+      "OptionB": "Чашата",
+      "OptionC": "Перница",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/5b944f875c34a230.png",
+      "imageAlt": "Што звучи при ударот?",
+      "audio": "audio/grade1/2e2459cc0c647b8c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionB": "illustrations/grade1/c6a0ffd31bbb92be.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/614814af059b2386.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Кое уво е поблиску?",
+      "OptionA": "Без ѕвонче",
+      "OptionB": "Далеку",
+      "OptionC": "Блиску",
+      "OptionD": "Зад перница",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/82ba6a963bc75e56.png",
+      "imageAlt": "Кое уво е поблиску?",
+      "audio": "audio/grade1/509cd5ce9b6673e0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/238348eb45f3aac1.png",
+        "OptionC": "illustrations/grade1/84bea0d646b99c64.png",
+        "OptionD": "illustrations/grade1/95924ff328c428b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 99
+      }
+    },
+    {
+      "Question": "Каде тапанот се слуша погласно?",
+      "OptionA": "Покриени уши",
+      "OptionB": "Далеку",
+      "OptionC": "Подалеку",
+      "OptionD": "Блиску",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7ac0452b37172071.png",
+      "imageAlt": "Каде тапанот се слуша погласно?",
+      "audio": "audio/grade1/417ab3e6b357e339.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/625dde555c239629.png",
+        "OptionB": "illustrations/grade1/63c1cb652bc444cd.png",
+        "OptionC": "illustrations/grade1/f4e64396252f1725.png",
+        "OptionD": "illustrations/grade1/02143d5c0e10cb3b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 99
+      }
+    },
+    {
+      "Question": "Каде ѕвончето се слуша потивко?",
+      "OptionA": "Подалеку",
+      "OptionB": "До него",
+      "OptionC": "Малку до него",
+      "OptionD": "Во рака",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/85dfcc214626d7c4.png",
+      "imageAlt": "Каде ѕвончето се слуша потивко?",
+      "audio": "audio/grade1/707851de28b44261.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/238348eb45f3aac1.png",
+        "OptionB": "illustrations/grade1/84bea0d646b99c64.png",
+        "OptionC": "illustrations/grade1/6159f5d8253ebbc5.png",
+        "OptionD": "illustrations/grade1/cc97e0e1c3149f8d.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 99
+      }
+    },
+    {
+      "Question": "Што ги поврзува чашките?",
+      "OptionA": "Топка",
+      "OptionB": "Затегната врвка",
+      "OptionC": "Книга",
+      "OptionD": "Перница",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/2dfbb2f45db92d90.png",
+      "imageAlt": "Што ги поврзува чашките?",
+      "audio": "audio/grade1/824edefaf6cba997.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionB": "illustrations/grade1/369ed96f11031be3.png",
+        "OptionC": "illustrations/grade1/614814af059b2386.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 101
+      }
+    },
+    {
+      "Question": "Како користиме телефон со чашки?",
+      "OptionA": "Во кутија",
+      "OptionB": "Спијат",
+      "OptionC": "Зборува и слуша",
+      "OptionD": "Цртаат",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7ec290c2d758de57.png",
+      "imageAlt": "Како користиме телефон со чашки?",
+      "audio": "audio/grade1/bb017d6d4558b781.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c204be103060caac.png",
+        "OptionB": "illustrations/grade1/1b95167cd5e3cbab.png",
+        "OptionC": "illustrations/grade1/13507862e695b575.png",
+        "OptionD": "illustrations/grade1/723acd44ebf52317.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 101
+      }
+    },
+    {
+      "Question": "Што ги штити ушите од бучава?",
+      "OptionA": "Ракавици",
+      "OptionB": "Очила",
+      "OptionC": "Шал",
+      "OptionD": "Штитници за уши",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7138aaba04eaf2df.png",
+      "imageAlt": "Што ги штити ушите од бучава?",
+      "audio": "audio/grade1/3c158612cada2b27.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cb3fae1e0266da5c.png",
+        "OptionB": "illustrations/grade1/676dc6aaf39a6372.png",
+        "OptionC": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionD": "illustrations/grade1/7258a94de2972c05.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Музиката е гласна. Што правиме?",
+      "OptionA": "Намалуваме",
+      "OptionB": "Засилуваме",
+      "OptionC": "Доближуваме уво",
+      "OptionD": "Додаваме труба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0e3c8a1792f17025.png",
+      "imageAlt": "Музиката е гласна. Што правиме?",
+      "audio": "audio/grade1/fd374ce2a598d850.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3b90f54e5abf99aa.png",
+        "OptionB": "illustrations/grade1/c49da73db005d493.png",
+        "OptionC": "illustrations/grade1/301369c9bd40fac3.png",
+        "OptionD": "illustrations/grade1/2ae36fca59d0e929.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Што правиме покрај силна бучава?",
+      "OptionA": "Засилуваме",
+      "OptionB": "Се оддалечуваме со возрасен",
+      "OptionC": "Доближуваме уво",
+      "OptionD": "Викаме во уво",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/d6835c123a3ab1a3.png",
+      "imageAlt": "Што правиме покрај силна бучава?",
+      "audio": "audio/grade1/fe7cdb0bd10b620d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4c599a7e3279e6ce.png",
+        "OptionB": "illustrations/grade1/300dbdd2f9612bcb.png",
+        "OptionC": "illustrations/grade1/8c2b7d0a5f450949.png",
+        "OptionD": "illustrations/grade1/22532712d7115c82.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Како зборуваме со другарче?",
+      "OptionA": "Со тапан",
+      "OptionB": "Викаме во уво",
+      "OptionC": "Пријатен глас",
+      "OptionD": "Со труба",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d9a9616ef9a1af45.png",
+      "imageAlt": "Како зборуваме со другарче?",
+      "audio": "audio/grade1/bd417e317c85e428.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/02143d5c0e10cb3b.png",
+        "OptionB": "illustrations/grade1/796fac1e62da49f9.png",
+        "OptionC": "illustrations/grade1/c202d974e426848c.png",
+        "OptionD": "illustrations/grade1/7cae712ef7d4c8a4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    },
+    {
+      "Question": "Како одиме покрај заспано бебе?",
+      "OptionA": "Со ѕвонче",
+      "OptionB": "Тропаме",
+      "OptionC": "Плескаме",
+      "OptionD": "Тивко",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/50e844e479e0fd52.png",
+      "imageAlt": "Како одиме покрај заспано бебе?",
+      "audio": "audio/grade1/e2f2b8165c205dea.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8a6ffe719e36db4e.png",
+        "OptionB": "illustrations/grade1/5e171dd5652954fb.png",
+        "OptionC": "illustrations/grade1/5a19995e8d66c6f2.png",
+        "OptionD": "illustrations/grade1/46a27b1efcf2efef.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 100
+      }
+    }
+  ]
+}

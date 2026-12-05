@@ -1,0 +1,850 @@
+{
+  "title": "Слушање и зборување",
+  "source": {
+    "book": "makedonski_1.pdf",
+    "year": 2022,
+    "printedPages": "11–66; 139, 141"
+  },
+  "Questions": [
+    {
+      "Question": "Кој зборува?",
+      "OptionA": "Девојчето",
+      "OptionB": "Момчето",
+      "OptionC": "Мачето",
+      "OptionD": "Кучето",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/180840c81c287de5.png",
+      "imageAlt": "Кој зборува?",
+      "audio": "audio/grade1/14f3c20d811c9866.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ee0b135f15fb093c.png",
+        "OptionB": "illustrations/grade1/1c225f891da7f9e1.png",
+        "OptionC": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionD": "illustrations/grade1/2f738ea02061949b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој внимателно слуша?",
+      "OptionA": "Вика",
+      "OptionB": "Слуша",
+      "OptionC": "Спие",
+      "OptionD": "Трча",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/c56b5437e5a1d81e.png",
+      "imageAlt": "Кој внимателно слуша?",
+      "audio": "audio/grade1/811652e257d443b9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/711b0789299b840a.png",
+        "OptionB": "illustrations/grade1/18f7e66cc553d860.png",
+        "OptionC": "illustrations/grade1/133d71a6e302b732.png",
+        "OptionD": "illustrations/grade1/6b0843953eb99aa1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 11
+      }
+    },
+    {
+      "Question": "Како бараме збор на час?",
+      "OptionA": "Спиеме",
+      "OptionB": "Викаме",
+      "OptionC": "Креваме рака",
+      "OptionD": "Се криеме",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c883ead7fef22928.png",
+      "imageAlt": "Како бараме збор на час?",
+      "audio": "audio/grade1/adb0105899d51692.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d36569072dbd9786.png",
+        "OptionB": "illustrations/grade1/e8900168b6563631.png",
+        "OptionC": "illustrations/grade1/d6e71a15ea2ae68a.png",
+        "OptionD": "illustrations/grade1/5107a107b63427c4.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Што правиме додека другарот зборува?",
+      "OptionA": "Трчаме",
+      "OptionB": "Тропаме",
+      "OptionC": "Пееме",
+      "OptionD": "Чекаме ред",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7905d16fced70966.png",
+      "imageAlt": "Што правиме додека другарот зборува?",
+      "audio": "audio/grade1/ec94f5fe058528fd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7e94df5c3232b485.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/e5be68499cf21fbe.png",
+        "OptionD": "illustrations/grade1/bf913dc6d48f8cd2.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Добиваш цвет. Што велиш?",
+      "OptionA": "Благодарам",
+      "OptionB": "Лека ноќ",
+      "OptionC": "Добро утро",
+      "OptionD": "Довидување",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/d23b053297b14549.png",
+      "imageAlt": "Добиваш цвет. Што велиш?",
+      "audio": "audio/grade1/3a835e92c24391df.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ce3a36fcf97f748a.png",
+        "OptionB": "illustrations/grade1/78619494fdf0a02e.png",
+        "OptionC": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionD": "illustrations/grade1/c54ea525cd007d02.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Ненамерно турна другар. Што велиш?",
+      "OptionA": "Повели",
+      "OptionB": "Извини",
+      "OptionC": "Добро утро",
+      "OptionD": "Лека ноќ",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/488a05e813db8bd8.png",
+      "imageAlt": "Ненамерно турна другар. Што велиш?",
+      "audio": "audio/grade1/b8ab394821b1f0ca.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6dbfd36ebb6f0b88.png",
+        "OptionB": "illustrations/grade1/3d7c4651d4abfd00.png",
+        "OptionC": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionD": "illustrations/grade1/d608c8a097114898.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Како се поздравуваме наутро?",
+      "OptionA": "Здраво",
+      "OptionB": "Довидување",
+      "OptionC": "Добро утро",
+      "OptionD": "Лека ноќ",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b27f967ee74e2207.png",
+      "imageAlt": "Како се поздравуваме наутро?",
+      "audio": "audio/grade1/ae332dba2ef1ea70.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/472712d349a1f2e6.png",
+        "OptionB": "illustrations/grade1/547e51bc0add39e0.png",
+        "OptionC": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionD": "illustrations/grade1/78619494fdf0a02e.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Си одиш дома. Како се поздравуваш?",
+      "OptionA": "Добро утро",
+      "OptionB": "Лека ноќ",
+      "OptionC": "Здраво",
+      "OptionD": "Довидување",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/179fb83e6e2636e2.png",
+      "imageAlt": "Си одиш дома. Како се поздравуваш?",
+      "audio": "audio/grade1/065003cd99580fb5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9e78760b520ff47e.png",
+        "OptionB": "illustrations/grade1/78619494fdf0a02e.png",
+        "OptionC": "illustrations/grade1/472712d349a1f2e6.png",
+        "OptionD": "illustrations/grade1/547e51bc0add39e0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Другар прашува како се викаш. Што кажуваш?",
+      "OptionA": "Своето име",
+      "OptionB": "Времето",
+      "OptionC": "Број на јаболка",
+      "OptionD": "Боја",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ddb77f7d8c1c1803.png",
+      "imageAlt": "Другар прашува како се викаш. Што кажуваш?",
+      "audio": "audio/grade1/ee91687c75772c8e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3e685aeb27a7805b.png",
+        "OptionB": "illustrations/grade1/d8711dc1dfa2d3e3.png",
+        "OptionC": "illustrations/grade1/3c825d8e30f69539.png",
+        "OptionD": "illustrations/grade1/e96e4416f64dba50.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Тешка сложувалка. Што правиш?",
+      "OptionA": "Ги фрлаш деловите",
+      "OptionB": "Бараш помош",
+      "OptionC": "Се туркаш",
+      "OptionD": "Ја газиш",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/b1c633d4f46a690e.png",
+      "imageAlt": "Тешка сложувалка. Што правиш?",
+      "audio": "audio/grade1/ba075dc81f5eab99.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6f479fea3064e0d1.png",
+        "OptionB": "illustrations/grade1/ecf027970efba943.png",
+        "OptionC": "illustrations/grade1/750ae9ee51cc668f.png",
+        "OptionD": "illustrations/grade1/34049a355751a9c8.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 38
+      }
+    },
+    {
+      "Question": "Што правиме пред јадење?",
+      "OptionA": "Се валкаме",
+      "OptionB": "Си легнуваме",
+      "OptionC": "Миеме раце",
+      "OptionD": "Скокаме во кал",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/c684ee0b10d33adb.png",
+      "imageAlt": "Што правиме пред јадење?",
+      "audio": "audio/grade1/e450a2608e0ab673.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0a4f04f551ddd9c5.png",
+        "OptionB": "illustrations/grade1/f1fa1798cea6623c.png",
+        "OptionC": "illustrations/grade1/51315a647ccafb89.png",
+        "OptionD": "illustrations/grade1/3cb520b0d663c3dc.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Што носиме кога врне?",
+      "OptionA": "Очила за сонце",
+      "OptionB": "Перница",
+      "OptionC": "Лопата",
+      "OptionD": "Чадор",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4810f08712badbd9.png",
+      "imageAlt": "Што носиме кога врне?",
+      "audio": "audio/grade1/6a75bfe50eac0a37.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/676dc6aaf39a6372.png",
+        "OptionB": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionC": "illustrations/grade1/bcb61d145f8cb019.png",
+        "OptionD": "illustrations/grade1/b09b8bf4e8e5eb0c.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Што ставаме во училишната чанта?",
+      "OptionA": "Книга",
+      "OptionB": "Тава",
+      "OptionC": "Чекан",
+      "OptionD": "Перница",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/560537a720a35cf9.png",
+      "imageAlt": "Што ставаме во училишната чанта?",
+      "audio": "audio/grade1/d59282bd2d5d2fe9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/93e0c73423564ae1.png",
+        "OptionB": "illustrations/grade1/ae9fda1af1e9a609.png",
+        "OptionC": "illustrations/grade1/1e1a5896d4c1778e.png",
+        "OptionD": "illustrations/grade1/d16ba1889c0899d4.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Што ни треба за миење заби?",
+      "OptionA": "Чешел",
+      "OptionB": "Четка за заби",
+      "OptionC": "Лажица",
+      "OptionD": "Боичка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/db418c71f7c628d4.png",
+      "imageAlt": "Што ни треба за миење заби?",
+      "audio": "audio/grade1/569d5af221723c93.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionB": "illustrations/grade1/984912eb24805544.png",
+        "OptionC": "illustrations/grade1/1e3f400deeb13741.png",
+        "OptionD": "illustrations/grade1/c0610474dab16e7f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Свети црвено. Што правиме?",
+      "OptionA": "Трчаме",
+      "OptionB": "Играме топка",
+      "OptionC": "Чекаме",
+      "OptionD": "Возиме велосипед",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b81735a4bf7e592d.png",
+      "imageAlt": "Свети црвено. Што правиме?",
+      "audio": "audio/grade1/58bbfada1407c7da.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4188aee8104f4e3b.png",
+        "OptionB": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionC": "illustrations/grade1/93c84032d16277b8.png",
+        "OptionD": "illustrations/grade1/1b57138ab0db18fa.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Која стрелка покажува налево?",
+      "OptionA": "Надолу",
+      "OptionB": "Нагоре",
+      "OptionC": "Надесно",
+      "OptionD": "Налево",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/eccb4df2028ab167.png",
+      "imageAlt": "Која стрелка покажува налево?",
+      "audio": "audio/grade1/1214b212354dccea.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3c81558fed674290.png",
+        "OptionB": "illustrations/grade1/91bd1d5179a104ca.png",
+        "OptionC": "illustrations/grade1/28e09594b8f8b3bd.png",
+        "OptionD": "illustrations/grade1/ec620dba1497e11c.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Што е над куќата?",
+      "OptionA": "Облак",
+      "OptionB": "Риба",
+      "OptionC": "Чевел",
+      "OptionD": "Стол",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/38756f22891b7396.png",
+      "imageAlt": "Што е над куќата?",
+      "audio": "audio/grade1/9fd098891e3a652e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/21e1cd7b3eb056ad.png",
+        "OptionB": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Што е меѓу децата?",
+      "OptionA": "Топка",
+      "OptionB": "Мече",
+      "OptionC": "Книга",
+      "OptionD": "Куче",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/1e2d89656b8c5b0a.png",
+      "imageAlt": "Што е меѓу децата?",
+      "audio": "audio/grade1/f4df9c5e93989452.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionB": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionC": "illustrations/grade1/93e0c73423564ae1.png",
+        "OptionD": "illustrations/grade1/2f738ea02061949b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 38
+      }
+    },
+    {
+      "Question": "Кое животно е во водата?",
+      "OptionA": "Мачка",
+      "OptionB": "Куче",
+      "OptionC": "Риба",
+      "OptionD": "Птица",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d64eab1a600bbc39.png",
+      "imageAlt": "Кое животно е во водата?",
+      "audio": "audio/grade1/7d7516fcda067c69.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionB": "illustrations/grade1/2f738ea02061949b.png",
+        "OptionC": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionD": "illustrations/grade1/46c2bd4c0590c90d.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 41
+      }
+    },
+    {
+      "Question": "Која чинија е празна?",
+      "OptionA": "Со јаболко",
+      "OptionB": "Со леб",
+      "OptionC": "Со морков",
+      "OptionD": "Празна",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/597d9c62678253d5.png",
+      "imageAlt": "Која чинија е празна?",
+      "audio": "audio/grade1/7279a3478e996ac0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2541e1d2682062cc.png",
+        "OptionB": "illustrations/grade1/24d4050f5dda4c28.png",
+        "OptionC": "illustrations/grade1/93119e81354acb75.png",
+        "OptionD": "illustrations/grade1/b5ef4ef410557ab8.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Какво е лицето?",
+      "OptionA": "Весело",
+      "OptionB": "Тажно",
+      "OptionC": "Исплашено",
+      "OptionD": "Луто",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/594e98804caa7e59.png",
+      "imageAlt": "Какво е лицето?",
+      "audio": "audio/grade1/4cdccc0ce4b9baec.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11316fbdf99cea78.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionD": "illustrations/grade1/4dbb3d7f1c26617b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Какво е лицето?",
+      "OptionA": "Весело",
+      "OptionB": "Тажно",
+      "OptionC": "Исплашено",
+      "OptionD": "Луто",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/bf1b761f7e1f4528.png",
+      "imageAlt": "Какво е лицето?",
+      "audio": "audio/grade1/4cdccc0ce4b9baec.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11316fbdf99cea78.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionD": "illustrations/grade1/4dbb3d7f1c26617b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Какво е лицето?",
+      "OptionA": "Весело",
+      "OptionB": "Тажно",
+      "OptionC": "Исплашено",
+      "OptionD": "Луто",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ab5935d07640b371.png",
+      "imageAlt": "Какво е лицето?",
+      "audio": "audio/grade1/4cdccc0ce4b9baec.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11316fbdf99cea78.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionD": "illustrations/grade1/4dbb3d7f1c26617b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Какво е лицето?",
+      "OptionA": "Весело",
+      "OptionB": "Тажно",
+      "OptionC": "Исплашено",
+      "OptionD": "Луто",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/53c4b93212a3fc41.png",
+      "imageAlt": "Какво е лицето?",
+      "audio": "audio/grade1/4cdccc0ce4b9baec.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/11316fbdf99cea78.png",
+        "OptionB": "illustrations/grade1/7a5f2bb74fc1a66f.png",
+        "OptionC": "illustrations/grade1/bf383b19fcee2a63.png",
+        "OptionD": "illustrations/grade1/4dbb3d7f1c26617b.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Другарчето плаче. Како помагаш?",
+      "OptionA": "Го тешиш",
+      "OptionB": "Му се смееш",
+      "OptionC": "Земаш играчка",
+      "OptionD": "Го туркаш",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/ded7af760dcd566c.png",
+      "imageAlt": "Другарчето плаче. Како помагаш?",
+      "audio": "audio/grade1/fc2a47f94d22c4ff.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/50fda19da2a3ce58.png",
+        "OptionB": "illustrations/grade1/bb527a921e2fee15.png",
+        "OptionC": "illustrations/grade1/d3d6d0d8843610b6.png",
+        "OptionD": "illustrations/grade1/750ae9ee51cc668f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Двајца сакаат една играчка. Што избирате?",
+      "OptionA": "Ја кршиме",
+      "OptionB": "Играме наизменично",
+      "OptionC": "Ја фрламе",
+      "OptionD": "Се туркаме",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/bd96a8a9883d3a77.png",
+      "imageAlt": "Двајца сакаат една играчка. Што избирате?",
+      "audio": "audio/grade1/d70e69f13c75a142.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1d53208c918310a4.png",
+        "OptionB": "illustrations/grade1/f7152abb37d931dd.png",
+        "OptionC": "illustrations/grade1/24aad612b5524093.png",
+        "OptionD": "illustrations/grade1/750ae9ee51cc668f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кое животно е највисоко?",
+      "OptionA": "Глушец",
+      "OptionB": "Желка",
+      "OptionC": "Жирафа",
+      "OptionD": "Зајак",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/cd5ad0a71ad366d6.png",
+      "imageAlt": "Кое животно е највисоко?",
+      "audio": "audio/grade1/4b688d67de92293f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b6990794cfa07374.png",
+        "OptionB": "illustrations/grade1/12ee06d6f927cd09.png",
+        "OptionC": "illustrations/grade1/912925ce1d6d0852.png",
+        "OptionD": "illustrations/grade1/6fc15659674daac0.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Која форма е црвена и тркалезна?",
+      "OptionA": "Син квадрат",
+      "OptionB": "Жолта ѕвезда",
+      "OptionC": "Црвен триаголник",
+      "OptionD": "Црвен круг",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e9705e03b80b0bdf.png",
+      "imageAlt": "Која форма е црвена и тркалезна?",
+      "audio": "audio/grade1/2e33e25505b49476.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/314088c07d5f9bba.png",
+        "OptionB": "illustrations/grade1/061e5a8b68359f17.png",
+        "OptionC": "illustrations/grade1/2d1a4356f562dc1e.png",
+        "OptionD": "illustrations/grade1/e96e4416f64dba50.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Кое животно лае?",
+      "OptionA": "Куче",
+      "OptionB": "Маче",
+      "OptionC": "Крава",
+      "OptionD": "Жаба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f802ea30bc9e56aa.png",
+      "imageAlt": "Кое животно лае?",
+      "audio": "audio/grade1/9ac0d58ba5a781f6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2f738ea02061949b.png",
+        "OptionB": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionC": "illustrations/grade1/d16199bfc4104ece.png",
+        "OptionD": "illustrations/grade1/1ebe6254773ff893.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што може да ѕвони?",
+      "OptionA": "Перница",
+      "OptionB": "Ѕвонче",
+      "OptionC": "Чевел",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/731b4ddfcf88d79e.png",
+      "imageAlt": "Што може да ѕвони?",
+      "audio": "audio/grade1/81e3aa1389bccfcb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionB": "illustrations/grade1/a250ea03d2f518ec.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/93e0c73423564ae1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 141
+      }
+    },
+    {
+      "Question": "Како зборуваме во библиотека?",
+      "OptionA": "Викаме",
+      "OptionB": "Тропаме",
+      "OptionC": "Тивко",
+      "OptionD": "Свириме",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e638310d097b1c21.png",
+      "imageAlt": "Како зборуваме во библиотека?",
+      "audio": "audio/grade1/fc94b3d61940c232.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e8900168b6563631.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/b89c93dfff85b8af.png",
+        "OptionD": "illustrations/grade1/2ae36fca59d0e929.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Што правиме кога не разбираме?",
+      "OptionA": "Спиеме",
+      "OptionB": "Кинеме книга",
+      "OptionC": "Се туркаме",
+      "OptionD": "Прашуваме",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/22c23dcbf5ee19c5.png",
+      "imageAlt": "Што правиме кога не разбираме?",
+      "audio": "audio/grade1/b6e5e95a14707775.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d36569072dbd9786.png",
+        "OptionB": "illustrations/grade1/d0158c2cd914a631.png",
+        "OptionC": "illustrations/grade1/750ae9ee51cc668f.png",
+        "OptionD": "illustrations/grade1/9efef6a7c0fae700.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Стави книга во чантата.",
+      "OptionA": "Книга во чанта",
+      "OptionB": "Книга во корпа",
+      "OptionC": "Чанта во кревет",
+      "OptionD": "Топка во чанта",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f1ffe6c817af75a9.png",
+      "imageAlt": "Стави книга во чантата.",
+      "audio": "audio/grade1/b6c0b0be8e8ef169.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f1ffe6c817af75a9.png",
+        "OptionB": "illustrations/grade1/452dcce728d2e533.png",
+        "OptionC": "illustrations/grade1/8f243ad7f6165cdc.png",
+        "OptionD": "illustrations/grade1/ca9fc8b04825fc55.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Играта заврши. Што правиме со коцките?",
+      "OptionA": "Расфрламе",
+      "OptionB": "Собираме",
+      "OptionC": "Криеме во чевли",
+      "OptionD": "Фрламе надвор",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/448d728aee744f90.png",
+      "imageAlt": "Играта заврши. Што правиме со коцките?",
+      "audio": "audio/grade1/ce1275b0c94151a4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/caf8592db51ba99d.png",
+        "OptionB": "illustrations/grade1/795f7ae304c19f04.png",
+        "OptionC": "illustrations/grade1/3c5f207b9aad9c0b.png",
+        "OptionD": "illustrations/grade1/fac6c254a622b9f7.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Не го гледаш родителот во продавница. Кој помага?",
+      "OptionA": "Играчка",
+      "OptionB": "Маче",
+      "OptionC": "Вработен",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/fc8db20af2e8375a.png",
+      "imageAlt": "Не го гледаш родителот во продавница. Кој помага?",
+      "audio": "audio/grade1/5fdea5f8255730a0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionB": "illustrations/grade1/9a4f979411357b55.png",
+        "OptionC": "illustrations/grade1/a5118b5fdc4621a7.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Кој предмет служи за седење?",
+      "OptionA": "Светилка",
+      "OptionB": "Часовник",
+      "OptionC": "Цвет",
+      "OptionD": "Стол",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/b72158b878dc4dfe.png",
+      "imageAlt": "Кој предмет служи за седење?",
+      "audio": "audio/grade1/22cfd4767b596c3f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/84e4fa534b48ef2e.png",
+        "OptionB": "illustrations/grade1/a0fd5b804eceb029.png",
+        "OptionC": "illustrations/grade1/dc01880f7a31c96e.png",
+        "OptionD": "illustrations/grade1/1ed13dd1c697640f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Чашата е празна. Како ја полниме?",
+      "OptionA": "Тураме вода",
+      "OptionB": "Ја превртуваме",
+      "OptionC": "Бришеме маса",
+      "OptionD": "Ја криеме",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/fa6cfd4a5ae3d00d.png",
+      "imageAlt": "Чашата е празна. Како ја полниме?",
+      "audio": "audio/grade1/d15bcdaefbf239d9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1cdf3d6522b3e475.png",
+        "OptionB": "illustrations/grade1/4552451c7caeb02d.png",
+        "OptionC": "illustrations/grade1/6427d27e9eb2443a.png",
+        "OptionD": "illustrations/grade1/5cad061f42bfe5f6.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Што ја однесе шапката?",
+      "OptionA": "Дождот",
+      "OptionB": "Ветерот",
+      "OptionC": "Снегот",
+      "OptionD": "Сонцето",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/afef781bf3cdd3a9.png",
+      "imageAlt": "Што ја однесе шапката?",
+      "audio": "audio/grade1/6f6ce893091c2bc2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/82abf4c0604e0fbc.png",
+        "OptionB": "illustrations/grade1/cc2353463a4e8a8b.png",
+        "OptionC": "illustrations/grade1/e4c680742b27dfa7.png",
+        "OptionD": "illustrations/grade1/a8619dafc20fd0c3.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Што прави детето?",
+      "OptionA": "Црта",
+      "OptionB": "Спие",
+      "OptionC": "Полева растение",
+      "OptionD": "Јаде",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/e5e0a36d01837ce5.png",
+      "imageAlt": "Што прави детето?",
+      "audio": "audio/grade1/a8203df5f805d7f8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e77321e9521a8b49.png",
+        "OptionB": "illustrations/grade1/f1fa1798cea6623c.png",
+        "OptionC": "illustrations/grade1/60b3c71e07ffdca9.png",
+        "OptionD": "illustrations/grade1/b5ef4ef410557ab8.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Наставникот објаснува. Кој слуша?",
+      "OptionA": "Свири",
+      "OptionB": "Трча",
+      "OptionC": "Спие",
+      "OptionD": "Гледа и слуша",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/548268fd31284823.png",
+      "imageAlt": "Наставникот објаснува. Кој слуша?",
+      "audio": "audio/grade1/eedb1cec225c54d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/334844ce72078832.png",
+        "OptionB": "illustrations/grade1/6b0843953eb99aa1.png",
+        "OptionC": "illustrations/grade1/133d71a6e302b732.png",
+        "OptionD": "illustrations/grade1/1d5e1de34cda3b71.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 11
+      }
+    }
+  ]
+}

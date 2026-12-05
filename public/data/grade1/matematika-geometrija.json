@@ -1,0 +1,850 @@
+{
+  "title": "Геометрија",
+  "source": {
+    "book": "matematika_1.pdf",
+    "year": 2022,
+    "printedPages": "9–39; 138–139"
+  },
+  "Questions": [
+    {
+      "Question": "Кој облик е ист?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7c5fe4e22d30d6fd.png",
+      "imageAlt": "Кој облик е ист?",
+      "audio": "audio/grade1/060532402efa6a1d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Кој облик е ист?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ec8635de1490b8ea.png",
+      "imageAlt": "Кој облик е ист?",
+      "audio": "audio/grade1/060532402efa6a1d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Кој облик е ист?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/7dc76ecafa7c6998.png",
+      "imageAlt": "Кој облик е ист?",
+      "audio": "audio/grade1/060532402efa6a1d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Кој облик е ист?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/de927e931fccbc09.png",
+      "imageAlt": "Кој облик е ист?",
+      "audio": "audio/grade1/060532402efa6a1d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Каков облик има топката?",
+      "OptionA": "Топка",
+      "OptionB": "Коцка",
+      "OptionC": "Цилиндар",
+      "OptionD": "Конус",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/3b88a7bf98c2192e.png",
+      "imageAlt": "Каков облик има топката?",
+      "audio": "audio/grade1/666b43babde7d372.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a09926a730b9812b.png",
+        "OptionB": "illustrations/grade1/203e94b902b34b37.png",
+        "OptionC": "illustrations/grade1/de13cfdfd39ba1bf.png",
+        "OptionD": "illustrations/grade1/1f89c5c3a554fe6f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Каков облик има кутијата?",
+      "OptionA": "Топка",
+      "OptionB": "Коцка",
+      "OptionC": "Цилиндар",
+      "OptionD": "Конус",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/56b31f58f657f2be.png",
+      "imageAlt": "Каков облик има кутијата?",
+      "audio": "audio/grade1/561b765b9f6d85fd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a09926a730b9812b.png",
+        "OptionB": "illustrations/grade1/203e94b902b34b37.png",
+        "OptionC": "illustrations/grade1/de13cfdfd39ba1bf.png",
+        "OptionD": "illustrations/grade1/1f89c5c3a554fe6f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Каков облик има конзервата?",
+      "OptionA": "Топка",
+      "OptionB": "Коцка",
+      "OptionC": "Цилиндар",
+      "OptionD": "Конус",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ede076adf29c779e.png",
+      "imageAlt": "Каков облик има конзервата?",
+      "audio": "audio/grade1/ccb2ad9c72fceec5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a09926a730b9812b.png",
+        "OptionB": "illustrations/grade1/203e94b902b34b37.png",
+        "OptionC": "illustrations/grade1/de13cfdfd39ba1bf.png",
+        "OptionD": "illustrations/grade1/1f89c5c3a554fe6f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Каков облик има корнетот?",
+      "OptionA": "Топка",
+      "OptionB": "Коцка",
+      "OptionC": "Цилиндар",
+      "OptionD": "Конус",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/e561007688e0c583.png",
+      "imageAlt": "Каков облик има корнетот?",
+      "audio": "audio/grade1/110d348c43fd560c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a09926a730b9812b.png",
+        "OptionB": "illustrations/grade1/203e94b902b34b37.png",
+        "OptionC": "illustrations/grade1/de13cfdfd39ba1bf.png",
+        "OptionD": "illustrations/grade1/1f89c5c3a554fe6f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Колку агли има?",
+      "OptionA": "0",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0291f600b9e41ff5.png",
+      "imageAlt": "Колку агли има?",
+      "audio": "audio/grade1/5428c8c7cea56f6d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Колку агли има?",
+      "OptionA": "0",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/5869ccd2753e6414.png",
+      "imageAlt": "Колку агли има?",
+      "audio": "audio/grade1/5428c8c7cea56f6d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Колку агли има?",
+      "OptionA": "0",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/6df707022da8b2dc.png",
+      "imageAlt": "Колку агли има?",
+      "audio": "audio/grade1/5428c8c7cea56f6d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Колку агли има?",
+      "OptionA": "5",
+      "OptionB": "0",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d6837fa7807c0769.png",
+      "imageAlt": "Колку агли има?",
+      "audio": "audio/grade1/5428c8c7cea56f6d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Која линија е иста?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/145dea4abefd6de0.png",
+      "imageAlt": "Која линија е иста?",
+      "audio": "audio/grade1/cc20715566d3624c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/145dea4abefd6de0.png",
+        "OptionB": "illustrations/grade1/8f715e34ce58d4da.png",
+        "OptionC": "illustrations/grade1/95128d7b2f07f128.png",
+        "OptionD": "illustrations/grade1/a8209bc0262f366b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Која линија е иста?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/8f715e34ce58d4da.png",
+      "imageAlt": "Која линија е иста?",
+      "audio": "audio/grade1/cc20715566d3624c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/145dea4abefd6de0.png",
+        "OptionB": "illustrations/grade1/8f715e34ce58d4da.png",
+        "OptionC": "illustrations/grade1/95128d7b2f07f128.png",
+        "OptionD": "illustrations/grade1/a8209bc0262f366b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Која линија е иста?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/95128d7b2f07f128.png",
+      "imageAlt": "Која линија е иста?",
+      "audio": "audio/grade1/cc20715566d3624c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/145dea4abefd6de0.png",
+        "OptionB": "illustrations/grade1/8f715e34ce58d4da.png",
+        "OptionC": "illustrations/grade1/95128d7b2f07f128.png",
+        "OptionD": "illustrations/grade1/a8209bc0262f366b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Која линија е иста?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a8209bc0262f366b.png",
+      "imageAlt": "Која линија е иста?",
+      "audio": "audio/grade1/cc20715566d3624c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/145dea4abefd6de0.png",
+        "OptionB": "illustrations/grade1/8f715e34ce58d4da.png",
+        "OptionC": "illustrations/grade1/95128d7b2f07f128.png",
+        "OptionD": "illustrations/grade1/a8209bc0262f366b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој е над куќата?",
+      "OptionA": "☀️",
+      "OptionB": "🍎",
+      "OptionC": "🐱",
+      "OptionD": "🐶",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f849439356654a54.png",
+      "imageAlt": "Кој е над куќата?",
+      "audio": "audio/grade1/41bec1dc3f64f012.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ac8b8996c1f46871.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionD": "illustrations/grade1/1cd0e15855c01a7c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е под куќата?",
+      "OptionA": "☀️",
+      "OptionB": "🍎",
+      "OptionC": "🐱",
+      "OptionD": "🐶",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f849439356654a54.png",
+      "imageAlt": "Кој е под куќата?",
+      "audio": "audio/grade1/ff4303e74b03a41c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ac8b8996c1f46871.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionD": "illustrations/grade1/1cd0e15855c01a7c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е лево од куќата?",
+      "OptionA": "☀️",
+      "OptionB": "🍎",
+      "OptionC": "🐱",
+      "OptionD": "🐶",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/f849439356654a54.png",
+      "imageAlt": "Кој е лево од куќата?",
+      "audio": "audio/grade1/20f6cd6209ce3341.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ac8b8996c1f46871.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionD": "illustrations/grade1/1cd0e15855c01a7c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е десно од куќата?",
+      "OptionA": "☀️",
+      "OptionB": "🍎",
+      "OptionC": "🐱",
+      "OptionD": "🐶",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f849439356654a54.png",
+      "imageAlt": "Кој е десно од куќата?",
+      "audio": "audio/grade1/95ec370c1e6d92de.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ac8b8996c1f46871.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionD": "illustrations/grade1/1cd0e15855c01a7c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е внатре во кругот?",
+      "OptionA": "🦆",
+      "OptionB": "🐱",
+      "OptionC": "🐶",
+      "OptionD": "🍎",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/8e5dc74b878fc73b.png",
+      "imageAlt": "Кој е внатре во кругот?",
+      "audio": "audio/grade1/2ae0c41a5e7731a1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/abf3370ab15dd18d.png",
+        "OptionB": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionC": "illustrations/grade1/1cd0e15855c01a7c.png",
+        "OptionD": "illustrations/grade1/56af002d0cf038ca.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е надвор од кругот?",
+      "OptionA": "🐱",
+      "OptionB": "🐶",
+      "OptionC": "🍎",
+      "OptionD": "🦆",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/286128f2b79769ad.png",
+      "imageAlt": "Кој е надвор од кругот?",
+      "audio": "audio/grade1/d7a46570591bba15.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionB": "illustrations/grade1/1cd0e15855c01a7c.png",
+        "OptionC": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionD": "illustrations/grade1/abf3370ab15dd18d.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е во средината?",
+      "OptionA": "🐶",
+      "OptionB": "🐦",
+      "OptionC": "🐱",
+      "OptionD": "🍎",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/ca911ed91f41f432.png",
+      "imageAlt": "Кој е во средината?",
+      "audio": "audio/grade1/567cec998731762b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1cd0e15855c01a7c.png",
+        "OptionB": "illustrations/grade1/47d989b5ab2e08c0.png",
+        "OptionC": "illustrations/grade1/d821edd1d2704bfb.png",
+        "OptionD": "illustrations/grade1/56af002d0cf038ca.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој е најблиску до куќата?",
+      "OptionA": "🐶",
+      "OptionB": "🍎",
+      "OptionC": "🐦",
+      "OptionD": "🐱",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a44d324b5ae2c335.png",
+      "imageAlt": "Кој е најблиску до куќата?",
+      "audio": "audio/grade1/279792391666749f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1cd0e15855c01a7c.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/47d989b5ab2e08c0.png",
+        "OptionD": "illustrations/grade1/d821edd1d2704bfb.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Кој облик продолжува?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/8ef0631b6131fbf7.png",
+      "imageAlt": "Кој облик продолжува?",
+      "audio": "audio/grade1/11fb4e548c99e1a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој облик продолжува?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/54cd918f794fbae7.png",
+      "imageAlt": "Кој облик продолжува?",
+      "audio": "audio/grade1/11fb4e548c99e1a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c27202ef6f8073cc.png",
+        "OptionB": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionC": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionD": "illustrations/grade1/4b5c0c5e5bc9ce77.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој облик продолжува?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Триаголник",
+      "OptionD": "Правоаголник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/63a234b2a0d981c9.png",
+      "imageAlt": "Кој облик продолжува?",
+      "audio": "audio/grade1/11fb4e548c99e1a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionB": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionC": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionD": "illustrations/grade1/c27202ef6f8073cc.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој облик продолжува?",
+      "OptionA": "Квадрат",
+      "OptionB": "Триаголник",
+      "OptionC": "Правоаголник",
+      "OptionD": "Круг",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/6b28673fe8ca51af.png",
+      "imageAlt": "Кој облик продолжува?",
+      "audio": "audio/grade1/11fb4e548c99e1a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionB": "illustrations/grade1/4b5c0c5e5bc9ce77.png",
+        "OptionC": "illustrations/grade1/c27202ef6f8073cc.png",
+        "OptionD": "illustrations/grade1/b4b4e4bc85a3eefa.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Доврши ја огледалната слика.",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/67da4ac68bd85e9f.png",
+      "imageAlt": "Доврши ја огледалната слика.",
+      "audio": "audio/grade1/342b6905d34c059d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5fa9fd48c577da35.png",
+        "OptionB": "illustrations/grade1/1b6322bf42777200.png",
+        "OptionC": "illustrations/grade1/581e3ad1e9eee507.png",
+        "OptionD": "illustrations/grade1/46d146aaaa520ac8.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Доврши ја огледалната слика.",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/6719d723716c2cd4.png",
+      "imageAlt": "Доврши ја огледалната слика.",
+      "audio": "audio/grade1/342b6905d34c059d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ddfe2bba6c57c7ae.png",
+        "OptionB": "illustrations/grade1/3a93cf7cee98d834.png",
+        "OptionC": "illustrations/grade1/6dfafc9da59f6fb7.png",
+        "OptionD": "illustrations/grade1/4cee2d9ddea6f63a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Доврши ја огледалната слика.",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/9e387606c5976c91.png",
+      "imageAlt": "Доврши ја огледалната слика.",
+      "audio": "audio/grade1/342b6905d34c059d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/562f1469ec015ced.png",
+        "OptionB": "illustrations/grade1/559a3f160be2949e.png",
+        "OptionC": "illustrations/grade1/cc7247e73adc7e6f.png",
+        "OptionD": "illustrations/grade1/94b9144e6a402bef.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Доврши ја огледалната слика.",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7ccde7341dc40185.png",
+      "imageAlt": "Доврши ја огледалната слика.",
+      "audio": "audio/grade1/342b6905d34c059d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cace1c4c3955a085.png",
+        "OptionB": "illustrations/grade1/3bb1c88ca4d6cb8a.png",
+        "OptionC": "illustrations/grade1/e7897a2eb684b1a4.png",
+        "OptionD": "illustrations/grade1/b504dab2ba9c8fbf.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој круг е најголем?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/726230b7758c5430.png",
+      "imageAlt": "Кој круг е најголем?",
+      "audio": "audio/grade1/2fc50e88e9179dcb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c71128e106a56e62.png",
+        "OptionB": "illustrations/grade1/fa0f669329d1034d.png",
+        "OptionC": "illustrations/grade1/b73a2025f874bf26.png",
+        "OptionD": "illustrations/grade1/e40349e0df547fa3.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Кој квадрат е најмал?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/c92d226ca1b0d729.png",
+      "imageAlt": "Кој квадрат е најмал?",
+      "audio": "audio/grade1/e488b45c469956a6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ebd370a703993c92.png",
+        "OptionB": "illustrations/grade1/eac5f9bccf1879c7.png",
+        "OptionC": "illustrations/grade1/633abc9c42aa24d0.png",
+        "OptionD": "illustrations/grade1/11bdd1f85526dde4.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Која лента е најдолга?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/4b239a0a43c1f512.png",
+      "imageAlt": "Која лента е најдолга?",
+      "audio": "audio/grade1/85f9317588481e40.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c53e9f00ec98c2dd.png",
+        "OptionB": "illustrations/grade1/a2107dce93a14ccb.png",
+        "OptionC": "illustrations/grade1/41638a482435384c.png",
+        "OptionD": "illustrations/grade1/0a22a0ceb608fa69.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "Кој облик е покривот?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/9ca0546b0862bc35.png",
+      "imageAlt": "Кој облик е покривот?",
+      "audio": "audio/grade1/30810c5181874384.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c27202ef6f8073cc.png",
+        "OptionB": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionC": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionD": "illustrations/grade1/4b5c0c5e5bc9ce77.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Колку триаголници има?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/697b32a5861a7d56.png",
+      "imageAlt": "Колку триаголници има?",
+      "audio": "audio/grade1/f305490a5ea04835.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/aae397a7d819cae5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој облик нема агли?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ab65896fae965ccc.png",
+      "imageAlt": "Кој облик нема агли?",
+      "audio": "audio/grade1/396efd52cf949371.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c27202ef6f8073cc.png",
+        "OptionB": "illustrations/grade1/b4b4e4bc85a3eefa.png",
+        "OptionC": "illustrations/grade1/e8ab07541ff2c0fa.png",
+        "OptionD": "illustrations/grade1/4b5c0c5e5bc9ce77.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Колку коцки има?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/1184734145d19b20.png",
+      "imageAlt": "Колку коцки има?",
+      "audio": "audio/grade1/a2ed30c579cd265b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/be597948c1201002.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Во која насока е цветот?",
+      "OptionA": "Горе",
+      "OptionB": "Долу",
+      "OptionC": "Лево",
+      "OptionD": "Десно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c5fa064e4f8b88bb.png",
+      "imageAlt": "Во која насока е цветот?",
+      "audio": "audio/grade1/d346adb1a6adfc5d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7e6137f7fb0a9145.png",
+        "OptionB": "illustrations/grade1/8786aa228342361d.png",
+        "OptionC": "illustrations/grade1/e8f4599ffdc73c9f.png",
+        "OptionD": "illustrations/grade1/1e9a59e27d6df2c4.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 16
+      }
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import { livingWorldGameDetails, natureTopics, readNatureProgress } from "./natu
 import { matterLabGameDetails, matterTopics, readMatterProgress } from "./matterLab";
 import { soundStudioGameDetails, soundTopics, readSoundProgress } from "./soundStudio";
 import { sparkWorkshopGameDetails, sparkTopics, readSparkProgress } from "./sparkWorkshop";
+import { firstGradePlayGames, isFirstGradePlayGame, readPlayroomProgress } from "./firstGradePlay";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -61,11 +62,12 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (isFirstGradePlayGame(game)) return readPlayroomProgress(game.id);
   if (game.id === "spark-workshop") {
     const saved = readSparkProgress();
     return { active: !!saved.active && saved.completed.length < sparkTopics.length, completed: saved.completed.length === sparkTopics.length };

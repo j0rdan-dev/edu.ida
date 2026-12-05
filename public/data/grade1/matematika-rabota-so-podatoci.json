@@ -1,0 +1,850 @@
+{
+  "title": "Работа со податоци",
+  "source": {
+    "book": "matematika_1.pdf",
+    "year": 2022,
+    "printedPages": "156–158"
+  },
+  "Questions": [
+    {
+      "Question": "Колку 🍎 има?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/7b749a436f641897.png",
+      "imageAlt": "Колку 🍎 има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍐 има?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/691dc44aa40efe9c.png",
+      "imageAlt": "Колку 🍐 има?",
+      "audio": "audio/grade1/5a0c334c11e2e48e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍌 има?",
+      "OptionA": "0",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/cd6067976fe41f5c.png",
+      "imageAlt": "Колку 🍌 има?",
+      "audio": "audio/grade1/57c711cb40b44886.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/aae397a7d819cae5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍊 има?",
+      "OptionA": "2",
+      "OptionB": "0",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/eaff6afa1672226d.png",
+      "imageAlt": "Колку 🍊 има?",
+      "audio": "audio/grade1/0e6f8075f32b503f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/91f2a09294d1e1b7.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/be597948c1201002.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 има?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/8dea0feb4cbc072d.png",
+      "imageAlt": "Колку 🍎 има?",
+      "audio": "audio/grade1/cbc9c56a7b229cac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionD": "illustrations/grade1/7ac30173362a053c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што има најмногу?",
+      "OptionA": "🍎",
+      "OptionB": "🍐",
+      "OptionC": "🍌",
+      "OptionD": "🍊",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/dd4e891a7f5e0efd.png",
+      "imageAlt": "Што има најмногу?",
+      "audio": "audio/grade1/16f98b0270c7a13c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionB": "illustrations/grade1/20f99ee05732e3fa.png",
+        "OptionC": "illustrations/grade1/364e6a1067a64f57.png",
+        "OptionD": "illustrations/grade1/cd478194493a305b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што има најмалку?",
+      "OptionA": "🍊",
+      "OptionB": "🍎",
+      "OptionC": "🍐",
+      "OptionD": "🍌",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/446b888cae046343.png",
+      "imageAlt": "Што има најмалку?",
+      "audio": "audio/grade1/bb9c52e62ec148ba.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cd478194493a305b.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/20f99ee05732e3fa.png",
+        "OptionD": "illustrations/grade1/364e6a1067a64f57.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што има најмногу?",
+      "OptionA": "🍊",
+      "OptionB": "🍎",
+      "OptionC": "🍐",
+      "OptionD": "🍌",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/aabc3d3f095eaff9.png",
+      "imageAlt": "Што има најмногу?",
+      "audio": "audio/grade1/16f98b0270c7a13c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cd478194493a305b.png",
+        "OptionB": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionC": "illustrations/grade1/20f99ee05732e3fa.png",
+        "OptionD": "illustrations/grade1/364e6a1067a64f57.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што има најмалку?",
+      "OptionA": "🍌",
+      "OptionB": "🍊",
+      "OptionC": "🍎",
+      "OptionD": "🍐",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/40d9766e8cbc1a4a.png",
+      "imageAlt": "Што има најмалку?",
+      "audio": "audio/grade1/bb9c52e62ec148ba.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/364e6a1067a64f57.png",
+        "OptionB": "illustrations/grade1/cd478194493a305b.png",
+        "OptionC": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionD": "illustrations/grade1/20f99ee05732e3fa.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што има најмногу?",
+      "OptionA": "🍌",
+      "OptionB": "🍊",
+      "OptionC": "🍎",
+      "OptionD": "🍐",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/6b2f797d1fcbf7af.png",
+      "imageAlt": "Што има најмногу?",
+      "audio": "audio/grade1/16f98b0270c7a13c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/364e6a1067a64f57.png",
+        "OptionB": "illustrations/grade1/cd478194493a305b.png",
+        "OptionC": "illustrations/grade1/56af002d0cf038ca.png",
+        "OptionD": "illustrations/grade1/20f99ee05732e3fa.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку повеќе 🍎 од 🍐 има?",
+      "OptionA": "2",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/abac7a40bc7299a4.png",
+      "imageAlt": "Колку повеќе 🍎 од 🍐 има?",
+      "audio": "audio/grade1/f519051cfd8d86cc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку повеќе 🍎 од 🍐 има?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/04ddf015c0e5ac30.png",
+      "imageAlt": "Колку повеќе 🍎 од 🍐 има?",
+      "audio": "audio/grade1/f519051cfd8d86cc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/db66fbe63eaa2396.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку повеќе 🍎 од 🍐 има?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/93c3f32f1b0a11f9.png",
+      "imageAlt": "Колку повеќе 🍎 од 🍐 има?",
+      "audio": "audio/grade1/f519051cfd8d86cc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionB": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionC": "illustrations/grade1/be597948c1201002.png",
+        "OptionD": "illustrations/grade1/8dcff6f425cab123.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку повеќе 🍎 од 🍐 има?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/1bbf62bae183b153.png",
+      "imageAlt": "Колку повеќе 🍎 од 🍐 има?",
+      "audio": "audio/grade1/f519051cfd8d86cc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionC": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionD": "illustrations/grade1/be597948c1201002.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку повеќе 🍎 од 🍐 има?",
+      "OptionA": "4",
+      "OptionB": "7",
+      "OptionC": "5",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/410f9d36f663ae2b.png",
+      "imageAlt": "Колку повеќе 🍎 од 🍐 има?",
+      "audio": "audio/grade1/f519051cfd8d86cc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionB": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionC": "illustrations/grade1/89b0ed6a8771c94b.png",
+        "OptionD": "illustrations/grade1/c92b462cd3eb1910.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 и 🍐 има заедно?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/2d3d0e38e1af6fe5.png",
+      "imageAlt": "Колку 🍎 и 🍐 има заедно?",
+      "audio": "audio/grade1/5c2b12fa42407183.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 и 🍐 има заедно?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/6db318ac3e34d585.png",
+      "imageAlt": "Колку 🍎 и 🍐 има заедно?",
+      "audio": "audio/grade1/5c2b12fa42407183.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/db66fbe63eaa2396.png",
+        "OptionB": "illustrations/grade1/8dcff6f425cab123.png",
+        "OptionC": "illustrations/grade1/aae397a7d819cae5.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 и 🍐 има заедно?",
+      "OptionA": "8",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e7de462054be994e.png",
+      "imageAlt": "Колку 🍎 и 🍐 има заедно?",
+      "audio": "audio/grade1/5c2b12fa42407183.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/47e577e91378025a.png",
+        "OptionB": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/89b0ed6a8771c94b.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 и 🍐 има заедно?",
+      "OptionA": "6",
+      "OptionB": "9",
+      "OptionC": "7",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/3fc5efb75994445a.png",
+      "imageAlt": "Колку 🍎 и 🍐 има заедно?",
+      "audio": "audio/grade1/5c2b12fa42407183.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/c92b462cd3eb1910.png",
+        "OptionB": "illustrations/grade1/f875a4d834e10e01.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/47e577e91378025a.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Колку 🍎 и 🍐 има заедно?",
+      "OptionA": "10",
+      "OptionB": "8",
+      "OptionC": "7",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/69a0de69873ea003.png",
+      "imageAlt": "Колку 🍎 и 🍐 има заедно?",
+      "audio": "audio/grade1/5c2b12fa42407183.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9aa24ba2d499f031.png",
+        "OptionB": "illustrations/grade1/47e577e91378025a.png",
+        "OptionC": "illustrations/grade1/7ac30173362a053c.png",
+        "OptionD": "illustrations/grade1/f875a4d834e10e01.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 157
+      }
+    },
+    {
+      "Question": "Што припаѓа во кругот?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/d7156882072ded43.png",
+      "imageAlt": "Што припаѓа во кругот?",
+      "audio": "audio/grade1/630adb8f3f6a1edb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/97eeb1891b9d4006.png",
+        "OptionB": "illustrations/grade1/7505302cc7d53c7f.png",
+        "OptionC": "illustrations/grade1/b0714a9789e6efa2.png",
+        "OptionD": "illustrations/grade1/8c2fd9b51ee308ad.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што припаѓа во кругот?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/0388351f92907b30.png",
+      "imageAlt": "Што припаѓа во кругот?",
+      "audio": "audio/grade1/630adb8f3f6a1edb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8423c3a07cb5c6d6.png",
+        "OptionB": "illustrations/grade1/7505302cc7d53c7f.png",
+        "OptionC": "illustrations/grade1/b0714a9789e6efa2.png",
+        "OptionD": "illustrations/grade1/8c2fd9b51ee308ad.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што припаѓа во кругот?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/511e8b898518d065.png",
+      "imageAlt": "Што припаѓа во кругот?",
+      "audio": "audio/grade1/630adb8f3f6a1edb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8423c3a07cb5c6d6.png",
+        "OptionB": "illustrations/grade1/97eeb1891b9d4006.png",
+        "OptionC": "illustrations/grade1/b0714a9789e6efa2.png",
+        "OptionD": "illustrations/grade1/8c2fd9b51ee308ad.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што припаѓа во кругот?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/1b2e9130537ae8a8.png",
+      "imageAlt": "Што припаѓа во кругот?",
+      "audio": "audio/grade1/630adb8f3f6a1edb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8423c3a07cb5c6d6.png",
+        "OptionB": "illustrations/grade1/97eeb1891b9d4006.png",
+        "OptionC": "illustrations/grade1/7505302cc7d53c7f.png",
+        "OptionD": "illustrations/grade1/8c2fd9b51ee308ad.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што припаѓа во кругот?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/f9fb676d44bfc9c3.png",
+      "imageAlt": "Што припаѓа во кругот?",
+      "audio": "audio/grade1/630adb8f3f6a1edb.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8423c3a07cb5c6d6.png",
+        "OptionB": "illustrations/grade1/97eeb1891b9d4006.png",
+        "OptionC": "illustrations/grade1/7505302cc7d53c7f.png",
+        "OptionD": "illustrations/grade1/b0714a9789e6efa2.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Кој облик припаѓа во кругот?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e4deb485bbaa4e11.png",
+      "imageAlt": "Кој облик припаѓа во кругот?",
+      "audio": "audio/grade1/3d6854c9e41ff1d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4ba796b6bd290e87.png",
+        "OptionB": "illustrations/grade1/481abac62983d66d.png",
+        "OptionC": "illustrations/grade1/686e68cc37ce0322.png",
+        "OptionD": "illustrations/grade1/80d39fe16fff5daa.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Кој облик припаѓа во кругот?",
+      "OptionA": "Триаголник",
+      "OptionB": "Правоаголник",
+      "OptionC": "Квадрат",
+      "OptionD": "Круг",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/02e6d5d86fdcbf47.png",
+      "imageAlt": "Кој облик припаѓа во кругот?",
+      "audio": "audio/grade1/3d6854c9e41ff1d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5eaab2e0d4ffdb32.png",
+        "OptionB": "illustrations/grade1/e013d72c81b389cd.png",
+        "OptionC": "illustrations/grade1/3c2c53eec6852124.png",
+        "OptionD": "illustrations/grade1/1206eb8b2298f029.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Кој облик припаѓа во кругот?",
+      "OptionA": "Круг",
+      "OptionB": "Квадрат",
+      "OptionC": "Правоаголник",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/6fb3e22d64a8538c.png",
+      "imageAlt": "Кој облик припаѓа во кругот?",
+      "audio": "audio/grade1/3d6854c9e41ff1d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7326be3fbf3d6e6d.png",
+        "OptionB": "illustrations/grade1/57240dd19ee789a4.png",
+        "OptionC": "illustrations/grade1/95fc624d0a61246e.png",
+        "OptionD": "illustrations/grade1/390a105a261f55d5.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Кој облик припаѓа во кругот?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/76a12e8707df38ef.png",
+      "imageAlt": "Кој облик припаѓа во кругот?",
+      "audio": "audio/grade1/3d6854c9e41ff1d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1a4b91e0abd4e380.png",
+        "OptionB": "illustrations/grade1/f30e235e96609f8d.png",
+        "OptionC": "illustrations/grade1/905f00f6e9f92397.png",
+        "OptionD": "illustrations/grade1/a6e887c1b52c8bb1.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Кој облик припаѓа во кругот?",
+      "OptionA": "Правоаголник",
+      "OptionB": "Круг",
+      "OptionC": "Квадрат",
+      "OptionD": "Триаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/ff944365b7d75e87.png",
+      "imageAlt": "Кој облик припаѓа во кругот?",
+      "audio": "audio/grade1/3d6854c9e41ff1d6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0b596fca248a19ad.png",
+        "OptionB": "illustrations/grade1/ba87ef0c542a90d5.png",
+        "OptionC": "illustrations/grade1/c552e5bdacf18552.png",
+        "OptionD": "illustrations/grade1/1eefbb9699978d16.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што оди во средината?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b9f9cedbba561368.png",
+      "imageAlt": "Што оди во средината?",
+      "audio": "audio/grade1/92993ac42e12e50e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0a5c22bb0907f88f.png",
+        "OptionB": "illustrations/grade1/db66062f4f4a88e9.png",
+        "OptionC": "illustrations/grade1/26165e86835977f0.png",
+        "OptionD": "illustrations/grade1/e5b27f9a87b7729c.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што оди во средината?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f864b5f0157c048c.png",
+      "imageAlt": "Што оди во средината?",
+      "audio": "audio/grade1/92993ac42e12e50e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0a5c22bb0907f88f.png",
+        "OptionB": "illustrations/grade1/3b7a9dd95e2652fc.png",
+        "OptionC": "illustrations/grade1/63b02eedba58cf82.png",
+        "OptionD": "illustrations/grade1/db66062f4f4a88e9.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што оди во средината?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/d10c6b1bd12f6f09.png",
+      "imageAlt": "Што оди во средината?",
+      "audio": "audio/grade1/92993ac42e12e50e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ae7d35bb4907edae.png",
+        "OptionB": "illustrations/grade1/63b02eedba58cf82.png",
+        "OptionC": "illustrations/grade1/13e82b7f3cd4a853.png",
+        "OptionD": "illustrations/grade1/f6bb8eb7059504d2.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што оди во средината?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/855165d6a23eb357.png",
+      "imageAlt": "Што оди во средината?",
+      "audio": "audio/grade1/92993ac42e12e50e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d7eab55726741fcc.png",
+        "OptionB": "illustrations/grade1/2f1f58eeb189b3ab.png",
+        "OptionC": "illustrations/grade1/f6bb8eb7059504d2.png",
+        "OptionD": "illustrations/grade1/87773ca11d71a33f.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Што оди во средината?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/20c1f8a415f4b6fd.png",
+      "imageAlt": "Што оди во средината?",
+      "audio": "audio/grade1/92993ac42e12e50e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/26165e86835977f0.png",
+        "OptionB": "illustrations/grade1/e5b27f9a87b7729c.png",
+        "OptionC": "illustrations/grade1/d7eab55726741fcc.png",
+        "OptionD": "illustrations/grade1/9e5022d4cb7ccfa9.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 156
+      }
+    },
+    {
+      "Question": "Каде припаѓа обликот?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/8de87c3b986972cc.png",
+      "imageAlt": "Каде припаѓа обликот?",
+      "audio": "audio/grade1/4ca700f6dd985318.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/837a07fe4a5dc5fe.png",
+        "OptionB": "illustrations/grade1/393d6e854d488f85.png",
+        "OptionC": "illustrations/grade1/4192ef5fe8549c0e.png",
+        "OptionD": "illustrations/grade1/2dbd87e370bb86f2.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 158
+      }
+    },
+    {
+      "Question": "Каде припаѓа обликот?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/b1e018a1ae68b464.png",
+      "imageAlt": "Каде припаѓа обликот?",
+      "audio": "audio/grade1/4ca700f6dd985318.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/87a70ff1ec577c83.png",
+        "OptionB": "illustrations/grade1/4c590a63df889ffc.png",
+        "OptionC": "illustrations/grade1/d0c6ee497e521f51.png",
+        "OptionD": "illustrations/grade1/5cfb735376dccf05.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 158
+      }
+    },
+    {
+      "Question": "Каде припаѓа обликот?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/6d59953de2965ac7.png",
+      "imageAlt": "Каде припаѓа обликот?",
+      "audio": "audio/grade1/4ca700f6dd985318.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/f10bec51135864d7.png",
+        "OptionB": "illustrations/grade1/f4383590f37a8826.png",
+        "OptionC": "illustrations/grade1/37b59c5bd349f00e.png",
+        "OptionD": "illustrations/grade1/fda451c23188d8c4.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 158
+      }
+    },
+    {
+      "Question": "Каде припаѓа обликот?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/8219a5a7448bccb8.png",
+      "imageAlt": "Каде припаѓа обликот?",
+      "audio": "audio/grade1/4ca700f6dd985318.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/574a8cfe7c39395f.png",
+        "OptionB": "illustrations/grade1/89cabf1d5f91a297.png",
+        "OptionC": "illustrations/grade1/c4ec2919dcb0ba19.png",
+        "OptionD": "illustrations/grade1/f680cf13bd503372.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 158
+      }
+    },
+    {
+      "Question": "Каде припаѓа обликот?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/18b578295ea67d3c.png",
+      "imageAlt": "Каде припаѓа обликот?",
+      "audio": "audio/grade1/4ca700f6dd985318.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6a41e7776aed20a3.png",
+        "OptionB": "illustrations/grade1/9f41878416f94930.png",
+        "OptionC": "illustrations/grade1/b8caa1adf8f05ac5.png",
+        "OptionD": "illustrations/grade1/212dc751368400e8.png"
+      },
+      "source": {
+        "book": "matematika_1.pdf",
+        "page": 158
+      }
+    }
+  ]
+}

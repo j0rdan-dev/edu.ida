@@ -1,13 +1,14 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Check, ChevronDown, Gamepad2, Play, Search, Sparkles } from "lucide-react";
 import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
 import "@/components/games/games-catalog.css";
 
 export default function Games() {
+  const [params] = useSearchParams();
   const [query, setQuery] = useState("");
   const [subject, setSubject] = useState("");
-  const [grade, setGrade] = useState("");
+  const [grade, setGrade] = useState(() => educationalGames.some(game => game.gradeLevels.includes(Number(params.get('grade')))) ? params.get('grade')! : "");
   const [progress] = useState(() => Object.fromEntries(educationalGames.map(game => [game.id, readCatalogGameProgress(game)])));
   const subjects = [...new Set(educationalGames.map(game => game.subject))];
   const grades = [...new Set(educationalGames.flatMap(game => game.gradeLevels))].sort((a, b) => a - b);

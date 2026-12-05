@@ -1,6 +1,7 @@
 import { Grade } from "@/data/categories";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
+import GradeGamesLink from "./GradeGamesLink";
 
 interface SubjectSelectProps {
   grade: Grade;
@@ -49,6 +50,8 @@ const SubjectSelect = ({ grade, onBack }: SubjectSelectProps) => {
               </Link>
             );
           })}
+
+          <GradeGamesLink grade={grade} />
 
           {/* Textbooks Section */}
           <Link

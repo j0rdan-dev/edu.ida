@@ -1,0 +1,105 @@
+.counting-train {
+  --ct-ink: #36546b;
+  color: var(--ct-ink);
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: clamp(12px, 3vw, 24px);
+  border: 2px solid #d2e8df;
+  border-radius: 28px;
+  background: #fffef8;
+  box-shadow: 0 10px 28px #426f5110;
+  overflow: hidden;
+}
+.counting-train button { font: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.counting-train button:focus-visible, .ct-track:focus-visible { outline: 4px solid #7963b8; outline-offset: 4px; }
+.ct-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.ct-heading h2 { margin: 0; font-size: clamp(25px, 4vw, 34px); font-weight: 800; line-height: 1.15; color: #355d58; }
+.ct-heading p { margin: 4px 0 0; font-size: 15px; }
+.ct-help { width: 50px; height: 50px; flex: 0 0 50px; display: grid; place-items: center; color: #476f76; background: #e9f5f0; border: 2px solid #bfdad0; border-radius: 50%; }
+.ct-help svg { width: 26px; height: 26px; }
+.ct-instructions { display: flex; align-items: center; justify-content: space-evenly; gap: 7px; background: #f7f2df; padding: 10px 8px; border-radius: 16px; margin-bottom: 14px; }
+.ct-instructions span { display: flex; align-items: center; justify-content: center; gap: 5px; font-size: 14px; font-weight: 700; text-align: center; }
+.ct-instructions b { font-size: 25px; line-height: 1; color: #57877b; }
+.ct-instructions .ct-play-symbol { font-size: 20px; }
+.ct-instructions svg { width: 26px; height: 26px; flex-shrink: 0; }
+.ct-instructions i { color: #a69673; font-size: 21px; font-style: normal; }
+.ct-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.ct-wagon-tools { display: flex; align-items: center; gap: 8px; }
+.ct-wagon-tools > span { display: flex; align-items: baseline; gap: 5px; min-width: 88px; justify-content: center; font-size: 15px; }
+.ct-wagon-tools strong, .ct-passenger-count strong { font-size: 29px; line-height: 1; font-weight: 800; }
+.ct-wagon-tools button { display: grid; place-items: center; width: 52px; height: 52px; border: 2px solid #d8ae54; background: #ffdfa0; color: #6c552f; font-size: 31px; font-weight: 800; border-radius: 16px; box-shadow: 0 3px 0 #e5c78f; }
+.ct-wagon-tools button:active { transform: translateY(2px); box-shadow: 0 1px 0 #e5c78f; }
+.ct-wagon-tools button:disabled { opacity: .38; box-shadow: none; }
+.ct-passenger-count { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 52px; background: #e9f5ef; border-radius: 16px; padding: 6px 13px; }
+.ct-passenger-count svg { height: 32px; width: 32px; }
+.ct-passenger-count > span { font-size: 15px; }
+.ct-scene { isolation: isolate; position: relative; height: 298px; overflow: hidden; border: 2px solid #bcdad8; border-radius: 23px; background: linear-gradient(#d6eff9 0%, #eaf8f8 68%, #d9eabc 68%); }
+.ct-sun { width: 46px; height: 46px; border-radius: 50%; background: #f9d973; position: absolute; right: 45px; top: 20px; box-shadow: 0 0 0 10px #f9d97327; }
+.ct-cloud { position: absolute; width: 75px; height: 21px; border-radius: 30px; background: #fff; opacity: .9; }
+.ct-cloud::before, .ct-cloud::after { content: ""; display: block; position: absolute; border-radius: 50%; background: inherit; bottom: 5px; width: 35px; height: 35px; left: 12px; }
+.ct-cloud::after { width: 27px; height: 27px; left: 39px; }
+.ct-cloud-one { top: 37px; left: 17%; }
+.ct-cloud-two { top: 69px; left: 65%; transform: scale(.7); }
+.ct-landscape { position: absolute; display: flex; width: 1800px; height: 120px; left: -600px; bottom: 83px; z-index: -1; }
+.ct-landscape > svg { display: block; flex: 0 0 600px; width: 600px; height: 120px; }
+.ct-rail { position: absolute; left: 0; right: 0; bottom: 66px; height: 22px; background: repeating-linear-gradient(90deg, transparent 0 9px, #a69579 9px 20px, transparent 20px 36px); border-top: 4px solid #7d8985; border-bottom: 4px solid #7d8985; }
+.ct-track { position: absolute; bottom: 65px; left: 0; right: 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #8ba9a0 #d6e4c4; padding-bottom: 3px; scroll-padding: 12px; }
+.ct-carriages { display: flex; align-items: flex-end; width: max-content; min-width: 100%; padding: 8px 15px 0; }
+.ct-locomotive { width: 126px; flex: 0 0 126px; pointer-events: none; }
+.ct-engine-art { display: block; width: 126px; height: 154px; }
+.ct-wagon { position: relative; width: 112px; height: 146px; flex: 0 0 112px; padding: 0; border: 0; border-radius: 18px; background: transparent; cursor: pointer; }
+.ct-wagon:focus-visible { outline-offset: -3px !important; }
+.ct-wagon:hover { background: #ffffff38; }
+.ct-wagon:active .ct-wagon-art { transform: translateY(2px); }
+.ct-wagon-art { display: block; width: 112px; height: 146px; overflow: visible; }
+.ct-track-navigation { position: absolute; bottom: 5px; left: 8px; right: 8px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ct-track-navigation button { width: 50px; height: 50px; border: 2px solid #aac7a1; border-radius: 50%; background: #ffffffe0; color: #446858; font-size: 27px; font-weight: 800; }
+.ct-track-navigation span { font-size: 16px; font-weight: 700; color: #4d7758; letter-spacing: .02em; }
+.ct-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; }
+.ct-maths { display: flex; align-items: center; gap: 10px; min-height: 60px; padding: 8px 15px; background: #f7f1dd; border-radius: 18px; font-size: clamp(24px, 4.7vw, 33px); font-weight: 800; }
+.ct-maths b { font-weight: 500; color: #9f8b5a; }
+.ct-maths strong { color: #2d8068; font-weight: 800; }
+.ct-count-dots { display: flex; flex-wrap: wrap; gap: 4px; max-width: 49px; }
+.ct-count-dots i { display: block; width: 13px; height: 13px; border-radius: 50%; background: #78ac93; }
+.ct-go { display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 166px; min-height: 60px; padding: 10px 20px; border: 2px solid #4c9682; border-radius: 18px; background: #75c4a6; color: #193f37; font-size: 22px; font-weight: 800; box-shadow: 0 4px 0 #4d927f; }
+.ct-go:active { transform: translateY(2px); box-shadow: 0 2px 0 #4d927f; }
+.ct-go > span { font-size: 20px; }
+.ct-travelling .ct-go { background: #f4c674; border-color: #bb9451; box-shadow: 0 4px 0 #bb9451; color: #60492e; }
+.ct-travelling .ct-landscape { animation: ct-scenery 16s linear infinite; }
+.ct-travelling .ct-wheel { animation: ct-wheel-spin 1.3s linear infinite; }
+.ct-travelling .ct-puffs { animation: ct-puff 1.8s ease-out infinite; transform-origin: 35px 24px; }
+.ct-travelling .ct-locomotive { animation: ct-chug .65s ease-in-out infinite alternate; }
+@keyframes ct-scenery { to { transform: translateX(600px); } }
+@keyframes ct-wheel-spin { to { transform: rotate(-360deg); } }
+@keyframes ct-puff { 0% { opacity: .2; transform: scale(.75); } 40% { opacity: .95; } 100% { opacity: 0; transform: translate(8px, -10px) scale(1.15); } }
+@keyframes ct-chug { to { transform: translateY(-2px); } }
+@media (max-width: 560px) {
+  .counting-train { border-radius: 21px; }
+  .ct-instructions span { flex-direction: column; gap: 3px; font-size: 12px; }
+  .ct-instructions { gap: 3px; padding: 9px 5px; }
+  .ct-tools { gap: 8px; }
+  .ct-wagon-tools { gap: 5px; }
+  .ct-wagon-tools > span { min-width: 67px; flex-direction: column; align-items: center; gap: 1px; line-height: 1; font-size: 12px; }
+  .ct-wagon-tools button { width: 48px; height: 50px; }
+  .ct-passenger-count { padding: 6px 9px; gap: 5px; }
+  .ct-passenger-count > span { display: none; }
+  .ct-scene { height: 263px; }
+  .ct-bottom { gap: 8px; }
+  .ct-maths { gap: 7px; padding: 8px 10px; min-height: 56px; flex: 1 1 auto; justify-content: center; }
+  .ct-go { min-width: 120px; min-height: 56px; padding: 8px 12px; font-size: 19px; gap: 7px; }
+}
+@media (max-width: 350px) {
+  .counting-train { padding: 10px; }
+  .ct-heading h2 { font-size: 25px; }
+  .ct-heading p { font-size: 14px; }
+  .ct-wagon-tools strong, .ct-passenger-count strong { font-size: 26px; }
+  .ct-wagon-tools > span { min-width: 54px; }
+  .ct-passenger-count svg { width: 27px; }
+  .ct-passenger-count { gap: 3px; padding: 6px; }
+  .ct-maths { gap: 5px; font-size: 24px; padding: 8px; }
+  .ct-go { min-width: 111px; font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .counting-train *, .counting-train *::before, .counting-train *::after { animation: none !important; scroll-behavior: auto !important; }
+}

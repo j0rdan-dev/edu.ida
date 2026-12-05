@@ -8,6 +8,7 @@ interface ModeSelectProps {
   onSelect: (mode: QuizMode) => void;
   onBack: () => void;
   jokerLimit?: number;
+  pictureBased?: boolean;
 }
 
 const modes = [
@@ -25,13 +26,14 @@ const modes = [
   },
 ];
 
-const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_PER_QUIZ }: ModeSelectProps) => (
+const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_PER_QUIZ, pictureBased = false }: ModeSelectProps) => (
   <div className="flex min-h-screen flex-col items-center justify-center px-4 py-8">
     <div className="w-full max-w-lg">
       <div className="mb-10 text-center opacity-0 animate-fade-up">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-primary">{quizTitle}</p>
         <h1 className="mb-2 font-display text-3xl font-bold tracking-tight text-foreground">Како сакаш да го решаваш квизот?</h1>
         <p className="text-lg font-semibold text-muted-foreground">Избери начин на решавање</p>
+        {pictureBased && <p className="mt-4 rounded-xl bg-primary/5 p-4 text-base text-foreground">10 случајно избрани прашања од 40, со свое темпо. Допри „Слушни“ за да го слушнеш прашањето, па избери слика. Со „Стоп“ можеш да го запреш звукот.</p>}
       </div>
 
       <div className="flex flex-col gap-3">
@@ -47,7 +49,7 @@ const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_P
             </span>
             <span className="min-w-0">
               <span className="block text-base font-semibold text-foreground">{label}</span>
-              <span className="mt-1 block text-sm text-muted-foreground">{description}</span>
+              <span className="mt-1 block text-sm text-muted-foreground">{pictureBased ? id === "multiple-choice" ? "Погледни ги сликите и допри го точниот одговор. Ќе слушнеш звук, а по 3 секунди ќе се појави следното прашање." : "Нацртај или кажи го одговорот со помош на возрасен. Допри „Наредно прашање“, па проверете ги сликите во прегледот." : description}</span>
               {id === "paper" && jokerLimit > 0 && (
                 <span className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-primary/10 px-2.5 py-1.5 text-xs font-semibold text-foreground">
                   <Sparkles className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />

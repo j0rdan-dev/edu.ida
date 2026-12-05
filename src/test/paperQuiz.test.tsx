@@ -246,7 +246,7 @@ describe("quiz mode navigation", () => {
     expect(screen.getByText("Прашање 2 од 2")).toBeInTheDocument();
     expect(screen.queryByText(questions[0].OptionA)).not.toBeInTheDocument();
     expect(screen.queryByText(questions[1].OptionB)).not.toBeInTheDocument();
-    tick(45000);
+    tick(60000);
     expect(screen.getByText(questions[1].OptionB)).toBeInTheDocument();
     tick(1999);
     expect(screen.queryByText("Резултати од квизот")).not.toBeInTheDocument();

@@ -1,0 +1,850 @@
+{
+  "title": "Човекот и човечкото тело",
+  "source": {
+    "book": "prirodni_1.pdf",
+    "year": 2022,
+    "printedPages": "11–36"
+  },
+  "Questions": [
+    {
+      "Question": "Со што гледаме?",
+      "OptionA": "Очи",
+      "OptionB": "Уши",
+      "OptionC": "Нос",
+      "OptionD": "Јазик",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0193c5f96620bf05.png",
+      "imageAlt": "Со што гледаме?",
+      "audio": "audio/grade1/60defaf93e2e8539.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionB": "illustrations/grade1/17946b96c96804cc.png",
+        "OptionC": "illustrations/grade1/7159556379a266bd.png",
+        "OptionD": "illustrations/grade1/cb553eb3258d23d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Со што слушаме?",
+      "OptionA": "Очи",
+      "OptionB": "Уши",
+      "OptionC": "Нос",
+      "OptionD": "Јазик",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/85dfcc214626d7c4.png",
+      "imageAlt": "Со што слушаме?",
+      "audio": "audio/grade1/d2f8244abdeb8cfa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionB": "illustrations/grade1/17946b96c96804cc.png",
+        "OptionC": "illustrations/grade1/7159556379a266bd.png",
+        "OptionD": "illustrations/grade1/cb553eb3258d23d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Со што мирисаме?",
+      "OptionA": "Очи",
+      "OptionB": "Уши",
+      "OptionC": "Нос",
+      "OptionD": "Јазик",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2dd668e949e9efe0.png",
+      "imageAlt": "Со што мирисаме?",
+      "audio": "audio/grade1/c52f365321a16ab6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionB": "illustrations/grade1/17946b96c96804cc.png",
+        "OptionC": "illustrations/grade1/7159556379a266bd.png",
+        "OptionD": "illustrations/grade1/cb553eb3258d23d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Со што вкусуваме?",
+      "OptionA": "Очи",
+      "OptionB": "Уши",
+      "OptionC": "Нос",
+      "OptionD": "Јазик",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/f58e35282effbf58.png",
+      "imageAlt": "Со што вкусуваме?",
+      "audio": "audio/grade1/cf40d6242f052efa.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionB": "illustrations/grade1/17946b96c96804cc.png",
+        "OptionC": "illustrations/grade1/7159556379a266bd.png",
+        "OptionD": "illustrations/grade1/cb553eb3258d23d4.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Со што чувствуваме допир?",
+      "OptionA": "Кожа на раката",
+      "OptionB": "Очи",
+      "OptionC": "Уши",
+      "OptionD": "Коса",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/327f26a7602415b8.png",
+      "imageAlt": "Со што чувствуваме допир?",
+      "audio": "audio/grade1/8cb3b47800b69d64.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionB": "illustrations/grade1/35ff97a75e50daaa.png",
+        "OptionC": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionD": "illustrations/grade1/ccc8e8229654d0b9.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Со што цртаме?",
+      "OptionA": "Уво",
+      "OptionB": "Рака",
+      "OptionC": "Нога",
+      "OptionD": "Око",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/0b136b73885c28e2.png",
+      "imageAlt": "Со што цртаме?",
+      "audio": "audio/grade1/59f0a4b6e8dcfeb9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionC": "illustrations/grade1/f32a98948d446d14.png",
+        "OptionD": "illustrations/grade1/ec7033340fa47d23.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Со што шутираме?",
+      "OptionA": "Уво",
+      "OptionB": "Рака",
+      "OptionC": "Нога",
+      "OptionD": "Око",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/3d2498b4b75cbd94.png",
+      "imageAlt": "Со што шутираме?",
+      "audio": "audio/grade1/97934946ce540dd3.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionC": "illustrations/grade1/f32a98948d446d14.png",
+        "OptionD": "illustrations/grade1/ec7033340fa47d23.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Со што гледаме книга?",
+      "OptionA": "Уво",
+      "OptionB": "Рака",
+      "OptionC": "Нога",
+      "OptionD": "Око",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/bc4bfa89913821a7.png",
+      "imageAlt": "Со што гледаме книга?",
+      "audio": "audio/grade1/1fcb6dc27074f8c4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionC": "illustrations/grade1/f32a98948d446d14.png",
+        "OptionD": "illustrations/grade1/ec7033340fa47d23.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Со што слушаме ѕвонче?",
+      "OptionA": "Уво",
+      "OptionB": "Рака",
+      "OptionC": "Нога",
+      "OptionD": "Око",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/318a467f166b1ac6.png",
+      "imageAlt": "Со што слушаме ѕвонче?",
+      "audio": "audio/grade1/a5e689ad09c91065.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionC": "illustrations/grade1/f32a98948d446d14.png",
+        "OptionD": "illustrations/grade1/ec7033340fa47d23.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Со што фаќаме топка?",
+      "OptionA": "Уво",
+      "OptionB": "Рака",
+      "OptionC": "Нога",
+      "OptionD": "Око",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/2d050ca3ececef5a.png",
+      "imageAlt": "Со што фаќаме топка?",
+      "audio": "audio/grade1/9cdd2993f1b55c9c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a7ee4bd58410c773.png",
+        "OptionB": "illustrations/grade1/e4d6088c94a9472a.png",
+        "OptionC": "illustrations/grade1/f32a98948d446d14.png",
+        "OptionD": "illustrations/grade1/ec7033340fa47d23.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Колку раце имаме?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2388e0fea1e29d0c.png",
+      "imageAlt": "Колку раце имаме?",
+      "audio": "audio/grade1/d6c7a0c74f68b446.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a621d7b5def2a743.png",
+        "OptionB": "illustrations/grade1/48c9d490e688279a.png",
+        "OptionC": "illustrations/grade1/38ab85230f92abec.png",
+        "OptionD": "illustrations/grade1/60bdd7e2e397f4a2.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Колку нозе имаме?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7979d1a09ce8e01b.png",
+      "imageAlt": "Колку нозе имаме?",
+      "audio": "audio/grade1/b0217d77edfe1f2f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/60bdd7e2e397f4a2.png",
+        "OptionB": "illustrations/grade1/a621d7b5def2a743.png",
+        "OptionC": "illustrations/grade1/48c9d490e688279a.png",
+        "OptionD": "illustrations/grade1/38ab85230f92abec.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Колку очи имаме?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/d4fe37536c4e9be3.png",
+      "imageAlt": "Колку очи имаме?",
+      "audio": "audio/grade1/689caff16459a273.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/38ab85230f92abec.png",
+        "OptionB": "illustrations/grade1/60bdd7e2e397f4a2.png",
+        "OptionC": "illustrations/grade1/a621d7b5def2a743.png",
+        "OptionD": "illustrations/grade1/48c9d490e688279a.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Колку носови имаме?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/67a6c8a92dc5137b.png",
+      "imageAlt": "Колку носови имаме?",
+      "audio": "audio/grade1/bd64968783c4ecd1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a621d7b5def2a743.png",
+        "OptionB": "illustrations/grade1/48c9d490e688279a.png",
+        "OptionC": "illustrations/grade1/38ab85230f92abec.png",
+        "OptionD": "illustrations/grade1/60bdd7e2e397f4a2.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Колку уши имаме?",
+      "OptionA": "4",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/879434e4b90e9dd8.png",
+      "imageAlt": "Колку уши имаме?",
+      "audio": "audio/grade1/5b1e36279d7795cf.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a621d7b5def2a743.png",
+        "OptionB": "illustrations/grade1/48c9d490e688279a.png",
+        "OptionC": "illustrations/grade1/38ab85230f92abec.png",
+        "OptionD": "illustrations/grade1/60bdd7e2e397f4a2.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Што им треба на запчињата?",
+      "OptionA": "Чешел",
+      "OptionB": "Чевел",
+      "OptionC": "Молив",
+      "OptionD": "Четка за заби",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5d6d972e9caec70f.png",
+      "imageAlt": "Што им треба на запчињата?",
+      "audio": "audio/grade1/b959a5dd5277f84d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionB": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionC": "illustrations/grade1/d6ff40a4a098af59.png",
+        "OptionD": "illustrations/grade1/984912eb24805544.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Со што ги миеме рацете?",
+      "OptionA": "Сапун",
+      "OptionB": "Книга",
+      "OptionC": "Капа",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/59e9a524d550a036.png",
+      "imageAlt": "Со што ги миеме рацете?",
+      "audio": "audio/grade1/ee12b2bc65c1f977.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/3689c0999cecaa93.png",
+        "OptionB": "illustrations/grade1/614814af059b2386.png",
+        "OptionC": "illustrations/grade1/b3900ad7a54bfad0.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Со што ја чешламе косата?",
+      "OptionA": "Четка за заби",
+      "OptionB": "Чешел",
+      "OptionC": "Чевел",
+      "OptionD": "Лажица",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/fb8f2f80b0310941.png",
+      "imageAlt": "Со што ја чешламе косата?",
+      "audio": "audio/grade1/3fc76bfb75e78a17.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/984912eb24805544.png",
+        "OptionB": "illustrations/grade1/d97bd352a46c6c20.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/1e3f400deeb13741.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Со што се бришеме по миење?",
+      "OptionA": "Топка",
+      "OptionB": "Коцка",
+      "OptionC": "Пешкир",
+      "OptionD": "Книга",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/de7f18aadba2f125.png",
+      "imageAlt": "Со што се бришеме по миење?",
+      "audio": "audio/grade1/c87f3819b8dee443.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/fdfe49cb842b69c2.png",
+        "OptionB": "illustrations/grade1/2288c767e993cb45.png",
+        "OptionC": "illustrations/grade1/51ecffad7427814f.png",
+        "OptionD": "illustrations/grade1/6bfe221eaf0bfe66.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Кога ги миеме рацете?",
+      "OptionA": "При спиење",
+      "OptionB": "При игра",
+      "OptionC": "При цртање",
+      "OptionD": "Пред јадење",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d08d22dfdeb0f25a.png",
+      "imageAlt": "Кога ги миеме рацете?",
+      "audio": "audio/grade1/cf00ba2a859cfda9.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2596c69e6bdd39c0.png",
+        "OptionB": "illustrations/grade1/03b70ed34d16e38b.png",
+        "OptionC": "illustrations/grade1/e77321e9521a8b49.png",
+        "OptionD": "illustrations/grade1/751118c70d9d9e27.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Што пиеме кога сме жедни?",
+      "OptionA": "Вода",
+      "OptionB": "Сол",
+      "OptionC": "Леб",
+      "OptionD": "Бонбони",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/1b8d9c71ef9871b4.png",
+      "imageAlt": "Што пиеме кога сме жедни?",
+      "audio": "audio/grade1/9a3fd8dc81106580.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b1def15e56b27fa2.png",
+        "OptionB": "illustrations/grade1/82e84e27f8da42dd.png",
+        "OptionC": "illustrations/grade1/eddf565454adca8b.png",
+        "OptionD": "illustrations/grade1/75df992f1d005463.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Избери овошна ужина.",
+      "OptionA": "Чоколадо",
+      "OptionB": "Јаболко и банана",
+      "OptionC": "Лижавчиња",
+      "OptionD": "Бонбони",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/993024d15b927340.png",
+      "imageAlt": "Избери овошна ужина.",
+      "audio": "audio/grade1/18b8456d6a8f71d0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/b845da3fdfa31274.png",
+        "OptionB": "illustrations/grade1/bbe599b2bae6d835.png",
+        "OptionC": "illustrations/grade1/488cb1d07b14b4bb.png",
+        "OptionD": "illustrations/grade1/14656e95e6d841ef.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Избери зеленчук.",
+      "OptionA": "Бонбони",
+      "OptionB": "Сладолед",
+      "OptionC": "Морков и домат",
+      "OptionD": "Торта",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/717880f96fcf2044.png",
+      "imageAlt": "Избери зеленчук.",
+      "audio": "audio/grade1/a51d93058230957b.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/75df992f1d005463.png",
+        "OptionB": "illustrations/grade1/76a2f885bd403f87.png",
+        "OptionC": "illustrations/grade1/6b63e4f062ddbc76.png",
+        "OptionD": "illustrations/grade1/dc7fdb8c8d4cd9a2.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Што правиме пред да јадеме јаболко?",
+      "OptionA": "Го валкаме",
+      "OptionB": "Го газиме",
+      "OptionC": "Го боиме",
+      "OptionD": "Го миеме",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/be5e1ff41bc6cc2a.png",
+      "imageAlt": "Што правиме пред да јадеме јаболко?",
+      "audio": "audio/grade1/6426b86b2db82250.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0deb263ac94646f3.png",
+        "OptionB": "illustrations/grade1/27e6b202806b3448.png",
+        "OptionC": "illustrations/grade1/70c874e65d76a73f.png",
+        "OptionD": "illustrations/grade1/2939df92c0c3b242.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Која чинија има разновидна храна?",
+      "OptionA": "Разновидна",
+      "OptionB": "Лижавчиња",
+      "OptionC": "Колачи",
+      "OptionD": "Бонбони",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/2400d944ae032a84.png",
+      "imageAlt": "Која чинија има разновидна храна?",
+      "audio": "audio/grade1/93efbae70a524b31.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/04307621dab91394.png",
+        "OptionB": "illustrations/grade1/271101742309faae.png",
+        "OptionC": "illustrations/grade1/866692580027f7d9.png",
+        "OptionD": "illustrations/grade1/f0b09ae4bd4f8e64.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Што му треба на уморното дете?",
+      "OptionA": "Телефон",
+      "OptionB": "Сон",
+      "OptionC": "Трчање",
+      "OptionD": "Тапан",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/87814e0981984478.png",
+      "imageAlt": "Што му треба на уморното дете?",
+      "audio": "audio/grade1/31c372499d704fa0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7eee964ab6886ac2.png",
+        "OptionB": "illustrations/grade1/2596c69e6bdd39c0.png",
+        "OptionC": "illustrations/grade1/7e94df5c3232b485.png",
+        "OptionD": "illustrations/grade1/c1741b7a13c9e2b5.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Кое дете го движи телото?",
+      "OptionA": "Седи",
+      "OptionB": "Лежи",
+      "OptionC": "Игра со топка",
+      "OptionD": "Гледа екран",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/21d48e9cb3e966ad.png",
+      "imageAlt": "Кое дете го движи телото?",
+      "audio": "audio/grade1/95110cdda70d9627.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/5fb12cc2bb38ac60.png",
+        "OptionB": "illustrations/grade1/0ca75ef311783573.png",
+        "OptionC": "illustrations/grade1/9b41740f25172356.png",
+        "OptionD": "illustrations/grade1/8fdfd201a6af3b1e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што правиме при кивање?",
+      "OptionA": "Кон другар",
+      "OptionB": "Во чинија",
+      "OptionC": "Врз книга",
+      "OptionD": "Користиме марамче",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/149d7e5f7ce98437.png",
+      "imageAlt": "Што правиме при кивање?",
+      "audio": "audio/grade1/2014859ff4b57c79.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/73b1976316b412bc.png",
+        "OptionB": "illustrations/grade1/231b041ee69ce675.png",
+        "OptionC": "illustrations/grade1/9405b8a33e73daa6.png",
+        "OptionD": "illustrations/grade1/1d964a22703a0e4f.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Што носи свеж воздух?",
+      "OptionA": "Отворен прозорец",
+      "OptionB": "Тапан",
+      "OptionC": "Перница",
+      "OptionD": "Затворена кутија",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/108dddb2721640a5.png",
+      "imageAlt": "Што носи свеж воздух?",
+      "audio": "audio/grade1/73394bf1e9582bad.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4b61531e2cb811b4.png",
+        "OptionB": "illustrations/grade1/c1741b7a13c9e2b5.png",
+        "OptionC": "illustrations/grade1/d16ba1889c0899d4.png",
+        "OptionD": "illustrations/grade1/34f1123b95dfe5dd.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Кој ги проверува забите?",
+      "OptionA": "Пожарникар",
+      "OptionB": "Забар",
+      "OptionC": "Пилот",
+      "OptionD": "Готвач",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/966661d0e0fd67b8.png",
+      "imageAlt": "Кој ги проверува забите?",
+      "audio": "audio/grade1/3ad2dff27f625039.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/91896642579ba36a.png",
+        "OptionB": "illustrations/grade1/10925b1f5c3261f5.png",
+        "OptionC": "illustrations/grade1/ec1a6a2ab785bede.png",
+        "OptionD": "illustrations/grade1/88fe72315f09552b.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Што ја штити главата од сонце?",
+      "OptionA": "Шал",
+      "OptionB": "Чорапи",
+      "OptionC": "Шешир",
+      "OptionD": "Ракавици",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/1b8d9c71ef9871b4.png",
+      "imageAlt": "Што ја штити главата од сонце?",
+      "audio": "audio/grade1/a47708029209a943.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionB": "illustrations/grade1/358db77d3448c238.png",
+        "OptionC": "illustrations/grade1/49767b10d374ed13.png",
+        "OptionD": "illustrations/grade1/cb3fae1e0266da5c.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Што носиме на дожд?",
+      "OptionA": "Костим за капење",
+      "OptionB": "Сандали",
+      "OptionC": "Летна маичка",
+      "OptionD": "Дождовница",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/cad016e4f3b4e7c4.png",
+      "imageAlt": "Што носиме на дожд?",
+      "audio": "audio/grade1/a18a2501853becac.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/df330abf02f2bca9.png",
+        "OptionB": "illustrations/grade1/caf6742045e89353.png",
+        "OptionC": "illustrations/grade1/889015921733166d.png",
+        "OptionD": "illustrations/grade1/2b59bd7df3d3baee.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Што ги грее рацете?",
+      "OptionA": "Ракавици",
+      "OptionB": "Капа",
+      "OptionC": "Чевли",
+      "OptionD": "Очила",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/272d6befcadef54f.png",
+      "imageAlt": "Што ги грее рацете?",
+      "audio": "audio/grade1/867191cefb95b135.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cb3fae1e0266da5c.png",
+        "OptionB": "illustrations/grade1/b3900ad7a54bfad0.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/676dc6aaf39a6372.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Што го грее вратот?",
+      "OptionA": "Чевли",
+      "OptionB": "Шал",
+      "OptionC": "Ракавици",
+      "OptionD": "Чорапи",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a9259cd0ac4bdbe9.png",
+      "imageAlt": "Што го грее вратот?",
+      "audio": "audio/grade1/ac904338917f155f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionB": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionC": "illustrations/grade1/cb3fae1e0266da5c.png",
+        "OptionD": "illustrations/grade1/358db77d3448c238.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Што обуваме за спорт?",
+      "OptionA": "Ролери",
+      "OptionB": "Чизми",
+      "OptionC": "Патики",
+      "OptionD": "Папучи",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/781eb2dede496268.png",
+      "imageAlt": "Што обуваме за спорт?",
+      "audio": "audio/grade1/3d8b847606d9f125.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d2cdf6da4230affb.png",
+        "OptionB": "illustrations/grade1/57436c512e099373.png",
+        "OptionC": "illustrations/grade1/6edde3eea8dfac46.png",
+        "OptionD": "illustrations/grade1/caf6742045e89353.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Кој помага кога сме болни?",
+      "OptionA": "Готвач",
+      "OptionB": "Пилот",
+      "OptionC": "Градинар",
+      "OptionD": "Лекар",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/eee71c09a6e70e3d.png",
+      "imageAlt": "Кој помага кога сме болни?",
+      "audio": "audio/grade1/1a76809e9b643905.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/88fe72315f09552b.png",
+        "OptionB": "illustrations/grade1/ec1a6a2ab785bede.png",
+        "OptionC": "illustrations/grade1/e1aab5266f478afa.png",
+        "OptionD": "illustrations/grade1/8fc3172a81189cf1.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Која облека е за перење?",
+      "OptionA": "Извалкана маица",
+      "OptionB": "Чисти чорапи",
+      "OptionC": "Чист фустан",
+      "OptionD": "Чиста маица",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4a9a27baf8b7633f.png",
+      "imageAlt": "Која облека е за перење?",
+      "audio": "audio/grade1/5f4ef587f215c6bc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a54a690953d9206c.png",
+        "OptionB": "illustrations/grade1/d3b1f8bd9eec5548.png",
+        "OptionC": "illustrations/grade1/be1f9dbc557944e0.png",
+        "OptionD": "illustrations/grade1/64be5afb2fbf268e.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој може да ни помогне со лек?",
+      "OptionA": "Играчка",
+      "OptionB": "Возрасен со лекар",
+      "OptionC": "Милениче",
+      "OptionD": "Дете само",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/3b6f2309909a2199.png",
+      "imageAlt": "Кој може да ни помогне со лек?",
+      "audio": "audio/grade1/9049ce2186495a86.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/213fd0c59c980006.png",
+        "OptionB": "illustrations/grade1/e979b94e76c19fca.png",
+        "OptionC": "illustrations/grade1/724905fa1772951d.png",
+        "OptionD": "illustrations/grade1/72b1d684f9bf5b50.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Што правиме кога нè боли?",
+      "OptionA": "Скокаме",
+      "OptionB": "Земаме туѓ лек",
+      "OptionC": "Кажуваме на возрасен",
+      "OptionD": "Се криеме",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/0ca8f76896539694.png",
+      "imageAlt": "Што правиме кога нè боли?",
+      "audio": "audio/grade1/12eb9bded9d037df.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/27d67ad9613bff55.png",
+        "OptionB": "illustrations/grade1/72b1d684f9bf5b50.png",
+        "OptionC": "illustrations/grade1/303b751e164609ab.png",
+        "OptionD": "illustrations/grade1/cabc26b08b2e4d91.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Што ја штити главата на велосипед?",
+      "OptionA": "Шал",
+      "OptionB": "Круна",
+      "OptionC": "Слушалки",
+      "OptionD": "Кацига",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/77cc327bce0a46bb.png",
+      "imageAlt": "Што ја штити главата на велосипед?",
+      "audio": "audio/grade1/4fb34af1c5c70b29.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a10c0901f6379a42.png",
+        "OptionB": "illustrations/grade1/65dfebbb06ea06ef.png",
+        "OptionC": "illustrations/grade1/c8ea57513c7b8c23.png",
+        "OptionD": "illustrations/grade1/b0d53a9dec751265.png"
+      },
+      "source": {
+        "book": "prirodni_1.pdf",
+        "page": 23
+      }
+    }
+  ]
+}

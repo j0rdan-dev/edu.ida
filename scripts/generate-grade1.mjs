@@ -1,0 +1,95 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdir, writeFile, access } from 'node:fs/promises';
+import { chromium } from '@playwright/test';
+import { question } from './grade1/shared.mjs';
+import { getNarration } from './grade1/narration.mjs';
+
+// Run after editing the four curriculum modules. Chrome renders the emoji and
+// original SVG diagrams to portable PNGs, so children never need remote assets
+// or a particular device font. Only this offline authoring step needs Chrome.
+const subjects = [
+  {name:'matematika',id:'matematika-1',label:'Математика',icon:'Calculator',color:'340 65% 50%',book:'matematika_1.pdf',year:2022},
+  {name:'makedonski',id:'makedonski-jazik-1',label:'Македонски јазик',icon:'BookOpen',color:'14 80% 45%',book:'makedonski_1.pdf',year:2022},
+  {name:'prirodni',id:'prirodni-nauki-1',label:'Природни науки',icon:'Sprout',color:'120 65% 40%',book:'prirodni_1.pdf',year:2022},
+  {name:'opstestvo',id:'opstestvo-1',label:'Општество',icon:'Globe',color:'220 65% 55%',book:'opstestvo_1.pdf',year:2023},
+].filter(s=>!process.argv[2] || s.name===process.argv[2]);
+const assets = new Map();
+function imageFor(content) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300"><rect x="2" y="2" width="636" height="296" rx="24" fill="#fffdf7" stroke="#e0e7f0" stroke-width="3"/>${content}</svg>`;
+  const hash = createHash('sha256').update(svg).digest('hex').slice(0,16);
+  const path = `illustrations/grade1/${hash}.png`;
+  assets.set(path, svg);
+  return path;
+}
+const keys=['OptionA','OptionB','OptionC','OptionD'];
+const catalog=[];
+await mkdir('public/data/grade1',{recursive:true});
+await mkdir('public/illustrations/grade1',{recursive:true});
+for (const subject of subjects) {
+  const {categories} = await import(`./grade1/${subject.name}.mjs`);
+  const entries=[];
+  for(const category of categories) {
+    assert.equal(category.questions.length,40,`${subject.name}/${category.id}: must have exactly 40 questions`);
+    const seen=new Set();
+    const Questions=category.questions.map((raw,index)=>{
+      const q=Array.isArray(raw)?question(...raw):raw;
+      assert.equal(q.options.length,4);
+      assert.equal(new Set(q.options.map(o=>o.label)).size,4,`${category.id} #${index+1}: duplicate labels`);
+      assert.equal(new Set(q.options.map(o=>o.visual)).size,4,`${category.id} #${index+1}: duplicate pictures`);
+      assert.ok(Number.isInteger(q.page)&&q.page>0,`${category.id} #${index+1}: source page missing`);
+      const signature=q.prompt+'|'+q.visual;
+      assert.ok(!seen.has(signature),`${category.id} #${index+1}: duplicate question`);
+      seen.add(signature);
+      // Distribute correct answers evenly, keeping each label and picture paired.
+      const desired=index%4;
+      const shift=(q.correctIndex-desired+4)%4;
+      const options=Array.from({length:4},(_,i)=>q.options[(i+shift)%4]);
+      return {
+        Question:q.prompt,
+        ...Object.fromEntries(keys.map((key,i)=>[key,options[i].label])),
+        CorrectAnswer:keys[desired],
+        image:imageFor(q.visual),
+        imageAlt:q.imageAlt || q.prompt,
+        audio:getNarration(q.prompt).file,
+        optionImages:Object.fromEntries(keys.map((key,i)=>[key,imageFor(options[i].visual)])),
+        source:{book:subject.book,page:q.page},
+      };
+    });
+    const filename=`${subject.name}-${category.id}.json`;
+    await writeFile(`public/data/grade1/${filename}`,JSON.stringify({
+      title:category.label,
+      source:{book:subject.book,year:subject.year,printedPages:category.sourcePages},
+      Questions,
+    },null,2)+'\n');
+    entries.push({id:`${category.id}-1`,label:category.label,filename});
+    console.log(`${subject.name}/${category.id}: ${Questions.length} questions`);
+  }
+  catalog.push({...subject,categories:entries});
+}
+const pending=[];
+for(const [path,svg] of assets) {
+  try{await access(`public/${path}`);}catch{pending.push({path,svg});}
+}
+if(pending.length) {
+  const browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||'chrome'});
+  try {
+    const page=await browser.newPage();
+    await page.setContent('<html><body></body></html>');
+    for(let i=0;i<pending.length;i+=40) {
+      const batch=pending.slice(i,i+40);
+      const pngs=await page.evaluate(async(svgs)=>Promise.all(svgs.map(async(svg)=>{
+        const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await img.decode();
+        const canvas=document.createElement('canvas');canvas.width=640;canvas.height=300;
+        canvas.getContext('2d').drawImage(img,0,0);
+        return canvas.toDataURL('image/png').split(',')[1];
+      })),batch.map(x=>x.svg));
+      await Promise.all(batch.map((x,j)=>writeFile(`public/${x.path}`,Buffer.from(pngs[j],'base64'))));
+    }
+  }finally{await browser.close();}
+}
+if(!process.argv[2]) {
+  const code=`// Generated by scripts/generate-grade1.mjs. Edit the curriculum modules to regenerate.\nimport { Calculator, BookOpen, Sprout, Globe } from 'lucide-react';\nimport type { Subject } from './categories';\n\nexport const grade1Subjects: Subject[] = [\n${catalog.map(s=>`  {\n    id: ${JSON.stringify(s.id)}, label: ${JSON.stringify(s.label)}, icon: ${s.icon}, color: ${JSON.stringify(s.color)},\n    categories: [\n${s.categories.map(c=>`      { id: ${JSON.stringify(c.id)}, label: ${JSON.stringify(c.label)}, description: '10 од 40 сликовни прашања · со свое темпо', file: \`\${import.meta.env.BASE_URL}data/grade1/${c.filename}\`, numberOfQuestions: 10, untimed: true, maxJokers: 0, icon: ${s.icon}, color: ${JSON.stringify(s.color)} },`).join('\n')}\n    ],\n  },`).join('\n')}\n];\n`;
+  await writeFile('src/data/grade1Categories.ts',code);
+}
+console.log(`Rendered ${pending.length} new picture cards (${assets.size} distinct cards referenced).`);

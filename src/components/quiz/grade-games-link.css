@@ -1,0 +1,47 @@
+/* Pangolin is bundled with its SIL Open Font License in public/fonts/games. */
+@font-face {
+  font-family: 'Grade Games Pangolin';
+  src: url('/fonts/games/pangolin-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.grade-games-link {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 38px;
+  align-items: center;
+  gap: 14px;
+  min-height: 146px;
+  margin-top: 4px;
+  padding: 18px;
+  overflow: hidden;
+  border: 2px solid hsl(260 65% 80%);
+  border-radius: 24px;
+  color: hsl(0 0% 100%);
+  background: radial-gradient(ellipse at 10% 15%, hsl(270 46% 52% / .8), transparent 65%), linear-gradient(120deg, hsl(250 41% 32%), hsl(247 43% 39%) 60%, hsl(223 44% 39%));
+  box-shadow: 0 5px 0 hsl(254 40% 77%), 0 10px 22px hsl(250 36% 30% / .12);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.grade-games-link:hover { transform: translateY(-3px); box-shadow: 0 8px 0 hsl(254 40% 77%), 0 14px 24px hsl(250 36% 30% / .18); }
+.grade-games-link:active { transform: translateY(2px); box-shadow: 0 3px 0 hsl(254 40% 77%); }
+.grade-games-link:focus-visible { outline: 4px solid hsl(35 90% 58%); outline-offset: 5px; }
+.grade-games-background { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+.grade-games-controller { position: relative; display: block; transform: rotate(-10deg); }
+.grade-games-controller > svg { width: 100%; height: auto; filter: drop-shadow(0 6px 0 hsl(250 40% 22% / .3)); transition: transform .2s ease; }
+.grade-games-link:hover .grade-games-controller > svg { transform: rotate(6deg); }
+.grade-games-spark { position: absolute; color: hsl(43 100% 79%); font-size: 22px; line-height: 1; }
+.grade-games-spark-one { left: -7px; top: 0; }.grade-games-spark-two { right: -3px; bottom: 0; color: hsl(162 79% 80%); font-size: 15px; }
+.grade-games-copy { min-width: 0; }
+.grade-games-title { display: block; font-family: 'Grade Games Pangolin', 'Comfortaa', sans-serif; font-size: clamp(29px, 6.8vw, 36px); font-weight: 400; line-height: 1.13; text-shadow: 0 3px 0 hsl(250 40% 22% / .6); text-wrap: balance; }
+.grade-games-title > span:first-child { color: hsl(43 100% 80%); }.grade-games-title > span:nth-child(2) { color: hsl(340 100% 86%); }.grade-games-title > span:last-child { color: hsl(162 79% 82%); }
+.grade-games-detail { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; margin-top: 10px; font-size: 13px; font-weight: 700; line-height: 1.4; color: hsl(252 100% 96%); }
+.grade-games-arrow { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; color: hsl(251 43% 32%); background: hsl(43 100% 81%); box-shadow: 0 3px 0 hsl(250 40% 22% / .3); transition: transform .18s ease; }.grade-games-arrow svg { width: 22px; height: 22px; stroke-width: 2.5; }.grade-games-link:hover .grade-games-arrow { transform: translateX(3px); }
+@media(max-width:380px) {
+  .grade-games-link { grid-template-columns: 62px minmax(0,1fr) 32px; gap: 10px; min-height: 138px; padding: 14px; border-radius: 21px; }
+  .grade-games-title { font-size: 28px; }.grade-games-detail { gap: 4px 6px; font-size: 12px; }
+  .grade-games-arrow { width: 32px; height: 32px; }.grade-games-arrow svg { width: 20px; height: 20px; }
+}
+@media(prefers-reduced-motion:reduce) { .grade-games-link,.grade-games-link * { transition: none !important; } }

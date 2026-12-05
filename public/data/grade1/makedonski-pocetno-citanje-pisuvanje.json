@@ -1,0 +1,850 @@
+{
+  "title": "Почетно читање и пишување",
+  "source": {
+    "book": "makedonski_1.pdf",
+    "year": 2022,
+    "printedPages": "68–123"
+  },
+  "Questions": [
+    {
+      "Question": "Со која буква почнува „автобус“?",
+      "OptionA": "А",
+      "OptionB": "Ѓ",
+      "OptionC": "Ј",
+      "OptionD": "П",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/06d49f94456e559e.png",
+      "imageAlt": "Со која буква почнува „автобус“?",
+      "audio": "audio/grade1/3d5d172fbaee7077.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/44e02e403d03f7f7.png",
+        "OptionB": "illustrations/grade1/4bdd58f1cb3e96fd.png",
+        "OptionC": "illustrations/grade1/988b835d6c535095.png",
+        "OptionD": "illustrations/grade1/e8f1893deeb01977.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Со која буква почнува „барабан“?",
+      "OptionA": "Р",
+      "OptionB": "Б",
+      "OptionC": "Е",
+      "OptionD": "К",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a0606cb1184f0c7f.png",
+      "imageAlt": "Со која буква почнува „барабан“?",
+      "audio": "audio/grade1/3b17606307c24dd6.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/ae1727c4ecba20ac.png",
+        "OptionB": "illustrations/grade1/7e8b6b566dd3a820.png",
+        "OptionC": "illustrations/grade1/e609b3a67f313845.png",
+        "OptionD": "illustrations/grade1/d2c8de047aabfcf1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Со која буква почнува „воз“?",
+      "OptionA": "Л",
+      "OptionB": "С",
+      "OptionC": "В",
+      "OptionD": "Ж",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/61773306fbc35725.png",
+      "imageAlt": "Со која буква почнува „воз“?",
+      "audio": "audio/grade1/3639292e0fec580f.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4aab16cb58ac5f00.png",
+        "OptionB": "illustrations/grade1/b0850f8f1f71abda.png",
+        "OptionC": "illustrations/grade1/532c8cd5e5670923.png",
+        "OptionD": "illustrations/grade1/37c62f2d9f5d4f70.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Со која буква почнува „гитара“?",
+      "OptionA": "З",
+      "OptionB": "Љ",
+      "OptionC": "Т",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/5d19d49850eeff34.png",
+      "imageAlt": "Со која буква почнува „гитара“?",
+      "audio": "audio/grade1/7c4b38e1857e8066.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cfa9bfd2b820c5fd.png",
+        "OptionB": "illustrations/grade1/827fa4bb5f28a01b.png",
+        "OptionC": "illustrations/grade1/9f5248fc03693259.png",
+        "OptionD": "illustrations/grade1/7a83ed03a068011f.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Со која буква почнува „дрво“?",
+      "OptionA": "Д",
+      "OptionB": "Ѕ",
+      "OptionC": "М",
+      "OptionD": "Ќ",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/0c2a7093a90aac03.png",
+      "imageAlt": "Со која буква почнува „дрво“?",
+      "audio": "audio/grade1/64e94eddeea2b4c7.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/62aafea7434a137b.png",
+        "OptionB": "illustrations/grade1/7b1d63e2df5048c4.png",
+        "OptionC": "illustrations/grade1/ad4c25b0acc8fc85.png",
+        "OptionD": "illustrations/grade1/8709be064b6b51a6.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Со која буква почнува „еж“?",
+      "OptionA": "Ф",
+      "OptionB": "Е",
+      "OptionC": "Ј",
+      "OptionD": "Њ",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/fa5cb2fef7e589d0.png",
+      "imageAlt": "Со која буква почнува „еж“?",
+      "audio": "audio/grade1/64ac1d8e2a2b59e0.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a181e4751372b735.png",
+        "OptionB": "illustrations/grade1/e609b3a67f313845.png",
+        "OptionC": "illustrations/grade1/988b835d6c535095.png",
+        "OptionD": "illustrations/grade1/55841d6a6c4024fd.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Со која буква почнува „жаба“?",
+      "OptionA": "О",
+      "OptionB": "Х",
+      "OptionC": "Ж",
+      "OptionD": "К",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/92d5a47fe63e2dbb.png",
+      "imageAlt": "Со која буква почнува „жаба“?",
+      "audio": "audio/grade1/cd9ea6d00a51e3b4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e93edfb118dffc77.png",
+        "OptionB": "illustrations/grade1/ecd653dfea118339.png",
+        "OptionC": "illustrations/grade1/37c62f2d9f5d4f70.png",
+        "OptionD": "illustrations/grade1/d2c8de047aabfcf1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Со која буква почнува „зајак“?",
+      "OptionA": "Л",
+      "OptionB": "П",
+      "OptionC": "Ц",
+      "OptionD": "З",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/7f695824439445d6.png",
+      "imageAlt": "Со која буква почнува „зајак“?",
+      "audio": "audio/grade1/67dbebff75d6a530.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4aab16cb58ac5f00.png",
+        "OptionB": "illustrations/grade1/e8f1893deeb01977.png",
+        "OptionC": "illustrations/grade1/a6c1efd646fcea32.png",
+        "OptionD": "illustrations/grade1/cfa9bfd2b820c5fd.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Со која буква почнува „ѕвезда“?",
+      "OptionA": "Ѕ",
+      "OptionB": "Љ",
+      "OptionC": "Р",
+      "OptionD": "Ч",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/222d51d37c8649c0.png",
+      "imageAlt": "Со која буква почнува „ѕвезда“?",
+      "audio": "audio/grade1/5c24a5436e92bfa4.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7b1d63e2df5048c4.png",
+        "OptionB": "illustrations/grade1/827fa4bb5f28a01b.png",
+        "OptionC": "illustrations/grade1/ae1727c4ecba20ac.png",
+        "OptionD": "illustrations/grade1/dd28428274696247.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Со која буква почнува „игла“?",
+      "OptionA": "Џ",
+      "OptionB": "И",
+      "OptionC": "М",
+      "OptionD": "С",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/efecd6ac30034960.png",
+      "imageAlt": "Со која буква почнува „игла“?",
+      "audio": "audio/grade1/1121639b38953892.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7afe68767aec9637.png",
+        "OptionB": "illustrations/grade1/7cc480f89a5162a8.png",
+        "OptionC": "illustrations/grade1/ad4c25b0acc8fc85.png",
+        "OptionD": "illustrations/grade1/b0850f8f1f71abda.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 73
+      }
+    },
+    {
+      "Question": "Со која буква почнува „јаболко“?",
+      "OptionA": "Т",
+      "OptionB": "Ш",
+      "OptionC": "Ј",
+      "OptionD": "Н",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b8d2da8600a328d5.png",
+      "imageAlt": "Со која буква почнува „јаболко“?",
+      "audio": "audio/grade1/a384b692176a60e5.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9f5248fc03693259.png",
+        "OptionB": "illustrations/grade1/d77e25966a6b9b09.png",
+        "OptionC": "illustrations/grade1/988b835d6c535095.png",
+        "OptionD": "illustrations/grade1/36161987cfbcb827.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Со која буква почнува „куче“?",
+      "OptionA": "Њ",
+      "OptionB": "Ќ",
+      "OptionC": "А",
+      "OptionD": "К",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/46ca34c3cba45f66.png",
+      "imageAlt": "Со која буква почнува „куче“?",
+      "audio": "audio/grade1/a9759aa60208e2e1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/55841d6a6c4024fd.png",
+        "OptionB": "illustrations/grade1/8709be064b6b51a6.png",
+        "OptionC": "illustrations/grade1/44e02e403d03f7f7.png",
+        "OptionD": "illustrations/grade1/d2c8de047aabfcf1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Со која буква почнува „лубеница“?",
+      "OptionA": "Л",
+      "OptionB": "О",
+      "OptionC": "У",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/42d68561c24b7c39.png",
+      "imageAlt": "Со која буква почнува „лубеница“?",
+      "audio": "audio/grade1/958bbeb6b4427e56.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4aab16cb58ac5f00.png",
+        "OptionB": "illustrations/grade1/e93edfb118dffc77.png",
+        "OptionC": "illustrations/grade1/68649d0cd16d0872.png",
+        "OptionD": "illustrations/grade1/7e8b6b566dd3a820.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Со која буква почнува „мече“?",
+      "OptionA": "Г",
+      "OptionB": "М",
+      "OptionC": "Р",
+      "OptionD": "Х",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/be9a81aa18ceff85.png",
+      "imageAlt": "Со која буква почнува „мече“?",
+      "audio": "audio/grade1/2417072ed8aae174.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7a83ed03a068011f.png",
+        "OptionB": "illustrations/grade1/ad4c25b0acc8fc85.png",
+        "OptionC": "illustrations/grade1/ae1727c4ecba20ac.png",
+        "OptionD": "illustrations/grade1/ecd653dfea118339.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Со која буква почнува „нос“?",
+      "OptionA": "Ц",
+      "OptionB": "Д",
+      "OptionC": "Н",
+      "OptionD": "С",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/2beab0d7e706c9bc.png",
+      "imageAlt": "Со која буква почнува „нос“?",
+      "audio": "audio/grade1/61e6eb9ec2348775.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a6c1efd646fcea32.png",
+        "OptionB": "illustrations/grade1/62aafea7434a137b.png",
+        "OptionC": "illustrations/grade1/36161987cfbcb827.png",
+        "OptionD": "illustrations/grade1/b0850f8f1f71abda.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 69
+      }
+    },
+    {
+      "Question": "Со која буква почнува „облак“?",
+      "OptionA": "Ќ",
+      "OptionB": "Џ",
+      "OptionC": "Е",
+      "OptionD": "О",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4c215fe90e6a76f1.png",
+      "imageAlt": "Со која буква почнува „облак“?",
+      "audio": "audio/grade1/aaf2388011b8e20c.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/8709be064b6b51a6.png",
+        "OptionB": "illustrations/grade1/7afe68767aec9637.png",
+        "OptionC": "illustrations/grade1/e609b3a67f313845.png",
+        "OptionD": "illustrations/grade1/e93edfb118dffc77.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Со која буква почнува „патка“?",
+      "OptionA": "П",
+      "OptionB": "У",
+      "OptionC": "Ш",
+      "OptionD": "Ж",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/a9f290faf44a4081.png",
+      "imageAlt": "Со која буква почнува „патка“?",
+      "audio": "audio/grade1/e3581213bf7c3991.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e8f1893deeb01977.png",
+        "OptionB": "illustrations/grade1/68649d0cd16d0872.png",
+        "OptionC": "illustrations/grade1/d77e25966a6b9b09.png",
+        "OptionD": "illustrations/grade1/37c62f2d9f5d4f70.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Со која буква почнува „риба“?",
+      "OptionA": "З",
+      "OptionB": "Р",
+      "OptionC": "Ф",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/f70b447e0c69823e.png",
+      "imageAlt": "Со која буква почнува „риба“?",
+      "audio": "audio/grade1/ef539751d8c8f4fd.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/cfa9bfd2b820c5fd.png",
+        "OptionB": "illustrations/grade1/ae1727c4ecba20ac.png",
+        "OptionC": "illustrations/grade1/a181e4751372b735.png",
+        "OptionD": "illustrations/grade1/44e02e403d03f7f7.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Со која буква почнува „сонце“?",
+      "OptionA": "Б",
+      "OptionB": "Ѕ",
+      "OptionC": "С",
+      "OptionD": "Х",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/898a9d119773ae0a.png",
+      "imageAlt": "Со која буква почнува „сонце“?",
+      "audio": "audio/grade1/bd86ca0c4c637466.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7e8b6b566dd3a820.png",
+        "OptionB": "illustrations/grade1/7b1d63e2df5048c4.png",
+        "OptionC": "illustrations/grade1/b0850f8f1f71abda.png",
+        "OptionD": "illustrations/grade1/ecd653dfea118339.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Со која буква почнува „топка“?",
+      "OptionA": "Ц",
+      "OptionB": "В",
+      "OptionC": "И",
+      "OptionD": "Т",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/a41f864103870428.png",
+      "imageAlt": "Со која буква почнува „топка“?",
+      "audio": "audio/grade1/66d94373eaac771e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a6c1efd646fcea32.png",
+        "OptionB": "illustrations/grade1/532c8cd5e5670923.png",
+        "OptionC": "illustrations/grade1/7cc480f89a5162a8.png",
+        "OptionD": "illustrations/grade1/9f5248fc03693259.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 78
+      }
+    },
+    {
+      "Question": "Со која буква почнува „уво“?",
+      "OptionA": "У",
+      "OptionB": "Џ",
+      "OptionC": "Д",
+      "OptionD": "К",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/9d8ef14d0d62b935.png",
+      "imageAlt": "Со која буква почнува „уво“?",
+      "audio": "audio/grade1/57dc037b0d788665.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/68649d0cd16d0872.png",
+        "OptionB": "illustrations/grade1/7afe68767aec9637.png",
+        "OptionC": "illustrations/grade1/62aafea7434a137b.png",
+        "OptionD": "illustrations/grade1/d2c8de047aabfcf1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Со која буква почнува „фока“?",
+      "OptionA": "Л",
+      "OptionB": "Ф",
+      "OptionC": "Ш",
+      "OptionD": "Ѓ",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/d6ab39d4d516b577.png",
+      "imageAlt": "Со која буква почнува „фока“?",
+      "audio": "audio/grade1/6615e4935a9e0e1e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/4aab16cb58ac5f00.png",
+        "OptionB": "illustrations/grade1/a181e4751372b735.png",
+        "OptionC": "illustrations/grade1/d77e25966a6b9b09.png",
+        "OptionD": "illustrations/grade1/4bdd58f1cb3e96fd.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Со која буква почнува „хеликоптер“?",
+      "OptionA": "Е",
+      "OptionB": "Љ",
+      "OptionC": "Х",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/b9b8f7e24761b966.png",
+      "imageAlt": "Со која буква почнува „хеликоптер“?",
+      "audio": "audio/grade1/d8c1c7376979e040.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e609b3a67f313845.png",
+        "OptionB": "illustrations/grade1/827fa4bb5f28a01b.png",
+        "OptionC": "illustrations/grade1/ecd653dfea118339.png",
+        "OptionD": "illustrations/grade1/44e02e403d03f7f7.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Со која буква почнува „цвет“?",
+      "OptionA": "Б",
+      "OptionB": "Ж",
+      "OptionC": "М",
+      "OptionD": "Ц",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/d5962260f562f709.png",
+      "imageAlt": "Со која буква почнува „цвет“?",
+      "audio": "audio/grade1/c55c749140d4d74e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/7e8b6b566dd3a820.png",
+        "OptionB": "illustrations/grade1/37c62f2d9f5d4f70.png",
+        "OptionC": "illustrations/grade1/ad4c25b0acc8fc85.png",
+        "OptionD": "illustrations/grade1/a6c1efd646fcea32.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 102
+      }
+    },
+    {
+      "Question": "Со која буква почнува „чај“?",
+      "OptionA": "Ч",
+      "OptionB": "В",
+      "OptionC": "З",
+      "OptionD": "Н",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/23f068ffa908b90c.png",
+      "imageAlt": "Со која буква почнува „чај“?",
+      "audio": "audio/grade1/bfba79da488690d1.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/dd28428274696247.png",
+        "OptionB": "illustrations/grade1/532c8cd5e5670923.png",
+        "OptionC": "illustrations/grade1/cfa9bfd2b820c5fd.png",
+        "OptionD": "illustrations/grade1/36161987cfbcb827.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 102
+      }
+    },
+    {
+      "Question": "Со која буква почнува „шал“?",
+      "OptionA": "О",
+      "OptionB": "Ш",
+      "OptionC": "Д",
+      "OptionD": "И",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/128ca2fc15456737.png",
+      "imageAlt": "Со која буква почнува „шал“?",
+      "audio": "audio/grade1/1f15c106e16ba950.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/e93edfb118dffc77.png",
+        "OptionB": "illustrations/grade1/d77e25966a6b9b09.png",
+        "OptionC": "illustrations/grade1/62aafea7434a137b.png",
+        "OptionD": "illustrations/grade1/7cc480f89a5162a8.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Најди ја малата буква Ѓ.",
+      "OptionA": "д",
+      "OptionB": "ќ",
+      "OptionC": "ѓ",
+      "OptionD": "г",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/1250d0f32f068154.png",
+      "imageAlt": "Најди ја малата буква Ѓ.",
+      "audio": "audio/grade1/aef823586526afd8.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9e41c076ce6faaf9.png",
+        "OptionB": "illustrations/grade1/ae985ebfd1a2f908.png",
+        "OptionC": "illustrations/grade1/0cd81268e06aa4ee.png",
+        "OptionD": "illustrations/grade1/7bf8feff15db85f9.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Најди ја малата буква Љ.",
+      "OptionA": "л",
+      "OptionB": "њ",
+      "OptionC": "м",
+      "OptionD": "љ",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/c128753a56153e79.png",
+      "imageAlt": "Најди ја малата буква Љ.",
+      "audio": "audio/grade1/d51ab411dfd381da.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/9d61bae7bffc46f5.png",
+        "OptionB": "illustrations/grade1/faca5a868c819e1a.png",
+        "OptionC": "illustrations/grade1/849619c9818cb053.png",
+        "OptionD": "illustrations/grade1/4b13e3c583086342.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Најди ја малата буква Њ.",
+      "OptionA": "њ",
+      "OptionB": "н",
+      "OptionC": "љ",
+      "OptionD": "м",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/892ee2c6fb76b852.png",
+      "imageAlt": "Најди ја малата буква Њ.",
+      "audio": "audio/grade1/477066fbe5625871.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/faca5a868c819e1a.png",
+        "OptionB": "illustrations/grade1/d24956c88b19559a.png",
+        "OptionC": "illustrations/grade1/4b13e3c583086342.png",
+        "OptionD": "illustrations/grade1/849619c9818cb053.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Најди ја малата буква Ќ.",
+      "OptionA": "ч",
+      "OptionB": "ќ",
+      "OptionC": "к",
+      "OptionD": "ѓ",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/036dd0f70313d2c0.png",
+      "imageAlt": "Најди ја малата буква Ќ.",
+      "audio": "audio/grade1/5b2b58756962d988.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/552407d8328775bd.png",
+        "OptionB": "illustrations/grade1/ae985ebfd1a2f908.png",
+        "OptionC": "illustrations/grade1/a3b76ee388c2a751.png",
+        "OptionD": "illustrations/grade1/0cd81268e06aa4ee.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Најди ја малата буква Џ.",
+      "OptionA": "ц",
+      "OptionB": "ж",
+      "OptionC": "џ",
+      "OptionD": "ч",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/5bbd16c6101c920d.png",
+      "imageAlt": "Најди ја малата буква Џ.",
+      "audio": "audio/grade1/1a3570cf9b2480d2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/0a724f4b91b033e0.png",
+        "OptionB": "illustrations/grade1/f420be4cd2d51aba.png",
+        "OptionC": "illustrations/grade1/62fe39cab46f0d73.png",
+        "OptionD": "illustrations/grade1/552407d8328775bd.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која мала буква одговара на А?",
+      "OptionA": "о",
+      "OptionB": "е",
+      "OptionC": "и",
+      "OptionD": "а",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4010303341c69142.png",
+      "imageAlt": "Која мала буква одговара на А?",
+      "audio": "audio/grade1/d5bc672c3061219d.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2fffa53ed6e4aa3e.png",
+        "OptionB": "illustrations/grade1/c20bdfd1c74745c4.png",
+        "OptionC": "illustrations/grade1/2a800df1ce2702db.png",
+        "OptionD": "illustrations/grade1/5035a5501e27d620.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која мала буква одговара на Б?",
+      "OptionA": "б",
+      "OptionB": "в",
+      "OptionC": "д",
+      "OptionD": "п",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/929485fb4ae20086.png",
+      "imageAlt": "Која мала буква одговара на Б?",
+      "audio": "audio/grade1/15e895c1f4ce2d62.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/6b76ee0141565a52.png",
+        "OptionB": "illustrations/grade1/f9fb2bc556932428.png",
+        "OptionC": "illustrations/grade1/9e41c076ce6faaf9.png",
+        "OptionD": "illustrations/grade1/85fdff7fb61e0128.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која мала буква одговара на М?",
+      "OptionA": "и",
+      "OptionB": "м",
+      "OptionC": "н",
+      "OptionD": "л",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/e239cfecfc3e623f.png",
+      "imageAlt": "Која мала буква одговара на М?",
+      "audio": "audio/grade1/630e59c30fd165dc.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/2a800df1ce2702db.png",
+        "OptionB": "illustrations/grade1/849619c9818cb053.png",
+        "OptionC": "illustrations/grade1/d24956c88b19559a.png",
+        "OptionD": "illustrations/grade1/9d61bae7bffc46f5.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која мала буква одговара на Е?",
+      "OptionA": "с",
+      "OptionB": "в",
+      "OptionC": "е",
+      "OptionD": "з",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/d853b871d0c55da4.png",
+      "imageAlt": "Која мала буква одговара на Е?",
+      "audio": "audio/grade1/402ab3e294fb7411.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/66cdef7866a88224.png",
+        "OptionB": "illustrations/grade1/f9fb2bc556932428.png",
+        "OptionC": "illustrations/grade1/c20bdfd1c74745c4.png",
+        "OptionD": "illustrations/grade1/9cc0606a3187d7d6.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која слика почнува на М?",
+      "OptionA": "Риба",
+      "OptionB": "Топка",
+      "OptionC": "Сонце",
+      "OptionD": "Мече",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/4249c8e4589c74cf.png",
+      "imageAlt": "Која слика почнува на М?",
+      "audio": "audio/grade1/92a8ba08ef6cdcb2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/dd66f5ab5d079131.png",
+        "OptionC": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionD": "illustrations/grade1/a92abbf369c93dc1.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Која слика почнува на С?",
+      "OptionA": "Сонце",
+      "OptionB": "Куче",
+      "OptionC": "Јаболко",
+      "OptionD": "Патка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade1/4f12d22902eeaaa5.png",
+      "imageAlt": "Која слика почнува на С?",
+      "audio": "audio/grade1/ca3a758092ac24e2.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionB": "illustrations/grade1/2f738ea02061949b.png",
+        "OptionC": "illustrations/grade1/0fecb4c9bd5d7dbc.png",
+        "OptionD": "illustrations/grade1/7ad81f8bb2529a43.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "„Маче“ и кој збор почнуваат исто?",
+      "OptionA": "Риба",
+      "OptionB": "Мече",
+      "OptionC": "Сонце",
+      "OptionD": "Топка",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade1/a7c941f2469d63fc.png",
+      "imageAlt": "„Маче“ и кој збор почнуваат исто?",
+      "audio": "audio/grade1/f7dafa6f645c365e.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/895637110cee6b0c.png",
+        "OptionB": "illustrations/grade1/a92abbf369c93dc1.png",
+        "OptionC": "illustrations/grade1/a8619dafc20fd0c3.png",
+        "OptionD": "illustrations/grade1/dd66f5ab5d079131.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Во кој збор има три букви?",
+      "OptionA": "МАМА",
+      "OptionB": "РАКА",
+      "OptionC": "НОС",
+      "OptionD": "ЛИСТ",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade1/dfa566a541326ee1.png",
+      "imageAlt": "Во кој збор има три букви?",
+      "audio": "audio/grade1/0e9fbb832897bb95.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/1f13668a959c57b8.png",
+        "OptionB": "illustrations/grade1/8acc2a28693f1892.png",
+        "OptionC": "illustrations/grade1/6d1056540c832221.png",
+        "OptionD": "illustrations/grade1/393d6bb1b802f31d.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 107
+      }
+    },
+    {
+      "Question": "Која буква доаѓа по А и Б?",
+      "OptionA": "К",
+      "OptionB": "М",
+      "OptionC": "Ш",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade1/3ca3c04a3828f0a2.png",
+      "imageAlt": "Која буква доаѓа по А и Б?",
+      "audio": "audio/grade1/aaefb3e5a8b9f445.mp3",
+      "optionImages": {
+        "OptionA": "illustrations/grade1/d2c8de047aabfcf1.png",
+        "OptionB": "illustrations/grade1/ad4c25b0acc8fc85.png",
+        "OptionC": "illustrations/grade1/d77e25966a6b9b09.png",
+        "OptionD": "illustrations/grade1/532c8cd5e5670923.png"
+      },
+      "source": {
+        "book": "makedonski_1.pdf",
+        "page": 123
+      }
+    }
+  ]
+}
