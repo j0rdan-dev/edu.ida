@@ -62,3 +62,19 @@ Recordings use the [Macedonian Marija voice](https://learn.microsoft.com/en-us/a
 `npm run check:data` also checks the new nested banks, exact counts, distinct picture choices, source references, and PNG availability/dimensions. `npm run check:grade1` checks all 18 categories in both modes at phone width, completes and restarts a full 10-question quiz, and saves review sheets in `.tmp/grade1-review.local`. Unit tests cover configuration, picture/answer pairing, untimed answering and automatic progression, and both speech availability paths. Two older integration-test waits were aligned with the existing 60-second default; isolated card tests still exercise custom 45-second limits.
 
 Answer cues are original bundled WAVs, generated with `node scripts/generate-quiz-feedback.mjs`. They play directly from the answer click and stop when leaving the question.
+
+## Second-grade textbook quizzes — 2026-12-05
+
+Added 16 second-grade topic banks (1,600 questions) from the supplied editions of `matematika_2.pdf` (2023), `makedonski_2.pdf` (2022), `prirodni_2.pdf` (2022), and `opstestvo_2.pdf` (2023). The banks contain 271 illustrated questions using 227 distinct local diagrams.
+
+Each topic has exactly 100 questions, with four distinct choices and one correct answer. The existing quiz engine randomly selects 10 distinct questions per attempt and samples again on restart, in both multiple-choice and paper modes. Second grade uses the standard quiz timing and review behavior used by grades 3–5.
+
+Editable content lives in `scripts/grade2/`. Run `npm run generate:grade2` to rebuild the local JSON banks, subject catalog, original 640×300 PNG diagrams, and `docs/grade2-source-map.json`. Generation requires local Chrome, as does first-grade generation; the deployed app needs no authoring tools, textbook PDFs, or external image services.
+
+The source map records each book, topic, printed-page range, and illustrated-question count. Every individual question also records its book and printed page. Mathematics, Macedonian, and society PDF page numbers are printed page + 1; science uses matching printed and PDF page numbers. A reference identifies the concept or reading skill being practised. Short passages, situations, data sets, and diagrams are original exercises rather than copied textbook questions. Students have all information needed in the question or diagram.
+
+Mathematics groups the book's later symmetry and direction lessons into geometry, separates measurement and data handling, and includes fractions in operations. Macedonian interleaves lessons rather than dividing the contents into consecutive topic chapters; its quizzes group language and communication, literature and expression, and media culture. Science and society follow the books' five and three main topics respectively.
+
+Validation: `npm run check:data` checks the nested banks, exact 100-question counts, duplicate question/image pairs, options and answer keys, numeric answer equivalence, printed-page references, and local PNG paths and dimensions. The second-grade tests check topic registration, balanced answer positions, discoverable metadata, complete ten-question attempts, and resampling on restart in both modes. With the development server running on port 5182, `npm run check:grade2` opens every topic in both modes at phone width, completes and restarts a full attempt, and decodes every diagram. Browser review screenshots are saved under `.tmp/grade2-review.local/`.
+
+The complete 286-test suite passed with two workers and file parallelism disabled. TypeScript checking, data validation, production build, and the second-grade browser check passed. Diagram samples and the phone quiz/results were visually reviewed.

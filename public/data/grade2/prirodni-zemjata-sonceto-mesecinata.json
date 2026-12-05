@@ -1,0 +1,1223 @@
+{
+  "title": "Земјата, Сонцето и Месечината",
+  "source": {
+    "book": "prirodni_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      58,
+      69
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Што е Сонцето?",
+      "OptionA": "Ѕвезда",
+      "OptionB": "Планета како Земјата",
+      "OptionC": "Стаклена топка",
+      "OptionD": "Сателит на Месечината",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Кој е главниот природен извор на светлина за Земјата?",
+      "OptionA": "Почвата",
+      "OptionB": "Сонцето",
+      "OptionC": "Месечината",
+      "OptionD": "Каменот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Кој е главниот природен извор на топлина за Земјата?",
+      "OptionA": "Стаклото",
+      "OptionB": "Песокот",
+      "OptionC": "Сонцето",
+      "OptionD": "Месечината",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Што добива Земјата од Сонцето?",
+      "OptionA": "Пластика и стакло",
+      "OptionB": "Готови тетратки",
+      "OptionC": "Метални играчки",
+      "OptionD": "Светлина и топлина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Кое набљудување покажува сончева светлина?",
+      "OptionA": "Зрак ја осветлува собата.",
+      "OptionB": "Се отвора тетратка.",
+      "OptionC": "Се затвора кутија.",
+      "OptionD": "Се витка ластиче.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Кое набљудување покажува сончева топлина?",
+      "OptionA": "Месечината станува коцка.",
+      "OptionB": "Место на сонце се затоплува.",
+      "OptionC": "Книга добива страници.",
+      "OptionD": "Камен станува растение.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Зошто светлината од Сонцето е важна за растенијата?",
+      "OptionA": "Ги прави животни.",
+      "OptionB": "Ги прави камења.",
+      "OptionC": "Помага да создаваат храна.",
+      "OptionD": "Ги заменува корењата.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Која споредба е точна?",
+      "OptionA": "Двете се стаклени.",
+      "OptionB": "Месечината е главен извор на топлина.",
+      "OptionC": "Сонцето свети од Месечината.",
+      "OptionD": "Сонцето создава светлина, Месечината ја одбива.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Што е Сонцето во споредба со Земјата?",
+      "OptionA": "Извор на светлина и топлина за неа.",
+      "OptionB": "Училишна светилка на Земјата.",
+      "OptionC": "Корен на растение.",
+      "OptionD": "Материјал за прозорци.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Зошто дење надвор обично е осветлено?",
+      "OptionA": "Месечината го создава денот.",
+      "OptionB": "До нас стигнува сончева светлина.",
+      "OptionC": "Каменот свети.",
+      "OptionD": "Почвата е сијалица.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 59
+      }
+    },
+    {
+      "Question": "Кое движење ги создава денот и ноќта?",
+      "OptionA": "Вртење на Месечината околу молив.",
+      "OptionB": "Растење на планина.",
+      "OptionC": "Вртењето на Земјата околу својата оска.",
+      "OptionD": "Движење на облак околу дрво.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Колку приближно трае едно вртење на Земјата околу својата оска?",
+      "OptionA": "1 час",
+      "OptionB": "7 дена",
+      "OptionC": "365 години",
+      "OptionD": "24 часа",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Каде е ден?",
+      "OptionA": "На страната свртена кон Сонцето.",
+      "OptionB": "На страната спротивна од Сонцето.",
+      "OptionC": "Само во планини.",
+      "OptionD": "Само во езера.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Каде е ноќ?",
+      "OptionA": "Само во град.",
+      "OptionB": "На страната што не е осветлена од Сонцето.",
+      "OptionC": "На целата Земја истовремено.",
+      "OptionD": "Само во шума.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Дали на целата Земја секогаш е истовремено ден?",
+      "OptionA": "Да, Земјата е коцка.",
+      "OptionB": "Не, Сонцето свети само на езера.",
+      "OptionC": "Не, осветлена е страната кон Сонцето.",
+      "OptionD": "Да, насекаде е ден.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кога место со вртењето се свртува кон Сонцето, што може да почне?",
+      "OptionA": "Претворање во стакло",
+      "OptionB": "Губење на целата вода",
+      "OptionC": "Преминување на Месечината",
+      "OptionD": "Ден",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кога место со вртењето излегува од осветлената страна, што може да почне?",
+      "OptionA": "Ноќ",
+      "OptionB": "Создавање ѕвезда",
+      "OptionC": "Претворање во метал",
+      "OptionD": "Исчезнување на Земјата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кој модел помага за ден и ноќ?",
+      "OptionA": "Сад со семе без светлина.",
+      "OptionB": "Топка осветлена од една страна.",
+      "OptionC": "Кутија со моливи.",
+      "OptionD": "Две тетратки без светлина.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Во моделот со топка и светилка, што претставува светилката?",
+      "OptionA": "Коренот",
+      "OptionB": "Каменот",
+      "OptionC": "Сонцето",
+      "OptionD": "Почвата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Во моделот со топка и светилка, што претставува топката?",
+      "OptionA": "Волната",
+      "OptionB": "Етикетата",
+      "OptionC": "Стеблото",
+      "OptionD": "Земјата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Како го менуваме осветленото место во моделот?",
+      "OptionA": "Ја вртиме топката околу нејзината оска.",
+      "OptionB": "Ја боиме.",
+      "OptionC": "Лепиме етикета.",
+      "OptionD": "Ја затвораме во кутија.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Дете вели дека Сонцето се гаси секоја вечер. Кое е објаснувањето?",
+      "OptionA": "Облаците го исклучуваат.",
+      "OptionB": "Нашето место со вртењето се свртува од Сонцето.",
+      "OptionC": "Сонцето станува камен.",
+      "OptionD": "Месечината го гаси со вода.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што е приближно едно деноноќие?",
+      "OptionA": "Еден месец.",
+      "OptionB": "Четири годишни времиња.",
+      "OptionC": "Едно вртење на Земјата околу својата оска.",
+      "OptionD": "Една цела година.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Дали Земјата продолжува да се врти кога кај нас е ноќ?",
+      "OptionA": "Не, се врти само додека сме будни.",
+      "OptionB": "Не, запира секое попладне.",
+      "OptionC": "Не, се врти само во лето.",
+      "OptionD": "Да",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кое движење трае приближно еден ден?",
+      "OptionA": "Вртење на Земјата околу оска.",
+      "OptionB": "Круг на Земјата околу Сонцето.",
+      "OptionC": "Круг на Месечината околу Земјата.",
+      "OptionD": "Растење на големо дрво.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Каде приближно изгрева Сонцето?",
+      "OptionA": "Запад",
+      "OptionB": "Исток",
+      "OptionC": "Север",
+      "OptionD": "Југ",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Каде приближно заоѓа Сонцето?",
+      "OptionA": "Југ",
+      "OptionB": "Исток",
+      "OptionC": "Запад",
+      "OptionD": "Север",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Која страна е спротивна на север?",
+      "OptionA": "Север",
+      "OptionB": "Исток",
+      "OptionC": "Запад",
+      "OptionD": "Југ",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Која страна е спротивна на исток?",
+      "OptionA": "Запад",
+      "OptionB": "Север",
+      "OptionC": "Југ",
+      "OptionD": "Исток",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Која страна е спротивна на запад?",
+      "OptionA": "Запад",
+      "OptionB": "Исток",
+      "OptionC": "Север",
+      "OptionD": "Југ",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Која страна е спротивна на југ?",
+      "OptionA": "Исток",
+      "OptionB": "Запад",
+      "OptionC": "Север",
+      "OptionD": "Југ",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Училиштето е северно од паркот. Каде е паркот од училиштето?",
+      "OptionA": "Север",
+      "OptionB": "Исток",
+      "OptionC": "Запад",
+      "OptionD": "Југ",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Езерото е источно од шумата. Каде е шумата од езерото?",
+      "OptionA": "Запад",
+      "OptionB": "Север",
+      "OptionC": "Југ",
+      "OptionD": "Исток",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Домот е јужно од училиштето. Каде е училиштето од домот?",
+      "OptionA": "Запад",
+      "OptionB": "Север",
+      "OptionC": "Југ",
+      "OptionD": "Исток",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Мостот е западно од реката на планот. Каде е реката од мостот?",
+      "OptionA": "Југ",
+      "OptionB": "Запад",
+      "OptionC": "Исток",
+      "OptionD": "Север",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 62
+      }
+    },
+    {
+      "Question": "Што се создава кога предмет ја попречува сончевата светлина?",
+      "OptionA": "Ново Сонце",
+      "OptionB": "Нова Месечина",
+      "OptionC": "Волнена ткаенина",
+      "OptionD": "Сенка",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Дали сенката на ист предмет секогаш е со иста должина?",
+      "OptionA": "Не, се менува во текот на денот.",
+      "OptionB": "Да, никогаш не се менува.",
+      "OptionC": "Да, секогаш е еден метар.",
+      "OptionD": "Нема сенки на сонце.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Што набљудуваме за дневна промена на сенка?",
+      "OptionA": "Само обувките.",
+      "OptionB": "Ист предмет на исто место во различни часови.",
+      "OptionC": "Различни градови само еднаш.",
+      "OptionD": "Само тетратката.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Зошто запишуваме час при мерење сенка?",
+      "OptionA": "Да ја замениме светлината.",
+      "OptionB": "Да ја смениме бојата на Сонцето.",
+      "OptionC": "Да ја поврземе промената со времето.",
+      "OptionD": "Предметот да стане проѕирен.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сонцето е лево од столбот. Каде ќе биде сенката?",
+      "OptionA": "Лево кон Сонцето",
+      "OptionB": "Во Сонцето",
+      "OptionC": "Нема можност за сенка.",
+      "OptionD": "Десно од столбот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сонцето е десно од дрво. Каде ќе биде сенката?",
+      "OptionA": "Лево од дрвото",
+      "OptionB": "Десно кон Сонцето",
+      "OptionC": "Во Сонцето",
+      "OptionD": "Во коренот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Што може да се менува кај сенката во текот на денот?",
+      "OptionA": "Име на предметот",
+      "OptionB": "Насока и должина",
+      "OptionC": "Материјал на Сонцето",
+      "OptionD": "Број на Месечини",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Дете мерело сенка од дрво, па од ниска играчка. Што треба да поправи?",
+      "OptionA": "Сите сенки се исти.",
+      "OptionB": "Дрвото нема сенка.",
+      "OptionC": "Да следи ист предмет.",
+      "OptionD": "Предметот не е важен.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Кој запис е набљудување?",
+      "OptionA": "Сенката сака да спие.",
+      "OptionB": "Сенката е памучна.",
+      "OptionC": "Сонцето е стаклено.",
+      "OptionD": "Во 10 часот сенката беше 30 см.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Зошто едно мерење не покажува дневна промена?",
+      "OptionA": "Потребни се мерења во различни моменти.",
+      "OptionB": "Сенките не се мерат.",
+      "OptionC": "Мерењето го запира Сонцето.",
+      "OptionD": "Сенката е само во тетратка.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сенката прво е 40 см, подоцна 25 см. Што се случило?",
+      "OptionA": "Предметот исчезнал.",
+      "OptionB": "Се скратила за 15 см.",
+      "OptionC": "Се продолжила за 15 см.",
+      "OptionD": "Останала иста.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сенката прво е 20 см, подоцна 35 см. Што се случило?",
+      "OptionA": "Останала иста.",
+      "OptionB": "Предметот исчезнал.",
+      "OptionC": "Се продолжила за 15 см.",
+      "OptionD": "Се скратила за 15 см.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сенката прво е 50 см, подоцна 30 см. Што се случило?",
+      "OptionA": "Се продолжила за 20 см.",
+      "OptionB": "Останала иста.",
+      "OptionC": "Предметот исчезнал.",
+      "OptionD": "Се скратила за 20 см.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сенката прво е 25 см, подоцна 40 см. Што се случило?",
+      "OptionA": "Се продолжила за 15 см.",
+      "OptionB": "Се скратила за 15 см.",
+      "OptionC": "Останала иста.",
+      "OptionD": "Предметот исчезнал.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Сенката прво е 30 см, подоцна 20 см. Што се случило?",
+      "OptionA": "Предметот исчезнал.",
+      "OptionB": "Се скратила за 10 см.",
+      "OptionC": "Се продолжила за 10 см.",
+      "OptionD": "Останала иста.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Околу кое тело се движи Земјата во текот на една година?",
+      "OptionA": "Еден облак",
+      "OptionB": "Едно дрво",
+      "OptionC": "Сонцето",
+      "OptionD": "Училиштето",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Колку приближно дена ѝ требаат за еден круг околу Сонцето?",
+      "OptionA": "24 дена",
+      "OptionB": "7 дена",
+      "OptionC": "1 ден",
+      "OptionD": "365 дена",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Како го нарекуваме времето за тој круг?",
+      "OptionA": "Една година",
+      "OptionB": "Еден час",
+      "OptionC": "Една минута",
+      "OptionD": "Еден училиштен час",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кое движење трае подолго?",
+      "OptionA": "Едно деноноќие.",
+      "OptionB": "Круг на Земјата околу Сонцето.",
+      "OptionC": "Едно вртење околу својата оска.",
+      "OptionD": "Еден час.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Која врска е точна?",
+      "OptionA": "Двете се една минута.",
+      "OptionB": "Двете се еден час.",
+      "OptionC": "Околу оска — 24 часа; околу Сонце — 365 дена.",
+      "OptionD": "Околу оска — 365 дена; околу Сонце — 24 часа.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Колку круга околу Сонцето прави Земјата приближно за една година?",
+      "OptionA": "Дваесет и четири",
+      "OptionB": "Седум",
+      "OptionC": "Сто",
+      "OptionD": "Еден",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Што значи помината година во моделот?",
+      "OptionA": "Земјата направила приближно еден круг околу Сонцето.",
+      "OptionB": "Сонцето станало Месечина.",
+      "OptionC": "Земјата само еднаш се свртела околу оска.",
+      "OptionD": "Месечината исчезнала.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Кој модел ја покажува годишната патека?",
+      "OptionA": "Месечина што станува Земја.",
+      "OptionB": "Земја што се движи околу Сонце.",
+      "OptionC": "Сонце во саксија.",
+      "OptionD": "Земја околу молив.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Дали Земјата се врти околу оска додека кружи околу Сонцето?",
+      "OptionA": "Само во зима.",
+      "OptionB": "Само еден ден во годината.",
+      "OptionC": "Да, ги изведува двете движења.",
+      "OptionD": "Не, никогаш не се врти околу оска.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Дете ги заменило ден и година. Кој податок ја означува годината?",
+      "OptionA": "Приближно 24 часа",
+      "OptionB": "Приближно 60 минути",
+      "OptionC": "Еден одмор",
+      "OptionD": "Приближно 365 дена",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Што доаѓа по пролетта?",
+      "OptionA": "Лето",
+      "OptionB": "Пролет",
+      "OptionC": "Есен",
+      "OptionD": "Зима",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што доаѓа по летото?",
+      "OptionA": "Зима",
+      "OptionB": "Есен",
+      "OptionC": "Пролет",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што доаѓа по есента?",
+      "OptionA": "Лето",
+      "OptionB": "Есен",
+      "OptionC": "Зима",
+      "OptionD": "Пролет",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Што доаѓа по зимата?",
+      "OptionA": "Лето",
+      "OptionB": "Есен",
+      "OptionC": "Зима",
+      "OptionD": "Пролет",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога кај нас обично е најтопло?",
+      "OptionA": "Лето",
+      "OptionB": "Пролет",
+      "OptionC": "Есен",
+      "OptionD": "Зима",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога кај нас обично е најстудено?",
+      "OptionA": "Есен",
+      "OptionB": "Зима",
+      "OptionC": "Пролет",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога многу дрвја повторно развиваат листови и цветови?",
+      "OptionA": "Есен",
+      "OptionB": "Зима",
+      "OptionC": "Пролет",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога многу листопадни дрвја ја менуваат бојата и ги губат листовите?",
+      "OptionA": "Пролет",
+      "OptionB": "Лето",
+      "OptionC": "Зима",
+      "OptionD": "Есен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кое време е меѓу лето и зима?",
+      "OptionA": "Есен",
+      "OptionB": "Пролет",
+      "OptionC": "Лето",
+      "OptionD": "Зима",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кое време е меѓу зима и лето?",
+      "OptionA": "Зима",
+      "OptionB": "Пролет",
+      "OptionC": "Лето",
+      "OptionD": "Есен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кое време најмногу одговара на студен ден со снег кај нас?",
+      "OptionA": "Лето",
+      "OptionB": "Есен",
+      "OptionC": "Зима",
+      "OptionD": "Пролет",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кое време најмногу одговара на долг топол ден за летен одмор?",
+      "OptionA": "Пролет",
+      "OptionB": "Есен",
+      "OptionC": "Зима",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога во природа често набљудуваме расцветување по студените денови?",
+      "OptionA": "Пролет",
+      "OptionB": "Лето",
+      "OptionC": "Есен",
+      "OptionD": "Зима",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кога најчесто се подготвуваме за постудените зимски денови?",
+      "OptionA": "Зима",
+      "OptionB": "Есен",
+      "OptionC": "Пролет",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Кое годишно време следи во низата: лето, есен, зима, ...?",
+      "OptionA": "Есен",
+      "OptionB": "Зима",
+      "OptionC": "Пролет",
+      "OptionD": "Лето",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 66
+      }
+    },
+    {
+      "Question": "Од каде доаѓа светлината што ја гледаме од Месечината?",
+      "OptionA": "Од сијалици на Месечината.",
+      "OptionB": "Од пламен во училница.",
+      "OptionC": "Сама ја создава како Сонцето.",
+      "OptionD": "Од Сонцето, таа ја одбива.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Дали Месечината создава сопствена светлина како Сонцето?",
+      "OptionA": "Не, ја одбива сончевата светлина.",
+      "OptionB": "Да, ист вид ѕвезда е.",
+      "OptionC": "Да, електрична светилка е.",
+      "OptionD": "Не, стаклена е.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Околу кое тело се движи Месечината?",
+      "OptionA": "Секое дрво",
+      "OptionB": "Земјата",
+      "OptionC": "Училишната клупа",
+      "OptionD": "Секој облак",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Приближно колку трае еден круг на Месечината околу Земјата?",
+      "OptionA": "Еден училиштен одмор",
+      "OptionB": "Една минута",
+      "OptionC": "Околу еден месец",
+      "OptionD": "Еден час",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Како се нарекуваат промените на видливиот осветлен дел на Месечината?",
+      "OptionA": "Материјали",
+      "OptionB": "Страни на светот",
+      "OptionC": "Делови на растение",
+      "OptionD": "Месечеви мени",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Како се вика мената кога гледаме цел осветлен круг?",
+      "OptionA": "Полна месечина",
+      "OptionB": "Млада месечина",
+      "OptionC": "Прва четвртина",
+      "OptionD": "Трета четвртина",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кое е име на Месечева мена?",
+      "OptionA": "Прво стебло",
+      "OptionB": "Прва четвртина",
+      "OptionC": "Прва ливада",
+      "OptionD": "Прв корен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кое име е Месечева мена?",
+      "OptionA": "Трето живеалиште",
+      "OptionB": "Трет корен",
+      "OptionC": "Трета четвртина",
+      "OptionD": "Трет материјал",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кое име означува една главна Месечева мена?",
+      "OptionA": "Млада шума",
+      "OptionB": "Млад метал",
+      "OptionC": "Млад камен",
+      "OptionD": "Млада месечина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кој редослед следи по млада месечина?",
+      "OptionA": "Прва четвртина → полна → трета четвртина",
+      "OptionB": "Полна → трета → прва",
+      "OptionC": "Трета → прва → полна",
+      "OptionD": "Полна → прва → трета",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Која главна мена следи по првата четвртина?",
+      "OptionA": "Летна месечина",
+      "OptionB": "Полна месечина",
+      "OptionC": "Млада месечина",
+      "OptionD": "Трета четвртина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Која главна мена следи по полната месечина?",
+      "OptionA": "Пролетна месечина",
+      "OptionB": "Полно сонце",
+      "OptionC": "Трета четвртина",
+      "OptionD": "Прва четвртина",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Што споредуваме при набљудување на мени?",
+      "OptionA": "Материјалот на обувките.",
+      "OptionB": "Бројот на прозорци.",
+      "OptionC": "Висината на оградата.",
+      "OptionD": "Видливиот осветлен дел во различни ноќи.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Што запишуваме покрај цртеж на Месечината при набљудување?",
+      "OptionA": "Датумот",
+      "OptionB": "Само омилена боја",
+      "OptionC": "Само име на играчка",
+      "OptionD": "Само број на обувки",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кое тврдење е погрешно?",
+      "OptionA": "Видливиот осветлен дел се менува.",
+      "OptionB": "Месечината свети сама исто како Сонцето.",
+      "OptionC": "Месечината се движи околу Земјата.",
+      "OptionD": "Ја одбива сончевата светлина.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Која точка на моделот е на дневната страна?",
+      "OptionA": "Ниту една",
+      "OptionB": "Двете се на ноќната страна.",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/62fd00d8f9819c08.png",
+      "imageAlt": "Сонце лево од Земјата, со две точки А и Б на различни страни.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Која точка на моделот е на ноќната страна?",
+      "OptionA": "А",
+      "OptionB": "Двете се на дневната страна.",
+      "OptionC": "Само Сонцето",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/62fd00d8f9819c08.png",
+      "imageAlt": "Сонце лево од Земјата, со две точки А и Б на различни страни.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Од која страна доаѓа светлината кон Земјата на моделот?",
+      "OptionA": "Од лево",
+      "OptionB": "Од десно",
+      "OptionC": "Само од долу",
+      "OptionD": "Од внатрешноста на Земјата",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/62fd00d8f9819c08.png",
+      "imageAlt": "Сонце лево од Земјата, со две точки А и Б на различни страни.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што означува посветлиот дел од Земјата на моделот?",
+      "OptionA": "Целосно затемнета страна",
+      "OptionB": "Дневната страна",
+      "OptionC": "Ноќната страна",
+      "OptionD": "Месечината",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/62fd00d8f9819c08.png",
+      "imageAlt": "Сонце лево од Земјата, со две точки А и Б на различни страни.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Што означува потемниот дел од Земјата на моделот?",
+      "OptionA": "Сонцето",
+      "OptionB": "Светилка во Земјата",
+      "OptionC": "Ноќната страна",
+      "OptionD": "Дневната страна",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/62fd00d8f9819c08.png",
+      "imageAlt": "Сонце лево од Земјата, со две точки А и Б на различни страни.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "На три последователни цртежи видливиот осветлен дел расте. Што бележат децата?",
+      "OptionA": "Промени на материјалот на Земјата.",
+      "OptionB": "Број на дрвја.",
+      "OptionC": "Нови извори на светлина на Месечината.",
+      "OptionD": "Промени во Месечевите мени.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Зошто цртежите на Месечината ги редиме по датум?",
+      "OptionA": "Да го следиме редоследот на промените.",
+      "OptionB": "Да ја зголемиме вистинската Месечина.",
+      "OptionC": "Да го запреме Сонцето.",
+      "OptionD": "Да создадеме сопствена светлина.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Кој опис одговара на полна месечина?",
+      "OptionA": "Се гледа квадрат.",
+      "OptionB": "Видливиот осветлен дел изгледа како цел круг.",
+      "OptionC": "Се гледа само половина круг.",
+      "OptionD": "Не се гледа осветлен дел.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Гледаме половина осветлен круг на Месечината. Дали само од тоа знаеме дали е прва или трета четвртина?",
+      "OptionA": "Да, секогаш е млада месечина.",
+      "OptionB": "Не, затоа што Месечината е квадрат.",
+      "OptionC": "Не, треба и која половина е осветлена или редослед на набљудувања.",
+      "OptionD": "Да, секогаш е полна месечина.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Која реченица е набљудување на Месечината?",
+      "OptionA": "Месечината е ламба со приклучок.",
+      "OptionB": "Месечината сама го гаси Сонцето.",
+      "OptionC": "Месечината е направена од хартија.",
+      "OptionD": "Вечерва видливиот осветлен дел е поголем од вчера.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 68
+      }
+    }
+  ]
+}

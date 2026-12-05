@@ -1,0 +1,1253 @@
+{
+  "title": "Населено место",
+  "source": {
+    "book": "opstestvo_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      73,
+      98
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Што е населено место?",
+      "OptionA": "Место во кое живеат луѓе",
+      "OptionB": "Само една училишна клупа",
+      "OptionC": "Само еден автомобил",
+      "OptionD": "Само облак на небото",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "На едно место има домови во кои живеат многу семејства. Како го нарекуваме тоа место?",
+      "OptionA": "Само облак на небото",
+      "OptionB": "Место во кое живеат луѓе",
+      "OptionC": "Само една училишна клупа",
+      "OptionD": "Само еден автомобил",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кое населено место обично има повеќе жители и поголема површина?",
+      "OptionA": "Само нива",
+      "OptionB": "Само двор",
+      "OptionC": "Град",
+      "OptionD": "Село",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Местото А има многу жители и високи згради. Какво населено место најверојатно е А?",
+      "OptionA": "Село",
+      "OptionB": "Само нива",
+      "OptionC": "Само двор",
+      "OptionD": "Град",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Кое населено место обично е помало, со помалку жители?",
+      "OptionA": "Село",
+      "OptionB": "Голем град",
+      "OptionC": "Аеродром",
+      "OptionD": "Фабричка хала",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Во опишаното место има малку куќи, градини и ниви. На што најмногу наликува описот?",
+      "OptionA": "Фабричка хала",
+      "OptionB": "Село",
+      "OptionC": "Голем град",
+      "OptionD": "Аеродром",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Која установа е наменета за лекување?",
+      "OptionA": "Банка",
+      "OptionB": "Музеј",
+      "OptionC": "Болница",
+      "OptionD": "Театар",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "На човек му е потребен лекарски преглед. Во која установа треба да оди?",
+      "OptionA": "Театар",
+      "OptionB": "Банка",
+      "OptionC": "Музеј",
+      "OptionD": "Болница",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Каде работат пожарникарите?",
+      "OptionA": "Од противпожарна станица",
+      "OptionB": "Од книжарница",
+      "OptionC": "Од театар",
+      "OptionD": "Од банка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Во градот избувнал пожар и тргнува екипа со противпожарно возило. Од каде тргнува?",
+      "OptionA": "Од банка",
+      "OptionB": "Од противпожарна станица",
+      "OptionC": "Од книжарница",
+      "OptionD": "Од театар",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Која установа се грижи за јавната безбедност?",
+      "OptionA": "Театар",
+      "OptionB": "Мелница",
+      "OptionC": "Полициска станица",
+      "OptionD": "Пекара",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Граѓанин сака да пријави кражба. Во која установа треба да се обрати?",
+      "OptionA": "Пекара",
+      "OptionB": "Театар",
+      "OptionC": "Мелница",
+      "OptionD": "Полициска станица",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Каде гледаме театарска претстава?",
+      "OptionA": "Во театар",
+      "OptionB": "Во банка",
+      "OptionC": "Во мелница",
+      "OptionD": "Во полициска станица",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Семејството купило билети за претстава со актери на сцена. Каде ќе оди?",
+      "OptionA": "Во полициска станица",
+      "OptionB": "Во театар",
+      "OptionC": "Во банка",
+      "OptionD": "Во мелница",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Каде се чуваат и изложуваат предмети од минатото?",
+      "OptionA": "Во банка",
+      "OptionB": "Во гаража",
+      "OptionC": "Во музеј",
+      "OptionD": "Во пекара",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Паралелката сака да види стари алатки и историски предмети. Каде може да ги разгледа?",
+      "OptionA": "Во пекара",
+      "OptionB": "Во банка",
+      "OptionC": "Во гаража",
+      "OptionD": "Во музеј",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "За што служи библиотеката во населеното место?",
+      "OptionA": "Читање и позајмување книги",
+      "OptionB": "Поправање автомобили",
+      "OptionC": "Мелење пченица",
+      "OptionD": "Печење леб",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Ива сака да позајми книга без да ја купи. Што овозможува библиотеката?",
+      "OptionA": "Печење леб",
+      "OptionB": "Читање и позајмување книги",
+      "OptionC": "Поправање автомобили",
+      "OptionD": "Мелење пченица",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "За што служи училиштето?",
+      "OptionA": "За паркирање автобуси",
+      "OptionB": "За продажба на лекови",
+      "OptionC": "За учење и образование",
+      "OptionD": "За преработка на жито",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Секое утро децата одат во училници со наставници. Која е главната намена на оваа установа?",
+      "OptionA": "За преработка на жито",
+      "OptionB": "За паркирање автобуси",
+      "OptionC": "За продажба на лекови",
+      "OptionD": "За учење и образование",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Како се однесуваме кога влегуваме во јавна установа?",
+      "OptionA": "Го почитувам редот и зборувам учтиво",
+      "OptionB": "Ги туркам луѓето",
+      "OptionC": "Викам за да бидам прв",
+      "OptionD": "Го оштетувам мебелот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Во библиотеката има ред пред шалтерот. Како постапуваш?",
+      "OptionA": "Го оштетувам мебелот",
+      "OptionB": "Го почитувам редот и зборувам учтиво",
+      "OptionC": "Ги туркам луѓето",
+      "OptionD": "Викам за да бидам прв",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 79
+      }
+    },
+    {
+      "Question": "Кој ја одгледува пченицата?",
+      "OptionA": "Актер",
+      "OptionB": "Банкар",
+      "OptionC": "Земјоделец",
+      "OptionD": "Библиотекар",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Во полето некој ја ора земјата и сее жито. Која професија ја извршува оваа работа?",
+      "OptionA": "Библиотекар",
+      "OptionB": "Актер",
+      "OptionC": "Банкар",
+      "OptionD": "Земјоделец",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Што се добива кога пченицата се меле?",
+      "OptionA": "Брашно",
+      "OptionB": "Млеко",
+      "OptionC": "Волна",
+      "OptionD": "Сок од јаболка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Во мелница пристигнуваат зрна пченица. Кој производ ќе се добие со мелење?",
+      "OptionA": "Сок од јаболка",
+      "OptionB": "Брашно",
+      "OptionC": "Млеко",
+      "OptionD": "Волна",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Каде се меле пченицата?",
+      "OptionA": "Во театар",
+      "OptionB": "Во полициска станица",
+      "OptionC": "Во мелница",
+      "OptionD": "Во библиотека",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Земјоделецот ја однел собраната пченица на мелење. Во каков објект ја однел?",
+      "OptionA": "Во библиотека",
+      "OptionB": "Во театар",
+      "OptionC": "Во полициска станица",
+      "OptionD": "Во мелница",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Од што се прави тестото за леб?",
+      "OptionA": "Брашно",
+      "OptionB": "Волна",
+      "OptionC": "Хартија",
+      "OptionD": "Глина",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Пекарот треба да замеси леб. Кој од наведените производи му е основен материјал?",
+      "OptionA": "Глина",
+      "OptionB": "Брашно",
+      "OptionC": "Волна",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Што се прави со пченицата пред да се однесат зрната во мелница?",
+      "OptionA": "Да ја стави на полица со книги",
+      "OptionB": "Да ја фрли во река",
+      "OptionC": "Да ја ожнее и да ги одвои зрната",
+      "OptionD": "Да ја претвори во млеко",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Пченицата е зрела на нивата. Што треба прво да направи земјоделецот?",
+      "OptionA": "Да ја претвори во млеко",
+      "OptionB": "Да ја стави на полица со книги",
+      "OptionC": "Да ја фрли во река",
+      "OptionD": "Да ја ожнее и да ги одвои зрната",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Зошто треба да ја цениме храната?",
+      "OptionA": "Во неа е вложен труд на многу луѓе",
+      "OptionB": "Лебот расте готов во пакување",
+      "OptionC": "Никој не работи за храната",
+      "OptionD": "Секоја храна се создава во продавница",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Парче леб стигнало до трпезата преку многу работни постапки. Зошто е добро да не го расфрламе?",
+      "OptionA": "Секоја храна се создава во продавница",
+      "OptionB": "Во неа е вложен труд на многу луѓе",
+      "OptionC": "Лебот расте готов во пакување",
+      "OptionD": "Никој не работи за храната",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Каде се одгледуваат домашните животни од кои се добива млеко?",
+      "OptionA": "Во театар",
+      "OptionB": "Во банка",
+      "OptionC": "На фарма",
+      "OptionD": "Во библиотека",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "На пакувањето млеко е прикажана крава. Каде започнува патот на тоа млеко?",
+      "OptionA": "Во библиотека",
+      "OptionB": "Во театар",
+      "OptionC": "Во банка",
+      "OptionD": "На фарма",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Што прави млекарницата со млекото од фармата?",
+      "OptionA": "Млекарница",
+      "OptionB": "Мелница",
+      "OptionC": "Театар",
+      "OptionD": "Музеј",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Млекото се носи во објект за преработка и пакување. Кој објект е тоа?",
+      "OptionA": "Музеј",
+      "OptionB": "Млекарница",
+      "OptionC": "Мелница",
+      "OptionD": "Театар",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Како се поврзани селото и градот?",
+      "OptionA": "Немаат потреба едни од други",
+      "OptionB": "Во нив сите имаат иста работа",
+      "OptionC": "Меѓусебно си разменуваат производи и услуги",
+      "OptionD": "Никогаш не соработуваат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Од селото во градот се носат земјоделски производи, а луѓето користат различни услуги. Што покажува тоа?",
+      "OptionA": "Никогаш не соработуваат",
+      "OptionB": "Немаат потреба едни од други",
+      "OptionC": "Во нив сите имаат иста работа",
+      "OptionD": "Меѓусебно си разменуваат производи и услуги",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Кој став е правилен за животот во село и во град?",
+      "OptionA": "И двете места имаат свои предности",
+      "OptionB": "Само еден избор е добар за сите",
+      "OptionC": "Никој не смее да сака село",
+      "OptionD": "Никој не смее да сака град",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Едно дете сака село поради природата, друго град поради театарот. Што е разумен заклучок?",
+      "OptionA": "Никој не смее да сака град",
+      "OptionB": "И двете места имаат свои предности",
+      "OptionC": "Само еден избор е добар за сите",
+      "OptionD": "Никој не смее да сака село",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Кој е пешак?",
+      "OptionA": "Пилот во авион",
+      "OptionB": "Патник што седи во воз",
+      "OptionC": "Човек што се движи пеш",
+      "OptionD": "Возач на автобус",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 87
+      }
+    },
+    {
+      "Question": "Ана оди пеш до училиштето. Каков учесник во сообраќајот е таа?",
+      "OptionA": "Возач на автобус",
+      "OptionB": "Пилот во авион",
+      "OptionC": "Патник што седи во воз",
+      "OptionD": "Човек што се движи пеш",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 87
+      }
+    },
+    {
+      "Question": "За кого е наменет тротоарот?",
+      "OptionA": "За пешаците",
+      "OptionB": "За паркирање автобуси",
+      "OptionC": "Само за камиони",
+      "OptionD": "Само за возови",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Сакаш да одиш пеш покрај улицата. Кој дел треба да го користиш?",
+      "OptionA": "Само за возови",
+      "OptionB": "За пешаците",
+      "OptionC": "За паркирање автобуси",
+      "OptionD": "Само за камиони",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Што е пешачки премин?",
+      "OptionA": "Паркиралиште",
+      "OptionB": "Влез во гаража",
+      "OptionC": "Место за преминување на пешаците",
+      "OptionD": "Место за игра со топка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 87
+      }
+    },
+    {
+      "Question": "Пред училиштето има означени бели ленти преку улицата. Што означуваат?",
+      "OptionA": "Место за игра со топка",
+      "OptionB": "Паркиралиште",
+      "OptionC": "Влез во гаража",
+      "OptionD": "Место за преминување на пешаците",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 87
+      }
+    },
+    {
+      "Question": "Што е крстосница?",
+      "OptionA": "Место каде се вкрстуваат улици",
+      "OptionB": "Само пешачка клупа",
+      "OptionC": "Автобуско седиште",
+      "OptionD": "Училишен ходник",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Две улици се среќаваат и вкрстуваат. Како се вика тоа место?",
+      "OptionA": "Училишен ходник",
+      "OptionB": "Место каде се вкрстуваат улици",
+      "OptionC": "Само пешачка клупа",
+      "OptionD": "Автобуско седиште",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Што правиме пред да преминеме улица?",
+      "OptionA": "Гледам само во телефонот",
+      "OptionB": "Играм со топка на коловозот",
+      "OptionC": "Застанувам, гледам и слушам",
+      "OptionD": "Трчам со затворени очи",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Стигна до работ на тротоарот. Што треба да направиш пред да чекориш на преминот?",
+      "OptionA": "Трчам со затворени очи",
+      "OptionB": "Гледам само во телефонот",
+      "OptionC": "Играм со топка на коловозот",
+      "OptionD": "Застанувам, гледам и слушам",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Што значи црвениот сигнал за пешаци?",
+      "OptionA": "Стојам и чекам",
+      "OptionB": "Преминувам трчајќи",
+      "OptionC": "Излегувам сред улица",
+      "OptionD": "Го следам секој автомобил",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Стигна до пешачки семафор со црвено светло. Како постапуваш?",
+      "OptionA": "Го следам секој автомобил",
+      "OptionB": "Стојам и чекам",
+      "OptionC": "Преминувам трчајќи",
+      "OptionD": "Излегувам сред улица",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Што треба да провериме и при зелено светло за пешаци?",
+      "OptionA": "Дека телефонот е вклучен",
+      "OptionB": "Дека можеш да трчаш најбрзо",
+      "OptionC": "Дека возилата запреле и преминот е безбеден",
+      "OptionD": "Дека топката е на коловозот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Се вклучи зеленото светло за пешаци. Што треба да направиш пред преминување?",
+      "OptionA": "Дека топката е на коловозот",
+      "OptionB": "Дека телефонот е вклучен",
+      "OptionC": "Дека можеш да трчаш најбрзо",
+      "OptionD": "Дека возилата запреле и преминот е безбеден",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Каде е соодветно дете да игра со топка?",
+      "OptionA": "На безбедно игралиште",
+      "OptionB": "На коловозот",
+      "OptionC": "На пешачки премин",
+      "OptionD": "На крстосница",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Другарите сакаат да играат фудбал покрај прометна улица. Кое место да го изберат?",
+      "OptionA": "На крстосница",
+      "OptionB": "На безбедно игралиште",
+      "OptionC": "На коловозот",
+      "OptionD": "На пешачки премин",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Каде треба да вози велосипедист кога има велосипедска патека?",
+      "OptionA": "Меѓу патниците во автобус",
+      "OptionB": "По училишните скали",
+      "OptionC": "По велосипедската патека",
+      "OptionD": "Сред пешачки премин за игра",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Иво вози велосипед, а покрај улицата има обележана патека. Каде треба да се движи?",
+      "OptionA": "Сред пешачки премин за игра",
+      "OptionB": "Меѓу патниците во автобус",
+      "OptionC": "По училишните скали",
+      "OptionD": "По велосипедската патека",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Што ја штити главата на велосипедистот?",
+      "OptionA": "Кацига",
+      "OptionB": "Шал наместо кацига",
+      "OptionC": "Очила наместо кацига",
+      "OptionD": "Ранец наместо кацига",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Пред возење велосипед, Ана става заштитна опрема на главата. Што става?",
+      "OptionA": "Ранец наместо кацига",
+      "OptionB": "Кацига",
+      "OptionC": "Шал наместо кацига",
+      "OptionD": "Очила наместо кацига",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Што проверуваме пред да возиме велосипед?",
+      "OptionA": "Само украсните налепници",
+      "OptionB": "Само бојата на седиштето",
+      "OptionC": "Сопирачки, гуми, светла и ѕвонче",
+      "OptionD": "Само бојата на рамката",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Ќе тргнеш со велосипед. Кои делови треба да бидат исправни?",
+      "OptionA": "Само бојата на рамката",
+      "OptionB": "Само украсните налепници",
+      "OptionC": "Само бојата на седиштето",
+      "OptionD": "Сопирачки, гуми, светла и ѕвонче",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Од која страна се вози по велосипедска патека според лекцијата?",
+      "OptionA": "Десната страна",
+      "OptionB": "Левата страна",
+      "OptionC": "Целиот простор со цикцак возење",
+      "OptionD": "Средината без да внимаваш",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "На велосипедската патека има велосипедисти во две насоки. Која страна треба да ја држиш?",
+      "OptionA": "Средината без да внимаваш",
+      "OptionB": "Десната страна",
+      "OptionC": "Левата страна",
+      "OptionD": "Целиот простор со цикцак возење",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Кому велосипедистот треба да му даде предност?",
+      "OptionA": "Само на другарите",
+      "OptionB": "Само на црвени велосипеди",
+      "OptionC": "На пешакот",
+      "OptionD": "Само на повисоки велосипедисти",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Пред велосипедот има пешак што преминува. Како постапуваш?",
+      "OptionA": "Само на повисоки велосипедисти",
+      "OptionB": "Само на другарите",
+      "OptionC": "Само на црвени велосипеди",
+      "OptionD": "На пешакот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 93
+      }
+    },
+    {
+      "Question": "Како се качуваме во автобус?",
+      "OptionA": "По ред, без туркање",
+      "OptionB": "Со туркање на сите",
+      "OptionC": "Со трчање пред возилото",
+      "OptionD": "Со качување низ прозорец",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Пристигнал автобус и повеќе луѓе чекаат. Како влегуваш?",
+      "OptionA": "Со качување низ прозорец",
+      "OptionB": "По ред, без туркање",
+      "OptionC": "Со туркање на сите",
+      "OptionD": "Со трчање пред возилото",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 95
+      }
+    },
+    {
+      "Question": "Кому е грижливо да му го отстапиме седиштето?",
+      "OptionA": "Само на највисокиот патник",
+      "OptionB": "Само на човек со иста јакна",
+      "OptionC": "На повозрасно или немоќно лице",
+      "OptionD": "Само на најгласниот патник",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Во автобус влегува повозрасна жена со бастун. Како можеш да ѝ помогнеш?",
+      "OptionA": "Само на најгласниот патник",
+      "OptionB": "Само на највисокиот патник",
+      "OptionC": "Само на човек со иста јакна",
+      "OptionD": "На повозрасно или немоќно лице",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Како треба да зборуваме во автобус?",
+      "OptionA": "Тивко, без да им пречам",
+      "OptionB": "Со викање низ автобусот",
+      "OptionC": "Со удирање по прозорците",
+      "OptionD": "Со свирење до возачот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Другите патници мирно патуваат. Како да разговараш со другарчето?",
+      "OptionA": "Со свирење до возачот",
+      "OptionB": "Тивко, без да им пречам",
+      "OptionC": "Со викање низ автобусот",
+      "OptionD": "Со удирање по прозорците",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Зошто не му пречиме на возачот во автобус?",
+      "OptionA": "За да го запре моторот сред крстосница",
+      "OptionB": "За да престане да ги гледа знаците",
+      "OptionC": "За да биде сосредоточен на безбедно возење",
+      "OptionD": "За да заборави каде оди",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Возачот управува низ прометна улица. Зошто треба мирно да седиш?",
+      "OptionA": "За да заборави каде оди",
+      "OptionB": "За да го запре моторот сред крстосница",
+      "OptionC": "За да престане да ги гледа знаците",
+      "OptionD": "За да биде сосредоточен на безбедно возење",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Кому даваме предност при излегување од автобус?",
+      "OptionA": "На повозрасни и лица на кои им треба помош",
+      "OptionB": "Само на луѓе со сина облека",
+      "OptionC": "Само на најбрзите деца",
+      "OptionD": "Само на оние што се туркаат",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "До вратата има повозрасен патник што тешко оди. Како постапуваме?",
+      "OptionA": "Само на оние што се туркаат",
+      "OptionB": "На повозрасни и лица на кои им треба помош",
+      "OptionC": "Само на луѓе со сина облека",
+      "OptionD": "Само на најбрзите деца",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Што правиме пред да преминеме улица по излегување од автобус?",
+      "OptionA": "Трчам веднаш зад автобусот",
+      "OptionB": "Преминувам со затворени очи",
+      "OptionC": "Чекам да замине, па на премин проверувам дали е безбедно",
+      "OptionD": "Трчам веднаш пред автобусот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Автобусот ти го попречува погледот кон улицата. Како да постапиш?",
+      "OptionA": "Трчам веднаш пред автобусот",
+      "OptionB": "Трчам веднаш зад автобусот",
+      "OptionC": "Преминувам со затворени очи",
+      "OptionD": "Чекам да замине, па на премин проверувам дали е безбедно",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 97
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот нема возила. Како постапуваш?",
+      "OptionA": "Чекам зелено светло за пешаци",
+      "OptionB": "Трчам без да погледнам",
+      "OptionC": "Играм на преминот",
+      "OptionD": "Гледам во телефон додека преминувам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/94debb9941ccc242.png",
+      "imageAlt": "Пешачки семафор со вклучено црвено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Жетва",
+      "OptionB": "Орање",
+      "OptionC": "Сеење",
+      "OptionD": "Растење",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/9d1df07b25768e19.png",
+      "imageAlt": "Постапка од лево надесно: ? → Сеење → Растење → Жетва.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот возило свртува. Како постапуваш?",
+      "OptionA": "Играм на преминот",
+      "OptionB": "Гледам во телефон додека преминувам",
+      "OptionC": "Чекам зелено светло за пешаци",
+      "OptionD": "Трчам без да погледнам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/075e4755d7913406.png",
+      "imageAlt": "Пешачки семафор со вклучено црвено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Сеење",
+      "OptionB": "Жетва",
+      "OptionC": "Одвојување зрна",
+      "OptionD": "Растење",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/b0f3905d9c44617d.png",
+      "imageAlt": "Постапка од лево надесно: Сеење → ? → Жетва → Одвојување зрна.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот возило сè уште минува. Како постапуваш?",
+      "OptionA": "Чекам возилото да запре и проверувам",
+      "OptionB": "Трчам без да погледнам",
+      "OptionC": "Играм на преминот",
+      "OptionD": "Гледам во телефон додека преминувам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/ce3e349f8e49701c.png",
+      "imageAlt": "Пешачки семафор со вклучено зелено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Месење",
+      "OptionB": "Брашно",
+      "OptionC": "Жетва",
+      "OptionD": "Зрна во мелница",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/3ba2896068cf7277.png",
+      "imageAlt": "Постапка од лево надесно: Жетва → Зрна во мелница → ? → Месење.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот возилата запреле. Како постапуваш?",
+      "OptionA": "Играм на преминот",
+      "OptionB": "Гледам во телефон додека преминувам",
+      "OptionC": "Проверувам и внимателно преминувам",
+      "OptionD": "Трчам без да погледнам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/47c6832eb01e1c6a.png",
+      "imageAlt": "Пешачки семафор со вклучено зелено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Брашно",
+      "OptionB": "Месење",
+      "OptionC": "Печење",
+      "OptionD": "Леб",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/a9dc213bc9820a6c.png",
+      "imageAlt": "Постапка од лево надесно: Брашно → Месење → Печење → ?.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот друг пешак тргнал. Како постапуваш?",
+      "OptionA": "Чекам зелено светло за пешаци",
+      "OptionB": "Трчам без да погледнам",
+      "OptionC": "Играм на преминот",
+      "OptionD": "Гледам во телефон додека преминувам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/e6f6d3a17b994359.png",
+      "imageAlt": "Пешачки семафор со вклучено црвено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Леб",
+      "OptionB": "Пченица",
+      "OptionC": "Мелење",
+      "OptionD": "Брашно",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/064f4a19a9c62f0b.png",
+      "imageAlt": "Постапка од лево надесно: ? → Мелење → Брашно → Леб.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот погледот го крие автобус. Како постапуваш?",
+      "OptionA": "Играм на преминот",
+      "OptionB": "Гледам во телефон додека преминувам",
+      "OptionC": "Чекам да имам јасен поглед",
+      "OptionD": "Трчам без да погледнам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/c808728c2add6383.png",
+      "imageAlt": "Пешачки семафор со вклучено зелено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Крава на фарма",
+      "OptionB": "Млекарница",
+      "OptionC": "Продавница",
+      "OptionD": "Молзење",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/10e6382f82ca8b8b.png",
+      "imageAlt": "Постапка од лево надесно: Крава на фарма → ? → Млекарница → Продавница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот другар ме вика од спротивната страна. Како постапуваш?",
+      "OptionA": "Чекам зелено светло за пешаци",
+      "OptionB": "Трчам без да погледнам",
+      "OptionC": "Играм на преминот",
+      "OptionD": "Гледам во телефон додека преминувам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/fa9ee4250166cbd8.png",
+      "imageAlt": "Пешачки семафор со вклучено црвено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Продавница",
+      "OptionB": "Пакување",
+      "OptionC": "Фарма",
+      "OptionD": "Млекарница",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/62c59b7be011d604.png",
+      "imageAlt": "Постапка од лево надесно: Фарма → Млекарница → ? → Продавница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот нема возила што наидуваат. Како постапуваш?",
+      "OptionA": "Играм на преминот",
+      "OptionB": "Гледам во телефон додека преминувам",
+      "OptionC": "Проверувам и внимателно преминувам",
+      "OptionD": "Трчам без да погледнам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/2d27e6454e7f68fc.png",
+      "imageAlt": "Пешачки семафор со вклучено зелено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Млекарница",
+      "OptionB": "Пакување",
+      "OptionC": "Продавница",
+      "OptionD": "Трпеза",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/f1c533a2b052d487.png",
+      "imageAlt": "Постапка од лево надесно: Млекарница → Пакување → Продавница → ?.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот доцнам за час. Како постапуваш?",
+      "OptionA": "Чекам зелено светло за пешаци",
+      "OptionB": "Трчам без да погледнам",
+      "OptionC": "Играм на преминот",
+      "OptionD": "Гледам во телефон додека преминувам",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/9f7f3d97bc4710f6.png",
+      "imageAlt": "Пешачки семафор со вклучено црвено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Продавница",
+      "OptionB": "Нива",
+      "OptionC": "Мелница",
+      "OptionD": "Пекара",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/53ce895c5ca89cb3.png",
+      "imageAlt": "Постапка од лево надесно: ? → Мелница → Пекара → Продавница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Погледни го семафорот за пешаци. На преминот се приближува возило што не запрело. Како постапуваш?",
+      "OptionA": "Играм на преминот",
+      "OptionB": "Гледам во телефон додека преминувам",
+      "OptionC": "Чекам возилото да запре и проверувам",
+      "OptionD": "Трчам без да погледнам",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/da19b6a2276032bc.png",
+      "imageAlt": "Пешачки семафор со вклучено зелено светло.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 89
+      }
+    },
+    {
+      "Question": "Кој чекор недостига во прикажаниот пат од нива до трпеза?",
+      "OptionA": "Зрна пченица",
+      "OptionB": "Брашно",
+      "OptionC": "Тесто",
+      "OptionD": "Мелење",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/3a6f0c654470709f.png",
+      "imageAlt": "Постапка од лево надесно: Зрна пченица → ? → Брашно → Тесто.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 82
+      }
+    }
+  ]
+}

@@ -1,0 +1,1217 @@
+{
+  "title": "Јазик и комуникација",
+  "source": {
+    "book": "makedonski_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      15,
+      134
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Колку букви има македонската азбука?",
+      "OptionA": "31",
+      "OptionB": "26",
+      "OptionC": "30",
+      "OptionD": "32",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Како се вика писмото со буквите А, Б, В, Г?",
+      "OptionA": "Морзеова азбука",
+      "OptionB": "Кирилица",
+      "OptionC": "Латиница",
+      "OptionD": "Брајово писмо",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква недостига во азбучниот ред А, Б, __, Г?",
+      "OptionA": "Е",
+      "OptionB": "Ж",
+      "OptionC": "В",
+      "OptionD": "Д",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква недостига во азбучниот ред Ж, З, __, И?",
+      "OptionA": "Ј",
+      "OptionB": "Ш",
+      "OptionC": "Џ",
+      "OptionD": "Ѕ",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква доаѓа веднаш по Ѓ?",
+      "OptionA": "Е",
+      "OptionB": "Д",
+      "OptionC": "Ж",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква стои веднаш пред Л?",
+      "OptionA": "Ј",
+      "OptionB": "К",
+      "OptionC": "М",
+      "OptionD": "Љ",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква стои меѓу Л и М?",
+      "OptionA": "Н",
+      "OptionB": "К",
+      "OptionC": "Љ",
+      "OptionD": "Њ",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква недостига во Н, __, О?",
+      "OptionA": "М",
+      "OptionB": "П",
+      "OptionC": "Љ",
+      "OptionD": "Њ",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која буква стои меѓу Т и У?",
+      "OptionA": "Ќ",
+      "OptionB": "Ѓ",
+      "OptionC": "Ф",
+      "OptionD": "С",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која е последната буква во македонската азбука?",
+      "OptionA": "Ц",
+      "OptionB": "Ш",
+      "OptionC": "Ч",
+      "OptionD": "Џ",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „мама“ на слогови?",
+      "OptionA": "мам-а",
+      "OptionB": "м-а-м-а",
+      "OptionC": "ма-ма",
+      "OptionD": "м-ама",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „тато“ на слогови?",
+      "OptionA": "т-ато",
+      "OptionB": "тат-о",
+      "OptionC": "т-а-то",
+      "OptionD": "та-то",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „книга“ на слогови?",
+      "OptionA": "кни-га",
+      "OptionB": "к-нига",
+      "OptionC": "книг-а",
+      "OptionD": "к-н-и-г-а",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „јаболко“ на слогови?",
+      "OptionA": "јаболк-о",
+      "OptionB": "ја-бол-ко",
+      "OptionC": "ј-аболко",
+      "OptionD": "јаб-олк-о",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „топола“ на слогови?",
+      "OptionA": "топ-ол-а",
+      "OptionB": "топ-ола",
+      "OptionC": "то-по-ла",
+      "OptionD": "т-опола",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „лисица“ на слогови?",
+      "OptionA": "л-исица",
+      "OptionB": "лис-иц-а",
+      "OptionC": "лисиц-а",
+      "OptionD": "ли-си-ца",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „пиперка“ на слогови?",
+      "OptionA": "пи-пер-ка",
+      "OptionB": "п-иперка",
+      "OptionC": "пип-ерк-а",
+      "OptionD": "пиперк-а",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „училиште“ на слогови?",
+      "OptionA": "учил-иште",
+      "OptionB": "у-чи-лиш-те",
+      "OptionC": "уч-ил-ишт-е",
+      "OptionD": "училиш-т-е",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „пеперутка“ на слогови?",
+      "OptionA": "пеп-ерутк-а",
+      "OptionB": "пеперутк-а",
+      "OptionC": "пе-пе-рут-ка",
+      "OptionD": "п-еперутка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која е правилната поделба на зборот „јагода“ на слогови?",
+      "OptionA": "ј-агода",
+      "OptionB": "јаг-од-а",
+      "OptionC": "јагод-а",
+      "OptionD": "ја-го-да",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите мо-лив?",
+      "OptionA": "молив",
+      "OptionB": "молба",
+      "OptionC": "море",
+      "OptionD": "масло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите ку-ќа?",
+      "OptionA": "круша",
+      "OptionB": "куќа",
+      "OptionC": "кула",
+      "OptionD": "кутија",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите де-те?",
+      "OptionA": "дрво",
+      "OptionB": "дедо",
+      "OptionC": "дете",
+      "OptionD": "ден",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите во-да?",
+      "OptionA": "водич",
+      "OptionB": "врата",
+      "OptionC": "волна",
+      "OptionD": "вода",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите ри-ба?",
+      "OptionA": "риба",
+      "OptionB": "река",
+      "OptionC": "рибар",
+      "OptionD": "роза",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите пти-ца?",
+      "OptionA": "птичар",
+      "OptionB": "птица",
+      "OptionC": "пчела",
+      "OptionD": "пченица",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите ма-са?",
+      "OptionA": "мапа",
+      "OptionB": "мачка",
+      "OptionC": "маса",
+      "OptionD": "маска",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите ре-ка?",
+      "OptionA": "рака",
+      "OptionB": "решето",
+      "OptionC": "речник",
+      "OptionD": "река",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите ча-ша?",
+      "OptionA": "чаша",
+      "OptionB": "час",
+      "OptionC": "чанта",
+      "OptionD": "чешма",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој збор се добива кога ќе ги споиш слоговите го-ра?",
+      "OptionA": "гуска",
+      "OptionB": "гора",
+      "OptionC": "гориво",
+      "OptionD": "град",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „илина симоска“?",
+      "OptionA": "Илина симоска",
+      "OptionB": "илина симоска",
+      "OptionC": "Илина Симоска",
+      "OptionD": "илина Симоска",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „милан симоски“?",
+      "OptionA": "милан Симоски",
+      "OptionB": "Милан симоски",
+      "OptionC": "милан симоски",
+      "OptionD": "Милан Симоски",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „ана петровска“?",
+      "OptionA": "Ана Петровска",
+      "OptionB": "ана Петровска",
+      "OptionC": "Ана петровска",
+      "OptionD": "ана петровска",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „сара наумовска“?",
+      "OptionA": "сара наумовска",
+      "OptionB": "Сара Наумовска",
+      "OptionC": "сара Наумовска",
+      "OptionD": "Сара наумовска",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „давид николовски“?",
+      "OptionA": "Давид николовски",
+      "OptionB": "давид николовски",
+      "OptionC": "Давид Николовски",
+      "OptionD": "давид Николовски",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „елена стојановска“?",
+      "OptionA": "елена Стојановска",
+      "OptionB": "Елена стојановска",
+      "OptionC": "елена стојановска",
+      "OptionD": "Елена Стојановска",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „лука марковски“?",
+      "OptionA": "Лука Марковски",
+      "OptionB": "лука Марковски",
+      "OptionC": "Лука марковски",
+      "OptionD": "лука марковски",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „бојан велковски“?",
+      "OptionA": "бојан велковски",
+      "OptionB": "Бојан Велковски",
+      "OptionC": "бојан Велковски",
+      "OptionD": "Бојан велковски",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „ива андоновска“?",
+      "OptionA": "Ива андоновска",
+      "OptionB": "ива андоновска",
+      "OptionC": "Ива Андоновска",
+      "OptionD": "ива Андоновска",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за името и презимето „јана марковска“?",
+      "OptionA": "јана Марковска",
+      "OptionB": "Јана марковска",
+      "OptionC": "јана марковска",
+      "OptionD": "Јана Марковска",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 39
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „охрид“?",
+      "OptionA": "Охрид",
+      "OptionB": "охрид",
+      "OptionC": "ОхРид",
+      "OptionD": "оХрид",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „пештани“?",
+      "OptionA": "пЕштани",
+      "OptionB": "Пештани",
+      "OptionC": "пештани",
+      "OptionD": "ПеШтани",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „охридско езеро“?",
+      "OptionA": "ОхРидско Езеро",
+      "OptionB": "оХридско Езеро",
+      "OptionC": "Охридско Езеро",
+      "OptionD": "охридско езеро",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „вардар“?",
+      "OptionA": "вардар",
+      "OptionB": "ВаРдар",
+      "OptionC": "вАрдар",
+      "OptionD": "Вардар",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „пелистер“?",
+      "OptionA": "Пелистер",
+      "OptionB": "пелистер",
+      "OptionC": "ПеЛистер",
+      "OptionD": "пЕлистер",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „скопје“?",
+      "OptionA": "сКопје",
+      "OptionB": "Скопје",
+      "OptionC": "скопје",
+      "OptionD": "СкОпје",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „битола“?",
+      "OptionA": "БиТола",
+      "OptionB": "бИтола",
+      "OptionC": "Битола",
+      "OptionD": "битола",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „преспанско езеро“?",
+      "OptionA": "преспанско езеро",
+      "OptionB": "ПрЕспанско Езеро",
+      "OptionC": "пРеспанско Езеро",
+      "OptionD": "Преспанско Езеро",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „галичица“?",
+      "OptionA": "Галичица",
+      "OptionB": "галичица",
+      "OptionC": "ГаЛичица",
+      "OptionD": "гАличица",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој запис правилно ја користи големата буква за географското име „куманово“?",
+      "OptionA": "кУманово",
+      "OptionB": "Куманово",
+      "OptionC": "куманово",
+      "OptionD": "КуМаново",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Од зборовите „Мила, чита, интересна, книга“ избери целосна смислена реченица што почнува со „Мила“.",
+      "OptionA": "Мила чита книга книга.",
+      "OptionB": "Мила чита интересна.",
+      "OptionC": "Мила чита интересна книга.",
+      "OptionD": "Мила интересна чита.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Од зборовите „Кучето, трча, по, топката“ избери реченица со сите зборови.",
+      "OptionA": "Кучето трча топката.",
+      "OptionB": "По трча кучето.",
+      "OptionC": "Топката кучето по.",
+      "OptionD": "Кучето трча по топката.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Состави расказна реченица со сите зборови „Ана, црта, жолто, сонце“.",
+      "OptionA": "Ана црта жолто сонце.",
+      "OptionB": "Ана жолто црта.",
+      "OptionC": "Сонце црта жолто.",
+      "OptionD": "Ана црта сонце сонце.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Која реченица кажува дека птицата гради гнездо на дрвото?",
+      "OptionA": "Птицата гнездо на гради.",
+      "OptionB": "Птицата гради гнездо на дрвото.",
+      "OptionC": "Гнездото гради птица на дрвото.",
+      "OptionD": "Дрвото гради птица во гнездото.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Подреди ги сите зборови „Децата, садат, цвеќиња, во, дворот“.",
+      "OptionA": "Цвеќиња садат дворот во.",
+      "OptionB": "Децата цвеќиња во садат.",
+      "OptionC": "Децата садат цвеќиња во дворот.",
+      "OptionD": "Децата садат во.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Избери реченица со сите зборови „Тато, носи, полна, кошница“.",
+      "OptionA": "Тато носи полна.",
+      "OptionB": "Кошница носи тато полна полна.",
+      "OptionC": "Тато кошница полна.",
+      "OptionD": "Тато носи полна кошница.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Која реченица правилно кажува дека Бојан го вози велосипедот?",
+      "OptionA": "Бојан вози велосипед.",
+      "OptionB": "Велосипедот вози Бојан.",
+      "OptionC": "Бојан велосипед.",
+      "OptionD": "Вози велосипедот Бојанот.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Зборовите се „Ние, играме, во, паркот“. Која целосна реченица е составена од нив?",
+      "OptionA": "Паркот ние во.",
+      "OptionB": "Ние играме во паркот.",
+      "OptionC": "Ние играме паркот.",
+      "OptionD": "Ние во играме.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Која реченица кажува дека баба ја плете капата?",
+      "OptionA": "Баба топла капа.",
+      "OptionB": "Топла плете капа.",
+      "OptionC": "Баба плете топла капа.",
+      "OptionD": "Капата плете топла баба.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Од зборовите „Марко, ја, полева, младата, јаболкница“ избери целосна реченица.",
+      "OptionA": "Марко полева младата.",
+      "OptionB": "Јаболкница ја младата Марко.",
+      "OptionC": "Марко ја полева ја.",
+      "OptionD": "Марко ја полева младата јаболкница.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој знак недостига на крајот: „Каде ја остави тетратката__“?",
+      "OptionA": "?",
+      "OptionB": ".",
+      "OptionC": "!",
+      "OptionD": ",",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Каква е реченицата „Утре одиме на излет.“?",
+      "OptionA": "Недовршена",
+      "OptionB": "Расказна",
+      "OptionC": "Прашална",
+      "OptionD": "Извична",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Каква е реченицата „Колку убаво виножито!“?",
+      "OptionA": "Расказна",
+      "OptionB": "Неразбирлива",
+      "OptionC": "Извична",
+      "OptionD": "Прашална",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која реченица поставува прашање?",
+      "OptionA": "Јас играм со Мила.",
+      "OptionB": "Браво за екипата!",
+      "OptionC": "Денес сме во паркот.",
+      "OptionD": "Кој ќе игра со мене?",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кој знак најдобро одговара на предупредувањето „Внимавај, доаѓа велосипед__“?",
+      "OptionA": "!",
+      "OptionB": "?",
+      "OptionC": ",",
+      "OptionD": ":",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кој знак ја завршува расказната реченица „Ластовицата направи гнездо__“?",
+      "OptionA": "-",
+      "OptionB": ".",
+      "OptionC": "?",
+      "OptionD": ",",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која реченица покажува силна радост?",
+      "OptionA": "Тимот има сини маици.",
+      "OptionB": "Топката е на теренот.",
+      "OptionC": "Ура, победивме!",
+      "OptionD": "Кога почнува натпреварот?",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Како правилно ќе го завршиш прашањето „Дали ја нахрани мачката“?",
+      "OptionA": "Дали ја нахрани мачката.",
+      "OptionB": "Дали ја нахрани мачката,",
+      "OptionC": "Дали ја нахрани мачката:",
+      "OptionD": "Дали ја нахрани мачката?",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која реченица соопштува нешто, без да прашува?",
+      "OptionA": "Во училницата има нова табла.",
+      "OptionB": "Каде е новата табла?",
+      "OptionC": "Браво, нова табла!",
+      "OptionD": "Дали таблата е нова?",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Во „Леле, колку силно грми!“ кој знак стои на крајот?",
+      "OptionA": "Запирка",
+      "OptionB": "Извичник",
+      "OptionC": "Прашалник",
+      "OptionD": "Точка",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која реченица правилно ја одделува набројуваната храна?",
+      "OptionA": "Купивме јаболка круши, и, сливи.",
+      "OptionB": "Купивме јаболка круши и сливи,",
+      "OptionC": "Купивме јаболка, круши и сливи.",
+      "OptionD": "Купивме, јаболка круши и сливи.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Каде недостига запирка: „Во несесерот има молив гума и острилка.“?",
+      "OptionA": "Меѓу „Во“ и „несесерот“.",
+      "OptionB": "Меѓу „и“ и „острилка“.",
+      "OptionC": "По точката на крајот.",
+      "OptionD": "Меѓу „молив“ и „гума“.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Кој знак ги одделува наброените имиња во „Мила, Ана и Сара пеат“?",
+      "OptionA": "Запирка",
+      "OptionB": "Прашалник",
+      "OptionC": "Извичник",
+      "OptionD": "Цртичка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Која реченица правилно ги набројува боите?",
+      "OptionA": "Нацртав црвени жолти, и, сини кругови.",
+      "OptionB": "Нацртав црвени, жолти и сини кругови.",
+      "OptionC": "Нацртав, црвени жолти и сини кругови.",
+      "OptionD": "Нацртав црвени жолти и сини, кругови.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Која реченица правилно набројува три животни?",
+      "OptionA": "Видовме, зајак елен и лисица.",
+      "OptionB": "Видовме зајак елен, и, лисица.",
+      "OptionC": "Видовме зајак, елен и лисица.",
+      "OptionD": "Видовме зајак елен и лисица,",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Колку запирки треба да додадеме во „Носам книга тетратка молив и гума.“ за правилно набројување?",
+      "OptionA": "Ниту една",
+      "OptionB": "Една",
+      "OptionC": "Четири",
+      "OptionD": "Две",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Која листа е правилно напишана?",
+      "OptionA": "топка, јаже и обрач",
+      "OptionB": "топка јаже и обрач,",
+      "OptionC": "топка, јаже, и, обрач",
+      "OptionD": "топка јаже, и обрач",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Во „Бојан, Лука и Давид трчаат“ што е наброено?",
+      "OptionA": "Денови во седмицата",
+      "OptionB": "Имиња на деца",
+      "OptionC": "Имиња на градови",
+      "OptionD": "Делови од велосипед",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Кој запис правилно ги одделува предметите во ранецот?",
+      "OptionA": "Во ранецот ставив ужина вода, и, капа.",
+      "OptionB": "Во ранецот ставив, ужина вода и капа,",
+      "OptionC": "Во ранецот ставив ужина, вода и капа.",
+      "OptionD": "Во, ранецот ставив ужина вода и капа.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Која поправка е потребна во „На масата има чаша чинија и лажица.“?",
+      "OptionA": "Прашалник по „има“.",
+      "OptionB": "Извичник по „и“.",
+      "OptionC": "Да се избрише точката.",
+      "OptionD": "Запирка по „чаша“.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 50
+      }
+    },
+    {
+      "Question": "Предметот е дрвен, има четири ногарки и на него седиме. Што е тоа?",
+      "OptionA": "Стол",
+      "OptionB": "Чинија",
+      "OptionC": "Молив",
+      "OptionD": "Шише",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој опис најјасно објаснува каква е чантата?",
+      "OptionA": "Мојот предмет од вчера.",
+      "OptionB": "Мала сина чанта со два џеба.",
+      "OptionC": "Една работа што ја имам.",
+      "OptionD": "Нешто што стои таму.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Мачето има бело крзно, сиви уши и зелени очи. Кој наслов одговара на описот?",
+      "OptionA": "Црвениот велосипед",
+      "OptionB": "Високата планина",
+      "OptionC": "Моето бело маче",
+      "OptionD": "Летот на ластовицата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој збор опишува боја во „мала жолта кутија“?",
+      "OptionA": "мала",
+      "OptionB": "кутија",
+      "OptionC": "Во изразот нема боја.",
+      "OptionD": "жолта",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој збор опишува големина во „голема зелена топка“?",
+      "OptionA": "голема",
+      "OptionB": "зелена",
+      "OptionC": "топка",
+      "OptionD": "Ниту еден збор",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Животното има долги уши, меко крзно и скока на задните нозе. Што е тоа?",
+      "OptionA": "Желка",
+      "OptionB": "Зајак",
+      "OptionC": "Риба",
+      "OptionD": "Кокошка",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Изгуби ракавица. Кој опис ќе им помогне на другарите да ја препознаат?",
+      "OptionA": "Ја барам уште од вчера.",
+      "OptionB": "Некој можеби ја видел.",
+      "OptionC": "Ракавицата е црвена со две бели ленти.",
+      "OptionD": "Ракавицата ми е важна.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој опис најмногу кажува за изгледот на велосипедот?",
+      "OptionA": "Го добив како подарок.",
+      "OptionB": "Го возам секоја сабота.",
+      "OptionC": "Многу го сакам.",
+      "OptionD": "Мал, син велосипед со жолто ѕвонче.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој предмет на сликата е црвен, тркалезен и служи за игра?",
+      "OptionA": "Топката",
+      "OptionB": "Коцката",
+      "OptionC": "Шишето",
+      "OptionD": "Полицата",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/208f8fa29dd48c79.png",
+      "imageAlt": "Црвена топка, сина коцка и зелено шише.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој опис одговара на шишето на сликата?",
+      "OptionA": "Црвена топка со бели линии.",
+      "OptionB": "Зелено шише со темнозелено капаче.",
+      "OptionC": "Црвено шише без капаче.",
+      "OptionD": "Сина коцка со шест страни.",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/208f8fa29dd48c79.png",
+      "imageAlt": "Топка, коцка и шише со капаче во различни бои.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Дополни смислено: „Кога врне дожд, земам ___.“",
+      "OptionA": "перница",
+      "OptionB": "лажица",
+      "OptionC": "чадор",
+      "OptionD": "санки",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Пред јадење ги мијам ___.“",
+      "OptionA": "облаците",
+      "OptionB": "ѕвездите",
+      "OptionC": "страниците",
+      "OptionD": "рацете",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Моливот се истапи, па земав ___.“",
+      "OptionA": "острилка",
+      "OptionB": "чинија",
+      "OptionC": "топка",
+      "OptionD": "чорап",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Книгата е интересна, затоа сакам да ја ___.“",
+      "OptionA": "испијам",
+      "OptionB": "прочитам",
+      "OptionC": "изедам",
+      "OptionD": "облечам",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Садницата е жедна, па ќе ја ___.“",
+      "OptionA": "исечам на парчиња",
+      "OptionB": "обујам",
+      "OptionC": "полеам",
+      "OptionD": "зашијам",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Другарчето падна, па му помогнав да ___.“",
+      "OptionA": "исчезне",
+      "OptionB": "лета без крилја",
+      "OptionC": "потоне во земјата",
+      "OptionD": "стане",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Надвор е студено, затоа облеков ___.“",
+      "OptionA": "топла јакна",
+      "OptionB": "костим за капење",
+      "OptionC": "хартиена круна",
+      "OptionD": "престилка за сликање",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Не го слушнав прашањето, па замолив да го ___.“",
+      "OptionA": "завиткаат",
+      "OptionB": "повторат",
+      "OptionC": "исечат",
+      "OptionD": "испијат",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „Ја завршив честитката и ја ставив во ___.“",
+      "OptionA": "чевел",
+      "OptionB": "саксија",
+      "OptionC": "плик",
+      "OptionD": "тенџере",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    },
+    {
+      "Question": "Дополни: „За да ја најдеме изгубената топка, почнавме да ___.“",
+      "OptionA": "ја сонуваме со затворени очи",
+      "OptionB": "го бришеме небото",
+      "OptionC": "ја читаме како книга",
+      "OptionD": "ја бараме",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 109
+      }
+    }
+  ]
+}

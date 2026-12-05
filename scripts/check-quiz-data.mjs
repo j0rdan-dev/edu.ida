@@ -50,7 +50,9 @@ for (const file of (await readdir(dataDirectory, { recursive: true })).filter(fi
   }
   files++;
   const firstGrade = file.replaceAll("\\", "/").startsWith("grade1/");
+  const secondGrade = file.replaceAll("\\", "/").startsWith("grade2/");
   if (firstGrade && data.Questions.length !== 40) errors.push(`${file}: first-grade quizzes must have exactly 40 questions`);
+  if (secondGrade && data.Questions.length !== 100) errors.push(`${file}: second-grade quizzes must have exactly 100 questions`);
   const seenQuestions = new Set();
   for (const [index, question] of data.Questions.entries()) {
     const location = `${file}, question ${index + 1}`;
@@ -93,6 +95,28 @@ for (const file of (await readdir(dataDirectory, { recursive: true })).filter(fi
     if (question.image !== undefined) {
       if (typeof question.image !== "string" || !question.image.trim()) errors.push(`${location}: invalid image`);
       else images++;
+    }
+    if (secondGrade) {
+      const signature = `${question.Question?.normalize('NFC').trim()}|${question.image || ''}`;
+      if (seenQuestions.has(signature)) errors.push(`${location}: duplicate second-grade question`);
+      seenQuestions.add(signature);
+      const pageLimits = { 'matematika_2.pdf': 144, 'makedonski_2.pdf': 150, 'prirodni_2.pdf': 92, 'opstestvo_2.pdf': 98 };
+      const reference = question.source;
+      if (!reference || !pageLimits[reference.book] || reference.book !== data.source?.book || !Number.isInteger(reference.page) || reference.page < 1 || reference.page > pageLimits[reference.book] || reference.page < data.source.printedPages[0] || reference.page > data.source.printedPages[1]) {
+        errors.push(`${location}: invalid textbook page reference`);
+      }
+      if (question.image) {
+        if (!question.imageAlt?.trim()) errors.push(`${location}: missing diagram alternative text`);
+        if (!/^illustrations\/grade2\/[a-f0-9]{16}\.png$/.test(question.image)) {
+          errors.push(`${location}: expected a local second-grade diagram`);
+        } else if (!checkedAssets.has(question.image)) {
+          checkedAssets.add(question.image);
+          try {
+            const png = await readFile(new URL(`../${question.image}`, dataDirectory));
+            if (png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || png.readUInt32BE(16) !== 640 || png.readUInt32BE(20) !== 300) errors.push(`${question.image}: expected a 640×300 PNG`);
+          } catch { errors.push(`${question.image}: diagram file missing`); }
+        }
+      }
     }
     if (firstGrade) {
       const expectedAudio = getNarration(question.Question).file;

@@ -1,0 +1,1229 @@
+{
+  "title": "Медиумска писменост и култура",
+  "source": {
+    "book": "makedonski_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      96,
+      146
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Прочитај го билбордот. Што слави пораката?",
+      "OptionA": "Успех по математика",
+      "OptionB": "Нов базен",
+      "OptionC": "Зимски распуст",
+      "OptionD": "Продажба на велосипеди",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/3fd8904d9828690f.png",
+      "imageAlt": "Билборд: БРАВО, МАТЕМАТИЧАРИ!; Светско првенство: прво место; Честитки за нашите ученици!.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Зошто пораката е на голем билборд?",
+      "OptionA": "Да го замени учебникот.",
+      "OptionB": "Многу минувачи да дознаат за успехот.",
+      "OptionC": "Да ја види само едно дете дома.",
+      "OptionD": "Да се сокрие успехот.",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/3fd8904d9828690f.png",
+      "imageAlt": "Билборд: БРАВО, МАТЕМАТИЧАРИ!; Светско првенство: прво место; Честитки за нашите ученици!.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Во колку часот почнува настанот?",
+      "OptionA": "Во 15 часот",
+      "OptionB": "Во 20 часот",
+      "OptionC": "Во 11 часот",
+      "OptionD": "Во 7 часот",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/459d513a9a82dedb.png",
+      "imageAlt": "Билборд: ДЕН НА ЧИТАЊЕТО; САБОТА · 11:00; УЧИЛИШЕН ДВОР.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Каде да дојдат посетителите?",
+      "OptionA": "На станица",
+      "OptionB": "Во базен",
+      "OptionC": "Во шума",
+      "OptionD": "Во училишниот двор",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/459d513a9a82dedb.png",
+      "imageAlt": "Билборд: ДЕН НА ЧИТАЊЕТО; САБОТА · 11:00; УЧИЛИШЕН ДВОР.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Каков настан е најавен?",
+      "OptionA": "Детска претстава",
+      "OptionB": "Фудбалски натпревар",
+      "OptionC": "Изложба на автомобили",
+      "OptionD": "Училишен тест",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/7c403293061eab5f.png",
+      "imageAlt": "Билборд: ДЕТСКА ПРЕТСТАВА; САБОТА · 18:00; ГРАДСКИ ТЕАТАР.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Кое место е наведено?",
+      "OptionA": "Планинскиот дом",
+      "OptionB": "Градскиот театар",
+      "OptionC": "Градскиот пазар",
+      "OptionD": "Училишната кујна",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7c403293061eab5f.png",
+      "imageAlt": "Билборд: ДЕТСКА ПРЕТСТАВА; САБОТА · 18:00; ГРАДСКИ ТЕАТАР.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Која е главната порака?",
+      "OptionA": "Да не одиме во парк.",
+      "OptionB": "Да фрламе отпад под клупите.",
+      "OptionC": "Да го чуваме паркот чист.",
+      "OptionD": "Да кинеме цвеќиња.",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/10f681001674e15e.png",
+      "imageAlt": "Билборд: ЧУВАЈ ГО ПАРКОТ; Отпадот оди во корпа.; Убав парк за сите!.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Прочитај го билбордот. Која постапка одговара на пораката?",
+      "OptionA": "Да го оставиме на трева.",
+      "OptionB": "Да ја превртиме корпата.",
+      "OptionC": "Да ја искинеме пораката.",
+      "OptionD": "Отпадот да го ставиме во корпа.",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/10f681001674e15e.png",
+      "imageAlt": "Билборд: ЧУВАЈ ГО ПАРКОТ; Отпадот оди во корпа.; Убав парк за сите!.",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "На кого му е достапна јавна порака на билборд?",
+      "OptionA": "На минувачите покрај него.",
+      "OptionB": "Само на авторот дома.",
+      "OptionC": "Само на членови на библиотека.",
+      "OptionD": "Само на актерите зад сцена.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Каде билборд ќе го видат многу луѓе?",
+      "OptionA": "Во кутија под кревет",
+      "OptionB": "Покрај прометна улица",
+      "OptionC": "Во затворена фиока",
+      "OptionD": "Во личен дневник",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Која порака најлесно ја чита минувач?",
+      "OptionA": "Порака скриена зад слика.",
+      "OptionB": "Текст со иста боја како заднината.",
+      "OptionC": "Кратка порака со големи јасни букви.",
+      "OptionD": "Цела книга со ситни букви.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Пишува „Концерт, сабота, 17 часот“, но не пишува каде. Што недостига?",
+      "OptionA": "Број на врвки",
+      "OptionB": "Боја на секој стол",
+      "OptionC": "Список на дрвја",
+      "OptionD": "Местото на концертот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Кој наслов одговара на билборд со честитка за победници?",
+      "OptionA": "Браво за младите победници!",
+      "OptionB": "Се продаваат чизми",
+      "OptionC": "Денес врне дожд",
+      "OptionD": "Рецепт за салата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Билборд најавува претстава и место, но нема време. Што треба да се додаде?",
+      "OptionA": "Миленичето на авторот",
+      "OptionB": "Денот и часот",
+      "OptionC": "Појадокот на актерите",
+      "OptionD": "Бројот на моливи",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Зошто буквите на билбордот треба да се големи?",
+      "OptionA": "Да стане книга.",
+      "OptionB": "Да нема зборови.",
+      "OptionC": "Да се читаат од поголемо растојание.",
+      "OptionD": "Никој да не ги прочита.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Паралелката освоила награда за читање. Која слика одговара на честитката?",
+      "OptionA": "Празна чинија",
+      "OptionB": "Гума за автомобил",
+      "OptionC": "Клуч без објаснување",
+      "OptionD": "Ученици со книги и наградата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "„Ема и Давид — прва награда за математика“. Што сигурно дознаваш?",
+      "OptionA": "Добиле прва награда за математика.",
+      "OptionB": "Живеат во ист стан.",
+      "OptionC": "Натпреварот бил во недела.",
+      "OptionD": "Сите имале исти поени.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Што го разликува билбордот од расказ во книга?",
+      "OptionA": "Книгите немаат зборови.",
+      "OptionB": "Кратката јавна порака.",
+      "OptionC": "Мора да има многу поглавја.",
+      "OptionD": "Расказите секогаш стојат покрај улица.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "„Честитки за првото место!“ Која е намерата?",
+      "OptionA": "Да се позајми книга.",
+      "OptionB": "Да се подели улога.",
+      "OptionC": "Да се оддаде признание за успех.",
+      "OptionD": "Да се објасни рецепт.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "На билборд има победници, но нема име на натпревар. Кое прашање ќе помогне?",
+      "OptionA": "Колку запци има нивниот чешел?",
+      "OptionB": "Каде е перницата?",
+      "OptionC": "Колкави чорапи носат?",
+      "OptionD": "На кој натпревар победиле?",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Три деца играат домашна претстава пред родителите. Кои се актерите?",
+      "OptionA": "Трите деца",
+      "OptionB": "Родителите",
+      "OptionC": "Столиците",
+      "OptionD": "Завесите",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Деца играат претстава, а родителите гледаат. Кој е публиката?",
+      "OptionA": "Напишаниот текст",
+      "OptionB": "Родителите",
+      "OptionC": "Само децата со улоги",
+      "OptionD": "Реквизитите",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Што можеш да научиш за домашен театар од посетена претстава?",
+      "OptionA": "Цена на книга.",
+      "OptionB": "Како се печати енциклопедија.",
+      "OptionC": "Како актерите зборуваат и ги играат улогите.",
+      "OptionD": "Како се позајмува книга.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Секое дете игра по една улога: мачка, куче и наратор. Колку деца се потребни?",
+      "OptionA": "Едно",
+      "OptionB": "Две",
+      "OptionC": "Шест",
+      "OptionD": "Три",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Лена игра лекарка. Што значи тоа?",
+      "OptionA": "Го претставува ликот на лекарка.",
+      "OptionB": "Мора вистински да лекува.",
+      "OptionC": "Само гледа.",
+      "OptionD": "Продава книги.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кој реквизит одговара за сцена со отворање писмо?",
+      "OptionA": "Шише со песок",
+      "OptionB": "Плик со лист",
+      "OptionC": "Кошаркарска топка",
+      "OptionD": "Саксија со земја",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Зошто публиката внимателно слуша?",
+      "OptionA": "Да почне натпревар.",
+      "OptionB": "Да нема реплики.",
+      "OptionC": "Да не ги прекинува актерите.",
+      "OptionD": "Да ги заборават улогите.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кога е соодветно да им се заблагодариме на актерите со аплауз?",
+      "OptionA": "Со прекинување на секој збор.",
+      "OptionB": "Пред почетокот, па да заминеме.",
+      "OptionC": "Додека се даваат важни упатства, за да не се слушнат.",
+      "OptionD": "По завршувањето на претставата.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Бојан зборува премногу тивко на сцената. Што да вежба?",
+      "OptionA": "Појасен и доволно гласен говор.",
+      "OptionB": "Уште потивок говор.",
+      "OptionC": "Постојано вртење грб.",
+      "OptionD": "Молчење за време на репликата.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Како актерката може да покаже изненадување?",
+      "OptionA": "Со бришење на името на ликот.",
+      "OptionB": "Со израз на лице и соодветен глас.",
+      "OptionC": "Безизразно читање список.",
+      "OptionD": "Со криење цела сцена.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Зошто ја вежбаме претставата?",
+      "OptionA": "Да ги заборавиме улогите.",
+      "OptionB": "Да не се слушаме.",
+      "OptionC": "Да ги усогласиме репликите и движењата.",
+      "OptionD": "Никогаш да не ја види публика.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Син чаршаф во домашен театар претставува река. За што служи?",
+      "OptionA": "Да докаже дека има вистинска река.",
+      "OptionB": "Да ја замени публиката.",
+      "OptionC": "Да биде библиотечна картичка.",
+      "OptionD": "Да го прикаже местото на настанот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Што може да биде реплика во претстава?",
+      "OptionA": "„Каде го оставив шеширот?“",
+      "OptionB": "Име на печатница",
+      "OptionC": "Број на празна страница",
+      "OptionD": "Цртеж без зборови",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Ана и Матеј зборуваат еден по друг како ликови. Што изведуваат?",
+      "OptionA": "Редење книги",
+      "OptionB": "Разговор меѓу ликови",
+      "OptionC": "Броење страници",
+      "OptionD": "Купување билет без зборови",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кој украс одговара за сцена во шума?",
+      "OptionA": "Празна чинија",
+      "OptionB": "Распоред на автобуси",
+      "OptionC": "Дрвја на голема хартија",
+      "OptionD": "Ценовник",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "За што служи капата со која актерот го претставува својот лик?",
+      "OptionA": "Како публика.",
+      "OptionB": "Како наслов.",
+      "OptionC": "Како рок за враќање книга.",
+      "OptionD": "Како дел од костимот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Актерката заврши реплика. Што треба да направи следниот актер?",
+      "OptionA": "Да зборува во договорениот момент.",
+      "OptionB": "Да почне неповрзана приказна.",
+      "OptionC": "Да ги прекинува сите.",
+      "OptionD": "Да замине без причина.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Ликот бара изгубен клуч. Кое продолжение одговара?",
+      "OptionA": "Текстот станува адресар.",
+      "OptionB": "Друг лик го наоѓа под масата.",
+      "OptionC": "Неповрзан список со континенти.",
+      "OptionD": "Тест без врска со сцената.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кој одговор најцелосно објаснува кој лик ти се допаднал?",
+      "OptionA": "Нешто се случуваше.",
+      "OptionB": "Претставата имаше почеток.",
+      "OptionC": "Храбрата девојка, бидејќи помогна на пријателот.",
+      "OptionD": "Еден лик.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кој е добар прв договор за домашна претстава?",
+      "OptionA": "Сите да зборуваат различен текст истовремено.",
+      "OptionB": "Никој да не ја знае улогата.",
+      "OptionC": "Криење реквизити.",
+      "OptionD": "Поделба на улогите и време за вежбање.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за делфинот?",
+      "OptionA": "Животни",
+      "OptionB": "Растенија",
+      "OptionC": "Континенти",
+      "OptionD": "Вселенски тела",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за дабот?",
+      "OptionA": "Вселенски тела",
+      "OptionB": "Растенија",
+      "OptionC": "Животни",
+      "OptionD": "Континенти",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за Африка?",
+      "OptionA": "Растенија",
+      "OptionB": "Вселенски тела",
+      "OptionC": "Континенти",
+      "OptionD": "Животни",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за Сатурн?",
+      "OptionA": "Животни",
+      "OptionB": "Растенија",
+      "OptionC": "Континенти",
+      "OptionD": "Вселенски тела",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за пеперутката?",
+      "OptionA": "Животни",
+      "OptionB": "Растенија",
+      "OptionC": "Континенти",
+      "OptionD": "Вселенски тела",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за сончогледот?",
+      "OptionA": "Вселенски тела",
+      "OptionB": "Растенија",
+      "OptionC": "Животни",
+      "OptionD": "Континенти",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за Антарктик?",
+      "OptionA": "Растенија",
+      "OptionB": "Вселенски тела",
+      "OptionC": "Континенти",
+      "OptionD": "Животни",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во кој дел од енциклопедија би барал информации за срцето?",
+      "OptionA": "Животни",
+      "OptionB": "Растенија",
+      "OptionC": "Континенти",
+      "OptionD": "Човечко тело",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Ежот има боцки на грбот и најчесто бара храна ноќе.“ Кога бара храна според текстот?",
+      "OptionA": "Ноќе",
+      "OptionB": "Само напладне",
+      "OptionC": "Само на снег",
+      "OptionD": "Текстот не кажува.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Ежот има боцки и најчесто бара храна ноќе.“ За што дава информации?",
+      "OptionA": "За фигура",
+      "OptionB": "За животно",
+      "OptionC": "За континент",
+      "OptionD": "За инструмент",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Сончогледот е растение. Од семките се добива масло.“ Од што се добива масло?",
+      "OptionA": "Од сенката",
+      "OptionB": "Од облаците",
+      "OptionC": "Од семките",
+      "OptionD": "Од саксијата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Сончогледот е растение. Од семките се добива масло.“ Кој наслов одговара?",
+      "OptionA": "Зимски спортови",
+      "OptionB": "Планетата Земја",
+      "OptionC": "Домашен театар",
+      "OptionD": "Сончоглед",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Африка е континент со многу држави и различни природни предели.“ Што е Африка?",
+      "OptionA": "Континент",
+      "OptionB": "Животно",
+      "OptionC": "Река",
+      "OptionD": "Инструмент",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Белешка: „Во Африка има пустини, шуми и други природни предели.“ Што дознаваме?",
+      "OptionA": "Е мала саксија.",
+      "OptionB": "Има различни природни предели.",
+      "OptionC": "Има само пустина.",
+      "OptionD": "Нема држави.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Што е енциклопедија?",
+      "OptionA": "Билет за театар.",
+      "OptionB": "Играчка без текст.",
+      "OptionC": "Книга со информации и објаснувања.",
+      "OptionD": "Празна тетратка.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Кога енциклопедијата најмногу помага?",
+      "OptionA": "Кога обувам чевли.",
+      "OptionB": "Кога затворам чадор.",
+      "OptionC": "Кога барам седиште.",
+      "OptionD": "Кога сакам да дознаам за растенија.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Која реченица личи на енциклопедиска информација?",
+      "OptionA": "Жирафата е животно со долг врат.",
+      "OptionB": "Жирафата облече чизми и полета.",
+      "OptionC": "Еднаш живеел волшебен крал.",
+      "OptionD": "Те поканувам на роденден.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Која книга најмногу одговара за факти за континентите?",
+      "OptionA": "Дневник без тие информации",
+      "OptionB": "Енциклопедија за светот",
+      "OptionC": "Празна тетратка",
+      "OptionD": "Бајки за волшебници",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Која е разликата меѓу белешка за лисица и бајка за лисица што зборува?",
+      "OptionA": "Бајката нема ликови.",
+      "OptionB": "Секогаш имаат иста цел.",
+      "OptionC": "Белешката информира, бајката раскажува измислени настани.",
+      "OptionD": "Белешката мора да има волшебства.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Во енциклопедијата има непознат збор. Како да го разбереш?",
+      "OptionA": "Измислувам значење и го сметам за сигурно.",
+      "OptionB": "Ги прескокнувам сите книги засекогаш.",
+      "OptionC": "Го бришам зборот од позајмената книга.",
+      "OptionD": "Барам објаснување.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Каде позајмуваш книга што потоа треба да ја вратиш?",
+      "OptionA": "Во библиотека",
+      "OptionB": "Во пекарница",
+      "OptionC": "Во аптека",
+      "OptionD": "На автобуска станица",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која е разликата меѓу книжарница и библиотека?",
+      "OptionA": "Во книжарница има само претстави.",
+      "OptionB": "Купување книги и позајмување книги.",
+      "OptionC": "Во книжарница секоја книга се враќа по 15 дена.",
+      "OptionD": "Во библиотека нема книги.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Нора добила книга со рок од 15 дена. Што треба да направи?",
+      "OptionA": "Да ја продаде.",
+      "OptionB": "Да ги искине страниците.",
+      "OptionC": "Да ја врати во договорениот рок.",
+      "OptionD": "Да ја задржи засекогаш.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "За што служи библиотечната картичка?",
+      "OptionA": "За отворање фрижидер.",
+      "OptionB": "Како билет за секој автобус.",
+      "OptionC": "За мерење дрво.",
+      "OptionD": "За користење библиотека и позајмување книги.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Кому ќе се обратиш ако не наоѓаш книга во библиотека?",
+      "OptionA": "На библиотекарот",
+      "OptionB": "На возач надвор",
+      "OptionC": "На продавач во пекарница",
+      "OptionD": "На ликот на корицата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Зошто книгите се редат по области и азбучен ред?",
+      "OptionA": "Да имаат иста содржина.",
+      "OptionB": "Полесно да се најдат.",
+      "OptionC": "Никој да не ги користи.",
+      "OptionD": "Да им се избришат насловите.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Кој наслов е прв по азбучен ред: Басни, Гатанки, Песни?",
+      "OptionA": "Песни",
+      "OptionB": "Сите се исти.",
+      "OptionC": "Басни",
+      "OptionD": "Гатанки",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Кој редослед на наслови е азбучен?",
+      "OptionA": "Гатанки, Басни, Авантура",
+      "OptionB": "Басни, Авантура, Гатанки",
+      "OptionC": "Гатанки, Авантура, Басни",
+      "OptionD": "Авантура, Басни, Гатанки",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Каде припаѓа „Мечето“ според првата буква во однос на „Летало“ и „Насмевка“?",
+      "OptionA": "Меѓу двата наслова",
+      "OptionB": "Пред „Летало“",
+      "OptionC": "По „Насмевка“",
+      "OptionD": "Надвор од азбучниот ред",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Кои презимиња се подредени по азбучен ред?",
+      "OptionA": "Велков, Андонов, Борисов",
+      "OptionB": "Андонов, Борисов, Велков",
+      "OptionC": "Велков, Борисов, Андонов",
+      "OptionD": "Борисов, Велков, Андонов",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Каде најпрво ќе побараш книга со песнички?",
+      "OptionA": "Само меѓу готвачи",
+      "OptionB": "Меѓу изгубени чадори",
+      "OptionC": "Во поезија за деца",
+      "OptionD": "Само меѓу атласи",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Каде ќе побараш книга со информации за животни?",
+      "OptionA": "Само во драмски текстови",
+      "OptionB": "Само во бајки",
+      "OptionC": "Меѓу празни тетратки",
+      "OptionD": "Во книги за природата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Како да означиш до каде си читал во позајмена книга?",
+      "OptionA": "Со обележувач.",
+      "OptionB": "Со кинење агол.",
+      "OptionC": "Со истурање боја.",
+      "OptionD": "Со вадење листови.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Што да направиш ако позајмената книга е оштетена?",
+      "OptionA": "Да ја подметнам на друг читател.",
+      "OptionB": "Да му кажам на библиотекарот.",
+      "OptionC": "Да го сокријам со кинење.",
+      "OptionD": "Да ја фрлам.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Како им помагаш на читателите во библиотека да се сосредоточат?",
+      "OptionA": "Тропам по масите.",
+      "OptionB": "Пуштам игра со најсилен звук.",
+      "OptionC": "Зборувам тивко и внимавам.",
+      "OptionD": "Викам низ просторијата.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Се приближува рокот, а не си ја дочитал книгата. Што да направиш?",
+      "OptionA": "Сам да одлучам дека рокот не важи.",
+      "OptionB": "Да ја задржам без известување.",
+      "OptionC": "Да го избришам датумот.",
+      "OptionD": "Да прашам за продолжување на рокот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Каде ќе побараш книга што сакаш да ја купиш и задржиш?",
+      "OptionA": "Во книжарница",
+      "OptionB": "На шалтер за позајмување",
+      "OptionC": "Во театарска гардероба",
+      "OptionD": "Во сала без продавница",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Нема слободен примерок од саканата книга. Што е разумно?",
+      "OptionA": "Да ги преместам сите книги без дозвола.",
+      "OptionB": "Да прашам кога повторно ќе биде достапна.",
+      "OptionC": "Да ја одземам од читател.",
+      "OptionD": "Да го искинам списокот.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Како да го запомниш датумот за враќање?",
+      "OptionA": "Ја кријам картичката.",
+      "OptionB": "Ја бришам белешката.",
+      "OptionC": "Го запишувам како потсетник.",
+      "OptionD": "Веднаш го заборавам.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "Која препорака за книга најмногу помага на другарче?",
+      "OptionA": "Само „една книга“.",
+      "OptionB": "Го кријам насловот.",
+      "OptionC": "Сите книги се исти.",
+      "OptionD": "Насловот и зошто ми се допаднала.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 123
+      }
+    },
+    {
+      "Question": "По што препознаваме цртан филм?",
+      "OptionA": "Создадени ликови прикажани во движење.",
+      "OptionB": "Само една неподвижна страница.",
+      "OptionC": "Секогаш нема ликови.",
+      "OptionD": "Се чита само на хартија.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Кој одговор објаснува зошто ти се допаѓа цртаниот филм?",
+      "OptionA": "Го знам насловот, но ништо не кажувам.",
+      "OptionB": "Бидејќи ликовите си помагаат.",
+      "OptionC": "Само затоа што ми е омилен.",
+      "OptionD": "Еден филм.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Во филм зајачето му помага на ежето да најде дом. Кој е опишаниот настан?",
+      "OptionA": "Продажба на велосипеди.",
+      "OptionB": "Нема настан.",
+      "OptionC": "Помош за ежето.",
+      "OptionD": "Летање со авион.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Кученцето е само на почетокот, а на крајот има другари. Што се менува?",
+      "OptionA": "Станува дрво.",
+      "OptionB": "Нема ликови.",
+      "OptionC": "Другарите исчезнуваат пред да се појават.",
+      "OptionD": "Повеќе не е само.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Две деца сакаат различни цртани филмови. Како да разговараат?",
+      "OptionA": "Се сослушуваат и ги објаснуваат причините.",
+      "OptionB": "Се навредуваат.",
+      "OptionC": "Само едниот смее да зборува.",
+      "OptionD": "Тврдат дека гледале ист филм.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Кој опис е кратко прераскажување на филм?",
+      "OptionA": "Екранот беше голем.",
+      "OptionB": "Мечето се изгуби, побара помош и се врати.",
+      "OptionC": "Филмот ми е убав.",
+      "OptionD": "Насловот има два збора.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Маче во книга е неподвижно, а во филм трча. Која е разликата?",
+      "OptionA": "Филмот нема слики.",
+      "OptionB": "Книга не може да прикаже маче.",
+      "OptionC": "Филмот прикажува движење.",
+      "OptionD": "Сликата во книга мора да зборува.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Ликот трепери и вели „Се плашам“. Кое чувство го покажува?",
+      "OptionA": "Радост од награда",
+      "OptionB": "Гордост од победа",
+      "OptionC": "Мирно задоволство",
+      "OptionD": "Страв",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Ликот враќа најден ранец. Каква постапка е тоа?",
+      "OptionA": "Чесна и грижлива",
+      "OptionB": "Уништување",
+      "OptionC": "Измама",
+      "OptionD": "Исмевање",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Што можеш да споредиш кај два цртани филма?",
+      "OptionA": "Неприкажани предмети без врска со филмовите.",
+      "OptionB": "Ликови, настани и пораки.",
+      "OptionC": "Само прашината на масата.",
+      "OptionD": "Само ѕидот во собата.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 127
+      }
+    },
+    {
+      "Question": "Пред „Бамби“ прашуваме „Што мислите дека ќе се случи?“ Каков одговор даваме?",
+      "OptionA": "Библиотечен список",
+      "OptionB": "Точен број на зборови",
+      "OptionC": "Претпоставка",
+      "OptionD": "Извештај за веќе видени сцени",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "По филмот ја споредуваме претпоставката со виденото. Кој одговор одговара?",
+      "OptionA": "Секогаш тврдам дека сум во право.",
+      "OptionB": "Раскажувам друг филм.",
+      "OptionC": "Го игнорирам виденото.",
+      "OptionD": "Кажувам дали се остварила со пример од сцена.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "На почетна слика има момче со семе до саксија. Што разумно претпоставуваш?",
+      "OptionA": "Можеби ќе го посади семето.",
+      "OptionB": "Сигурно вози подморница.",
+      "OptionC": "Нема да има растенија.",
+      "OptionD": "Саксијата сигурно пее.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Претпостави дека момчето ќе сади. Во сцената тоа посади семе и полеа. Што е потврдено?",
+      "OptionA": "Дека немало семе.",
+      "OptionB": "Дека го посадило семето.",
+      "OptionC": "Дека возело подморница.",
+      "OptionD": "Дека саксијата пеела.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Гледаш девојче со подарок пред врата со роденденски украс. Која претпоставка е поткрепена?",
+      "OptionA": "Подарокот е станица.",
+      "OptionB": "Украсот докажува зимски распуст.",
+      "OptionC": "Можеби оди на роденден.",
+      "OptionD": "Сигурно нурка.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Во следната сцена девојчето ѝ честита роденден на другарката. Што ја потврдува претпоставката за роденден?",
+      "OptionA": "Возење во шума.",
+      "OptionB": "Садење семе.",
+      "OptionC": "Позајмување книга.",
+      "OptionD": "Честитањето.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Кученце е до затворена врата и се слуша ѕвонче. Која е разумна претпоставка?",
+      "OptionA": "Можеби некој пристигнува.",
+      "OptionB": "Сигурно почнува пливање.",
+      "OptionC": "Кученцето чита.",
+      "OptionD": "Никогаш нема да дојде лик.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Вратата се отвора и влегува сопственичката на кученцето. Што е забележан факт?",
+      "OptionA": "Никој не дошол.",
+      "OptionB": "Сопственичката влегла.",
+      "OptionC": "Кученцето победило во пливање.",
+      "OptionD": "Вратата останала затворена.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Дете држи чадор под темни облаци. Која претпоставка е поврзана со знаците?",
+      "OptionA": "Сигурно има театар во библиотека.",
+      "OptionB": "Облаците докажуваат спиење.",
+      "OptionC": "Можеби ќе врне.",
+      "OptionD": "Сигурно доаѓа ракета.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    },
+    {
+      "Question": "Претпостави дожд, но во сцената се појави сонце и не заврна. Како ја оценуваш претпоставката?",
+      "OptionA": "Се остварила со силен дожд.",
+      "OptionB": "Мора да е точна и без дожд.",
+      "OptionC": "Не смее да се споредува.",
+      "OptionD": "Не се остварила во извадокот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_2.pdf",
+        "page": 146
+      }
+    }
+  ]
+}

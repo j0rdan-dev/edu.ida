@@ -1,0 +1,1233 @@
+{
+  "title": "Броеви и броење до 100",
+  "source": {
+    "book": "matematika_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      7,
+      24
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Како со цифри се запишува бројот „четиринаесет“?",
+      "OptionA": "14",
+      "OptionB": "41",
+      "OptionC": "24",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „дваесет и седум“?",
+      "OptionA": "17",
+      "OptionB": "27",
+      "OptionC": "72",
+      "OptionD": "37",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „триесет и пет“?",
+      "OptionA": "45",
+      "OptionB": "25",
+      "OptionC": "35",
+      "OptionD": "53",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „четириесет и осум“?",
+      "OptionA": "84",
+      "OptionB": "58",
+      "OptionC": "38",
+      "OptionD": "48",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „педесет и шест“?",
+      "OptionA": "56",
+      "OptionB": "65",
+      "OptionC": "66",
+      "OptionD": "46",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „шеесет и три“?",
+      "OptionA": "53",
+      "OptionB": "63",
+      "OptionC": "36",
+      "OptionD": "73",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „седумдесет и два“?",
+      "OptionA": "82",
+      "OptionB": "62",
+      "OptionC": "72",
+      "OptionD": "27",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „осумдесет и еден“?",
+      "OptionA": "18",
+      "OptionB": "91",
+      "OptionC": "71",
+      "OptionD": "81",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „деведесет“?",
+      "OptionA": "90",
+      "OptionB": "9",
+      "OptionC": "100",
+      "OptionD": "80",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како со цифри се запишува бројот „сто“?",
+      "OptionA": "99",
+      "OptionB": "100",
+      "OptionC": "10",
+      "OptionD": "90",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кој број има 2 десетки и 1 единици?",
+      "OptionA": "12",
+      "OptionB": "20",
+      "OptionC": "21",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 3 десетки и 4 единици?",
+      "OptionA": "7",
+      "OptionB": "43",
+      "OptionC": "30",
+      "OptionD": "34",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 4 десетки и 6 единици?",
+      "OptionA": "46",
+      "OptionB": "10",
+      "OptionC": "64",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 5 десетки и 8 единици?",
+      "OptionA": "50",
+      "OptionB": "58",
+      "OptionC": "13",
+      "OptionD": "85",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 6 десетки и 9 единици?",
+      "OptionA": "96",
+      "OptionB": "60",
+      "OptionC": "69",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 7 десетки и 0 единици?",
+      "OptionA": "7",
+      "OptionB": "71",
+      "OptionC": "69",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 8 десетки и 2 единици?",
+      "OptionA": "82",
+      "OptionB": "10",
+      "OptionC": "28",
+      "OptionD": "80",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 9 десетки и 3 единици?",
+      "OptionA": "90",
+      "OptionB": "93",
+      "OptionC": "12",
+      "OptionD": "39",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 1 десетки и 5 единици?",
+      "OptionA": "51",
+      "OptionB": "10",
+      "OptionC": "15",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој број има 6 десетки и 7 единици?",
+      "OptionA": "13",
+      "OptionB": "76",
+      "OptionC": "60",
+      "OptionD": "67",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 2 во бројот 23?",
+      "OptionA": "20",
+      "OptionB": "2",
+      "OptionC": "23",
+      "OptionD": "21",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 6 во бројот 46?",
+      "OptionA": "4",
+      "OptionB": "6",
+      "OptionC": "60",
+      "OptionD": "46",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 5 во бројот 58?",
+      "OptionA": "58",
+      "OptionB": "51",
+      "OptionC": "50",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 1 во бројот 71?",
+      "OptionA": "10",
+      "OptionB": "71",
+      "OptionC": "7",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 8 во бројот 89?",
+      "OptionA": "80",
+      "OptionB": "8",
+      "OptionC": "89",
+      "OptionD": "81",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 4 во бројот 94?",
+      "OptionA": "9",
+      "OptionB": "4",
+      "OptionC": "40",
+      "OptionD": "94",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 3 во бројот 35?",
+      "OptionA": "35",
+      "OptionB": "31",
+      "OptionC": "30",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 2 во бројот 62?",
+      "OptionA": "20",
+      "OptionB": "62",
+      "OptionC": "6",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 1 во бројот 17?",
+      "OptionA": "10",
+      "OptionB": "1",
+      "OptionC": "17",
+      "OptionD": "11",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Колку вреди цифрата 0 во бројот 90?",
+      "OptionA": "1",
+      "OptionB": "0",
+      "OptionC": "90",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Кој е најголемиот од броевите 12, 21, 19, 8?",
+      "OptionA": "19",
+      "OptionB": "8",
+      "OptionC": "21",
+      "OptionD": "12",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најмалиот од броевите 19, 28, 26, 15?",
+      "OptionA": "19",
+      "OptionB": "28",
+      "OptionC": "26",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најголемиот од броевите 26, 35, 33, 22?",
+      "OptionA": "35",
+      "OptionB": "26",
+      "OptionC": "33",
+      "OptionD": "22",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најмалиот од броевите 33, 42, 40, 29?",
+      "OptionA": "40",
+      "OptionB": "29",
+      "OptionC": "33",
+      "OptionD": "42",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најголемиот од броевите 40, 49, 47, 36?",
+      "OptionA": "47",
+      "OptionB": "36",
+      "OptionC": "49",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најмалиот од броевите 47, 56, 54, 43?",
+      "OptionA": "47",
+      "OptionB": "56",
+      "OptionC": "54",
+      "OptionD": "43",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најголемиот од броевите 54, 63, 61, 50?",
+      "OptionA": "63",
+      "OptionB": "54",
+      "OptionC": "61",
+      "OptionD": "50",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најмалиот од броевите 61, 70, 68, 57?",
+      "OptionA": "68",
+      "OptionB": "57",
+      "OptionC": "61",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најголемиот од броевите 68, 77, 75, 64?",
+      "OptionA": "75",
+      "OptionB": "64",
+      "OptionC": "77",
+      "OptionD": "68",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој е најмалиот од броевите 75, 84, 82, 71?",
+      "OptionA": "75",
+      "OptionB": "84",
+      "OptionC": "82",
+      "OptionD": "71",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш пред бројот 29?",
+      "OptionA": "28",
+      "OptionB": "29",
+      "OptionC": "30",
+      "OptionD": "27",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш по бројот 40?",
+      "OptionA": "42",
+      "OptionB": "41",
+      "OptionC": "40",
+      "OptionD": "39",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш пред бројот 58?",
+      "OptionA": "59",
+      "OptionB": "56",
+      "OptionC": "57",
+      "OptionD": "58",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш по бројот 69?",
+      "OptionA": "69",
+      "OptionB": "68",
+      "OptionC": "71",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш пред бројот 80?",
+      "OptionA": "79",
+      "OptionB": "80",
+      "OptionC": "81",
+      "OptionD": "78",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш по бројот 91?",
+      "OptionA": "93",
+      "OptionB": "92",
+      "OptionC": "91",
+      "OptionD": "90",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш пред бројот 17?",
+      "OptionA": "18",
+      "OptionB": "15",
+      "OptionC": "16",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш по бројот 35?",
+      "OptionA": "35",
+      "OptionB": "34",
+      "OptionC": "37",
+      "OptionD": "36",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш пред бројот 62?",
+      "OptionA": "61",
+      "OptionB": "62",
+      "OptionC": "63",
+      "OptionD": "60",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Кој број стои веднаш по бројот 99?",
+      "OptionA": "90",
+      "OptionB": "100",
+      "OptionC": "99",
+      "OptionD": "98",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 8, 2, 11, 5 од најмал до најголем?",
+      "OptionA": "2, 8, 5, 11",
+      "OptionB": "5, 2, 8, 11",
+      "OptionC": "2, 5, 8, 11",
+      "OptionD": "11, 8, 5, 2",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 15, 9, 18, 12 од најмал до најголем?",
+      "OptionA": "18, 15, 12, 9",
+      "OptionB": "9, 15, 12, 18",
+      "OptionC": "12, 9, 15, 18",
+      "OptionD": "9, 12, 15, 18",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 22, 16, 25, 19 од најмал до најголем?",
+      "OptionA": "16, 19, 22, 25",
+      "OptionB": "25, 22, 19, 16",
+      "OptionC": "16, 22, 19, 25",
+      "OptionD": "19, 16, 22, 25",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 29, 23, 32, 26 од најмал до најголем?",
+      "OptionA": "26, 23, 29, 32",
+      "OptionB": "23, 26, 29, 32",
+      "OptionC": "32, 29, 26, 23",
+      "OptionD": "23, 29, 26, 32",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 36, 30, 39, 33 од најмал до најголем?",
+      "OptionA": "30, 36, 33, 39",
+      "OptionB": "33, 30, 36, 39",
+      "OptionC": "30, 33, 36, 39",
+      "OptionD": "39, 36, 33, 30",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 43, 37, 46, 40 од најмал до најголем?",
+      "OptionA": "46, 43, 40, 37",
+      "OptionB": "37, 43, 40, 46",
+      "OptionC": "40, 37, 43, 46",
+      "OptionD": "37, 40, 43, 46",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 50, 44, 53, 47 од најмал до најголем?",
+      "OptionA": "44, 47, 50, 53",
+      "OptionB": "53, 50, 47, 44",
+      "OptionC": "44, 50, 47, 53",
+      "OptionD": "47, 44, 50, 53",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 57, 51, 60, 54 од најмал до најголем?",
+      "OptionA": "54, 51, 57, 60",
+      "OptionB": "51, 54, 57, 60",
+      "OptionC": "60, 57, 54, 51",
+      "OptionD": "51, 57, 54, 60",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 64, 58, 67, 61 од најмал до најголем?",
+      "OptionA": "58, 64, 61, 67",
+      "OptionB": "61, 58, 64, 67",
+      "OptionC": "58, 61, 64, 67",
+      "OptionD": "67, 64, 61, 58",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која низа ги подредува броевите 71, 65, 74, 68 од најмал до најголем?",
+      "OptionA": "74, 71, 68, 65",
+      "OptionB": "65, 71, 68, 74",
+      "OptionC": "68, 65, 71, 74",
+      "OptionD": "65, 68, 71, 74",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 14
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 12?",
+      "OptionA": "10",
+      "OptionB": "0",
+      "OptionC": "20",
+      "OptionD": "12",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 18?",
+      "OptionA": "18",
+      "OptionB": "20",
+      "OptionC": "10",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 23?",
+      "OptionA": "30",
+      "OptionB": "23",
+      "OptionC": "20",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 37?",
+      "OptionA": "30",
+      "OptionB": "50",
+      "OptionC": "37",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 41?",
+      "OptionA": "40",
+      "OptionB": "30",
+      "OptionC": "50",
+      "OptionD": "41",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 56?",
+      "OptionA": "56",
+      "OptionB": "60",
+      "OptionC": "50",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 62?",
+      "OptionA": "70",
+      "OptionB": "62",
+      "OptionC": "60",
+      "OptionD": "50",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 74?",
+      "OptionA": "60",
+      "OptionB": "80",
+      "OptionC": "74",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 86?",
+      "OptionA": "90",
+      "OptionB": "80",
+      "OptionC": "100",
+      "OptionD": "86",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Која е најблиската полна десетка до бројот 97?",
+      "OptionA": "99",
+      "OptionB": "100",
+      "OptionC": "90",
+      "OptionD": "97",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "20",
+      "OptionB": "30",
+      "OptionC": "10",
+      "OptionD": "0",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/11dafb7530d1944e.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "10",
+      "OptionB": "30",
+      "OptionC": "40",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/492f675ced4fecb2.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "20",
+      "OptionB": "10",
+      "OptionC": "30",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/53cb395b00649942.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "50",
+      "OptionB": "30",
+      "OptionC": "20",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/e83d20171087aded.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "50",
+      "OptionB": "60",
+      "OptionC": "40",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/f0c562d82ee4cafd.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "30",
+      "OptionB": "50",
+      "OptionC": "60",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/fefdf3b5616a8962.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "60",
+      "OptionB": "50",
+      "OptionC": "70",
+      "OptionD": "80",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/090d13afe48c859f.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "80",
+      "OptionB": "60",
+      "OptionC": "50",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7a9cf196bd13a5b7.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "90",
+      "OptionB": "100",
+      "OptionC": "80",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/e0aa1b7e052dd645.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Процени ги сините точки. Која полна десетка е најблиску до нивниот број?",
+      "OptionA": "80",
+      "OptionB": "100",
+      "OptionC": "91",
+      "OptionD": "90",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/3bab582c9e74ae69.png",
+      "imageAlt": "Сини точки распоредени во редови за проценување количина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Јан е на 7. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "8.",
+      "OptionB": "7.",
+      "OptionC": "6.",
+      "OptionD": "10.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Ана е на 12. место. Кое место е веднаш пред него/неа?",
+      "OptionA": "9.",
+      "OptionB": "11.",
+      "OptionC": "12.",
+      "OptionD": "13.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Јан е на 3. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "2.",
+      "OptionB": "6.",
+      "OptionC": "4.",
+      "OptionD": "3.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Мила е на 5. место. Кое место е веднаш пред него/неа?",
+      "OptionA": "5.",
+      "OptionB": "6.",
+      "OptionC": "2.",
+      "OptionD": "4.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Иво е на 18. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "19.",
+      "OptionB": "18.",
+      "OptionC": "17.",
+      "OptionD": "16.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Иво е на 10. место. Кое место е веднаш пред него/неа?",
+      "OptionA": "7.",
+      "OptionB": "9.",
+      "OptionC": "10.",
+      "OptionD": "11.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Иво е на 14. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "13.",
+      "OptionB": "17.",
+      "OptionC": "15.",
+      "OptionD": "14.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Ана е на 16. место. Кое место е веднаш пред него/неа?",
+      "OptionA": "16.",
+      "OptionB": "17.",
+      "OptionC": "13.",
+      "OptionD": "15.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Мила е на 9. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "10.",
+      "OptionB": "9.",
+      "OptionC": "8.",
+      "OptionD": "12.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Во редица од 20 деца, Јан е на 19. место. Кое место е веднаш зад него/неа?",
+      "OptionA": "17.",
+      "OptionB": "20.",
+      "OptionC": "19.",
+      "OptionD": "18.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој од броевите 3, 2, 1, 5 е парен?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "2",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 6, 3, 4, 8 е непарен?",
+      "OptionA": "4",
+      "OptionB": "6",
+      "OptionC": "8",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 7, 6, 5, 9 е парен?",
+      "OptionA": "6",
+      "OptionB": "5",
+      "OptionC": "7",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 10, 7, 8, 12 е непарен?",
+      "OptionA": "12",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 11, 10, 9, 13 е парен?",
+      "OptionA": "11",
+      "OptionB": "13",
+      "OptionC": "10",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 14, 11, 12, 16 е непарен?",
+      "OptionA": "12",
+      "OptionB": "14",
+      "OptionC": "16",
+      "OptionD": "11",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 15, 14, 13, 17 е парен?",
+      "OptionA": "14",
+      "OptionB": "13",
+      "OptionC": "15",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 18, 15, 16, 20 е непарен?",
+      "OptionA": "20",
+      "OptionB": "15",
+      "OptionC": "16",
+      "OptionD": "18",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 19, 18, 17, 21 е парен?",
+      "OptionA": "19",
+      "OptionB": "21",
+      "OptionC": "18",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој од броевите 22, 19, 20, 24 е непарен?",
+      "OptionA": "20",
+      "OptionB": "22",
+      "OptionC": "24",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 18
+      }
+    }
+  ]
+}

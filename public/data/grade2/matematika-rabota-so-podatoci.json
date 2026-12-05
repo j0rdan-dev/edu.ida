@@ -1,0 +1,1393 @@
+{
+  "title": "Работа со податоци",
+  "source": {
+    "book": "matematika_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      139,
+      140
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "На пиктограмот, колку јаболка се прикажани?",
+      "OptionA": "1",
+      "OptionB": "3",
+      "OptionC": "5",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/104c74e22fd5c5d6.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку круши се прикажани?",
+      "OptionA": "6",
+      "OptionB": "8",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/545d4f05703c6376.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку сливи се прикажани?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "9",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/b51b397419eee735.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку праски се прикажани?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/a10dfaf5c45c0af7.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку јаболка се прикажани?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/fed289244bd7e4e9.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку круши се прикажани?",
+      "OptionA": "3",
+      "OptionB": "9",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/ee7d1b10781338d8.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку сливи се прикажани?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "1",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/41428e560358c719.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку праски се прикажани?",
+      "OptionA": "2",
+      "OptionB": "6",
+      "OptionC": "8",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/4abc5f58d7778501.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку јаболка се прикажани?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/6219621ee3daefa3.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "На пиктограмот, колку круши се прикажани?",
+      "OptionA": "1",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/f82d5aa25622c045.png",
+      "imageAlt": "Пиктограм со четири вида овошје и клуч за вредноста на еден знак.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку круши има на пиктограмот?",
+      "OptionA": "8",
+      "OptionB": "4",
+      "OptionC": "6",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/6a098243ea0678f3.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку сливи има на пиктограмот?",
+      "OptionA": "5",
+      "OptionB": "12",
+      "OptionC": "8",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/7b37f8b91c3a676b.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку праски има на пиктограмот?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "6",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/0a8a3051cef715bc.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку јаболка има на пиктограмот?",
+      "OptionA": "6",
+      "OptionB": "8",
+      "OptionC": "4",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7aba8322065c7338.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку круши има на пиктограмот?",
+      "OptionA": "6",
+      "OptionB": "5",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/c17ccb422408512d.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку сливи има на пиктограмот?",
+      "OptionA": "4",
+      "OptionB": "10",
+      "OptionC": "6",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/6a098243ea0678f3.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку праски има на пиктограмот?",
+      "OptionA": "2",
+      "OptionB": "1",
+      "OptionC": "4",
+      "OptionD": "0",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/7b37f8b91c3a676b.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку јаболка има на пиктограмот?",
+      "OptionA": "4",
+      "OptionB": "6",
+      "OptionC": "3",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/0a8a3051cef715bc.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку круши има на пиктограмот?",
+      "OptionA": "4",
+      "OptionB": "0",
+      "OptionC": "2",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/7aba8322065c7338.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Еден знак значи два плода. Колку сливи има на пиктограмот?",
+      "OptionA": "3",
+      "OptionB": "8",
+      "OptionC": "4",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c17ccb422408512d.png",
+      "imageAlt": "Пиктограм со клуч според кој секој знак претставува два плода.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмногу на дијаграмот?",
+      "OptionA": "Праски",
+      "OptionB": "Јаболка",
+      "OptionC": "Круши",
+      "OptionD": "Сливи",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/b7bd9845bcefe537.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмалку на дијаграмот?",
+      "OptionA": "Праски",
+      "OptionB": "Сливи",
+      "OptionC": "Јаболка",
+      "OptionD": "Круши",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/e93c1f01a8bb2f3a.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмногу на дијаграмот?",
+      "OptionA": "Круши",
+      "OptionB": "Праски",
+      "OptionC": "Сливи",
+      "OptionD": "Јаболка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/691c79097d894953.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмалку на дијаграмот?",
+      "OptionA": "Јаболка",
+      "OptionB": "Круши",
+      "OptionC": "Сливи",
+      "OptionD": "Праски",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/81862d5f8fc85bf7.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмногу на дијаграмот?",
+      "OptionA": "Сливи",
+      "OptionB": "Јаболка",
+      "OptionC": "Круши",
+      "OptionD": "Праски",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/bca5d3e21a853d13.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмалку на дијаграмот?",
+      "OptionA": "Сливи",
+      "OptionB": "Праски",
+      "OptionC": "Јаболка",
+      "OptionD": "Круши",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/5bd46eed3301f288.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмногу на дијаграмот?",
+      "OptionA": "Сливи",
+      "OptionB": "Праски",
+      "OptionC": "Јаболка",
+      "OptionD": "Круши",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/e4cb4a03e854b245.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмалку на дијаграмот?",
+      "OptionA": "Круши",
+      "OptionB": "Сливи",
+      "OptionC": "Праски",
+      "OptionD": "Јаболка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/743d5eff99b0d6e3.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмногу на дијаграмот?",
+      "OptionA": "Праски",
+      "OptionB": "Јаболка",
+      "OptionC": "Круши",
+      "OptionD": "Сливи",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/7988519ce894dd5f.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Од кое овошје има најмалку на дијаграмот?",
+      "OptionA": "Сливи",
+      "OptionB": "Праски",
+      "OptionC": "Јаболка",
+      "OptionD": "Круши",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/f1dc95630f3bb201.png",
+      "imageAlt": "Столбест дијаграм со четири вида овошје и бројна скала.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на круши од бројот на јаболка?",
+      "OptionA": "1",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/b7bd9845bcefe537.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на круши од бројот на сливи?",
+      "OptionA": "8",
+      "OptionB": "2",
+      "OptionC": "10",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/e93c1f01a8bb2f3a.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на сливи од бројот на праски?",
+      "OptionA": "4",
+      "OptionB": "9",
+      "OptionC": "5",
+      "OptionD": "14",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/691c79097d894953.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на јаболка од бројот на праски?",
+      "OptionA": "8",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/81862d5f8fc85bf7.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на јаболка од бројот на круши?",
+      "OptionA": "6",
+      "OptionB": "3",
+      "OptionC": "2",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/bca5d3e21a853d13.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на круши од бројот на сливи?",
+      "OptionA": "9",
+      "OptionB": "5",
+      "OptionC": "14",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/5bd46eed3301f288.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на праски од бројот на сливи?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "1",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/e4cb4a03e854b245.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на праски од бројот на јаболка?",
+      "OptionA": "3",
+      "OptionB": "2",
+      "OptionC": "4",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/743d5eff99b0d6e3.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на јаболка од бројот на круши?",
+      "OptionA": "5",
+      "OptionB": "12",
+      "OptionC": "2",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/7988519ce894dd5f.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "За колку е поголем бројот на сливи од бројот на круши?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "12",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/f1dc95630f3bb201.png",
+      "imageAlt": "Столбест дијаграм за споредување количества овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "19",
+      "OptionB": "20",
+      "OptionC": "18",
+      "OptionD": "29",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/8ea19edb269939bd.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "32",
+      "OptionB": "22",
+      "OptionC": "23",
+      "OptionD": "21",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/a5146c90ab4383c0.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "24",
+      "OptionB": "35",
+      "OptionC": "25",
+      "OptionD": "26",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/97ebdd59daaf673f.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "24",
+      "OptionB": "22",
+      "OptionC": "33",
+      "OptionD": "23",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/d7a9677e569657ae.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "22",
+      "OptionB": "23",
+      "OptionC": "21",
+      "OptionD": "32",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/de03996ef1d31cf2.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "30",
+      "OptionB": "20",
+      "OptionC": "21",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/ceff0e47532d74a1.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "22",
+      "OptionB": "33",
+      "OptionC": "23",
+      "OptionD": "24",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/1915ca467c9d2e62.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "27",
+      "OptionB": "25",
+      "OptionC": "36",
+      "OptionD": "26",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/2247385a434a9148.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "20",
+      "OptionB": "21",
+      "OptionC": "19",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/82d4445415051c4a.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку плодови има вкупно на дијаграмот?",
+      "OptionA": "33",
+      "OptionB": "23",
+      "OptionC": "24",
+      "OptionD": "22",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/37b082fb1a1f39c5.png",
+      "imageAlt": "Дијаграм со количества на четири вида овошје.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 10. Кој од броевите 11, 2, 12, 1 припаѓа во двата круга?",
+      "OptionA": "11",
+      "OptionB": "1",
+      "OptionC": "12",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 10. Кој од броевите 13, 4, 14, 3 припаѓа во двата круга?",
+      "OptionA": "4",
+      "OptionB": "13",
+      "OptionC": "3",
+      "OptionD": "14",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 10. Кој од броевите 15, 6, 16, 5 припаѓа во двата круга?",
+      "OptionA": "16",
+      "OptionB": "6",
+      "OptionC": "15",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 10. Кој од броевите 17, 8, 18, 7 припаѓа во двата круга?",
+      "OptionA": "7",
+      "OptionB": "18",
+      "OptionC": "8",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 10. Кој од броевите 19, 10, 20, 9 припаѓа во двата круга?",
+      "OptionA": "19",
+      "OptionB": "9",
+      "OptionC": "20",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 20. Кој од броевите 21, 2, 22, 1 припаѓа во двата круга?",
+      "OptionA": "2",
+      "OptionB": "21",
+      "OptionC": "1",
+      "OptionD": "22",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 20. Кој од броевите 23, 4, 24, 3 припаѓа во двата круга?",
+      "OptionA": "24",
+      "OptionB": "4",
+      "OptionC": "23",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 20. Кој од броевите 25, 6, 26, 5 припаѓа во двата круга?",
+      "OptionA": "5",
+      "OptionB": "26",
+      "OptionC": "6",
+      "OptionD": "25",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 20. Кој од броевите 27, 8, 28, 7 припаѓа во двата круга?",
+      "OptionA": "27",
+      "OptionB": "7",
+      "OptionC": "28",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Левиот круг содржи парни броеви, десниот броеви поголеми од 20. Кој од броевите 29, 10, 30, 9 припаѓа во двата круга?",
+      "OptionA": "10",
+      "OptionB": "29",
+      "OptionC": "9",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се во двата круга истовремено?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/e5cba42baf8b900f.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се во двата круга истовремено?",
+      "OptionA": "8",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/cc5ccaab3410480f.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се во двата круга истовремено?",
+      "OptionA": "2",
+      "OptionB": "9",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/57a470a3b409927d.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се во двата круга истовремено?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/34a2b2bc030c3f10.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се во двата круга истовремено?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/27cfcd2bc3c5284f.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се надвор од двата круга?",
+      "OptionA": "8",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/2b5e78a4f8b433d0.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се надвор од двата круга?",
+      "OptionA": "2",
+      "OptionB": "9",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/26049a2e44551be6.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се надвор од двата круга?",
+      "OptionA": "2",
+      "OptionB": "4",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/f965373de14fe54b.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се надвор од двата круга?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/c7c0fd0bec75fdff.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Колку броеви се надвор од двата круга?",
+      "OptionA": "8",
+      "OptionB": "3",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/bf57e096218f7bc9.png",
+      "imageAlt": "Венов дијаграм со броеви во два преклопени круга и надвор од нив.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени триаголници има?",
+      "OptionA": "3",
+      "OptionB": "12",
+      "OptionC": "2",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/66e41a670b299a91.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени кругови има?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "14",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/5483b99270ea57eb.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку сини триаголници има?",
+      "OptionA": "5",
+      "OptionB": "4",
+      "OptionC": "6",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/53d24e803cc20647.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку сини кругови има?",
+      "OptionA": "4",
+      "OptionB": "3",
+      "OptionC": "5",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7583fde51bd6332e.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени триаголници има?",
+      "OptionA": "3",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/7c0680857eb64c70.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени кругови има?",
+      "OptionA": "3",
+      "OptionB": "1",
+      "OptionC": "6",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c38e223f5f459903.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку сини триаголници има?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/86397984e83176af.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку сини кругови има?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "5",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/64994663ce600410.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени триаголници има?",
+      "OptionA": "3",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/8ce4b347925e5a01.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Во табелата, колку црвени кругови има?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/13dced69f6a9498b.png",
+      "imageAlt": "Табела што ги групира формите според бојата и видот.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку црвени форми има вкупно во табелата?",
+      "OptionA": "6",
+      "OptionB": "1",
+      "OptionC": "3",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/4d347686d6128c4e.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку сини форми има вкупно во табелата?",
+      "OptionA": "6",
+      "OptionB": "7",
+      "OptionC": "2",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/828c142ba3673184.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку триаголници има вкупно во табелата?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "8",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/af6c1a9373f57acb.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку кругови има вкупно во табелата?",
+      "OptionA": "4",
+      "OptionB": "2",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/90b7864082efd338.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку форми има вкупно во табелата?",
+      "OptionA": "16",
+      "OptionB": "5",
+      "OptionC": "2",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/ac2ae3529c09627e.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку црвени форми има вкупно во табелата?",
+      "OptionA": "6",
+      "OptionB": "7",
+      "OptionC": "1",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/56d9295e38f8db9b.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку сини форми има вкупно во табелата?",
+      "OptionA": "4",
+      "OptionB": "3",
+      "OptionC": "7",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/73f09b65547230a2.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку триаголници има вкупно во табелата?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "4",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c8f594f313d5b67f.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку кругови има вкупно во табелата?",
+      "OptionA": "7",
+      "OptionB": "4",
+      "OptionC": "6",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/244691cb6d4a2965.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Колку форми има вкупно во табелата?",
+      "OptionA": "6",
+      "OptionB": "17",
+      "OptionC": "5",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/3af9465f22b76a9a.png",
+      "imageAlt": "Табела со црвени и сини триаголници и кругови.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 139
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionB": "Вкупно има 18 предмети.",
+      "OptionC": "Најмногу има коцки.",
+      "OptionD": "Најмногу има топки.",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/3edd8991c13a2723.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Најмногу има обрачи.",
+      "OptionB": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionC": "Вкупно има 22 предмети.",
+      "OptionD": "Најмногу има јажиња.",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/d176e4d06600029e.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Најмногу има обрачи.",
+      "OptionB": "Најмногу има јажиња.",
+      "OptionC": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionD": "Вкупно има 26 предмети.",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/c5023c28836eea2a.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Вкупно има 18 предмети.",
+      "OptionB": "Најмногу има топки.",
+      "OptionC": "Најмногу има коцки.",
+      "OptionD": "Бројот на топки е еднаков на бројот на јажиња.",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/9cf5526ff5dd576e.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionB": "Вкупно има 22 предмети.",
+      "OptionC": "Најмногу има обрачи.",
+      "OptionD": "Најмногу има јажиња.",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/3b1b7baa548746fa.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Најмногу има коцки.",
+      "OptionB": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionC": "Вкупно има 26 предмети.",
+      "OptionD": "Најмногу има јажиња.",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/27a8aef6df286c9c.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Најмногу има топки.",
+      "OptionB": "Најмногу има обрачи.",
+      "OptionC": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionD": "Вкупно има 18 предмети.",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/274fd7f02501400b.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Вкупно има 22 предмети.",
+      "OptionB": "Најмногу има обрачи.",
+      "OptionC": "Најмногу има топки.",
+      "OptionD": "Бројот на топки е еднаков на бројот на јажиња.",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/202c628efbee5991.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionB": "Вкупно има 26 предмети.",
+      "OptionC": "Најмногу има коцки.",
+      "OptionD": "Најмногу има обрачи.",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/19548ef7a2fefe11.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    },
+    {
+      "Question": "Кој заклучок е точен според дијаграмот?",
+      "OptionA": "Најмногу има коцки.",
+      "OptionB": "Бројот на топки е еднаков на бројот на јажиња.",
+      "OptionC": "Вкупно има 18 предмети.",
+      "OptionD": "Најмногу има обрачи.",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/e885e03cfc312ad1.png",
+      "imageAlt": "Столбест дијаграм со количества на четири вида предмети.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 140
+      }
+    }
+  ]
+}

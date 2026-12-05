@@ -1,0 +1,1253 @@
+{
+  "title": "Во училиште",
+  "source": {
+    "book": "opstestvo_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      5,
+      44
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кој ја организира работата на целото училиште?",
+      "OptionA": "Директорот",
+      "OptionB": "Библиотекарот",
+      "OptionC": "Хигиеничарот",
+      "OptionD": "Готвачот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Училиштето подготвува годишен план за работа. Кој ја организира работата на училиштето?",
+      "OptionA": "Готвачот",
+      "OptionB": "Директорот",
+      "OptionC": "Библиотекарот",
+      "OptionD": "Хигиеничарот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кој им помага на учениците да го подобрат учењето?",
+      "OptionA": "Библиотекарот",
+      "OptionB": "Готвачот",
+      "OptionC": "Педагогот",
+      "OptionD": "Хигиеничарот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Мила тешко го планира своето учење. Кој стручен соработник може да ѝ помогне со начинот на учење?",
+      "OptionA": "Хигиеничарот",
+      "OptionB": "Библиотекарот",
+      "OptionC": "Готвачот",
+      "OptionD": "Педагогот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кој издава книги во училишната библиотека?",
+      "OptionA": "Библиотекарот",
+      "OptionB": "Логопедот",
+      "OptionC": "Хигиеничарот",
+      "OptionD": "Директорот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Лука сака да позајми книга за животни. На кого ќе му ја побара во библиотеката?",
+      "OptionA": "Директорот",
+      "OptionB": "Библиотекарот",
+      "OptionC": "Логопедот",
+      "OptionD": "Хигиеничарот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Кој се грижи за чистотата во училиштето?",
+      "OptionA": "Психологот",
+      "OptionB": "Секретарот",
+      "OptionC": "Хигиеничарот",
+      "OptionD": "Библиотекарот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Во ходникот се истурила вода. Кој вработен има средства за чистење на подот?",
+      "OptionA": "Библиотекарот",
+      "OptionB": "Психологот",
+      "OptionC": "Секретарот",
+      "OptionD": "Хигиеничарот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Кој стручен соработник помага при тешкотии во говорот?",
+      "OptionA": "Логопедот",
+      "OptionB": "Библиотекарот",
+      "OptionC": "Готвачот",
+      "OptionD": "Хигиеничарот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Едно дете тешко изговара некои гласови. Кој соработник може стручно да му помогне?",
+      "OptionA": "Хигиеничарот",
+      "OptionB": "Логопедот",
+      "OptionC": "Библиотекарот",
+      "OptionD": "Готвачот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "Question": "Каде се чуваат и позајмуваат училишните книги?",
+      "OptionA": "Во спортската сала",
+      "OptionB": "Во кујната",
+      "OptionC": "Во библиотеката",
+      "OptionD": "Во тоалетот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Елена сака да избере книга од училишните полици. Во која просторија треба да оди?",
+      "OptionA": "Во тоалетот",
+      "OptionB": "Во спортската сала",
+      "OptionC": "Во кујната",
+      "OptionD": "Во библиотеката",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Која просторија е наменета за физички вежби?",
+      "OptionA": "Во спортската сала",
+      "OptionB": "Во библиотеката",
+      "OptionC": "Во канцеларијата",
+      "OptionD": "Во кујната",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Паралелката ќе вежба со гимнастички справи. Каде треба да оди?",
+      "OptionA": "Во кујната",
+      "OptionB": "Во спортската сала",
+      "OptionC": "Во библиотеката",
+      "OptionD": "Во канцеларијата",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "За што служи училишната трпезарија?",
+      "OptionA": "За позајмување книги",
+      "OptionB": "За одржување настава по пливање",
+      "OptionC": "За јадење",
+      "OptionD": "За играње кошарка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Учениците имаат одмор за ручек. Која активност е соодветна во трпезаријата?",
+      "OptionA": "За играње кошарка",
+      "OptionB": "За позајмување книги",
+      "OptionC": "За одржување настава по пливање",
+      "OptionD": "За јадење",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Каде работат директорот и стручните соработници?",
+      "OptionA": "Во канцеларија",
+      "OptionB": "Во гардероба",
+      "OptionC": "Во трпезарија",
+      "OptionD": "Во тоалет",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Наставникот ја упатува Ана кај директорката. Во каква просторија треба да ја побара?",
+      "OptionA": "Во тоалет",
+      "OptionB": "Во канцеларија",
+      "OptionC": "Во гардероба",
+      "OptionD": "Во трпезарија",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Каде се одржува личната хигиена во училиштето?",
+      "OptionA": "Во канцеларијата",
+      "OptionB": "Во спортската сала",
+      "OptionC": "Во тоалетот",
+      "OptionD": "Во библиотеката",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Иво треба да ги измие рацете пред јадење. Која просторија треба да ја посети?",
+      "OptionA": "Во библиотеката",
+      "OptionB": "Во канцеларијата",
+      "OptionC": "Во спортската сала",
+      "OptionD": "Во тоалетот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "Question": "Што е училишниот двор?",
+      "OptionA": "Простор надвор од училишната зграда",
+      "OptionB": "Канцеларија на директорот",
+      "OptionC": "Соба за позајмување книги",
+      "OptionD": "Просторија за готвење",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Децата излегоа да се дружат на одмор пред училишната зграда. Каде се наоѓаат?",
+      "OptionA": "Просторија за готвење",
+      "OptionB": "Простор надвор од училишната зграда",
+      "OptionC": "Канцеларија на директорот",
+      "OptionD": "Соба за позајмување книги",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Како треба да се движиме по училишните скали?",
+      "OptionA": "Со прескокнување скали",
+      "OptionB": "Со лизгање по оградата",
+      "OptionC": "Мирно, без туркање",
+      "OptionD": "Со трчање и туркање",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На скалите има многу ученици. Кој начин на движење е одговорен?",
+      "OptionA": "Со трчање и туркање",
+      "OptionB": "Со прескокнување скали",
+      "OptionC": "Со лизгање по оградата",
+      "OptionD": "Мирно, без туркање",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Како му помагаш на нов ученик да најде просторија?",
+      "OptionA": "Му го покажувам патот",
+      "OptionB": "Го испраќам во погрешна насока",
+      "OptionC": "Му се потсмевам",
+      "OptionD": "Го оставам да талка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Новото другарче не го наоѓа тоалетот. Што е најдобро да направиш?",
+      "OptionA": "Го оставам да талка",
+      "OptionB": "Му го покажувам патот",
+      "OptionC": "Го испраќам во погрешна насока",
+      "OptionD": "Му се потсмевам",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој ја сочинува одделенската заедница?",
+      "OptionA": "Само највисоките ученици",
+      "OptionB": "Само учениците со награди",
+      "OptionC": "Сите ученици во паралелката",
+      "OptionD": "Само претседателот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Во паралелката има нова ученичка. Кој заедно со неа ја сочинува одделенската заедница?",
+      "OptionA": "Само претседателот",
+      "OptionB": "Само највисоките ученици",
+      "OptionC": "Само учениците со награди",
+      "OptionD": "Сите ученици во паралелката",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Како се избира претседателот на одделенската заедница?",
+      "OptionA": "Со тајно гласање",
+      "OptionB": "Со натпревар во трчање",
+      "OptionC": "Со фрлање топка",
+      "OptionD": "Според висината на кандидатите",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Тројца ученици се кандидати за претседател. Како соучениците треба да изберат еден?",
+      "OptionA": "Според висината на кандидатите",
+      "OptionB": "Со тајно гласање",
+      "OptionC": "Со натпревар во трчање",
+      "OptionD": "Со фрлање топка",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кој ја претставува паралелката во ученичкиот парламент?",
+      "OptionA": "Најмалиот брат на ученик",
+      "OptionB": "Сосед од друга зграда",
+      "OptionC": "Претседателот на одделенската заедница",
+      "OptionD": "Случаен минувач",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Ученичкиот парламент ќе разговара за предлог од паралелката. Кој ја претставува таму?",
+      "OptionA": "Случаен минувач",
+      "OptionB": "Најмалиот брат на ученик",
+      "OptionC": "Сосед од друга зграда",
+      "OptionD": "Претседателот на одделенската заедница",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Како учениците се вклучуваат во телата на одделенската заедница?",
+      "OptionA": "Доброволно, според интересите",
+      "OptionB": "Само според бојата на косата",
+      "OptionC": "Само ако е највисока",
+      "OptionD": "Со забрана за другите ученици",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Мила сака да помага во еколошки акции. Како може да се вклучи во соодветното тело?",
+      "OptionA": "Со забрана за другите ученици",
+      "OptionB": "Доброволно, според интересите",
+      "OptionC": "Само според бојата на косата",
+      "OptionD": "Само ако е највисока",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 18
+      }
+    },
+    {
+      "Question": "Кога се формира привремено тело во одделението?",
+      "OptionA": "Само за време на распуст",
+      "OptionB": "Наместо целото училиште",
+      "OptionC": "По потреба, за одредена задача",
+      "OptionD": "Само при секое ѕвонење",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Паралелката треба да изработи едно табло за приредба. Кога може да формира привремено тело?",
+      "OptionA": "Само при секое ѕвонење",
+      "OptionB": "Само за време на распуст",
+      "OptionC": "Наместо целото училиште",
+      "OptionD": "По потреба, за одредена задача",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 19
+      }
+    },
+    {
+      "Question": "Како треба да се решаваат несогласувањата во група?",
+      "OptionA": "Со разговор и почитување на договорените правила",
+      "OptionB": "Со навредување",
+      "OptionC": "Со криење на предлозите",
+      "OptionD": "Со туркање",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Две групи предлагаат различни места за посета. Како можат да донесат заедничка одлука?",
+      "OptionA": "Со туркање",
+      "OptionB": "Со разговор и почитување на договорените правила",
+      "OptionC": "Со навредување",
+      "OptionD": "Со криење на предлозите",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што покажува ученик кој се труди да ја заврши задачата?",
+      "OptionA": "Нечесност",
+      "OptionB": "Неуредност",
+      "OptionC": "Трудољубивост",
+      "OptionD": "Мрзливост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Ана внимателно работи и кога задачата е потешка. Која особина ја покажува?",
+      "OptionA": "Мрзливост",
+      "OptionB": "Нечесност",
+      "OptionC": "Неуредност",
+      "OptionD": "Трудољубивост",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 25
+      }
+    },
+    {
+      "Question": "Што значи да си истраен при учењето?",
+      "OptionA": "Истрајност",
+      "OptionB": "Откажување",
+      "OptionC": "Невнимателност",
+      "OptionD": "Нечесност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Петар не успеал од првиот обид, па повторно вежба. Која особина ја покажува?",
+      "OptionA": "Нечесност",
+      "OptionB": "Истрајност",
+      "OptionC": "Откажување",
+      "OptionD": "Невнимателност",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Како постапува ученик што ги исполнува своите обврски?",
+      "OptionA": "Нечесно",
+      "OptionB": "Незаинтересирано",
+      "OptionC": "Одговорно",
+      "OptionD": "Неодговорно",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Ива е дежурна и го завршува договореното задолжение. Како постапува?",
+      "OptionA": "Неодговорно",
+      "OptionB": "Нечесно",
+      "OptionC": "Незаинтересирано",
+      "OptionD": "Одговорно",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Која постапка е чесна кога ќе најдеш туѓ предмет?",
+      "OptionA": "Го предавам на наставникот за да се врати",
+      "OptionB": "Го кријам во чантата",
+      "OptionC": "Го фрлам низ прозорец",
+      "OptionD": "Ги земам моливите",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Во ходникот наоѓаш туѓо ќесе за моливи. Што треба да направиш?",
+      "OptionA": "Ги земам моливите",
+      "OptionB": "Го предавам на наставникот за да се врати",
+      "OptionC": "Го кријам во чантата",
+      "OptionD": "Го фрлам низ прозорец",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Што значи соработка во заедничка задача?",
+      "OptionA": "Секој ги крие материјалите",
+      "OptionB": "Се караат за секој молив",
+      "OptionC": "Ги делат задачите и си помагаат",
+      "OptionD": "Еден работи, другите го попречуваат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Паралелката прави постер. Како да работат учениците заедно?",
+      "OptionA": "Еден работи, другите го попречуваат",
+      "OptionB": "Секој ги крие материјалите",
+      "OptionC": "Се караат за секој молив",
+      "OptionD": "Ги делат задачите и си помагаат",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Што кажуваме кога некој ќе ни помогне?",
+      "OptionA": "Благодарам!",
+      "OptionB": "Замолчи!",
+      "OptionC": "Бегај!",
+      "OptionD": "Не ми треба никој!",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Другарчето ти ја објасни задачата. Што е љубезно да кажеш?",
+      "OptionA": "Не ми треба никој!",
+      "OptionB": "Благодарам!",
+      "OptionC": "Замолчи!",
+      "OptionD": "Бегај!",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Како љубезно бараме нешто од другарче?",
+      "OptionA": "Тоа сега е мое!",
+      "OptionB": "Ќе ти ја скријам чантата!",
+      "OptionC": "Те молам, може ли сината боичка?",
+      "OptionD": "Дај ја веднаш!",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Ти треба сина боичка што ја има Мила. Што ќе кажеш?",
+      "OptionA": "Дај ја веднаш!",
+      "OptionB": "Тоа сега е мое!",
+      "OptionC": "Ќе ти ја скријам чантата!",
+      "OptionD": "Те молам, може ли сината боичка?",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Како треба да го слушаме оној што зборува?",
+      "OptionA": "Го слушам без да го прекинувам",
+      "OptionB": "Зборувам погласно од него",
+      "OptionC": "Му го кријам столчето",
+      "OptionD": "Му се потсмевам",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Другарот раскажува доживување пред одделението. Како покажуваш почит?",
+      "OptionA": "Му се потсмевам",
+      "OptionB": "Го слушам без да го прекинувам",
+      "OptionC": "Зборувам погласно од него",
+      "OptionD": "Му го кријам столчето",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Што е добро да направиме ако сведочиме на навредување?",
+      "OptionA": "Го поттикнувам навредувањето",
+      "OptionB": "Го кријам проблемот од сите возрасни",
+      "OptionC": "Му кажувам на наставник или стручен соработник",
+      "OptionD": "Се придружувам во навредите",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Ученик постојано го навредува твоето другарче. Како бараш помош?",
+      "OptionA": "Се придружувам во навредите",
+      "OptionB": "Го поттикнувам навредувањето",
+      "OptionC": "Го кријам проблемот од сите возрасни",
+      "OptionD": "Му кажувам на наставник или стручен соработник",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Како покажуваме почит кон различно мислење?",
+      "OptionA": "Ја слушам и мирно го објаснувам мојот предлог",
+      "OptionB": "Ја навредувам",
+      "OptionC": "Ѝ го кинам цртежот",
+      "OptionD": "Ѝ забранувам да зборува",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Ти сакаш зелен постер, а другарка ти син. Како постапуваш?",
+      "OptionA": "Ѝ забранувам да зборува",
+      "OptionB": "Ја слушам и мирно го објаснувам мојот предлог",
+      "OptionC": "Ја навредувам",
+      "OptionD": "Ѝ го кинам цртежот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Кој може да учествува во училишните активности?",
+      "OptionA": "Само девојчињата избираат",
+      "OptionB": "Активностите се избираат според висината",
+      "OptionC": "Момчињата и девојчињата имаат еднакви можности",
+      "OptionD": "Само момчињата избираат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 38
+      }
+    },
+    {
+      "Question": "Девојче сака да игра фудбал, а момче да танцува. Кое правило треба да важи?",
+      "OptionA": "Само момчињата избираат",
+      "OptionB": "Само девојчињата избираат",
+      "OptionC": "Активностите се избираат според висината",
+      "OptionD": "Момчињата и девојчињата имаат еднакви можности",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 38
+      }
+    },
+    {
+      "Question": "Што може да помогне во дружење со дете што зборува друг јазик?",
+      "OptionA": "Со трпение, покажување и едноставни зборови",
+      "OptionB": "Со исмевање на неговиот јазик",
+      "OptionC": "Со забрана за игра",
+      "OptionD": "Со намерно збунување",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Новото другарче не ги разбира сите зборови во играта. Како да го вклучиш?",
+      "OptionA": "Со намерно збунување",
+      "OptionB": "Со трпение, покажување и едноставни зборови",
+      "OptionC": "Со исмевање на неговиот јазик",
+      "OptionD": "Со забрана за игра",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Како им даваме поддршка на учениците со различни потреби?",
+      "OptionA": "Му ја кријам чантата",
+      "OptionB": "Го исклучувам од дружењето",
+      "OptionC": "Прашувам каква помош му треба и барам возрасен",
+      "OptionD": "Го брзам и го туркам",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 42
+      }
+    },
+    {
+      "Question": "Другарчето тешко се движи по скали. Што е грижливо да направиш?",
+      "OptionA": "Го брзам и го туркам",
+      "OptionB": "Му ја кријам чантата",
+      "OptionC": "Го исклучувам од дружењето",
+      "OptionD": "Прашувам каква помош му треба и барам возрасен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 42
+      }
+    },
+    {
+      "Question": "Што треба да направиме кога сме погрешиле кон другарче?",
+      "OptionA": "Се извинувам и го оставам да доврши",
+      "OptionB": "Повторно го прекинувам",
+      "OptionC": "Го обвинувам него",
+      "OptionD": "Измислувам навреда",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Ненамерно си го прекинал другарот додека зборувал. Како ја поправаш постапката?",
+      "OptionA": "Измислувам навреда",
+      "OptionB": "Се извинувам и го оставам да доврши",
+      "OptionC": "Повторно го прекинувам",
+      "OptionD": "Го обвинувам него",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 33
+      }
+    },
+    {
+      "Question": "Зошто се придржуваме кон правилата во училишните простории?",
+      "OptionA": "Кршење на мебелот",
+      "OptionB": "Губење на книгите",
+      "OptionC": "Безбедно и пријатно користење на просториите",
+      "OptionD": "Повеќе расправии",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Во библиотеката сите зборуваат тивко и ги чуваат книгите. Што овозможува тоа?",
+      "OptionA": "Повеќе расправии",
+      "OptionB": "Кршење на мебелот",
+      "OptionC": "Губење на книгите",
+      "OptionD": "Безбедно и пријатно користење на просториите",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 13
+      }
+    },
+    {
+      "Question": "Што е важно кога делиме материјали за групна работа?",
+      "OptionA": "Се договараат и ги споделуваат боичките",
+      "OptionB": "Еден ги зема сите боички",
+      "OptionC": "Ги кршат боичките",
+      "OptionD": "Не дозволуваат никој да црта",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Четворица ученици имаат еден комплет боички. Како можат сите да работат?",
+      "OptionA": "Не дозволуваат никој да црта",
+      "OptionB": "Се договараат и ги споделуваат боичките",
+      "OptionC": "Еден ги зема сите боички",
+      "OptionD": "Ги кршат боичките",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Училница“?",
+      "OptionA": "Спортска сала",
+      "OptionB": "Тоалет",
+      "OptionC": "Библиотека",
+      "OptionD": "Училница",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/356e070202435c13.png",
+      "imageAlt": "План со три простории во еден ред: Библиотека, Училница, Спортска сала.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Спортска сала“ од просторијата „Библиотека“?",
+      "OptionA": "Налево",
+      "OptionB": "Нагоре",
+      "OptionC": "Надолу",
+      "OptionD": "Надесно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/356e070202435c13.png",
+      "imageAlt": "Хоризонтален распоред: Библиотека, Училница, Спортска сала.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Спортска сала“?",
+      "OptionA": "Училница",
+      "OptionB": "Спортска сала",
+      "OptionC": "Трпезарија",
+      "OptionD": "Тоалет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/a665d2666d439b26.png",
+      "imageAlt": "План со три простории во еден ред: Училница, Спортска сала, Трпезарија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Училница“ од просторијата „Трпезарија“?",
+      "OptionA": "Надолу",
+      "OptionB": "Налево",
+      "OptionC": "Надесно",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/a665d2666d439b26.png",
+      "imageAlt": "Хоризонтален распоред: Училница, Спортска сала, Трпезарија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Трпезарија“?",
+      "OptionA": "Канцеларија",
+      "OptionB": "Тоалет",
+      "OptionC": "Спортска сала",
+      "OptionD": "Трпезарија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/77e692d44d27b506.png",
+      "imageAlt": "План со три простории во еден ред: Спортска сала, Трпезарија, Канцеларија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Канцеларија“ од просторијата „Спортска сала“?",
+      "OptionA": "Налево",
+      "OptionB": "Нагоре",
+      "OptionC": "Надолу",
+      "OptionD": "Надесно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/77e692d44d27b506.png",
+      "imageAlt": "Хоризонтален распоред: Спортска сала, Трпезарија, Канцеларија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Канцеларија“?",
+      "OptionA": "Трпезарија",
+      "OptionB": "Канцеларија",
+      "OptionC": "Библиотека",
+      "OptionD": "Тоалет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/4fa4c283d4635319.png",
+      "imageAlt": "План со три простории во еден ред: Трпезарија, Канцеларија, Библиотека.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Трпезарија“ од просторијата „Библиотека“?",
+      "OptionA": "Надолу",
+      "OptionB": "Налево",
+      "OptionC": "Надесно",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/4fa4c283d4635319.png",
+      "imageAlt": "Хоризонтален распоред: Трпезарија, Канцеларија, Библиотека.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Библиотека“?",
+      "OptionA": "Училница",
+      "OptionB": "Тоалет",
+      "OptionC": "Канцеларија",
+      "OptionD": "Библиотека",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/261b41b94824994f.png",
+      "imageAlt": "План со три простории во еден ред: Канцеларија, Библиотека, Училница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Училница“ од просторијата „Канцеларија“?",
+      "OptionA": "Налево",
+      "OptionB": "Нагоре",
+      "OptionC": "Надолу",
+      "OptionD": "Надесно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/261b41b94824994f.png",
+      "imageAlt": "Хоризонтален распоред: Канцеларија, Библиотека, Училница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Спортска сала“?",
+      "OptionA": "Библиотека",
+      "OptionB": "Спортска сала",
+      "OptionC": "Канцеларија",
+      "OptionD": "Тоалет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/867d35ede09ddcd8.png",
+      "imageAlt": "План со три простории во еден ред: Библиотека, Спортска сала, Канцеларија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Библиотека“ од просторијата „Канцеларија“?",
+      "OptionA": "Надолу",
+      "OptionB": "Налево",
+      "OptionC": "Надесно",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/867d35ede09ddcd8.png",
+      "imageAlt": "Хоризонтален распоред: Библиотека, Спортска сала, Канцеларија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Трпезарија“?",
+      "OptionA": "Библиотека",
+      "OptionB": "Тоалет",
+      "OptionC": "Училница",
+      "OptionD": "Трпезарија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/46b582b9c83ca9ad.png",
+      "imageAlt": "План со три простории во еден ред: Училница, Трпезарија, Библиотека.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Библиотека“ од просторијата „Училница“?",
+      "OptionA": "Налево",
+      "OptionB": "Нагоре",
+      "OptionC": "Надолу",
+      "OptionD": "Надесно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/46b582b9c83ca9ad.png",
+      "imageAlt": "Хоризонтален распоред: Училница, Трпезарија, Библиотека.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Канцеларија“?",
+      "OptionA": "Спортска сала",
+      "OptionB": "Канцеларија",
+      "OptionC": "Училница",
+      "OptionD": "Тоалет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/2de01b1e688f7016.png",
+      "imageAlt": "План со три простории во еден ред: Спортска сала, Канцеларија, Училница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Спортска сала“ од просторијата „Училница“?",
+      "OptionA": "Надолу",
+      "OptionB": "Налево",
+      "OptionC": "Надесно",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/2de01b1e688f7016.png",
+      "imageAlt": "Хоризонтален распоред: Спортска сала, Канцеларија, Училница.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Библиотека“?",
+      "OptionA": "Спортска сала",
+      "OptionB": "Тоалет",
+      "OptionC": "Трпезарија",
+      "OptionD": "Библиотека",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/ecb37b013ef3033d.png",
+      "imageAlt": "План со три простории во еден ред: Трпезарија, Библиотека, Спортска сала.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Спортска сала“ од просторијата „Трпезарија“?",
+      "OptionA": "Налево",
+      "OptionB": "Нагоре",
+      "OptionC": "Надолу",
+      "OptionD": "Надесно",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/ecb37b013ef3033d.png",
+      "imageAlt": "Хоризонтален распоред: Трпезарија, Библиотека, Спортска сала.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На планот, која просторија е веднаш лево од просторијата „Училница“?",
+      "OptionA": "Канцеларија",
+      "OptionB": "Училница",
+      "OptionC": "Трпезарија",
+      "OptionD": "Тоалет",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/314b6e8142ee3924.png",
+      "imageAlt": "План со три простории во еден ред: Канцеларија, Училница, Трпезарија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "На планот, во која насока се наоѓа просторијата „Канцеларија“ од просторијата „Трпезарија“?",
+      "OptionA": "Надолу",
+      "OptionB": "Налево",
+      "OptionC": "Надесно",
+      "OptionD": "Нагоре",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/314b6e8142ee3924.png",
+      "imageAlt": "Хоризонтален распоред: Канцеларија, Училница, Трпезарија.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "На избор 1 гласовите се: Ана – 3, Мила – 4, Иво – 5, Јан – 6. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Мила",
+      "OptionB": "Иво",
+      "OptionC": "Јан",
+      "OptionD": "Ана",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 2 гласовите се: Ана – 4, Мила – 5, Иво – 6, Јан – 3. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Ана",
+      "OptionB": "Мила",
+      "OptionC": "Јан",
+      "OptionD": "Иво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 3 гласовите се: Ана – 5, Мила – 6, Иво – 3, Јан – 4. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Мила",
+      "OptionB": "Ана",
+      "OptionC": "Иво",
+      "OptionD": "Јан",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 4 гласовите се: Ана – 6, Мила – 3, Иво – 4, Јан – 5. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Јан",
+      "OptionB": "Ана",
+      "OptionC": "Мила",
+      "OptionD": "Иво",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 5 гласовите се: Ана – 4, Мила – 5, Иво – 6, Јан – 7. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Мила",
+      "OptionB": "Иво",
+      "OptionC": "Јан",
+      "OptionD": "Ана",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 6 гласовите се: Ана – 5, Мила – 6, Иво – 7, Јан – 4. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Ана",
+      "OptionB": "Мила",
+      "OptionC": "Јан",
+      "OptionD": "Иво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 7 гласовите се: Ана – 6, Мила – 7, Иво – 4, Јан – 5. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Мила",
+      "OptionB": "Ана",
+      "OptionC": "Иво",
+      "OptionD": "Јан",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 8 гласовите се: Ана – 7, Мила – 4, Иво – 5, Јан – 6. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Јан",
+      "OptionB": "Ана",
+      "OptionC": "Мила",
+      "OptionD": "Иво",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 9 гласовите се: Ана – 5, Мила – 6, Иво – 7, Јан – 8. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Мила",
+      "OptionB": "Иво",
+      "OptionC": "Јан",
+      "OptionD": "Ана",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    },
+    {
+      "Question": "На избор 10 гласовите се: Ана – 6, Мила – 7, Иво – 8, Јан – 5. Кој има најмногу гласови и е избран за претседател?",
+      "OptionA": "Ана",
+      "OptionB": "Мила",
+      "OptionC": "Јан",
+      "OptionD": "Иво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 20
+      }
+    }
+  ]
+}

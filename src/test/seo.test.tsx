@@ -70,7 +70,8 @@ describe("page SEO", () => {
     expect(getPageMetadata(quizPath).keywords).toContain("броеви и броење");
     expect(getPageMetadata("/grade/grade1/").description).toContain("Квизови");
     expect(getPageMetadata("/grade/grade1/").title).toContain("Квизови");
-    expect(getPageMetadata("/grade/grade2/").title).toContain("Учебници");
+    expect(getPageMetadata("/grade/grade2/").title).toContain("Квизови");
+    expect(getPageMetadata("/grade/grade2/").description).toContain("македонски јазик");
   });
 
   it("canonicalizes both quiz modes and tracking URLs to their public page", () => {

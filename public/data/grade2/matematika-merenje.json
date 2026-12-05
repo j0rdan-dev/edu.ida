@@ -1,0 +1,1253 @@
+{
+  "title": "Мерење и пари",
+  "source": {
+    "book": "matematika_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      120,
+      138
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "18",
+      "OptionB": "19",
+      "OptionC": "17",
+      "OptionD": "28",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/bb380ac6babd7095.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "35",
+      "OptionB": "25",
+      "OptionC": "26",
+      "OptionD": "24",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/c7a57ffb39781d35.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "61",
+      "OptionB": "72",
+      "OptionC": "62",
+      "OptionD": "63",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/e994f8df0aecbbb5.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "31",
+      "OptionB": "29",
+      "OptionC": "40",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/2d4bd0b509673884.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "41",
+      "OptionB": "42",
+      "OptionC": "40",
+      "OptionD": "51",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/1551dfccae0ea0e3.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "75",
+      "OptionB": "65",
+      "OptionC": "66",
+      "OptionD": "64",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/3ca254aa0740486a.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "14",
+      "OptionB": "25",
+      "OptionC": "15",
+      "OptionD": "16",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/297351d3b3932665.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "33",
+      "OptionB": "31",
+      "OptionC": "42",
+      "OptionD": "32",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/df1abe77165b9fc6.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "77",
+      "OptionB": "78",
+      "OptionC": "76",
+      "OptionD": "87",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/49fa7a9e946c82bd.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Колку денари има вкупно на сликата?",
+      "OptionA": "46",
+      "OptionB": "36",
+      "OptionC": "37",
+      "OptionD": "35",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/2b76d87949f27551.png",
+      "imageAlt": "Парички и банкноти со поединечни вредности во денари.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 120
+      }
+    },
+    {
+      "Question": "Купувањето чини 23 денари. Плаќаш 50 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "26",
+      "OptionB": "37",
+      "OptionC": "27",
+      "OptionD": "28",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 34 денари. Плаќаш 50 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "17",
+      "OptionB": "15",
+      "OptionC": "26",
+      "OptionD": "16",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 46 денари. Плаќаш 100 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "54",
+      "OptionB": "55",
+      "OptionC": "53",
+      "OptionD": "64",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 18 денари. Плаќаш 20 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "12",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "1",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 65 денари. Плаќаш 100 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "34",
+      "OptionB": "45",
+      "OptionC": "35",
+      "OptionD": "36",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 27 денари. Плаќаш 50 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "24",
+      "OptionB": "22",
+      "OptionC": "33",
+      "OptionD": "23",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 39 денари. Плаќаш 50 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "11",
+      "OptionB": "12",
+      "OptionC": "10",
+      "OptionD": "21",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 52 денари. Плаќаш 100 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "58",
+      "OptionB": "48",
+      "OptionC": "49",
+      "OptionD": "47",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 76 денари. Плаќаш 100 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "23",
+      "OptionB": "34",
+      "OptionC": "24",
+      "OptionD": "25",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Купувањето чини 41 денари. Плаќаш 50 денари. Колку денари кусур треба да добиеш?",
+      "OptionA": "10",
+      "OptionB": "8",
+      "OptionC": "19",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 122
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за должината на молив?",
+      "OptionA": "центиметри",
+      "OptionB": "метри",
+      "OptionC": "килограми",
+      "OptionD": "литри",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за должината на училишен двор?",
+      "OptionA": "литри",
+      "OptionB": "метри",
+      "OptionC": "центиметри",
+      "OptionD": "килограми",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за масата на вреќа компири?",
+      "OptionA": "метри",
+      "OptionB": "литри",
+      "OptionC": "килограми",
+      "OptionD": "центиметри",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за количеството млеко во голем сад?",
+      "OptionA": "центиметри",
+      "OptionB": "метри",
+      "OptionC": "килограми",
+      "OptionD": "литри",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за ширината на гума за бришење?",
+      "OptionA": "центиметри",
+      "OptionB": "метри",
+      "OptionC": "килограми",
+      "OptionD": "литри",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за должината на училишен ходник?",
+      "OptionA": "литри",
+      "OptionB": "метри",
+      "OptionC": "центиметри",
+      "OptionD": "килограми",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за масата на полн куфер?",
+      "OptionA": "метри",
+      "OptionB": "литри",
+      "OptionC": "килограми",
+      "OptionD": "центиметри",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за количеството вода во кофа?",
+      "OptionA": "центиметри",
+      "OptionB": "метри",
+      "OptionC": "килограми",
+      "OptionD": "литри",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за должината на боичка?",
+      "OptionA": "центиметри",
+      "OptionB": "метри",
+      "OptionC": "килограми",
+      "OptionD": "литри",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Која единица е најсоодветна за масата на кутија јаболка?",
+      "OptionA": "литри",
+      "OptionB": "килограми",
+      "OptionC": "центиметри",
+      "OptionD": "метри",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Колку сантиметри има еден метар?",
+      "OptionA": "90",
+      "OptionB": "98",
+      "OptionC": "100",
+      "OptionD": "99",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Од лента долга 1 m се отсечени 20 cm. Колку сантиметри останале?",
+      "OptionA": "81",
+      "OptionB": "79",
+      "OptionC": "90",
+      "OptionD": "80",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Две ленти се долги 35 cm и 25 cm. Колку сантиметри се долги заедно?",
+      "OptionA": "60",
+      "OptionB": "61",
+      "OptionC": "59",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "За колку сантиметри 1 m е подолго од 70 cm?",
+      "OptionA": "40",
+      "OptionB": "30",
+      "OptionC": "31",
+      "OptionD": "29",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Колку сантиметри недостигаат на јаже од 85 cm за да биде долго 1 m?",
+      "OptionA": "14",
+      "OptionB": "25",
+      "OptionC": "15",
+      "OptionD": "16",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Молив е долг 14 cm, а боичка 9 cm. За колку сантиметри моливот е подолг?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "15",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Лента од 60 cm е скратена за 15 cm. Колку сантиметри е долга сега?",
+      "OptionA": "45",
+      "OptionB": "46",
+      "OptionC": "44",
+      "OptionD": "55",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Споени се ленти од 25 cm и 50 cm. Колку сантиметри се долги заедно?",
+      "OptionA": "85",
+      "OptionB": "75",
+      "OptionC": "76",
+      "OptionD": "74",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Растение било високо 22 cm, а сега 31 cm. За колку сантиметри пораснало?",
+      "OptionA": "8",
+      "OptionB": "19",
+      "OptionC": "9",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "На патека од 1 m полжав поминал 45 cm. Уште колку сантиметри останале?",
+      "OptionA": "56",
+      "OptionB": "54",
+      "OptionC": "65",
+      "OptionD": "55",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 124
+      }
+    },
+    {
+      "Question": "Во една кеса има 3 kg јаболка, во друга 4 kg. Колку килограми има вкупно?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Од 12 kg компири се извадени 5 kg. Колку килограми останале?",
+      "OptionA": "17",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Кутија тежи 8 kg, друга 3 kg. За колку килограми првата е потешка?",
+      "OptionA": "4",
+      "OptionB": "15",
+      "OptionC": "5",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Два пакета тежат по 4 kg. Колку килограми тежат заедно?",
+      "OptionA": "9",
+      "OptionB": "7",
+      "OptionC": "18",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Во сандак има 15 kg круши и 10 kg јаболка. Колку килограми овошје има?",
+      "OptionA": "25",
+      "OptionB": "26",
+      "OptionC": "24",
+      "OptionD": "35",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Кошница тежи 9 kg. По вадење 2 kg овошје, колку килограми тежи?",
+      "OptionA": "17",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Вреќите тежат 20 kg и 14 kg. Колкава е разликата во килограми?",
+      "OptionA": "5",
+      "OptionB": "16",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Три пакувања тежат по 2 kg. Колку килограми тежат вкупно?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "16",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "На вага има 5 kg брашно. Колку килограми да се додадат за да има 12 kg?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Од 18 kg ориз се продадени 9 kg. Колку килограми останале?",
+      "OptionA": "19",
+      "OptionB": "9",
+      "OptionC": "10",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 128
+      }
+    },
+    {
+      "Question": "Во сад има 5 l вода, додадени се 3 l. Колку литри има сега?",
+      "OptionA": "7",
+      "OptionB": "18",
+      "OptionC": "8",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Кофа собира 10 l. Во неа има 6 l. Уште колку литри може да собере?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "14",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Од 12 l сок се потрошени 5 l. Колку литри останале?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Два сада содржат по 4 l млеко. Колку литри има вкупно?",
+      "OptionA": "18",
+      "OptionB": "8",
+      "OptionC": "9",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Во првиот сад има 9 l, во вториот 6 l. За колку литри првиот има повеќе?",
+      "OptionA": "2",
+      "OptionB": "13",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Три шишиња собираат по 2 l. Колку литри собираат заедно?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "16",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Од канта со 15 l вода се излеани 8 l. Колку литри останале?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Во сад од 20 l има 13 l вода. Колку литри недостигаат?",
+      "OptionA": "17",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "8 l сок се делат еднакво во два сада. Колку литри има во секој?",
+      "OptionA": "3",
+      "OptionB": "14",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Во едно буренце има 10 l, во друго 5 l. Колку литри имаат заедно?",
+      "OptionA": "16",
+      "OptionB": "14",
+      "OptionC": "25",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Кој ден доаѓа веднаш по понеделник?",
+      "OptionA": "вторник",
+      "OptionB": "понеделник",
+      "OptionC": "среда",
+      "OptionD": "четврток",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој ден е веднаш пред петок?",
+      "OptionA": "среда",
+      "OptionB": "четврток",
+      "OptionC": "понеделник",
+      "OptionD": "вторник",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Денес е среда. Кој ден ќе биде утре?",
+      "OptionA": "вторник",
+      "OptionB": "среда",
+      "OptionC": "четврток",
+      "OptionD": "понеделник",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Денес е недела. Кој ден беше вчера?",
+      "OptionA": "понеделник",
+      "OptionB": "вторник",
+      "OptionC": "среда",
+      "OptionD": "сабота",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој ден доаѓа по сабота?",
+      "OptionA": "недела",
+      "OptionB": "понеделник",
+      "OptionC": "вторник",
+      "OptionD": "среда",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Денес е вторник. Кој ден беше вчера?",
+      "OptionA": "четврток",
+      "OptionB": "понеделник",
+      "OptionC": "вторник",
+      "OptionD": "среда",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој ден е меѓу четврток и сабота?",
+      "OptionA": "вторник",
+      "OptionB": "среда",
+      "OptionC": "петок",
+      "OptionD": "понеделник",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој е првиот ден во седмицата?",
+      "OptionA": "вторник",
+      "OptionB": "среда",
+      "OptionC": "четврток",
+      "OptionD": "понеделник",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Денес е петок. Кој ден ќе биде по два дена?",
+      "OptionA": "недела",
+      "OptionB": "понеделник",
+      "OptionC": "вторник",
+      "OptionD": "среда",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Денес е понеделник. Кој ден ќе биде по три дена?",
+      "OptionA": "среда",
+      "OptionB": "четврток",
+      "OptionC": "понеделник",
+      "OptionD": "вторник",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој е првиот месец во годината?",
+      "OptionA": "март",
+      "OptionB": "април",
+      "OptionC": "јануари",
+      "OptionD": "февруари",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец доаѓа веднаш по март?",
+      "OptionA": "јануари",
+      "OptionB": "февруари",
+      "OptionC": "март",
+      "OptionD": "април",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец е веднаш пред септември?",
+      "OptionA": "август",
+      "OptionB": "јануари",
+      "OptionC": "февруари",
+      "OptionD": "март",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој е последниот месец во годината?",
+      "OptionA": "март",
+      "OptionB": "декември",
+      "OptionC": "јануари",
+      "OptionD": "февруари",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец е меѓу април и јуни?",
+      "OptionA": "февруари",
+      "OptionB": "март",
+      "OptionC": "мај",
+      "OptionD": "јануари",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец доаѓа веднаш по ноември?",
+      "OptionA": "јануари",
+      "OptionB": "февруари",
+      "OptionC": "март",
+      "OptionD": "декември",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој е вториот месец во годината?",
+      "OptionA": "февруари",
+      "OptionB": "јануари",
+      "OptionC": "март",
+      "OptionD": "април",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец доаѓа по јуни?",
+      "OptionA": "март",
+      "OptionB": "јули",
+      "OptionC": "јануари",
+      "OptionD": "февруари",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец е веднаш пред ноември?",
+      "OptionA": "февруари",
+      "OptionB": "март",
+      "OptionC": "октомври",
+      "OptionD": "јануари",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој месец почнува кога ќе заврши декември?",
+      "OptionA": "февруари",
+      "OptionB": "март",
+      "OptionC": "април",
+      "OptionD": "јануари",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "2:00",
+      "OptionB": "3:00",
+      "OptionC": "2:30",
+      "OptionD": "1:00",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/d231d571b7e5ca96.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "3:30",
+      "OptionB": "4:30",
+      "OptionC": "5:30",
+      "OptionD": "4:00",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/8a4695e4a6f0fda8.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "7:30",
+      "OptionB": "6:00",
+      "OptionC": "7:00",
+      "OptionD": "8:00",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/8ebef4f8e2e678e2.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "10:30",
+      "OptionB": "9:00",
+      "OptionC": "8:30",
+      "OptionD": "9:30",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/30715f54fc6f1145.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "12:00",
+      "OptionB": "1:00",
+      "OptionC": "12:30",
+      "OptionD": "11:00",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/ac8a8923bff5a733.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "12:30",
+      "OptionB": "1:30",
+      "OptionC": "2:30",
+      "OptionD": "1:00",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/eb067a7aa52d8246.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "3:30",
+      "OptionB": "2:00",
+      "OptionC": "3:00",
+      "OptionD": "4:00",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/75e4f2053f32071a.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "7:30",
+      "OptionB": "6:00",
+      "OptionC": "5:30",
+      "OptionD": "6:30",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/b99d16469951a92d.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "8:00",
+      "OptionB": "9:00",
+      "OptionC": "8:30",
+      "OptionD": "7:00",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/b25b099ad52c7ec7.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку е часот на часовникот?",
+      "OptionA": "10:30",
+      "OptionB": "11:30",
+      "OptionC": "12:30",
+      "OptionD": "11:00",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7562ddc5c7d7cfd4.png",
+      "imageAlt": "Аналоген часовник со часовна и минутна стрелка.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку минути има еден час?",
+      "OptionA": "59",
+      "OptionB": "70",
+      "OptionC": "60",
+      "OptionD": "61",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Колку минути има половина час?",
+      "OptionA": "31",
+      "OptionB": "29",
+      "OptionC": "40",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Часот почнал во 9:00 и завршил во 10:00. Колку часа траел?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "0",
+      "OptionD": "11",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Цртањето траело од 10:00 до 10:30. Колку минути траело?",
+      "OptionA": "40",
+      "OptionB": "30",
+      "OptionC": "31",
+      "OptionD": "29",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Филм почнал во 5:00, завршил во 6:00. Колку часа траел?",
+      "OptionA": "0",
+      "OptionB": "11",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "До одморот имало еден час. Поминале 20 минути. Уште колку минути останале?",
+      "OptionA": "41",
+      "OptionB": "39",
+      "OptionC": "50",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Играта траела 15 минути, па уште 10. Колку минути траела вкупно?",
+      "OptionA": "25",
+      "OptionB": "26",
+      "OptionC": "24",
+      "OptionD": "35",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Одмор од 30 минути почнал пред 12 минути. Уште колку минути останале?",
+      "OptionA": "28",
+      "OptionB": "18",
+      "OptionC": "19",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "Активност траела од 8:00 до 10:00. Колку часа траела?",
+      "OptionA": "1",
+      "OptionB": "12",
+      "OptionC": "2",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    },
+    {
+      "Question": "За цртање се потребни 40 минути. Ема цртала 25. Уште колку минути ѝ требаат?",
+      "OptionA": "16",
+      "OptionB": "14",
+      "OptionC": "25",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 136
+      }
+    }
+  ]
+}

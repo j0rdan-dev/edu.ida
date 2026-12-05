@@ -1,0 +1,1215 @@
+{
+  "title": "Енергија",
+  "source": {
+    "book": "prirodni_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      72,
+      92
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Што овозможува енергијата?",
+      "OptionA": "Движење и промени",
+      "OptionB": "Само имиња",
+      "OptionC": "Само боење тетратки",
+      "OptionD": "Само броење прозорци",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој пример покажува движење за кое е потребна енергија?",
+      "OptionA": "Празна чинија стои.",
+      "OptionB": "Дете трча.",
+      "OptionC": "Камен лежи без промена.",
+      "OptionD": "Книга стои на полица.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој пример покажува промена поврзана со енергија?",
+      "OptionA": "Камен стои.",
+      "OptionB": "Празна кутија е затворена.",
+      "OptionC": "Вода се загрева.",
+      "OptionD": "Името на тетратката е исто.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој предмет користи електрична енергија за светлина?",
+      "OptionA": "Камен",
+      "OptionB": "Дрвена коцка",
+      "OptionC": "Памучна крпа",
+      "OptionD": "Електрична светилка",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој уред користи енергија за движење воздух?",
+      "OptionA": "Вентилатор",
+      "OptionB": "Дрвена лажица",
+      "OptionC": "Чинија",
+      "OptionD": "Хартија на мирно место",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Играчка на батерија почнува да се движи. Што забележуваме?",
+      "OptionA": "Месечина станува Сонце.",
+      "OptionB": "Енергија овозможува движење.",
+      "OptionC": "Дрво станува стакло.",
+      "OptionD": "Вода исчезнува од Земјата.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој пар наведува промени овозможени со енергија?",
+      "OptionA": "Север и југ",
+      "OptionB": "Корен и лист",
+      "OptionC": "Движење и загревање",
+      "OptionD": "Памук и волна",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој опис покажува употреба на енергија дома?",
+      "OptionA": "Празна чаша стои.",
+      "OptionB": "Камен е во кутија.",
+      "OptionC": "Молив лежи.",
+      "OptionD": "Печка загрева храна.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Зошто машина што се движи има извор на енергија?",
+      "OptionA": "За да работи и да се движи.",
+      "OptionB": "За да стане растение.",
+      "OptionC": "За да нема делови.",
+      "OptionD": "За да стане живеалиште.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Каде забележуваме енергија што предизвикува промена?",
+      "OptionA": "Само името на прекинувачот.",
+      "OptionB": "Вклучена светилка ја осветлува собата.",
+      "OptionC": "Само етикетата на светилката.",
+      "OptionD": "Само цртежот на кабел.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 72
+      }
+    },
+    {
+      "Question": "Кој е најголем природен извор на енергија за Земјата?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Гориво",
+      "OptionC": "Сонце",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Што придвижува ветерница?",
+      "OptionA": "Сонце",
+      "OptionB": "Вода што се движи",
+      "OptionC": "Гориво",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Што придвижува водно тркало?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Сонце",
+      "OptionC": "Ветер",
+      "OptionD": "Гориво",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Од што добиваме енергија во термоелектрана?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Гориво",
+      "OptionC": "Сонце",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Од каде енергија добива сончев панел?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Гориво",
+      "OptionC": "Сонце",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Што ја врти турбината на ветерна електрана?",
+      "OptionA": "Сонце",
+      "OptionB": "Вода што се движи",
+      "OptionC": "Гориво",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој извор го користи хидроелектрана?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Сонце",
+      "OptionC": "Ветер",
+      "OptionD": "Гориво",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Во пример се согорува јаглен за енергија. Во која група спаѓа јагленот?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Гориво",
+      "OptionC": "Сонце",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Од што доаѓа природната светлина на сончев ден?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Гориво",
+      "OptionC": "Сонце",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Силно струење воздух ги движи перките. Кој е изворот?",
+      "OptionA": "Сонце",
+      "OptionB": "Вода што се движи",
+      "OptionC": "Гориво",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој од понудените е гориво?",
+      "OptionA": "Јаглен",
+      "OptionB": "Стакло",
+      "OptionC": "Памук",
+      "OptionD": "Керамика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој материјал е наведен како гориво во темата?",
+      "OptionA": "Волнен конец",
+      "OptionB": "Нафта",
+      "OptionC": "Песок за игра",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој е извор на енергија во изучените примери?",
+      "OptionA": "Камен за украс",
+      "OptionB": "Молив",
+      "OptionC": "Природен гас",
+      "OptionD": "Празна чаша",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој пар се извори на енергија?",
+      "OptionA": "Тетратка и боичка",
+      "OptionB": "Чинија и вилушка",
+      "OptionC": "Шал и ракавица",
+      "OptionD": "Сонце и ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Што е заедничко за Сонцето, ветерот и водата во темата?",
+      "OptionA": "Се користат како извори на енергија.",
+      "OptionB": "Сите се текстил.",
+      "OptionC": "Сите се делови од растение.",
+      "OptionD": "Сите се Месечеви мени.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 75
+      }
+    },
+    {
+      "Question": "Кој пример е загревање?",
+      "OptionA": "Чаша се бои однадвор.",
+      "OptionB": "Студена вода станува потопла.",
+      "OptionC": "Тетратка има нов наслов.",
+      "OptionD": "Камен се преместува.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој пример е ладење?",
+      "OptionA": "Сијалица свети.",
+      "OptionB": "Тркало се врти побрзо.",
+      "OptionC": "Топла вода станува постудена.",
+      "OptionD": "Студена вода станува потопла.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој природен извор ја загрева почвата?",
+      "OptionA": "Месечевата сенка",
+      "OptionB": "Стакло без друг извор",
+      "OptionC": "Празна тетратка",
+      "OptionD": "Сонцето",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Кој уред загрева просторија?",
+      "OptionA": "Грејно тело",
+      "OptionB": "Линијар",
+      "OptionC": "Гумичка",
+      "OptionD": "Ранец",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Што добиваме кога ги триеме дланките според лекцијата?",
+      "OptionA": "Семе",
+      "OptionB": "Топлина",
+      "OptionC": "Волна",
+      "OptionD": "Почва",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Која постапка ги загрева рацете без електричен уред?",
+      "OptionA": "Полевање со студена вода.",
+      "OptionB": "Оставање на рацете неподвижни на студ.",
+      "OptionC": "Триење на дланките.",
+      "OptionD": "Држење ладен мраз.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 77
+      }
+    },
+    {
+      "Question": "Што се случува со топол чај во постудена соба?",
+      "OptionA": "Сам се загрева без извор.",
+      "OptionB": "Станува стакло.",
+      "OptionC": "Станува семе.",
+      "OptionD": "Постепено се лади.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Што се случува со ладен предмет во потопла соба?",
+      "OptionA": "Постепено се затоплува.",
+      "OptionB": "Секогаш се лади повеќе.",
+      "OptionC": "Станува волна.",
+      "OptionD": "Создава свое Сонце.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Како безбедно постапува дете покрај многу топол сад?",
+      "OptionA": "Го става до лицето.",
+      "OptionB": "Не го допира и прашува возрасен.",
+      "OptionC": "Го допира со цела дланка.",
+      "OptionD": "Го зема со голи раце.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Која разлика меѓу загревање и ладење е точна?",
+      "OptionA": "Едното создава пластика, другото стакло.",
+      "OptionB": "Нема разлика.",
+      "OptionC": "Потопло и постудено.",
+      "OptionD": "Двете се растење листови.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 76
+      }
+    },
+    {
+      "Question": "Со што мериме температура?",
+      "OptionA": "Линијар",
+      "OptionB": "Часовник",
+      "OptionC": "Вага",
+      "OptionD": "Термометар",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што покажува температурата?",
+      "OptionA": "Колку е нешто топло или студено.",
+      "OptionB": "Должина.",
+      "OptionC": "Маса.",
+      "OptionD": "Број на листови.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Која е ознаката за степени Целзиусови?",
+      "OptionA": "час",
+      "OptionB": "°C",
+      "OptionC": "см",
+      "OptionD": "кг",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Која температура е највисока?",
+      "OptionA": "15 °C",
+      "OptionB": "20 °C",
+      "OptionC": "30 °C",
+      "OptionD": "10 °C",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Која температура е најниска?",
+      "OptionA": "15 °C",
+      "OptionB": "20 °C",
+      "OptionC": "25 °C",
+      "OptionD": "5 °C",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Од 18 °C до 22 °C, како се сменила температурата?",
+      "OptionA": "Се зголемила.",
+      "OptionB": "Се намалила.",
+      "OptionC": "Останала иста.",
+      "OptionD": "Собата се скратила.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Од 24 °C до 20 °C, за колку се намалила?",
+      "OptionA": "44 °C",
+      "OptionB": "4 °C",
+      "OptionC": "2 °C",
+      "OptionD": "20 °C",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Кој запис покажува температура?",
+      "OptionA": "21 килограм",
+      "OptionB": "21 час",
+      "OptionC": "21 °C",
+      "OptionD": "21 сантиметар",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "А покажува 12 °C, Б покажува 19 °C. Каде е потопло?",
+      "OptionA": "Кај А",
+      "OptionB": "Еднакво е.",
+      "OptionC": "Температурата не се мери.",
+      "OptionD": "Кај Б",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Што запишуваме покрај измерената температура?",
+      "OptionA": "Единицата и времето на мерење.",
+      "OptionB": "Само омилена боја.",
+      "OptionC": "Само број обувки.",
+      "OptionD": "Само име на играчка.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Кој предмет е извор на светлина кога е вклучен?",
+      "OptionA": "Тетратка",
+      "OptionB": "Електрична светилка",
+      "OptionC": "Дрвена маса",
+      "OptionD": "Камен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Кое тело е природен извор на светлина?",
+      "OptionA": "Земјата како целина",
+      "OptionB": "Месечев камен",
+      "OptionC": "Сонцето",
+      "OptionD": "Месечината",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Што не создава сопствена светлина?",
+      "OptionA": "Вклучена сијалица",
+      "OptionB": "Сонце",
+      "OptionC": "Запалена свеќа",
+      "OptionD": "Огледало",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "За што ни треба светлина?",
+      "OptionA": "Да ги гледаме предметите.",
+      "OptionB": "Да ја замениме водата.",
+      "OptionC": "Сите предмети да станат метал.",
+      "OptionD": "Никогаш да нема сенки.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Кој пар се извори на светлина?",
+      "OptionA": "Шал и капа",
+      "OptionB": "Сонце и вклучена светилка",
+      "OptionC": "Камен и маса",
+      "OptionD": "Тетратка и молив",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Што се случува ако вклучиме светилка во темна соба?",
+      "OptionA": "Се менува бројот на Месечини.",
+      "OptionB": "Растенијата стануваат животни.",
+      "OptionC": "Се осветлува.",
+      "OptionD": "Предметите стануваат стакло.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 81
+      }
+    },
+    {
+      "Question": "Како патува светлината во изучениот модел?",
+      "OptionA": "Само во кругови",
+      "OptionB": "Само низ дрво",
+      "OptionC": "Само надолу",
+      "OptionD": "По прави линии",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Зошто не гледаме директно низ непроѕирна преграда?",
+      "OptionA": "Ја попречува светлината.",
+      "OptionB": "Предметот исчезнал.",
+      "OptionC": "Очите создаваат пластика.",
+      "OptionD": "Предметот станал вода.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Што најлесно пропушта светлина?",
+      "OptionA": "Дебел картон",
+      "OptionB": "Проѕирно стакло",
+      "OptionC": "Дебело дрво",
+      "OptionD": "Камена плоча",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Кој модел одговара за светлосен зрак?",
+      "OptionA": "Спирала околу секој предмет.",
+      "OptionB": "Линија што секогаш се враќа во изворот.",
+      "OptionC": "Права линија од изворот.",
+      "OptionD": "Круг околу тетратката.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 83
+      }
+    },
+    {
+      "Question": "Што е потребно за сенка?",
+      "OptionA": "Само име на предмет.",
+      "OptionB": "Само боја на тетратка.",
+      "OptionC": "Само звук.",
+      "OptionD": "Светлина и предмет што ја попречува.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што прави јасна сенка при осветлување?",
+      "OptionA": "Непроѕирен картон",
+      "OptionB": "Воздух без пречка",
+      "OptionC": "Празен отвор",
+      "OptionD": "Зрак без пречка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Каде се создава сенката?",
+      "OptionA": "Само во батеријата.",
+      "OptionB": "Зад пречката, спротивно од изворот.",
+      "OptionC": "Во изворот.",
+      "OptionD": "Секогаш пред изворот.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Кој дел во моделот светилка → картон → ѕид ја попречува светлината?",
+      "OptionA": "Ѕидот зад сенката",
+      "OptionB": "Празниот простор над моделот",
+      "OptionC": "Картонот",
+      "OptionD": "Светилката",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Како со рачна светилка го менуваме местото на сенката?",
+      "OptionA": "Го менуваме името на предметот.",
+      "OptionB": "Пишуваме друг датум.",
+      "OptionC": "Ја боиме тетратката.",
+      "OptionD": "Ја преместуваме светилката.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Зошто сенката се преместува кога светилката е од друга страна?",
+      "OptionA": "Се менува насоката на светлината.",
+      "OptionB": "Предметот оживува.",
+      "OptionC": "Воздухот станува волна.",
+      "OptionD": "Светилката исчезнува.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Кој запис опишува испитување сенка?",
+      "OptionA": "Ги изброив обувките.",
+      "OptionB": "Ја преместив светилката и сенката се помести.",
+      "OptionC": "Му дадов име на картонот.",
+      "OptionD": "Ја обоив тетратката.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Зошто сенката е потемна?",
+      "OptionA": "Содржи нова Месечина.",
+      "OptionB": "Секогаш е вода.",
+      "OptionC": "До неа стигнува помалку светлина поради пречката.",
+      "OptionD": "Направена е од волна.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Што прави дете кога гледа оштетен кабел?",
+      "OptionA": "Го допира оголениот дел.",
+      "OptionB": "Го става во вода.",
+      "OptionC": "Само го поправа со голи раце.",
+      "OptionD": "Не го допира и известува возрасен.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Дали допираме приклучок со мокри раце?",
+      "OptionA": "Не",
+      "OptionB": "Да, секогаш.",
+      "OptionC": "Само ако брзаме.",
+      "OptionD": "Само ако е син.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што смее да се става во штекер според правилата?",
+      "OptionA": "Прст.",
+      "OptionB": "Само соодветен приклучок што го користи возрасен.",
+      "OptionC": "Молив.",
+      "OptionD": "Метална жица.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Кој помага при оштетен уред?",
+      "OptionA": "Случаен минувач без проверка.",
+      "OptionB": "Никој, се користи понатаму.",
+      "OptionC": "Возрасен што ќе обезбеди безбедна помош.",
+      "OptionD": "Дете што првпат го гледа.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Каде не користиме електричен уред што не е наменет за вода?",
+      "OptionA": "На суво безбедно место според упатство.",
+      "OptionB": "На место одредено од возрасен.",
+      "OptionC": "На соодветна сува подлога.",
+      "OptionD": "До вода и со мокри раце.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Кој избор е безбеден за училишно коло?",
+      "OptionA": "Соодветна батерија и наставник.",
+      "OptionB": "Жици во ѕиден штекер.",
+      "OptionC": "Оштетен кабел.",
+      "OptionD": "Отворен уред приклучен во струја.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Што правиме ако електричен уред се намокри?",
+      "OptionA": "Ставаме метална лажица во него.",
+      "OptionB": "Не го допираме и известуваме возрасен.",
+      "OptionC": "Го земаме со мокри раце.",
+      "OptionD": "Го отвораме приклучен.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Зошто се важни правилата за електрична безбедност?",
+      "OptionA": "Водата секогаш штити од струја.",
+      "OptionB": "Децата треба сами да поправаат штекери.",
+      "OptionC": "Може да настане повреда.",
+      "OptionD": "Секој кабел е играчка.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 85
+      }
+    },
+    {
+      "Question": "Кој дел дава енергија во едноставно батериско коло?",
+      "OptionA": "Празна кутија",
+      "OptionB": "Линијар",
+      "OptionC": "Етикета",
+      "OptionD": "Батеријата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Што ја поврзува батеријата со сијаличката?",
+      "OptionA": "Жици",
+      "OptionB": "Листови",
+      "OptionC": "Ракавицa",
+      "OptionD": "Камени плочки",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Кој дел во колото е наменет да свети?",
+      "OptionA": "Масата",
+      "OptionB": "Сијаличката",
+      "OptionC": "Етикетата",
+      "OptionD": "Подлогата",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Со што го отвораме и затвораме колото?",
+      "OptionA": "Линијар",
+      "OptionB": "Саксија",
+      "OptionC": "Прекинувач",
+      "OptionD": "Термометар",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Што треба за светлина во исправно батериско коло?",
+      "OptionA": "Една неповрзана жица.",
+      "OptionB": "Празен држач.",
+      "OptionC": "Цртеж на батерија.",
+      "OptionD": "Затворено непрекинато коло.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Што се случува со отворен прекинувач?",
+      "OptionA": "Сијаличката не свети.",
+      "OptionB": "Станува растение.",
+      "OptionC": "Батеријата станува стакло.",
+      "OptionD": "Жиците исчезнуваат.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Што може да се случи при затворање исправно коло?",
+      "OptionA": "Сијаличката мора да се скрши.",
+      "OptionB": "Сијаличката светнува.",
+      "OptionC": "Батеријата станува цвет.",
+      "OptionD": "Жиците стануваат волна.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Зошто сијаличката во прикажаното отворено коло не свети?",
+      "OptionA": "Само затоа што има батерија.",
+      "OptionB": "Само затоа што има жици.",
+      "OptionC": "Има прекин кај прекинувачот.",
+      "OptionD": "Секое коло е хартиено.",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/d416f0da17a3f9b3.png",
+      "imageAlt": "Батериско коло со жици, прекинувач и сијаличка.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Кои контакти го затвораат патот низ колото?",
+      "OptionA": "Одвоените контакти",
+      "OptionB": "Етикетата",
+      "OptionC": "Празниот простор",
+      "OptionD": "Споените контакти",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Една жица се одвоила. Зошто сијаличката не свети?",
+      "OptionA": "Колото е прекинато.",
+      "OptionB": "Добила повеќе светлина.",
+      "OptionC": "Батеријата е поголема.",
+      "OptionD": "Масата е потешка.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Сè е исправно, но прекинувачот е отворен. Како да светне сијаличката во училишното батериско коло?",
+      "OptionA": "Да се замени жица со празен простор.",
+      "OptionB": "Да се затвори прекинувачот.",
+      "OptionC": "Да се отстрани батеријата.",
+      "OptionD": "Да се откачи жица.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Кои се главните делови на едноставното коло?",
+      "OptionA": "Памук, волна, свила, дрво",
+      "OptionB": "Север, југ, исток, запад",
+      "OptionC": "Батерија, жици, прекинувач, сијаличка",
+      "OptionD": "Корен, лист, цвет, плод",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Кој извор користи ветерна електрана?",
+      "OptionA": "Памук",
+      "OptionB": "Керамика",
+      "OptionC": "Стакло",
+      "OptionD": "Ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Кој извор користи хидроелектрана?",
+      "OptionA": "Вода што се движи",
+      "OptionB": "Волна",
+      "OptionC": "Пластични кеси",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Кој извор користи сончева електрана?",
+      "OptionA": "Памук",
+      "OptionB": "Сончева светлина",
+      "OptionC": "Месечеви мени",
+      "OptionD": "Волна",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Што се користи во термоелектрана?",
+      "OptionA": "Студено стакло",
+      "OptionB": "Памучна крпа",
+      "OptionC": "Гориво",
+      "OptionD": "Цртеж на Сонце",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Кој пар е точен?",
+      "OptionA": "Ветерна — волна",
+      "OptionB": "Ветерна — стакло",
+      "OptionC": "Ветерна — памук",
+      "OptionD": "Ветерна електрана — ветер",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Кој пар правилно го поврзува изворот со хидроелектрана?",
+      "OptionA": "Хидроелектрана — вода",
+      "OptionB": "Хидроелектрана — најлон",
+      "OptionC": "Хидроелектрана — свила",
+      "OptionD": "Хидроелектрана — керамика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Што прават сончевите панели во електрана?",
+      "OptionA": "Го вртат Сонцето.",
+      "OptionB": "Користат сончева енергија за електрична.",
+      "OptionC": "Создаваат волна.",
+      "OptionD": "Прават хартија.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "По што се разликуваат ветерна и сончева електрана?",
+      "OptionA": "Двете се само од хартија.",
+      "OptionB": "Ниту една не создава електрична енергија.",
+      "OptionC": "По изворот на енергија.",
+      "OptionD": "Мора да користат исто гориво.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Што правиме со непотребно светло во празна соба?",
+      "OptionA": "Вклучуваме уште светла.",
+      "OptionB": "Го оставаме цел ден.",
+      "OptionC": "Го покриваме со хартија.",
+      "OptionD": "Го исклучуваме.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Која постапка штеди електрична енергија?",
+      "OptionA": "Исклучување телевизор кога никој не гледа.",
+      "OptionB": "Оставање телевизор во празна соба.",
+      "OptionC": "Вклучување непотребни светла.",
+      "OptionD": "Сите уреди постојано работат.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Што е добар избор кога има доволно дневна светлина?",
+      "OptionA": "Светиме во секоја празна соба.",
+      "OptionB": "Ја користиме дневната светлина.",
+      "OptionC": "Вклучуваме што повеќе светла.",
+      "OptionD": "Затвораме завеси и вклучуваме сè.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Што е разумно користење енергија?",
+      "OptionA": "Уреди вклучени само за трошење.",
+      "OptionB": "Светло во празни простории.",
+      "OptionC": "Уредите работат кога се потребни.",
+      "OptionD": "Сè работи постојано.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Како дете помага ако во празна училница има непотребно светло?",
+      "OptionA": "Расклопува прекинувач.",
+      "OptionB": "Вади жици.",
+      "OptionC": "Става вода на светилка.",
+      "OptionD": "Бара да се исклучи или користи дозволен прекинувач.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Зошто штедиме електрична енергија?",
+      "OptionA": "За да не трошиме непотребно.",
+      "OptionB": "За сè да работи цела ноќ.",
+      "OptionC": "За да нема правила за безбедност.",
+      "OptionD": "Светилките да станат растенија.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Кој план штеди енергија?",
+      "OptionA": "Телевизорот работи и кога сме надвор.",
+      "OptionB": "Гасиме непотребни светла и уреди.",
+      "OptionC": "Секогаш вклучуваме сè.",
+      "OptionD": "Никогаш не гасиме празни соби.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 91
+      }
+    },
+    {
+      "Question": "Две води се измерени: А има 25 °C, Б има 18 °C. Која е постудена?",
+      "OptionA": "Еднакво се топли.",
+      "OptionB": "Не може да се споредат температури.",
+      "OptionC": "Б",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Термометарот покажувал 15 °C, потоа 20 °C. За колку се зголемила температурата?",
+      "OptionA": "15 °C",
+      "OptionB": "20 °C",
+      "OptionC": "35 °C",
+      "OptionD": "5 °C",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 80
+      }
+    }
+  ]
+}
