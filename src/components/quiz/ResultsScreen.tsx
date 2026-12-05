@@ -55,10 +55,10 @@ const ResultsScreen = ({ answers, timeElapsed, onRestart, onRestartQuiz, quizTit
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen px-4 py-8">
+    <div className="learning-page results-page flex flex-col items-center justify-center min-h-screen px-4 py-8">
       <div className="w-full max-w-lg">
         {/* Score header */}
-        <div className="text-center mb-8 opacity-0 animate-fade-up">
+        <div className="learning-heading text-center mb-8 opacity-0 animate-fade-up">
           <h2 className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">{quizTitle}</h2>
           <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-primary/10">
             {isPaper && !reviewComplete ? <PencilLine className="h-10 w-10 text-primary" /> : <Trophy className="h-10 w-10 text-primary" />}
@@ -74,7 +74,7 @@ const ResultsScreen = ({ answers, timeElapsed, onRestart, onRestartQuiz, quizTit
         </div>
 
         {/* Stats cards */}
-        <div className="grid grid-cols-3 gap-3 mb-8 opacity-0 animate-fade-up" style={{ animationDelay: "100ms" }}>
+        <div className="results-stats grid grid-cols-3 gap-3 mb-8 opacity-0 animate-fade-up" style={{ animationDelay: "100ms" }}>
           <div className="flex flex-col items-center rounded-xl bg-card border border-border p-4 shadow-sm">
             <Target className="h-5 w-5 text-primary mb-1.5" />
             <span className="text-2xl font-bold text-foreground">{isPaper && reviewed === 0 ? "—" : `${correct}/${reviewComplete ? total : reviewed}`}</span>

@@ -27,21 +27,21 @@ const modes = [
 ];
 
 const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_PER_QUIZ, pictureBased = false }: ModeSelectProps) => (
-  <div className="flex min-h-screen flex-col items-center justify-center px-4 py-8">
+  <div className="learning-page mode-page flex min-h-screen flex-col items-center justify-center px-4 py-8">
     <div className="w-full max-w-lg">
-      <div className="mb-10 text-center opacity-0 animate-fade-up">
+      <div className="learning-heading mb-10 text-center opacity-0 animate-fade-up">
         <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-primary">{quizTitle}</p>
         <h1 className="mb-2 font-display text-3xl font-bold tracking-tight text-foreground">Како сакаш да го решаваш квизот?</h1>
         <p className="text-lg font-semibold text-muted-foreground">Избери начин на решавање</p>
         {pictureBased && <p className="mt-4 rounded-xl bg-primary/5 p-4 text-base text-foreground">10 случајно избрани прашања од 40, со свое темпо. Допри „Слушни“ за да го слушнеш прашањето, па избери слика. Со „Стоп“ можеш да го запреш звукот.</p>}
       </div>
 
-      <div className="flex flex-col gap-3">
+      <div className="learning-list flex flex-col gap-3">
         {modes.map(({ id, label, description, icon: Icon }, index) => (
           <button
             key={id}
             onClick={() => onSelect(id)}
-            className="group flex w-full items-start gap-4 rounded-xl border-2 border-border bg-card p-5 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 active:scale-[0.98] opacity-0 animate-fade-up"
+            className="learning-card mode-card group flex w-full items-start gap-4 rounded-xl border-2 border-border bg-card p-5 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 active:scale-[0.98] opacity-0 animate-fade-up"
             style={{ animationDelay: `${100 + index * 80}ms` }}
           >
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
@@ -65,7 +65,7 @@ const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_P
 
       <button
         onClick={onBack}
-        className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-orange-600"
+        className="learning-action mt-8 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-orange-600"
       >
         <ArrowLeft className="h-4 w-4" />
         Назад

@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['"PT Sans"', 'system-ui', 'sans-serif'],
-        display: ['"Comfortaa"', 'system-ui', 'sans-serif'],
+        sans: ['"Nunito"', 'system-ui', 'sans-serif'],
+        display: ['"Pangolin"', '"Comfortaa"', 'sans-serif'],
         subtitle: ['"Nunito"', 'system-ui', 'sans-serif'],
       },
       colors: {
