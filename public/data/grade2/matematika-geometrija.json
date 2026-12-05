@@ -1,0 +1,1333 @@
+{
+  "title": "Геометрија, симетрија и насоки",
+  "source": {
+    "book": "matematika_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      25,
+      119
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/4027ae0b7b25aae9.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/25e8b6673844b10d.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "Б",
+      "OptionB": "Г",
+      "OptionC": "В",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/0401fdf4da6c157c.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/01a4e35357dd58ec.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/016409a4bef9f192.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/13ccab768cc86551.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "Б",
+      "OptionB": "Г",
+      "OptionC": "В",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/4363da9923829558.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c03453f085c92482.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/4bdf707fc4252faa.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Која означена точка лежи на правата p?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/461676bb0cf5b7a6.png",
+      "imageAlt": "Права p и четири точки означени со букви.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 27
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "затворена искршена линија",
+      "OptionC": "права линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/20f454006b0fd60e.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "права линија",
+      "OptionB": "отворена искршена линија",
+      "OptionC": "затворена искршена линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/a6a283f00707b556.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "права линија",
+      "OptionC": "крива линија",
+      "OptionD": "затворена искршена линија",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/89441c0d617ab5ab.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "затворена искршена линија",
+      "OptionC": "права линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/c32a291b75554540.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "затворена искршена линија",
+      "OptionC": "права линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/55f68b145a2ea053.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "права линија",
+      "OptionB": "отворена искршена линија",
+      "OptionC": "затворена искршена линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/2f612b384eb78dfc.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "права линија",
+      "OptionC": "крива линија",
+      "OptionD": "затворена искршена линија",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/19f0194562cec0bc.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "затворена искршена линија",
+      "OptionC": "права линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/d08b37179d5a07bc.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "отворена искршена линија",
+      "OptionB": "затворена искршена линија",
+      "OptionC": "права линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/7cf54a41518d00a4.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Каква линија е прикажана на цртежот?",
+      "OptionA": "права линија",
+      "OptionB": "отворена искршена линија",
+      "OptionC": "затворена искршена линија",
+      "OptionD": "крива линија",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/b2a72d379c368f03.png",
+      "imageAlt": "Линија чиј вид треба да се препознае.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "триаголник",
+      "OptionB": "квадрат",
+      "OptionC": "правоаголник",
+      "OptionD": "круг",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/33a3d86c26bfa354.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "круг",
+      "OptionB": "квадрат",
+      "OptionC": "триаголник",
+      "OptionD": "правоаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/e2f442c9ae553df5.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "квадрат",
+      "OptionB": "круг",
+      "OptionC": "правоаголник",
+      "OptionD": "триаголник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/15465444030c74f7.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "триаголник",
+      "OptionB": "квадрат",
+      "OptionC": "правоаголник",
+      "OptionD": "круг",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/0b42cc68bf5f9eb9.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "триаголник",
+      "OptionB": "квадрат",
+      "OptionC": "правоаголник",
+      "OptionD": "круг",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/c43e75432817f2e0.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "круг",
+      "OptionB": "квадрат",
+      "OptionC": "триаголник",
+      "OptionD": "правоаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/67dec4d8e293e6dc.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "квадрат",
+      "OptionB": "круг",
+      "OptionC": "правоаголник",
+      "OptionD": "триаголник",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/e161374b5504b2e4.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "триаголник",
+      "OptionB": "квадрат",
+      "OptionC": "правоаголник",
+      "OptionD": "круг",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/6d4564d1b5cb03ef.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "триаголник",
+      "OptionB": "квадрат",
+      "OptionC": "правоаголник",
+      "OptionD": "круг",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/c05cf1cf4d6f9854.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Која 2Д-форма е прикажана на сликата?",
+      "OptionA": "круг",
+      "OptionB": "квадрат",
+      "OptionC": "триаголник",
+      "OptionD": "правоаголник",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/de76d6fcb07473e7.png",
+      "imageAlt": "Геометриска форма во одредена големина и положба.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 30
+      }
+    },
+    {
+      "Question": "Колку прави страни има еден триаголник?",
+      "OptionA": "2",
+      "OptionB": "13",
+      "OptionC": "3",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Колку темиња има еден квадрат?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "14",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Колку темиња има еден правоаголник?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "14",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Колку темиња има еден триаголник?",
+      "OptionA": "13",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Два одделни триаголници имаат вкупно колку темиња?",
+      "OptionA": "5",
+      "OptionB": "16",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Два одделни квадрати имаат вкупно колку страни?",
+      "OptionA": "9",
+      "OptionB": "7",
+      "OptionC": "18",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Еден триаголник и еден одделен правоаголник имаат вкупно колку страни?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "6",
+      "OptionD": "17",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Два одделни правоаголници и еден триаголник имаат вкупно колку темиња?",
+      "OptionA": "21",
+      "OptionB": "11",
+      "OptionC": "12",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Еден квадрат и еден одделен правоаголник имаат вкупно колку темиња?",
+      "OptionA": "7",
+      "OptionB": "18",
+      "OptionC": "8",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Три одделни триаголници имаат вкупно колку страни?",
+      "OptionA": "10",
+      "OptionB": "8",
+      "OptionC": "19",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 32
+      }
+    },
+    {
+      "Question": "Кое тело има основа и триаголни странични страни што се среќаваат во врв над основата?",
+      "OptionA": "пирамида",
+      "OptionB": "коцка",
+      "OptionC": "топка",
+      "OptionD": "цилиндар",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Каква форма има основата на квадратна пирамида?",
+      "OptionA": "права линија",
+      "OptionB": "квадрат",
+      "OptionC": "круг",
+      "OptionD": "триаголник",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Каква форма има основата на триаголна пирамида?",
+      "OptionA": "круг",
+      "OptionB": "правоаголник",
+      "OptionC": "триаголник",
+      "OptionD": "квадрат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Каква форма имаат страничните страни на квадратна пирамида?",
+      "OptionA": "кругови",
+      "OptionB": "квадрати",
+      "OptionC": "правоаголници",
+      "OptionD": "триаголници",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Како се вика страната врз која стои пирамидата?",
+      "OptionA": "основа",
+      "OptionB": "крива линија",
+      "OptionC": "страничен врв",
+      "OptionD": "раб",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Кое тврдење за пирамида е точно?",
+      "OptionA": "Секогаш има шест квадратни страни.",
+      "OptionB": "Страничните страни се триаголници.",
+      "OptionC": "Сите страни се кругови.",
+      "OptionD": "Нема ниту еден врв.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Колку врвови над основата има една пирамида?",
+      "OptionA": "0",
+      "OptionB": "11",
+      "OptionC": "1",
+      "OptionD": "2",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Колку триаголни странични страни има квадратна пирамида?",
+      "OptionA": "5",
+      "OptionB": "3",
+      "OptionC": "14",
+      "OptionD": "4",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Колку странични триаголници има триаголна пирамида?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "2",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Колку темиња има само квадратната основа на една пирамида?",
+      "OptionA": "14",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 34
+      }
+    },
+    {
+      "Question": "Колку рамни страни има една коцка?",
+      "OptionA": "5",
+      "OptionB": "16",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Колку рамни страни има еден квадар?",
+      "OptionA": "7",
+      "OptionB": "5",
+      "OptionC": "16",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Колку страни вкупно има квадратна пирамида?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "4",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Колку страни вкупно има триаголна пирамида?",
+      "OptionA": "14",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Две одделни коцки имаат вкупно колку рамни страни?",
+      "OptionA": "11",
+      "OptionB": "22",
+      "OptionC": "12",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Каква форма има секоја страна на коцката?",
+      "OptionA": "круг",
+      "OptionB": "триаголник",
+      "OptionC": "крива линија",
+      "OptionD": "квадрат",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Кутија има форма на квадар со правоаголни страни. Какви се нејзините страни?",
+      "OptionA": "правоаголници",
+      "OptionB": "кругови",
+      "OptionC": "триаголници",
+      "OptionD": "топки",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Каква форма имаат двете рамни страни на цилиндарот?",
+      "OptionA": "пирамида",
+      "OptionB": "круг",
+      "OptionC": "триаголник",
+      "OptionD": "квадрат",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Каква форма има рамната основа на конусот?",
+      "OptionA": "триаголник",
+      "OptionB": "коцка",
+      "OptionC": "круг",
+      "OptionD": "квадрат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Кое тело има шест еднакви квадратни страни?",
+      "OptionA": "пирамида",
+      "OptionB": "цилиндар",
+      "OptionC": "топка",
+      "OptionD": "коцка",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Коцка за игра: на кое геометриско тело најмногу личи?",
+      "OptionA": "коцка",
+      "OptionB": "квадар",
+      "OptionC": "топка",
+      "OptionD": "цилиндар",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Фудбалска топка: на кое геометриско тело најмногу личи?",
+      "OptionA": "цилиндар",
+      "OptionB": "топка",
+      "OptionC": "коцка",
+      "OptionD": "квадар",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Лименка со две кружни рамни страни: на кое геометриско тело најмногу личи?",
+      "OptionA": "квадар",
+      "OptionB": "топка",
+      "OptionC": "цилиндар",
+      "OptionD": "коцка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Роденденска капа со кружна основа и остар врв: на кое геометриско тело најмногу личи?",
+      "OptionA": "коцка",
+      "OptionB": "квадар",
+      "OptionC": "топка",
+      "OptionD": "конус",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Долга кутија за чевли со правоаголни страни: на кое геометриско тело најмногу личи?",
+      "OptionA": "квадар",
+      "OptionB": "коцка",
+      "OptionC": "топка",
+      "OptionD": "цилиндар",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Коцкесто парче шеќер: на кое геометриско тело најмногу личи?",
+      "OptionA": "цилиндар",
+      "OptionB": "коцка",
+      "OptionC": "квадар",
+      "OptionD": "топка",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Тениско топче: на кое геометриско тело најмногу личи?",
+      "OptionA": "квадар",
+      "OptionB": "цилиндар",
+      "OptionC": "топка",
+      "OptionD": "коцка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Права свеќа со кружен горен и долен дел: на кое геометриско тело најмногу личи?",
+      "OptionA": "коцка",
+      "OptionB": "квадар",
+      "OptionC": "топка",
+      "OptionD": "цилиндар",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Модел на сообраќаен конус со кружна основа: на кое геометриско тело најмногу личи?",
+      "OptionA": "конус",
+      "OptionB": "коцка",
+      "OptionC": "квадар",
+      "OptionD": "топка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Модел со квадратна основа и четири триаголни странични страни: на кое геометриско тело најмногу личи?",
+      "OptionA": "топка",
+      "OptionB": "пирамида",
+      "OptionC": "коцка",
+      "OptionD": "квадар",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "Г",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/9164e52e3a6553cc.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "А",
+      "OptionB": "В",
+      "OptionC": "Г",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/e5e857ab80b99b31.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "А",
+      "OptionC": "Б",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/4b06f8c2be80b20c.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "Г",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/3a6e91dbe0377315.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "Г",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/818cb65cc16f508f.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "А",
+      "OptionB": "В",
+      "OptionC": "Г",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/e879583b021b0f60.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "А",
+      "OptionC": "Б",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/c98760eb860a2b36.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "Г",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/5e7105615418ea3e.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "В",
+      "OptionB": "Г",
+      "OptionC": "А",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/5b98172af32fcba2.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Кое означено поле е симетрична слика на синото поле преку испрекинатата линија?",
+      "OptionA": "А",
+      "OptionB": "В",
+      "OptionC": "Г",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/fd5242430020cd2c.png",
+      "imageAlt": "Мрежа со вертикална оска на симетрија, сино поле и четири означени полиња.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 114
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле надесно. До која буква ќе стигнеш?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/427e85a304ccc140.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле нагоре. До која буква ќе стигнеш?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/81319ebed96e15df.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле налево. До која буква ќе стигнеш?",
+      "OptionA": "Б",
+      "OptionB": "Г",
+      "OptionC": "В",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/c31ef899c841de74.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле надолу. До која буква ќе стигнеш?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/db7cccfe395f9383.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 2 полиња надесно, па 1 поле нагоре. До која буква ќе стигнеш?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/5dbc6301a3d75cbc.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 2 полиња налево, па 1 поле надолу. До која буква ќе стигнеш?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/93d3e0d48acafd2a.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле надесно, па 2 полиња надолу. До која буква ќе стигнеш?",
+      "OptionA": "Б",
+      "OptionB": "Г",
+      "OptionC": "В",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/867668d643cafc83.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 1 поле налево, па 2 полиња нагоре. До која буква ќе стигнеш?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/afcb739a6763314e.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 2 полиња надесно, па 2 полиња надолу. До која буква ќе стигнеш?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/5621e6912332fec2.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Од С движи се 2 полиња налево, па 2 полиња нагоре. До која буква ќе стигнеш?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/bfd8fd979f6416f0.png",
+      "imageAlt": "Мрежа со почетно место С и четири означени места.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 116
+      }
+    },
+    {
+      "Question": "Стрелката покажува нагоре. Ја вртиме за четвртина круг надесно. Каде ќе покажува потоа?",
+      "OptionA": "надолу",
+      "OptionB": "налево",
+      "OptionC": "надесно",
+      "OptionD": "нагоре",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/479d30ea180afa16.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува надесно. Ја вртиме за четвртина круг надесно. Каде ќе покажува потоа?",
+      "OptionA": "нагоре",
+      "OptionB": "надесно",
+      "OptionC": "налево",
+      "OptionD": "надолу",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c5b3b4423761cde1.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува надолу. Ја вртиме за четвртина круг надесно. Каде ќе покажува потоа?",
+      "OptionA": "налево",
+      "OptionB": "нагоре",
+      "OptionC": "надесно",
+      "OptionD": "надолу",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/b2d24b39b3562f14.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува налево. Ја вртиме за четвртина круг надесно. Каде ќе покажува потоа?",
+      "OptionA": "налево",
+      "OptionB": "нагоре",
+      "OptionC": "надесно",
+      "OptionD": "надолу",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/75300978ea2dbe2d.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува нагоре. Ја вртиме за четвртина круг налево. Каде ќе покажува потоа?",
+      "OptionA": "надесно",
+      "OptionB": "надолу",
+      "OptionC": "налево",
+      "OptionD": "нагоре",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/479d30ea180afa16.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува надесно. Ја вртиме за четвртина круг налево. Каде ќе покажува потоа?",
+      "OptionA": "надесно",
+      "OptionB": "надолу",
+      "OptionC": "налево",
+      "OptionD": "нагоре",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/c5b3b4423761cde1.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува надолу. Ја вртиме за четвртина круг налево. Каде ќе покажува потоа?",
+      "OptionA": "надесно",
+      "OptionB": "нагоре",
+      "OptionC": "надолу",
+      "OptionD": "налево",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/b2d24b39b3562f14.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува налево. Ја вртиме за четвртина круг налево. Каде ќе покажува потоа?",
+      "OptionA": "налево",
+      "OptionB": "надолу",
+      "OptionC": "нагоре",
+      "OptionD": "надесно",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/75300978ea2dbe2d.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува нагоре. Ја вртиме за половина круг. Каде ќе покажува потоа?",
+      "OptionA": "надесно",
+      "OptionB": "налево",
+      "OptionC": "надолу",
+      "OptionD": "нагоре",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/479d30ea180afa16.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    },
+    {
+      "Question": "Стрелката покажува надолу. Ја вртиме за цел круг. Каде ќе покажува потоа?",
+      "OptionA": "нагоре",
+      "OptionB": "надесно",
+      "OptionC": "налево",
+      "OptionD": "надолу",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/b2d24b39b3562f14.png",
+      "imageAlt": "Стрелка што ја покажува почетната насока пред вртењето.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 118
+      }
+    }
+  ]
+}

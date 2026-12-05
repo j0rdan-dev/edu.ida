@@ -1,0 +1,1231 @@
+{
+  "title": "Растенија што цветаат",
+  "source": {
+    "book": "prirodni_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      28,
+      42
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кој дел ја впива водата во прикажаното растение?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/303fb0ab1c754ab8.png",
+      "imageAlt": "Цветно растение со делови означени А, Б, В, Г.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој означен дел пренесува вода нагоре?",
+      "OptionA": "Г",
+      "OptionB": "Б",
+      "OptionC": "А",
+      "OptionD": "В",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/303fb0ab1c754ab8.png",
+      "imageAlt": "Цветно растение со делови означени А, Б, В, Г.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој означен дел создава храна?",
+      "OptionA": "Б",
+      "OptionB": "Г",
+      "OptionC": "В",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/303fb0ab1c754ab8.png",
+      "imageAlt": "Цветно растение со делови означени А, Б, В, Г.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој означен дел може да привлекува инсекти?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "В",
+      "OptionD": "Г",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/303fb0ab1c754ab8.png",
+      "imageAlt": "Цветно растение со делови означени А, Б, В, Г.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел содржи семиња?",
+      "OptionA": "Плод",
+      "OptionB": "Корен",
+      "OptionC": "Стебло",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Од кој дел може да израсне ново растение?",
+      "OptionA": "Лист",
+      "OptionB": "Семе",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Дел од растението е под почвата и впива вода. Кој е?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел ги поврзува коренот и листовите?",
+      "OptionA": "Корен",
+      "OptionB": "Лист",
+      "OptionC": "Цвет",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кои зелени делови се распоредени по стеблото?",
+      "OptionA": "Лист",
+      "OptionB": "Корен",
+      "OptionC": "Стебло",
+      "OptionD": "Цвет",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Од кој дел на цветно растение може да се развие плод?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел го јадеме кај морковот?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој дел е наведен како храна кај целерот?",
+      "OptionA": "Корен",
+      "OptionB": "Лист",
+      "OptionC": "Цвет",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој дел го јадеме кај спанаќот?",
+      "OptionA": "Лист",
+      "OptionB": "Корен",
+      "OptionC": "Стебло",
+      "OptionD": "Цвет",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој дел го јадеме кај брокулата?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Кој дел го јадеме кај грашокот?",
+      "OptionA": "Стебло",
+      "OptionB": "Лист",
+      "OptionC": "Семе",
+      "OptionD": "Корен",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 29
+      }
+    },
+    {
+      "Question": "Сечеш јаболко и гледаш семки во неговата внатрешност. Кој дел ги обвиткувал?",
+      "OptionA": "Корен",
+      "OptionB": "Стебло",
+      "OptionC": "Лист",
+      "OptionD": "Плод",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел на гравот го ставаме да никне?",
+      "OptionA": "Семе",
+      "OptionB": "Корен",
+      "OptionC": "Стебло",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел го држи растението исправено над почвата?",
+      "OptionA": "Цвет",
+      "OptionB": "Стебло",
+      "OptionC": "Корен",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој дел има задача да прима вода од земјата?",
+      "OptionA": "Лист",
+      "OptionB": "Цвет",
+      "OptionC": "Корен",
+      "OptionD": "Стебло",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Ако растение изгуби многу зелени делови што создаваат храна, кој дел најмногу недостига?",
+      "OptionA": "Корен",
+      "OptionB": "Стебло",
+      "OptionC": "Цвет",
+      "OptionD": "Лист",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Што може да се отежне ако коренот е силно оштетен?",
+      "OptionA": "Впивање вода.",
+      "OptionB": "Отворање прозорец.",
+      "OptionC": "Вртење на Земјата.",
+      "OptionD": "Светење на Сонцето.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Што се отежнува ако растението изгуби многу листови?",
+      "OptionA": "Правење стакло.",
+      "OptionB": "Создавање храна.",
+      "OptionC": "Растење камења.",
+      "OptionD": "Движење на Месечината.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Како работат коренот и стеблото заедно?",
+      "OptionA": "Стеблото ја заменува водата.",
+      "OptionB": "Коренот создава плод без растение.",
+      "OptionC": "Коренот впива вода, стеблото ја пренесува.",
+      "OptionD": "Двата се само украс.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Што уште прави стеблото освен потпирање?",
+      "OptionA": "Создава волна.",
+      "OptionB": "Го заменува Сонцето.",
+      "OptionC": "Прави метал.",
+      "OptionD": "Пренесува вода и храна.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Што покажува дека листовите не се само украс?",
+      "OptionA": "Во нив се создава храна.",
+      "OptionB": "Сите се од стакло.",
+      "OptionC": "Немаат задача.",
+      "OptionD": "Ја заменуваат водата.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Како се поврзани цветот и плодот?",
+      "OptionA": "Двата се метални предмети.",
+      "OptionB": "Од цветот може да се развие плод.",
+      "OptionC": "Секој плод е корен.",
+      "OptionD": "Цветот е секогаш семе.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Која врска меѓу храна и дел е точна?",
+      "OptionA": "Морков — семе",
+      "OptionB": "Морков — лист",
+      "OptionC": "Морков — корен",
+      "OptionD": "Морков — цвет",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Која споредба на спанаќот и грашокот е точна?",
+      "OptionA": "Од двата јадеме само цвет.",
+      "OptionB": "Од двата јадеме само корен.",
+      "OptionC": "Од спанаќ јадеме семе, од грашок корен.",
+      "OptionD": "Јадеме листови од спанаќ и семе од грашок.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Зошто деловите на растението се важни заедно?",
+      "OptionA": "Имаат различни задачи што помагаат растението да живее.",
+      "OptionB": "Сите се ист дел.",
+      "OptionC": "Ниту еден нема задача.",
+      "OptionD": "Се заменуваат со саксијата.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кој редослед е смислен за ново растение?",
+      "OptionA": "Плод → саксија → стакло",
+      "OptionB": "Семе → ртење → младо растение",
+      "OptionC": "Младо растение → камен → семе",
+      "OptionD": "Стакло → цвет → метал",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 31
+      }
+    },
+    {
+      "Question": "Кои услови му помагаат на младо растение да расте?",
+      "OptionA": "Само темнина",
+      "OptionB": "Само боја на саксијата",
+      "OptionC": "Вода, светлина и соодветна топлина",
+      "OptionD": "Само вода без друг услов",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Што недостига ако долго не е полевано?",
+      "OptionA": "Стакло",
+      "OptionB": "Волна",
+      "OptionC": "Метал",
+      "OptionD": "Вода",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Што недостига ако долго е во целосна темнина?",
+      "OptionA": "Светлина",
+      "OptionB": "Пластика",
+      "OptionC": "Стакло",
+      "OptionD": "Камења",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Зошто не е доволна само убава саксија?",
+      "OptionA": "Саксијата го заменува Сонцето.",
+      "OptionB": "Потребни се услови за живот.",
+      "OptionC": "Саксијата создава цела храна.",
+      "OptionD": "Саксијата ја заменува водата.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Каде да ставиме растение што бара светлина?",
+      "OptionA": "Во празна фиока.",
+      "OptionB": "Под непроѕирен капак.",
+      "OptionC": "На соодветно осветлено место.",
+      "OptionD": "Во затворена темна кутија.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Што може да покаже дека растението расте?",
+      "OptionA": "Нова цена на саксија.",
+      "OptionB": "Подолга етикета.",
+      "OptionC": "Повисок прозорец.",
+      "OptionD": "Нови листови.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Две растенија имаат иста вода и светлина, едното стои на студено. Кој услов е различен?",
+      "OptionA": "Топлината",
+      "OptionB": "Боичката",
+      "OptionC": "Името на ученикот",
+      "OptionD": "Насловот на тетратката",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Растение се полева, но стои во темна кутија. Што да промениме?",
+      "OptionA": "Да ги отстраниме листовите.",
+      "OptionB": "Да обезбедиме светлина.",
+      "OptionC": "Да ставиме играчки.",
+      "OptionD": "Да ја затвориме кутијата повеќе.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Кој услов од неживата средина влијае на растот?",
+      "OptionA": "Боја на молив",
+      "OptionB": "Наслов на тетратка",
+      "OptionC": "Светлина",
+      "OptionD": "Име на ученик",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Зошто ги разгледуваме водата, светлината и топлината заедно?",
+      "OptionA": "Само саксијата е важна.",
+      "OptionB": "Растенијата не користат вода.",
+      "OptionC": "Светлината е секогаш непотребна.",
+      "OptionD": "Повеќе услови влијаат на растот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 35
+      }
+    },
+    {
+      "Question": "Слични растенија стојат на иста светлина и топлина, но различно ги полеваме. Кој услов се испитува?",
+      "OptionA": "Вода",
+      "OptionB": "Светлина",
+      "OptionC": "Топлина",
+      "OptionD": "Бојата на етикетата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Слични растенија имаат иста вода и топлина, но различна осветленост. Кој услов се испитува?",
+      "OptionA": "Бојата на етикетата",
+      "OptionB": "Светлина",
+      "OptionC": "Вода",
+      "OptionD": "Топлина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Слични растенија имаат иста вода и светлина, но различно топли места. Кој услов се испитува?",
+      "OptionA": "Светлина",
+      "OptionB": "Бојата на етикетата",
+      "OptionC": "Топлина",
+      "OptionD": "Вода",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Едно растение вене по многу денови без полевање. Кој недостасувачки услов треба прво да се провери?",
+      "OptionA": "Светлина",
+      "OptionB": "Топлина",
+      "OptionC": "Бојата на етикетата",
+      "OptionD": "Вода",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Растение долго стоело во темна фиока. Кој услов треба да му се обезбеди?",
+      "OptionA": "Светлина",
+      "OptionB": "Вода",
+      "OptionC": "Топлина",
+      "OptionD": "Бојата на етикетата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Две саксии се исти, но едната стои во многу студена просторија. Што се разликува?",
+      "OptionA": "Бојата на етикетата",
+      "OptionB": "Топлина",
+      "OptionC": "Вода",
+      "OptionD": "Светлина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Во планот само полевањето се менува. Кој услов намерно е различен?",
+      "OptionA": "Топлина",
+      "OptionB": "Бојата на етикетата",
+      "OptionC": "Вода",
+      "OptionD": "Светлина",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Во планот се менува само местото светло/темно. Кој услов е различен?",
+      "OptionA": "Вода",
+      "OptionB": "Топлина",
+      "OptionC": "Бојата на етикетата",
+      "OptionD": "Светлина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Во планот растенијата се на различни температури. Кој услов е различен?",
+      "OptionA": "Топлина",
+      "OptionB": "Вода",
+      "OptionC": "Светлина",
+      "OptionD": "Бојата на етикетата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Кој од условите не може да се замени со шарена саксија кога почвата е сува?",
+      "OptionA": "Бојата на етикетата",
+      "OptionB": "Вода",
+      "OptionC": "Светлина",
+      "OptionD": "Топлина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Зошто при споредба менуваме само еден услов?",
+      "OptionA": "Растенијата стануваат предмети.",
+      "OptionB": "Не треба да бележиме.",
+      "OptionC": "Полесно разбираме кој услов влијаел.",
+      "OptionD": "Не треба да набљудуваме.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Зошто е тешко да заклучиме ако истовремено смениме вода, светлина и топлина?",
+      "OptionA": "Растенијата не растат.",
+      "OptionB": "Мерењето никогаш не помага.",
+      "OptionC": "Условите немаат значење.",
+      "OptionD": "Повеќе услови можеле да влијаат.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "При испитување вода, што останува слично?",
+      "OptionA": "Светлината и топлината",
+      "OptionB": "Полевањето мора да биде исто.",
+      "OptionC": "Сите услови намерно се различни.",
+      "OptionD": "Се менуваат растенијата секој ден.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "При испитување светлина, што треба да е слично?",
+      "OptionA": "Се менува и водата намерно.",
+      "OptionB": "Водата и топлината",
+      "OptionC": "Светлината мора да биде иста.",
+      "OptionD": "Секоја саксија да е друго растение.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "При испитување топлина, кои услови ги одржуваме слични?",
+      "OptionA": "Само боите на записите",
+      "OptionB": "Сите услови се менуваат.",
+      "OptionC": "Водата и светлината",
+      "OptionD": "Само имињата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Растението А со вода расте, сличното Б без вода вене. Што поддржува набљудувањето?",
+      "OptionA": "Водата никогаш не е потребна.",
+      "OptionB": "Влијае само буквата на ознаката.",
+      "OptionC": "Етикетата создава храна.",
+      "OptionD": "Водата е важна за растот.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "За споредба на светлина дете сменило и полевање. Што да поправи?",
+      "OptionA": "Да полева слично кај двете растенија.",
+      "OptionB": "Да смени уште услови.",
+      "OptionC": "Да престане да бележи.",
+      "OptionD": "Да ги отстрани листовите.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "По споредбата растение е послабо. Како постапуваме грижливо?",
+      "OptionA": "Му ги кинеме корењата.",
+      "OptionB": "Обезбедуваме соодветни услови.",
+      "OptionC": "Засекогаш го оставаме без потребните услови.",
+      "OptionD": "Го фрламе во река.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Групата не запишала како ги чувала растенијата. Што недостига?",
+      "OptionA": "Повеќе украси.",
+      "OptionB": "Поинаква табла.",
+      "OptionC": "Податоци за условите.",
+      "OptionD": "Нови имиња на децата.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "На што треба да се потпира заклучокот?",
+      "OptionA": "Само на претпоставка без гледање.",
+      "OptionB": "Само на бојата на моливот.",
+      "OptionC": "Само на името на саксијата.",
+      "OptionD": "На забележаните промени и услови.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 37
+      }
+    },
+    {
+      "Question": "Што може да се развие од семе во соодветни услови?",
+      "OptionA": "Ново растение",
+      "OptionB": "Стаклена чаша",
+      "OptionC": "Камен",
+      "OptionD": "Метална лажица",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Како се вика почетокот на развој од семе?",
+      "OptionA": "Вртење на Земјата",
+      "OptionB": "Ртење",
+      "OptionC": "Рециклирање",
+      "OptionD": "Топење",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Кој пример покажува ртење?",
+      "OptionA": "Се суши кеса.",
+      "OptionB": "Се бои камен.",
+      "OptionC": "Од семето излегува младо растение.",
+      "OptionD": "Се крши тегла.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Што да набљудуваме ако испитуваме ртење?",
+      "OptionA": "Играчка што се врти.",
+      "OptionB": "Камен во кутија.",
+      "OptionC": "Метална лажица.",
+      "OptionD": "Семе што почнува да развива растение.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Како да ги забележиме промените при ртење?",
+      "OptionA": "Набљудуваме во повеќе денови.",
+      "OptionB": "Гледаме само една секунда.",
+      "OptionC": "Ги мешаме записите.",
+      "OptionD": "Го заменуваме семето со камен.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Кој запис покажува развој на семето?",
+      "OptionA": "Кутијата била затворена.",
+      "OptionB": "По неколку дена се појавил никулец.",
+      "OptionC": "Садот останал празен.",
+      "OptionD": "Моливот се скратил.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Две семиња не никнале ист ден. Што е разумно?",
+      "OptionA": "Сè расте за секунда.",
+      "OptionB": "Семињата се пластични.",
+      "OptionC": "Продолжуваме да набљудуваме.",
+      "OptionD": "Ниту едно семе не може да никне.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Зошто цртаме семе пред и по ртење?",
+      "OptionA": "Да ја замениме водата.",
+      "OptionB": "Да го претвориме во животно.",
+      "OptionC": "Да го запреме времето.",
+      "OptionD": "Да ги споредиме промените.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Кој прибор помага да ја мериме висината на никулец?",
+      "OptionA": "Линијар",
+      "OptionB": "Вилушка",
+      "OptionC": "Топка",
+      "OptionD": "Четка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Што запишуваме заедно со промените при ртење?",
+      "OptionA": "Само имиња на прозорците.",
+      "OptionB": "Датумот на набљудување.",
+      "OptionC": "Само бојата на торбата.",
+      "OptionD": "Само број на обувки.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 28
+      }
+    },
+    {
+      "Question": "Зошто целерот се става во обоена вода при набљудувањето?",
+      "OptionA": "За да порасне стаклото.",
+      "OptionB": "За да се замени светлината.",
+      "OptionC": "Полесно се следи движењето на водата.",
+      "OptionD": "За да стане пластика.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој дел ја пренесува водата нагоре во целерот?",
+      "OptionA": "Чашата",
+      "OptionB": "Етикетата",
+      "OptionC": "Масата",
+      "OptionD": "Стеблото",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Бојата се појавила повисоко во целерот. Што покажува тоа?",
+      "OptionA": "Водата се движела низ растението.",
+      "OptionB": "Стеблото е стаклено.",
+      "OptionC": "Растението нема делови.",
+      "OptionD": "Водата станала камен.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Кој заклучок одговара на набљудувањето со целер?",
+      "OptionA": "Стеблото ги заменува сите листови.",
+      "OptionB": "Стеблото пренесува вода.",
+      "OptionC": "Стеблото е само украс.",
+      "OptionD": "Стеблото е семе.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Што треба да споредиме во целерот пред и по стоење во обоена вода?",
+      "OptionA": "Само датумот на купување.",
+      "OptionB": "Бојата на училишната врата.",
+      "OptionC": "Каде се забележува бојата.",
+      "OptionD": "Само името на чашата.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 40
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 4 см, а во следното 7 см. За колку пораснал?",
+      "OptionA": "4 см",
+      "OptionB": "2 см",
+      "OptionC": "7 см",
+      "OptionD": "3 см",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/b59477c544e70384.png",
+      "imageAlt": "Две последователни мерења на младо растение со запишани висини.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 3 см, а во следното 6 см. За колку пораснал?",
+      "OptionA": "3 см",
+      "OptionB": "4 см",
+      "OptionC": "2 см",
+      "OptionD": "6 см",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 5 см, а во следното 9 см. За колку пораснал?",
+      "OptionA": "9 см",
+      "OptionB": "4 см",
+      "OptionC": "5 см",
+      "OptionD": "3 см",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 2 см, а во следното 7 см. За колку пораснал?",
+      "OptionA": "4 см",
+      "OptionB": "7 см",
+      "OptionC": "5 см",
+      "OptionD": "6 см",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/2dd63f4f6cce0264.png",
+      "imageAlt": "Две последователни мерења на младо растение со запишани висини.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 6 см, а во следното 8 см. За колку пораснал?",
+      "OptionA": "3 см",
+      "OptionB": "1 см",
+      "OptionC": "8 см",
+      "OptionD": "2 см",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 7 см, а во следното 12 см. За колку пораснал?",
+      "OptionA": "5 см",
+      "OptionB": "6 см",
+      "OptionC": "4 см",
+      "OptionD": "12 см",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 3 см, а во следното 8 см. За колку пораснал?",
+      "OptionA": "8 см",
+      "OptionB": "5 см",
+      "OptionC": "6 см",
+      "OptionD": "4 см",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/7baaa3a5a553f52d.png",
+      "imageAlt": "Две последователни мерења на младо растение со запишани висини.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 4 см, а во следното 10 см. За колку пораснал?",
+      "OptionA": "5 см",
+      "OptionB": "10 см",
+      "OptionC": "6 см",
+      "OptionD": "7 см",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 8 см, а во следното 11 см. За колку пораснал?",
+      "OptionA": "4 см",
+      "OptionB": "2 см",
+      "OptionC": "11 см",
+      "OptionD": "3 см",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 5 см, а во следното 12 см. За колку пораснал?",
+      "OptionA": "7 см",
+      "OptionB": "8 см",
+      "OptionC": "6 см",
+      "OptionD": "12 см",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/605b67ac4bb98543.png",
+      "imageAlt": "Две последователни мерења на младо растение со запишани висини.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 6 см, а во следното 10 см. За колку пораснал?",
+      "OptionA": "10 см",
+      "OptionB": "4 см",
+      "OptionC": "5 см",
+      "OptionD": "3 см",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 2 см, а во следното 6 см. За колку пораснал?",
+      "OptionA": "3 см",
+      "OptionB": "6 см",
+      "OptionC": "4 см",
+      "OptionD": "5 см",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 7 см, а во следното 10 см. За колку пораснал?",
+      "OptionA": "4 см",
+      "OptionB": "2 см",
+      "OptionC": "10 см",
+      "OptionD": "3 см",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/f9bcf9d6008235dc.png",
+      "imageAlt": "Две последователни мерења на младо растение со запишани висини.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 4 см, а во следното 9 см. За колку пораснал?",
+      "OptionA": "5 см",
+      "OptionB": "6 см",
+      "OptionC": "4 см",
+      "OptionD": "9 см",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Во првото мерење никулецот е висок 8 см, а во следното 14 см. За колку пораснал?",
+      "OptionA": "14 см",
+      "OptionB": "6 см",
+      "OptionC": "7 см",
+      "OptionD": "5 см",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Растението имало 2 листа, а сега има 5. Што покажува записот?",
+      "OptionA": "Нема промена.",
+      "OptionB": "Саксијата пораснала.",
+      "OptionC": "Се појавиле 3 нови листа.",
+      "OptionD": "Исчезнале 3 листа.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Прв ден висината е 3 см, трет ден 4 см, петти ден 6 см. Што се случувало?",
+      "OptionA": "Се намалувало.",
+      "OptionB": "Висината била иста.",
+      "OptionC": "Саксијата станала лист.",
+      "OptionD": "Растението растело.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Понеделник и вторник никулецот бил висок 5 см. Кој заклучок е точен?",
+      "OptionA": "Во тие мерења висината е иста.",
+      "OptionB": "Пораснал 5 см.",
+      "OptionC": "Исчезнал.",
+      "OptionD": "Бил 10 см.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Како правилно споредуваме висина на исто растение?",
+      "OptionA": "Секој ден менуваме растение.",
+      "OptionB": "Мериме на ист начин во различни денови.",
+      "OptionC": "Секојпат погодуваме.",
+      "OptionD": "Еднаш мериме саксија, потоа лист.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Што е набљудување, а не претпоставка?",
+      "OptionA": "Растението знае да чита.",
+      "OptionB": "Семето е телефон.",
+      "OptionC": "Се појавил нов лист.",
+      "OptionD": "Саксијата сака музика.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Зошто користиме табела за растење?",
+      "OptionA": "Ја заменува водата.",
+      "OptionB": "Го запира растењето.",
+      "OptionC": "Ги отстранува корењата.",
+      "OptionD": "Полесно ги споредуваме мерењата.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Кои податоци покажуваат дека растението пораснало?",
+      "OptionA": "Висините во различни денови.",
+      "OptionB": "Имињата на учениците.",
+      "OptionC": "Боите на тетратките.",
+      "OptionD": "Бројот на прозорци.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Една група има само цртеж по ртењето. Што уште би помогнало да ја спореди промената?",
+      "OptionA": "Само број на обувки.",
+      "OptionB": "Цртеж или запис пред ртењето.",
+      "OptionC": "Само нов наслов.",
+      "OptionD": "Само името на моливот.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "По една седмица има 6 листа, по две седмици 8. Колку нови листа се појавиле меѓу записите?",
+      "OptionA": "8",
+      "OptionB": "14",
+      "OptionC": "2",
+      "OptionD": "6",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    },
+    {
+      "Question": "Семињата А и Б се набљудувани во понеделник и петок. Кој запис е најкорисен?",
+      "OptionA": "Само омилена игра.",
+      "OptionB": "Само број на столици.",
+      "OptionC": "Само боја на обувки.",
+      "OptionD": "Датум, услови и забележана промена.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 36
+      }
+    }
+  ]
+}

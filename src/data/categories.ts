@@ -1,5 +1,6 @@
 import { Droplets, Rocket, FlaskConical, Calculator, Globe, TreePine, Zap, BookOpen, LucideIcon, Earth, Volume, Volume2, Leaf, Bug, Microscope, Sprout, Wind, Hash, Compass, Plus, Ruler, BarChart3, Home, Flag, Clock, Sun } from "lucide-react";
 import { grade1Subjects } from "./grade1Categories";
+import { grade2Subjects } from "./grade2Categories";
 
 export interface Category {
   id: string;
@@ -39,7 +40,7 @@ export const grades: Grade[] = [
   {
     id: "grade2",
     label: "Второ Одделение",
-    subjects: [],
+    subjects: grade2Subjects,
     enabled: true,
   },
   {

@@ -1,0 +1,1253 @@
+{
+  "title": "Во домот",
+  "source": {
+    "book": "opstestvo_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      45,
+      72
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кој припаѓа во поширокото семејство?",
+      "OptionA": "Братучед",
+      "OptionB": "Библиотекар",
+      "OptionC": "Сосед без роднинска врска",
+      "OptionD": "Соученик без роднинска врска",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "На семејна средба доаѓаат родителите, децата и роднини од други домови. Кој од наведените е роднина?",
+      "OptionA": "Соученик без роднинска врска",
+      "OptionB": "Братучед",
+      "OptionC": "Библиотекар",
+      "OptionD": "Сосед без роднинска врска",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Кого го нарекуваме чичко?",
+      "OptionA": "Дедо",
+      "OptionB": "Братучед",
+      "OptionC": "Чичко",
+      "OptionD": "Вујко",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Бојан е брат на таткото на Ана. Како Ана го нарекува Бојан?",
+      "OptionA": "Вујко",
+      "OptionB": "Дедо",
+      "OptionC": "Братучед",
+      "OptionD": "Чичко",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кого го нарекуваме вујко?",
+      "OptionA": "Вујко",
+      "OptionB": "Чичко",
+      "OptionC": "Тетин",
+      "OptionD": "Дедо",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Игор е брат на мајката на Петар. Како Петар го нарекува Игор?",
+      "OptionA": "Дедо",
+      "OptionB": "Вујко",
+      "OptionC": "Чичко",
+      "OptionD": "Тетин",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кого го нарекуваме тетка?",
+      "OptionA": "Вујна",
+      "OptionB": "Баба",
+      "OptionC": "Тетка",
+      "OptionD": "Стрина",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Марија е сестра на мајката на Ива. Како Ива ја нарекува Марија?",
+      "OptionA": "Стрина",
+      "OptionB": "Вујна",
+      "OptionC": "Баба",
+      "OptionD": "Тетка",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која роднина е стрина?",
+      "OptionA": "Жената на чичкото",
+      "OptionB": "Сестрата на мајката",
+      "OptionC": "Мајката на таткото",
+      "OptionD": "Ќерката на вујкото",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Братот на таткото е оженет со Лена. Каква роднина е Лена на детето?",
+      "OptionA": "Ќерката на вујкото",
+      "OptionB": "Жената на чичкото",
+      "OptionC": "Сестрата на мајката",
+      "OptionD": "Мајката на таткото",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Која роднина е вујна?",
+      "OptionA": "Мајката на мајката",
+      "OptionB": "Ќерката на тетката",
+      "OptionC": "Жената на вујкото",
+      "OptionD": "Сестрата на таткото",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Братот на мајката е оженет со Мила. Каква роднина е Мила на детето?",
+      "OptionA": "Сестрата на таткото",
+      "OptionB": "Мајката на мајката",
+      "OptionC": "Ќерката на тетката",
+      "OptionD": "Жената на вујкото",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Кој роднина е тетин?",
+      "OptionA": "Мажот на тетката",
+      "OptionB": "Братот на мајката",
+      "OptionC": "Таткото на таткото",
+      "OptionD": "Синот на вујкото",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Тетката на Ана е омажена за Сашо. Каква роднина ѝ е Сашо на Ана?",
+      "OptionA": "Синот на вујкото",
+      "OptionB": "Мажот на тетката",
+      "OptionC": "Братот на мајката",
+      "OptionD": "Таткото на таткото",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 48
+      }
+    },
+    {
+      "Question": "Кои деца меѓусебно се братучеди?",
+      "OptionA": "Баба и внука",
+      "OptionB": "Тетка и внука",
+      "OptionC": "Братучетки",
+      "OptionD": "Мајка и ќерка",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Мајките на Ема и Јана се сестри. Што се Ема и Јана една на друга?",
+      "OptionA": "Мајка и ќерка",
+      "OptionB": "Баба и внука",
+      "OptionC": "Тетка и внука",
+      "OptionD": "Братучетки",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "Зошто прославуваме роденден?",
+      "OptionA": "Денот на раѓањето",
+      "OptionB": "Почетокот на секоја седмица",
+      "OptionC": "Секое купување храна",
+      "OptionD": "Крајот на секој ден",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Мила полни осум години и ги поканила роднините. Што прославува?",
+      "OptionA": "Крајот на секој ден",
+      "OptionB": "Денот на раѓањето",
+      "OptionC": "Почетокот на секоја седмица",
+      "OptionD": "Секое купување храна",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Која прослава е поврзана со склучување брак?",
+      "OptionA": "Училишен час",
+      "OptionB": "Спортски тренинг",
+      "OptionC": "Свадба",
+      "OptionD": "Роденден",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Двајца возрасни склучуваат брак и слават со семејствата. Која прослава е тоа?",
+      "OptionA": "Роденден",
+      "OptionB": "Училишен час",
+      "OptionC": "Спортски тренинг",
+      "OptionD": "Свадба",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Како ги пречекуваме гостите?",
+      "OptionA": "Добредојдовте!",
+      "OptionB": "Не смеете да седнете!",
+      "OptionC": "Оставете ги подароците и одете!",
+      "OptionD": "Немам време за вас!",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "На вратата пристигнале гостите за твојот роденден. Што е љубезно да кажеш?",
+      "OptionA": "Немам време за вас!",
+      "OptionB": "Добредојдовте!",
+      "OptionC": "Не смеете да седнете!",
+      "OptionD": "Оставете ги подароците и одете!",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што правиме кога добиваме подарок?",
+      "OptionA": "Го навредувам гостинот",
+      "OptionB": "Го фрлам подарокот пред него",
+      "OptionC": "Се заблагодарувам",
+      "OptionD": "Барам веднаш поскап подарок",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Гостин ти подарил книга. Како учтиво реагираш?",
+      "OptionA": "Барам веднаш поскап подарок",
+      "OptionB": "Го навредувам гостинот",
+      "OptionC": "Го фрлам подарокот пред него",
+      "OptionD": "Се заблагодарувам",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Како се однесуваме кога подарокот не е по наш вкус?",
+      "OptionA": "Љубезно се заблагодарувам",
+      "OptionB": "Го обвинувам гостинот",
+      "OptionC": "Го кинам пакувањето од лутина",
+      "OptionD": "Го истерувам гостинот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Доби играчка што веќе ја имаш. Што е учтиво да направиш?",
+      "OptionA": "Го истерувам гостинот",
+      "OptionB": "Љубезно се заблагодарувам",
+      "OptionC": "Го обвинувам гостинот",
+      "OptionD": "Го кинам пакувањето од лутина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што е учтиво кога си заминуваме од гости?",
+      "OptionA": "Го растурам мебелот",
+      "OptionB": "Им викам на гостите",
+      "OptionC": "Се поздравувам и се заблагодарувам",
+      "OptionD": "Заминуваш со туѓите подароци",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Завршува прославата и заминуваш со семејството. Што ќе направиш?",
+      "OptionA": "Заминуваш со туѓите подароци",
+      "OptionB": "Го растурам мебелот",
+      "OptionC": "Им викам на гостите",
+      "OptionD": "Се поздравувам и се заблагодарувам",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Како бараме нешто од домаќинот?",
+      "OptionA": "Љубезно замолувам",
+      "OptionB": "Викам по сите гости",
+      "OptionC": "Земам од туѓа чаша",
+      "OptionD": "Го туркам домаќинот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "На прославата ти треба чаша вода. Како ќе ја побараш?",
+      "OptionA": "Го туркам домаќинот",
+      "OptionB": "Љубезно замолувам",
+      "OptionC": "Викам по сите гости",
+      "OptionD": "Земам од туѓа чаша",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "За што служи поканата за прослава?",
+      "OptionA": "Само список со јадења",
+      "OptionB": "Распоред на училишни часови",
+      "OptionC": "Покана со место и време",
+      "OptionD": "Празен лист без податоци",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Ана сака гостите да знаат каде и кога е роденденот. Што треба да им испрати?",
+      "OptionA": "Празен лист без податоци",
+      "OptionB": "Само список со јадења",
+      "OptionC": "Распоред на училишни часови",
+      "OptionD": "Покана со место и време",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Како семејството најдобро ја подготвува прославата?",
+      "OptionA": "Со договарање и поделба на задачите",
+      "OptionB": "Со карање кој нема да работи",
+      "OptionC": "Со оставање сè на едно дете",
+      "OptionD": "Со криење на приборот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Треба да се украси собата и да се постави трпезата. Како можат сите да помогнат?",
+      "OptionA": "Со криење на приборот",
+      "OptionB": "Со договарање и поделба на задачите",
+      "OptionC": "Со карање кој нема да работи",
+      "OptionD": "Со оставање сè на едно дете",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Каква облека избираме за прослава?",
+      "OptionA": "Само со облека за капење во зима",
+      "OptionB": "Со мокра облека",
+      "OptionC": "Со чиста и соодветна облека",
+      "OptionD": "Со намерно извалкана облека",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Ќе одите на семејна свеченост. Како е соодветно да се подготвиш?",
+      "OptionA": "Со намерно извалкана облека",
+      "OptionB": "Само со облека за капење во зима",
+      "OptionC": "Со мокра облека",
+      "OptionD": "Со чиста и соодветна облека",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "За што служи кујната во домот?",
+      "OptionA": "За подготовка на храна",
+      "OptionB": "За спиење во кревет",
+      "OptionC": "За туширање",
+      "OptionD": "За чување автомобил",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Семејството подготвува ручек. Во која просторија најчесто го прави тоа?",
+      "OptionA": "За чување автомобил",
+      "OptionB": "За подготовка на храна",
+      "OptionC": "За спиење во кревет",
+      "OptionD": "За туширање",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Која просторија е наменета за спиење?",
+      "OptionA": "Гаража",
+      "OptionB": "Балкон",
+      "OptionC": "Спална соба",
+      "OptionD": "Бања",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Ана е уморна и сака да легне во својот кревет. Каде оди?",
+      "OptionA": "Бања",
+      "OptionB": "Гаража",
+      "OptionC": "Балкон",
+      "OptionD": "Спална соба",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "За што служи бањата?",
+      "OptionA": "За лична хигиена",
+      "OptionB": "За печење леб",
+      "OptionC": "За паркирање велосипед",
+      "OptionD": "За одгледување жито",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Иво треба да се истушира. Која е намената на просторијата што ќе ја користи?",
+      "OptionA": "За одгледување жито",
+      "OptionB": "За лична хигиена",
+      "OptionC": "За печење леб",
+      "OptionD": "За паркирање велосипед",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Каде уредно ја чуваме облеката?",
+      "OptionA": "Во мијалник",
+      "OptionB": "Во канта за отпад",
+      "OptionC": "Во плакар",
+      "OptionD": "Во рерна",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Мила ја собра чистата облека. Во кој мебел треба да ја среди?",
+      "OptionA": "Во рерна",
+      "OptionB": "Во мијалник",
+      "OptionC": "Во канта за отпад",
+      "OptionD": "Во плакар",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 58
+      }
+    },
+    {
+      "Question": "Кој апарат ја одржува храната ладна?",
+      "OptionA": "Фрижидер",
+      "OptionB": "Пегла",
+      "OptionC": "Телевизор",
+      "OptionD": "Правосмукалка",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Купивте млеко што треба да стои на ладно. Во кој апарат ќе го стави возрасен?",
+      "OptionA": "Правосмукалка",
+      "OptionB": "Фрижидер",
+      "OptionC": "Пегла",
+      "OptionD": "Телевизор",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Кој апарат служи за перење алишта?",
+      "OptionA": "Шпорет",
+      "OptionB": "Фен",
+      "OptionC": "Машина за перење",
+      "OptionD": "Телевизор",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Семејството има валкана облека. Кој апарат е наменет да ја испере?",
+      "OptionA": "Телевизор",
+      "OptionB": "Шпорет",
+      "OptionC": "Фен",
+      "OptionD": "Машина за перење",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Кој апарат служи за собирање прав од подот?",
+      "OptionA": "Правосмукалка",
+      "OptionB": "Фрижидер",
+      "OptionC": "Пегла",
+      "OptionD": "Радио",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "На тепихот има прав и трошки. Со кој апарат возрасен може да го исчисти?",
+      "OptionA": "Радио",
+      "OptionB": "Правосмукалка",
+      "OptionC": "Фрижидер",
+      "OptionD": "Пегла",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Што треба да прави дете со електричен апарат што не знае да го користи?",
+      "OptionA": "Тегнам за кабелот",
+      "OptionB": "Ставам предмет во приклучокот",
+      "OptionC": "Барам помош од возрасен",
+      "OptionD": "Го отворам куќиштето",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Сакаш да вклучиш апарат што досега не си го користел. Што е одговорно?",
+      "OptionA": "Го отворам куќиштето",
+      "OptionB": "Тегнам за кабелот",
+      "OptionC": "Ставам предмет во приклучокот",
+      "OptionD": "Барам помош од возрасен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Како постапуваме кога апарат има оштетен кабел?",
+      "OptionA": "Не го допирам и известувам возрасен",
+      "OptionB": "Го допирам оголениот дел",
+      "OptionC": "Го вклучувам за проба",
+      "OptionD": "Го полевам со вода",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Забележуваш искинат кабел на апарат. Што треба да направиш?",
+      "OptionA": "Го полевам со вода",
+      "OptionB": "Не го допирам и известувам возрасен",
+      "OptionC": "Го допирам оголениот дел",
+      "OptionD": "Го вклучувам за проба",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Како ја покажуваме одговорноста во домот?",
+      "OptionA": "Ги кријам туѓите играчки",
+      "OptionB": "Го обвинувам братчето",
+      "OptionC": "Го исполнувам договорот",
+      "OptionD": "Ги оставам на скалите",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Си ветил дека ќе ги собереш играчките по играњето. Што треба да направиш?",
+      "OptionA": "Ги оставам на скалите",
+      "OptionB": "Ги кријам туѓите играчки",
+      "OptionC": "Го обвинувам братчето",
+      "OptionD": "Го исполнувам договорот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 63
+      }
+    },
+    {
+      "Question": "Како му покажуваме грижа на член од семејството?",
+      "OptionA": "Се однесувам внимателно и прашувам што ѝ треба",
+      "OptionB": "Го пуштам телевизорот најгласно",
+      "OptionC": "Ѝ ги кријам работите",
+      "OptionD": "Ја туркам да стане",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Баба е уморна и сака мир. Како можеш да ѝ помогнеш?",
+      "OptionA": "Ја туркам да стане",
+      "OptionB": "Се однесувам внимателно и прашувам што ѝ треба",
+      "OptionC": "Го пуштам телевизорот најгласно",
+      "OptionD": "Ѝ ги кријам работите",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Која постапка го одржува домот уреден?",
+      "OptionA": "Ги оставам пред вратата",
+      "OptionB": "Ги фрлам низ прозорец",
+      "OptionC": "Ги враќам на нивното место",
+      "OptionD": "Ги туркам под креветот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "На подот се расфрлани книги по учењето. Што е уредно да направиш?",
+      "OptionA": "Ги туркам под креветот",
+      "OptionB": "Ги оставам пред вратата",
+      "OptionC": "Ги фрлам низ прозорец",
+      "OptionD": "Ги враќам на нивното место",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Што покажува дете што вредно помага според своите можности?",
+      "OptionA": "Трудољубивост",
+      "OptionB": "Мрзливост",
+      "OptionC": "Нечесност",
+      "OptionD": "Негрижливост",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 65
+      }
+    },
+    {
+      "Question": "Ива ги полева цвеќињата и помага да се постави масата. Која особина ја покажува?",
+      "OptionA": "Негрижливост",
+      "OptionB": "Трудољубивост",
+      "OptionC": "Мрзливост",
+      "OptionD": "Нечесност",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 65
+      }
+    },
+    {
+      "Question": "Кој треба да се грижи за домот?",
+      "OptionA": "Само на момчињата",
+      "OptionB": "Само на гостите",
+      "OptionC": "На децата и возрасните според можностите",
+      "OptionD": "Само на девојчињата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 65
+      }
+    },
+    {
+      "Question": "Треба да се средат заедничките простории. Чија е грижата за домот?",
+      "OptionA": "Само на девојчињата",
+      "OptionB": "Само на момчињата",
+      "OptionC": "Само на гостите",
+      "OptionD": "На децата и возрасните според можностите",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 65
+      }
+    },
+    {
+      "Question": "Што може да предизвика пожар во домот?",
+      "OptionA": "Пожар",
+      "OptionB": "Земјотрес",
+      "OptionC": "Растење на цвеќе",
+      "OptionD": "Повеќе чист воздух",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Дете си игра со запалки близу завеса. Која опасност ја создава?",
+      "OptionA": "Повеќе чист воздух",
+      "OptionB": "Пожар",
+      "OptionC": "Земјотрес",
+      "OptionD": "Растење на цвеќе",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Како постапуваш кога забележуваш оган или чад во домот?",
+      "OptionA": "Се враќам по играчките",
+      "OptionB": "Сам го отворам чадливиот апарат",
+      "OptionC": "Се оддалечувам и веднаш известувам возрасен",
+      "OptionD": "Се кријам во плакар",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Гледаш чад од просторија. Што е најбезбедно за дете?",
+      "OptionA": "Се кријам во плакар",
+      "OptionB": "Се враќам по играчките",
+      "OptionC": "Сам го отворам чадливиот апарат",
+      "OptionD": "Се оддалечувам и веднаш известувам возрасен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 68
+      }
+    },
+    {
+      "Question": "Зошто не се играме со кибрит?",
+      "OptionA": "Може да се предизвика пожар",
+      "OptionB": "Хартијата ќе стане храна",
+      "OptionC": "Ќе се спречи земјотрес",
+      "OptionD": "Ќе се исчисти воздухот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Другарче нуди да палите хартија дома. Зошто треба да одбиеш?",
+      "OptionA": "Ќе се исчисти воздухот",
+      "OptionB": "Може да се предизвика пожар",
+      "OptionC": "Хартијата ќе стане храна",
+      "OptionD": "Ќе се спречи земјотрес",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Што може да предизвика поплава во домот?",
+      "OptionA": "Да порасне дрво во мијалникот",
+      "OptionB": "Да исчезне целата вода",
+      "OptionC": "Водата да се прелее",
+      "OptionD": "Да се јави земјотрес",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 69
+      }
+    },
+    {
+      "Question": "Чешмата останала отворена, а одводот е затнат. Што може да се случи?",
+      "OptionA": "Да се јави земјотрес",
+      "OptionB": "Да порасне дрво во мијалникот",
+      "OptionC": "Да исчезне целата вода",
+      "OptionD": "Водата да се прелее",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 69
+      }
+    },
+    {
+      "Question": "Што проверуваме по користење на чешмата?",
+      "OptionA": "Дали чешмата е затворена",
+      "OptionB": "Дали телевизорот е погласен",
+      "OptionC": "Дали креветот е поместен",
+      "OptionD": "Дали играчките се нови",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 69
+      }
+    },
+    {
+      "Question": "Ги изми рацете и излегуваш од бањата. Што треба да провериш?",
+      "OptionA": "Дали играчките се нови",
+      "OptionB": "Дали чешмата е затворена",
+      "OptionC": "Дали телевизорот е погласен",
+      "OptionD": "Дали креветот е поместен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 69
+      }
+    },
+    {
+      "Question": "Од што треба да се оддалечиш додека трае земјотрес?",
+      "OptionA": "Од местото за заштита",
+      "OptionB": "Од возрасниот што помага",
+      "OptionC": "Од прозорци и стаклени предмети",
+      "OptionD": "Од безбеден отворен простор",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Се тресе тлото, а ти си покрај голем прозорец. Од што треба да се тргнеш?",
+      "OptionA": "Од безбеден отворен простор",
+      "OptionB": "Од местото за заштита",
+      "OptionC": "Од возрасниот што помага",
+      "OptionD": "Од прозорци и стаклени предмети",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Кое место може да даде заштита при земјотрес во домот?",
+      "OptionA": "Се засолнувам под цврстата маса и ја штитам главата",
+      "OptionB": "Стојам покрај прозорецот",
+      "OptionC": "Трчам кон лифтот",
+      "OptionD": "Скокам од балкон",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Тлото се тресе, а до тебе има цврста маса. Како ја штитиш главата?",
+      "OptionA": "Скокам од балкон",
+      "OptionB": "Се засолнувам под цврстата маса и ја штитам главата",
+      "OptionC": "Стојам покрај прозорецот",
+      "OptionD": "Трчам кон лифтот",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "Што не користиме за евакуација при земјотрес?",
+      "OptionA": "Упатства од возрасен",
+      "OptionB": "Мирно движење",
+      "OptionC": "Лифт",
+      "OptionD": "Договорено собирно место",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "По потрес возрасните ве водат надвор од зградата. Што треба да избегнете?",
+      "OptionA": "Договорено собирно место",
+      "OptionB": "Упатства од возрасен",
+      "OptionC": "Мирно движење",
+      "OptionD": "Лифт",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 71
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Чичко",
+      "OptionB": "Вујко",
+      "OptionC": "Дедо",
+      "OptionD": "Тетин",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/739ef61629e1a9ab.png",
+      "imageAlt": "Семејна врска: роднината е брат на таткото на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Братучед",
+      "OptionB": "Вујко",
+      "OptionC": "Чичко",
+      "OptionD": "Дедо",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/dc729d750663a2b5.png",
+      "imageAlt": "Семејна врска: роднината е брат на мајката на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Стрина",
+      "OptionB": "Баба",
+      "OptionC": "Тетка",
+      "OptionD": "Вујна",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/662d35bb9e8cefcd.png",
+      "imageAlt": "Семејна врска: роднината е сестра на таткото на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Баба",
+      "OptionB": "Стрина",
+      "OptionC": "Вујна",
+      "OptionD": "Тетка",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/d79d98562e1b600c.png",
+      "imageAlt": "Семејна врска: роднината е сестра на мајката на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Баба",
+      "OptionB": "Тетка",
+      "OptionC": "Сестра",
+      "OptionD": "Братучетка",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/e7a396f78813a276.png",
+      "imageAlt": "Семејна врска: роднината е мајка на мајката на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Тетин",
+      "OptionB": "Дедо",
+      "OptionC": "Вујко",
+      "OptionD": "Чичко",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/d44378c1d04e00d1.png",
+      "imageAlt": "Семејна врска: роднината е татко на таткото на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Вујна",
+      "OptionB": "Баба",
+      "OptionC": "Стрина",
+      "OptionD": "Тетка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/80f7a45a82cdef9e.png",
+      "imageAlt": "Семејна врска: роднината е жена на чичкото на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Стрина",
+      "OptionB": "Сестра",
+      "OptionC": "Баба",
+      "OptionD": "Вујна",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/a6b4f9655aecaefd.png",
+      "imageAlt": "Семејна врска: роднината е жена на вујкото на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Тетин",
+      "OptionB": "Чичко",
+      "OptionC": "Дедо",
+      "OptionD": "Братучед",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/10eb6243c0bd08cd.png",
+      "imageAlt": "Семејна врска: роднината е маж на тетката на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Ана. Како Ана го нарекува тој роднина?",
+      "OptionA": "Дедо",
+      "OptionB": "Братучед",
+      "OptionC": "Вујко",
+      "OptionD": "Чичко",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/9d1fc4420c453aad.png",
+      "imageAlt": "Семејна врска: роднината е син на тетката на Ана.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Дедо",
+      "OptionB": "Тетин",
+      "OptionC": "Чичко",
+      "OptionD": "Вујко",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/244bfcf070790088.png",
+      "imageAlt": "Семејна врска: роднината е брат на таткото на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Чичко",
+      "OptionB": "Дедо",
+      "OptionC": "Братучед",
+      "OptionD": "Вујко",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/534cc0602e435678.png",
+      "imageAlt": "Семејна врска: роднината е брат на мајката на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Тетка",
+      "OptionB": "Вујна",
+      "OptionC": "Стрина",
+      "OptionD": "Баба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/d25f710f7289d8d0.png",
+      "imageAlt": "Семејна врска: роднината е сестра на таткото на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Вујна",
+      "OptionB": "Тетка",
+      "OptionC": "Баба",
+      "OptionD": "Стрина",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/2d0cc2073551a7ed.png",
+      "imageAlt": "Семејна врска: роднината е сестра на мајката на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Сестра",
+      "OptionB": "Братучетка",
+      "OptionC": "Баба",
+      "OptionD": "Тетка",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/16fef007d5d6d28a.png",
+      "imageAlt": "Семејна врска: роднината е мајка на мајката на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Вујко",
+      "OptionB": "Чичко",
+      "OptionC": "Тетин",
+      "OptionD": "Дедо",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/6ffaec50f6a195e9.png",
+      "imageAlt": "Семејна врска: роднината е татко на таткото на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Стрина",
+      "OptionB": "Тетка",
+      "OptionC": "Вујна",
+      "OptionD": "Баба",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/e6d65ded11d9c179.png",
+      "imageAlt": "Семејна врска: роднината е жена на чичкото на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Баба",
+      "OptionB": "Вујна",
+      "OptionC": "Стрина",
+      "OptionD": "Сестра",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/93b163306a2b6b5b.png",
+      "imageAlt": "Семејна врска: роднината е жена на вујкото на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Дедо",
+      "OptionB": "Братучед",
+      "OptionC": "Тетин",
+      "OptionD": "Чичко",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/1be2d4b46c1de638.png",
+      "imageAlt": "Семејна врска: роднината е маж на тетката на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    },
+    {
+      "Question": "На картичката е опишан роднина на Иво. Како Иво го нарекува тој роднина?",
+      "OptionA": "Вујко",
+      "OptionB": "Чичко",
+      "OptionC": "Дедо",
+      "OptionD": "Братучед",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/a91c5cfa93798b4b.png",
+      "imageAlt": "Семејна врска: роднината е син на тетката на Иво.",
+      "source": {
+        "book": "opstestvo_2.pdf",
+        "page": 49
+      }
+    }
+  ]
+}

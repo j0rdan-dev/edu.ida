@@ -1,0 +1,1215 @@
+{
+  "title": "Живите суштества и нивните живеалишта",
+  "source": {
+    "book": "prirodni_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      8,
+      25
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Место обраснато со многу дрвја. Кое живеалиште е опишано?",
+      "OptionA": "Шума",
+      "OptionB": "Ливада",
+      "OptionC": "Бара",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Отворено место со треви и ниски цветни растенија. Кое живеалиште е тоа?",
+      "OptionA": "Езеро",
+      "OptionB": "Ливада",
+      "OptionC": "Шума",
+      "OptionD": "Бара",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Мала плитка површина со застојана вода. Што е тоа?",
+      "OptionA": "Ливада",
+      "OptionB": "Езеро",
+      "OptionC": "Бара",
+      "OptionD": "Шума",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Голема водна површина со слатка вода. Што е тоа?",
+      "OptionA": "Шума",
+      "OptionB": "Ливада",
+      "OptionC": "Бара",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Каде очекуваме многу стебла и крошни на дрвја?",
+      "OptionA": "Шума",
+      "OptionB": "Ливада",
+      "OptionC": "Бара",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Каде тревите и полските цветови се главни растенија?",
+      "OptionA": "Езеро",
+      "OptionB": "Ливада",
+      "OptionC": "Шума",
+      "OptionD": "Бара",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Децата набљудуваат мала застојана водна површина со водни растенија. Каде се?",
+      "OptionA": "Ливада",
+      "OptionB": "Езеро",
+      "OptionC": "Бара",
+      "OptionD": "Шума",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Чамец плови по голема слатководна површина. Кое живеалиште го разгледуваат?",
+      "OptionA": "Шума",
+      "OptionB": "Ливада",
+      "OptionC": "Бара",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Во описот има дабови, борови и сенка под крошни. Кое живеалиште одговара?",
+      "OptionA": "Шума",
+      "OptionB": "Ливада",
+      "OptionC": "Бара",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Во описот има многу трева, цветови и пеперутки, без густа група дрвја. Кое место одговара?",
+      "OptionA": "Езеро",
+      "OptionB": "Ливада",
+      "OptionC": "Шума",
+      "OptionD": "Бара",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Каде сечењето многу дрвја директно го менува главниот изглед на живеалиштето?",
+      "OptionA": "Бара",
+      "OptionB": "Езеро",
+      "OptionC": "Шума",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Кое копнено живеалиште најмногу одговара за набљудување полски треви?",
+      "OptionA": "Шума",
+      "OptionB": "Бара",
+      "OptionC": "Езеро",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Мал воден простор пресушил по долг сув период. Кое живеалиште најверојатно е опишано?",
+      "OptionA": "Бара",
+      "OptionB": "Шума",
+      "OptionC": "Ливада",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кое од понудените е големо водно живеалиште со риби и брег?",
+      "OptionA": "Бара",
+      "OptionB": "Езеро",
+      "OptionC": "Шума",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Патеката води низ густи стебла со птици на гранките. Низ што се движиме?",
+      "OptionA": "Бара",
+      "OptionB": "Езеро",
+      "OptionC": "Шума",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Учениците цртаат глуварчиња и треви на отворена тревна површина. Кое место го цртаат?",
+      "OptionA": "Шума",
+      "OptionB": "Бара",
+      "OptionC": "Езеро",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Кое живеалиште е помала застојана водна површина во споредба со езеро?",
+      "OptionA": "Бара",
+      "OptionB": "Шума",
+      "OptionC": "Ливада",
+      "OptionD": "Езеро",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Набљудувачите бележат растенија долж брегот на голема слатководна површина. Што набљудуваат?",
+      "OptionA": "Бара",
+      "OptionB": "Езеро",
+      "OptionC": "Шума",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Каде густите крошни прават сенка врз шумскиот под?",
+      "OptionA": "Бара",
+      "OptionB": "Езеро",
+      "OptionC": "Шума",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Кое место треба да го чуваме за да останат полските цветови и треви?",
+      "OptionA": "Шума",
+      "OptionB": "Бара",
+      "OptionC": "Езеро",
+      "OptionD": "Ливада",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "Question": "Што им е потребно на живите суштества за живот?",
+      "OptionA": "Вода, воздух, храна и соодветно место",
+      "OptionB": "Само засолниште без вода",
+      "OptionC": "Само храна без воздух",
+      "OptionD": "Само светлина без друг услов",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Како се нарекува местото во кое живее живо суштество?",
+      "OptionA": "Мерна единица",
+      "OptionB": "Живеалиште",
+      "OptionC": "Материјал",
+      "OptionD": "Предмет",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што ѝ недостига на езерска риба преместена на сува ливада?",
+      "OptionA": "Повеќе камења",
+      "OptionB": "Повеќе сува почва",
+      "OptionC": "Водна средина",
+      "OptionD": "Повеќе трева",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кое од понудените е живо суштество?",
+      "OptionA": "Клупа",
+      "OptionB": "Камен",
+      "OptionC": "Стаклена чаша",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што не е живо суштество?",
+      "OptionA": "Камен",
+      "OptionB": "Мравка",
+      "OptionC": "Трева",
+      "OptionD": "Зајак",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Зошто е важно живеалиштето за животното?",
+      "OptionA": "Во него никогаш нема други животни.",
+      "OptionB": "Во него ги наоѓа условите за живот.",
+      "OptionC": "Само ја менува бојата таму.",
+      "OptionD": "Во него не му треба вода.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Кое прашање помага да процениме дали место е погодно за животно?",
+      "OptionA": "Дали има многу автомобили?",
+      "OptionB": "Дали има долга ограда?",
+      "OptionC": "Дали има храна, вода и засолниште?",
+      "OptionD": "Дали предметите имаат иста боја?",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што е заедничко за шума и ливада?",
+      "OptionA": "Во двете нема растенија.",
+      "OptionB": "Двете секогаш се под вода.",
+      "OptionC": "Двете се направени од пластика.",
+      "OptionD": "Во двете има растенија и животни.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што е заедничко за бара и езеро?",
+      "OptionA": "Водата е важен дел од живеалиштето.",
+      "OptionB": "Во нив нема вода.",
+      "OptionC": "Во нив живеат само копнени животни.",
+      "OptionD": "Во нив нема растенија.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што може да се случи ако се загадува водата во живеалиштето?",
+      "OptionA": "Загадувањето секогаш создава повеќе храна.",
+      "OptionB": "Живите суштества може да бидат загрозени.",
+      "OptionC": "Рибите повеќе нема да имаат потреба од вода.",
+      "OptionD": "Сите животни ќе станат растенија.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "Question": "Што им помага на растенијата да создаваат храна?",
+      "OptionA": "Бојата на саксијата",
+      "OptionB": "Оградата",
+      "OptionC": "Сончевата светлина",
+      "OptionD": "Пластичната етикета",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Кое суштество создава храна со помош на светлина?",
+      "OptionA": "Зајак",
+      "OptionB": "Волк",
+      "OptionC": "Мечка",
+      "OptionD": "Трева",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Каде во растението се создава храната според лекцијата?",
+      "OptionA": "Во зелените делови",
+      "OptionB": "Во камењата покрај него",
+      "OptionC": "Во саксијата",
+      "OptionD": "Во пластичната подлога",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Кој од понудените е создавач на храна?",
+      "OptionA": "Скакулец",
+      "OptionB": "Даб",
+      "OptionC": "Лисица",
+      "OptionD": "Куче",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Зошто тревата е важна за зајакот?",
+      "OptionA": "Му ги заменува сите засолништа.",
+      "OptionB": "Му го создава крзното веднаш.",
+      "OptionC": "Му е храна.",
+      "OptionD": "Му ја заменува водата целосно.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Кое тврдење за растенијата е точно?",
+      "OptionA": "Секогаш јадат готова храна од чинија.",
+      "OptionB": "Се хранат само со инсекти.",
+      "OptionC": "Сите јадат други животни.",
+      "OptionD": "Самите создаваат храна со помош на светлина.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Кој пар содржи само растенија што создаваат храна?",
+      "OptionA": "Зелка и морков",
+      "OptionB": "Зајак и зелка",
+      "OptionC": "Волк и лисица",
+      "OptionD": "Куче и морков",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Зошто растенијата се важни и за животни што јадат други животни?",
+      "OptionA": "Секоја лисица јаде само трева.",
+      "OptionB": "Го започнуваат синџирот на исхрана.",
+      "OptionC": "Ги заменуваат нозете на животните.",
+      "OptionD": "Ја отстрануваат потребата од воздух.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Што е заедничко за зелката и морковот во исхраната?",
+      "OptionA": "Двата живеат без вода.",
+      "OptionB": "Двата се предмети од дрво.",
+      "OptionC": "Растенија се што создаваат храна.",
+      "OptionD": "Двата се месојадни животни.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Што се отежнува кај зелено растение без соодветна светлина?",
+      "OptionA": "Вртењето на Земјата",
+      "OptionB": "Движењето на каменот",
+      "OptionC": "Редењето на семињата по име",
+      "OptionD": "Создавањето храна",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 15
+      }
+    },
+    {
+      "Question": "Зајакот јаде трева и листови. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Тревојадно",
+      "OptionB": "Месојадно",
+      "OptionC": "Сештојадно",
+      "OptionD": "Се храни само со вода",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Еленот јаде треви и растителни делови. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Се храни само со вода",
+      "OptionB": "Тревојадно",
+      "OptionC": "Месојадно",
+      "OptionD": "Сештојадно",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Козата пасе трева. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Сештојадно",
+      "OptionB": "Се храни само со вода",
+      "OptionC": "Тревојадно",
+      "OptionD": "Месојадно",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Скакулецот јаде листови. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Месојадно",
+      "OptionB": "Сештојадно",
+      "OptionC": "Се храни само со вода",
+      "OptionD": "Тревојадно",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Мечката јаде плодови и животинска храна. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Сештојадно",
+      "OptionB": "Тревојадно",
+      "OptionC": "Месојадно",
+      "OptionD": "Се храни само со вода",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кучето јаде растителна и животинска храна. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Се храни само со вода",
+      "OptionB": "Сештојадно",
+      "OptionC": "Тревојадно",
+      "OptionD": "Месојадно",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Свињата јаде храна од растенија и животни. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Месојадно",
+      "OptionB": "Се храни само со вода",
+      "OptionC": "Сештојадно",
+      "OptionD": "Тревојадно",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Волкот се храни со други животни. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Тревојадно",
+      "OptionB": "Сештојадно",
+      "OptionC": "Се храни само со вода",
+      "OptionD": "Месојадно",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Во примерот лисицата се храни со зајак. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Месојадно",
+      "OptionB": "Тревојадно",
+      "OptionC": "Сештојадно",
+      "OptionD": "Се храни само со вода",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Животно јаде семиња и плодови, без животинска храна. Во која група спаѓа според опишаната исхрана?",
+      "OptionA": "Се храни само со вода",
+      "OptionB": "Тревојадно",
+      "OptionC": "Месојадно",
+      "OptionD": "Сештојадно",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој оброк одговара на тревојадно животно?",
+      "OptionA": "Камења и песок",
+      "OptionB": "Пластични капачиња",
+      "OptionC": "Лисја и трева",
+      "OptionD": "Само месо",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Што значи сештојадно животно?",
+      "OptionA": "Јаде само месо.",
+      "OptionB": "Јаде само трева.",
+      "OptionC": "Не му треба храна.",
+      "OptionD": "Јаде растителна и животинска храна.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој пар е тревојаден?",
+      "OptionA": "Зајак и елен",
+      "OptionB": "Волк и лисица",
+      "OptionC": "Мечка и свиња",
+      "OptionD": "Куче и волк",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој пар е сештојаден во изучените примери?",
+      "OptionA": "Елен и скакулец",
+      "OptionB": "Мечка и свиња",
+      "OptionC": "Зајак и коза",
+      "OptionD": "Волк и лисица",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој не припаѓа со зајак, коза и елен според исхраната?",
+      "OptionA": "Друга коза",
+      "OptionB": "Друг зајак",
+      "OptionC": "Волк",
+      "OptionD": "Скакулец",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој податок покажува дека мечката е сештојадна?",
+      "OptionA": "Има крзно.",
+      "OptionB": "Живее во шума.",
+      "OptionC": "Има четири нозе.",
+      "OptionD": "Јаде и плодови и животинска храна.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Што јадат и тревојадните и сештојадните животни?",
+      "OptionA": "Растителна храна",
+      "OptionB": "Само месо",
+      "OptionC": "Само камења",
+      "OptionD": "Ниту една храна",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Животно јаде само други животни. Кој оброк одговара?",
+      "OptionA": "Семиња",
+      "OptionB": "Месо",
+      "OptionC": "Трева",
+      "OptionD": "Листови",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Дете ја групирало козата со волкот. Кој податок ја покажува разликата?",
+      "OptionA": "И двете се живи.",
+      "OptionB": "И двете имаат нозе.",
+      "OptionC": "Козата пасе растенија, волкот јаде животни.",
+      "OptionD": "И двете дишат.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Кој податок треба да го набљудуваме за групирање според исхрана?",
+      "OptionA": "Колку букви има името.",
+      "OptionB": "Дали е највисоко.",
+      "OptionC": "Која боја е ознаката.",
+      "OptionD": "Каква храна јаде животното.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 16
+      }
+    },
+    {
+      "Question": "Со што почнува едноставен синџир на исхрана?",
+      "OptionA": "Со растение",
+      "OptionB": "Со пластично шише",
+      "OptionC": "Со волк",
+      "OptionD": "Со камен",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој редослед е правилен?",
+      "OptionA": "Камен → трева → зајак",
+      "OptionB": "Трева → зајак → лисица",
+      "OptionC": "Лисица → трева → зајак",
+      "OptionD": "Зајак → лисица → трева",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во трева → зајак → лисица, кој ја јаде тревата?",
+      "OptionA": "Каменот",
+      "OptionB": "Сонцето",
+      "OptionC": "Зајакот",
+      "OptionD": "Лисицата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во трева → зајак → лисица, кој јаде друго животно?",
+      "OptionA": "Тревата",
+      "OptionB": "Дрвото",
+      "OptionC": "Цветот",
+      "OptionD": "Лисицата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој член недостига во трева → ? → лисица?",
+      "OptionA": "Зајак",
+      "OptionB": "Камен",
+      "OptionC": "Бор",
+      "OptionD": "Волк",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/ae69a91f5f553b6e.png",
+      "imageAlt": "Синџир со трева, празно место и лисица, поврзани со стрелки.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Што покажува синџирот на исхрана?",
+      "OptionA": "Кој е најбрз.",
+      "OptionB": "Кој со што се храни.",
+      "OptionC": "Кој има најдолго име.",
+      "OptionD": "Кој е најшарен.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во лист → гасеница → птица, кој член е дел од растение?",
+      "OptionA": "Птицата",
+      "OptionB": "Сите се животни.",
+      "OptionC": "Листот",
+      "OptionD": "Гасеницата",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој е првиот јадач во лист → гасеница → птица?",
+      "OptionA": "Птицата",
+      "OptionB": "Листот",
+      "OptionC": "Сонцето",
+      "OptionD": "Гасеницата",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој е на крајот на лист → гасеница → птица?",
+      "OptionA": "Птицата",
+      "OptionB": "Листот",
+      "OptionC": "Гасеницата",
+      "OptionD": "Тревата",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Зошто тревата стои прва во трева → зајак → лисица?",
+      "OptionA": "Живее без вода.",
+      "OptionB": "Создава храна.",
+      "OptionC": "Јаде лисици.",
+      "OptionD": "Е најбрза.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Што може да се случи со зајаците ако има многу помалку трева?",
+      "OptionA": "Нема да им треба храна.",
+      "OptionB": "Ќе станат растенија.",
+      "OptionC": "Ќе имаат помалку храна.",
+      "OptionD": "Ќе создаваат храна со светлина.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Што може да се случи со лисиците ако има помалку од животните што ги јадат?",
+      "OptionA": "Нема да им треба вода.",
+      "OptionB": "Ќе станат треви.",
+      "OptionC": "Ќе јадат само камења.",
+      "OptionD": "Потешко ќе наоѓаат храна.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Каква е разликата меѓу зајакот и лисицата во прикажаниот синџир?",
+      "OptionA": "Зајакот јаде растение, лисицата животно.",
+      "OptionB": "Двете создаваат храна.",
+      "OptionC": "Двете јадат само трева.",
+      "OptionD": "Лисицата не е жива.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Која промена може да влијае на целиот синџир?",
+      "OptionA": "Местото на моливот.",
+      "OptionB": "Исчезнување на растенијата од живеалиштето.",
+      "OptionC": "Бојата на чантата.",
+      "OptionD": "Насловот на тетратката.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Кој синџир поврзува растение, тревојадно и месојадно животно?",
+      "OptionA": "Елен → трева → волк",
+      "OptionB": "Трева → волк → елен",
+      "OptionC": "Трева → елен → волк",
+      "OptionD": "Волк → елен → трева",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 17
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа стара хартиена тетратка?",
+      "OptionA": "Пластика",
+      "OptionB": "Стакло",
+      "OptionC": "Метал",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа празна пластична амбалажа?",
+      "OptionA": "Пластика",
+      "OptionB": "Хартија",
+      "OptionC": "Стакло",
+      "OptionD": "Метал",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа празна стаклена тегла?",
+      "OptionA": "Метал",
+      "OptionB": "Стакло",
+      "OptionC": "Хартија",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа празна метална конзерва?",
+      "OptionA": "Пластика",
+      "OptionB": "Стакло",
+      "OptionC": "Метал",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа кора од банана?",
+      "OptionA": "Хартија",
+      "OptionB": "Пластика",
+      "OptionC": "Стакло",
+      "OptionD": "Остатоци од храна",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа стар весник?",
+      "OptionA": "Хартија",
+      "OptionB": "Пластика",
+      "OptionC": "Стакло",
+      "OptionD": "Метал",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа пластично шише?",
+      "OptionA": "Метал",
+      "OptionB": "Пластика",
+      "OptionC": "Хартија",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа стаклено шише?",
+      "OptionA": "Пластика",
+      "OptionB": "Метал",
+      "OptionC": "Стакло",
+      "OptionD": "Хартија",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа алуминиумска конзерва?",
+      "OptionA": "Хартија",
+      "OptionB": "Пластика",
+      "OptionC": "Стакло",
+      "OptionD": "Метал",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Во која група отпад припаѓа кора од портокал?",
+      "OptionA": "Остатоци од храна",
+      "OptionB": "Хартија",
+      "OptionC": "Пластика",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 21
+      }
+    },
+    {
+      "Question": "Што е повторна употреба?",
+      "OptionA": "Закопување меѓу растенија.",
+      "OptionB": "Повторно користење предмет.",
+      "OptionC": "Фрлање во река.",
+      "OptionD": "Оставање во шума.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Кој пример е повторна употреба?",
+      "OptionA": "Кутија оставена во езеро.",
+      "OptionB": "Кутија расфрлана на пат.",
+      "OptionC": "Чиста кутија станува кутија за моливи.",
+      "OptionD": "Кутија фрлена на ливада.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што е рециклирање?",
+      "OptionA": "Расфрлање отпад.",
+      "OptionB": "Собирање само за украс.",
+      "OptionC": "Претворање на сите материјали во храна.",
+      "OptionD": "Преработка на отпад во нови производи.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Кој избор намалува отпад?",
+      "OptionA": "Торба што се користи повеќепати.",
+      "OptionB": "Нова кеса за секој мал предмет.",
+      "OptionC": "Фрлање исправна кутија.",
+      "OptionD": "Оставање амбалажа на ливада.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што да направиме со хартија испишана само од едната страна?",
+      "OptionA": "Да ја измешаме со храна.",
+      "OptionB": "Да цртаме на другата страна.",
+      "OptionC": "Да ја фрлиме во поток.",
+      "OptionD": "Да ја оставиме во шума.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Што помага материјалите повторно да се искористат?",
+      "OptionA": "Фрлање во река.",
+      "OptionB": "Расфрлање по улица.",
+      "OptionC": "Одделување отпад за рециклирање.",
+      "OptionD": "Мешање со кал.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Дете украсило стара кутија за боички. Што направило?",
+      "OptionA": "Загадило вода.",
+      "OptionB": "Создало животно.",
+      "OptionC": "Уништило живеалиште.",
+      "OptionD": "Повторно употребило предмет.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Која е разликата меѓу повторна употреба и рециклирање?",
+      "OptionA": "Користење на предметот и преработка на материјалот.",
+      "OptionB": "Двете се фрлање во вода.",
+      "OptionC": "Двете се кршење без употреба.",
+      "OptionD": "Двете се оставање во шума.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Зошто е корисна исправна торба што ја користиме повеќепати?",
+      "OptionA": "Не треба да ја чуваме природата.",
+      "OptionB": "Создаваме помалку отпад.",
+      "OptionC": "Секогаш создаваме повеќе отпад.",
+      "OptionD": "Станува растение.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Зошто разделуваме отпад според материјал?",
+      "OptionA": "За да го измешаме повеќе.",
+      "OptionB": "За да биде храна за сите животни.",
+      "OptionC": "За полесна обработка и користење.",
+      "OptionD": "За сè да заврши во вода.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 23
+      }
+    },
+    {
+      "Question": "Зошто треба водата да остане чиста?",
+      "OptionA": "Потребна е само на камења.",
+      "OptionB": "Растенијата не користат вода.",
+      "OptionC": "Иста е како пластика.",
+      "OptionD": "Потребна им е на живите суштества.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Која постапка ја загадува водата?",
+      "OptionA": "Фрлање отпад во поток.",
+      "OptionB": "Собирање отпад покрај поток.",
+      "OptionC": "Затворање чешма.",
+      "OptionD": "Користење корпа.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Што правиме по миење раце?",
+      "OptionA": "Ја покриваме со земја.",
+      "OptionB": "Ја затвораме чешмата.",
+      "OptionC": "Ја оставаме да тече.",
+      "OptionD": "Фрламе хартија во неа.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Кому му е потребна вода?",
+      "OptionA": "Само на животно",
+      "OptionB": "Ниту на едното",
+      "OptionC": "И на растение и на животно",
+      "OptionD": "Само на растение",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 22
+      }
+    },
+    {
+      "Question": "Чешмата капе и кога е затворена. Што е добар чекор?",
+      "OptionA": "Ја оставам засекогаш.",
+      "OptionB": "Фрлам отпад во мијалник.",
+      "OptionC": "Ја отворам уште повеќе.",
+      "OptionD": "Известувам возрасен за поправка.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 22
+      }
+    }
+  ]
+}

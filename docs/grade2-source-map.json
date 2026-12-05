@@ -1,0 +1,194 @@
+[
+  {
+    "subject": "Математика",
+    "topic": "Броеви и броење до 100",
+    "file": "data/grade2/matematika-broevi-i-broenje.json",
+    "book": "matematika_2.pdf",
+    "printedPages": [
+      7,
+      24
+    ],
+    "questions": 100,
+    "illustratedQuestions": 10
+  },
+  {
+    "subject": "Математика",
+    "topic": "Геометрија, симетрија и насоки",
+    "file": "data/grade2/matematika-geometrija.json",
+    "book": "matematika_2.pdf",
+    "printedPages": [
+      25,
+      119
+    ],
+    "questions": 100,
+    "illustratedQuestions": 60
+  },
+  {
+    "subject": "Математика",
+    "topic": "Математички операции и дропки",
+    "file": "data/grade2/matematika-operacii-so-broevi.json",
+    "book": "matematika_2.pdf",
+    "printedPages": [
+      39,
+      112
+    ],
+    "questions": 100,
+    "illustratedQuestions": 4
+  },
+  {
+    "subject": "Математика",
+    "topic": "Мерење и пари",
+    "file": "data/grade2/matematika-merenje.json",
+    "book": "matematika_2.pdf",
+    "printedPages": [
+      120,
+      138
+    ],
+    "questions": 100,
+    "illustratedQuestions": 20
+  },
+  {
+    "subject": "Математика",
+    "topic": "Работа со податоци",
+    "file": "data/grade2/matematika-rabota-so-podatoci.json",
+    "book": "matematika_2.pdf",
+    "printedPages": [
+      139,
+      140
+    ],
+    "questions": 100,
+    "illustratedQuestions": 90
+  },
+  {
+    "subject": "Македонски јазик",
+    "topic": "Јазик и комуникација",
+    "file": "data/grade2/makedonski-jazik-i-komunikacija.json",
+    "book": "makedonski_2.pdf",
+    "printedPages": [
+      15,
+      134
+    ],
+    "questions": 100,
+    "illustratedQuestions": 2
+  },
+  {
+    "subject": "Македонски јазик",
+    "topic": "Литература, изразување и творење",
+    "file": "data/grade2/makedonski-literatura-izrazuvanje-tvorenje.json",
+    "book": "makedonski_2.pdf",
+    "printedPages": [
+      8,
+      140
+    ],
+    "questions": 100,
+    "illustratedQuestions": 0
+  },
+  {
+    "subject": "Македонски јазик",
+    "topic": "Медиумска писменост и култура",
+    "file": "data/grade2/makedonski-mediumska-pismenost.json",
+    "book": "makedonski_2.pdf",
+    "printedPages": [
+      96,
+      146
+    ],
+    "questions": 100,
+    "illustratedQuestions": 8
+  },
+  {
+    "subject": "Природни науки",
+    "topic": "Живите суштества и нивните живеалишта",
+    "file": "data/grade2/prirodni-zivi-sustestva-i-zivealista.json",
+    "book": "prirodni_2.pdf",
+    "printedPages": [
+      8,
+      25
+    ],
+    "questions": 100,
+    "illustratedQuestions": 1
+  },
+  {
+    "subject": "Природни науки",
+    "topic": "Растенија што цветаат",
+    "file": "data/grade2/prirodni-rastenija-sto-cvetaat.json",
+    "book": "prirodni_2.pdf",
+    "printedPages": [
+      28,
+      42
+    ],
+    "questions": 100,
+    "illustratedQuestions": 9
+  },
+  {
+    "subject": "Природни науки",
+    "topic": "Потекло, својства и примена на материјалите",
+    "file": "data/grade2/prirodni-poteklo-svojstva-primena-materijali.json",
+    "book": "prirodni_2.pdf",
+    "printedPages": [
+      44,
+      54
+    ],
+    "questions": 100,
+    "illustratedQuestions": 1
+  },
+  {
+    "subject": "Природни науки",
+    "topic": "Земјата, Сонцето и Месечината",
+    "file": "data/grade2/prirodni-zemjata-sonceto-mesecinata.json",
+    "book": "prirodni_2.pdf",
+    "printedPages": [
+      58,
+      69
+    ],
+    "questions": 100,
+    "illustratedQuestions": 5
+  },
+  {
+    "subject": "Природни науки",
+    "topic": "Енергија",
+    "file": "data/grade2/prirodni-energija.json",
+    "book": "prirodni_2.pdf",
+    "printedPages": [
+      72,
+      92
+    ],
+    "questions": 100,
+    "illustratedQuestions": 1
+  },
+  {
+    "subject": "Општество",
+    "topic": "Во училиште",
+    "file": "data/grade2/opstestvo-vo-uciliste.json",
+    "book": "opstestvo_2.pdf",
+    "printedPages": [
+      5,
+      44
+    ],
+    "questions": 100,
+    "illustratedQuestions": 20
+  },
+  {
+    "subject": "Општество",
+    "topic": "Во домот",
+    "file": "data/grade2/opstestvo-vo-domot.json",
+    "book": "opstestvo_2.pdf",
+    "printedPages": [
+      45,
+      72
+    ],
+    "questions": 100,
+    "illustratedQuestions": 20
+  },
+  {
+    "subject": "Општество",
+    "topic": "Населено место",
+    "file": "data/grade2/opstestvo-naseleno-mesto.json",
+    "book": "opstestvo_2.pdf",
+    "printedPages": [
+      73,
+      98
+    ],
+    "questions": 100,
+    "illustratedQuestions": 20
+  }
+]

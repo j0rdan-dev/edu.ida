@@ -1,0 +1,1221 @@
+{
+  "title": "Математички операции и дропки",
+  "source": {
+    "book": "matematika_2.pdf",
+    "year": 2023,
+    "printedPages": [
+      39,
+      112
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Пресметај: 10 + 20.",
+      "OptionA": "30",
+      "OptionB": "10",
+      "OptionC": "20",
+      "OptionD": "31",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Пресметај: 20 + 30.",
+      "OptionA": "10",
+      "OptionB": "50",
+      "OptionC": "20",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Пресметај: 40 + 20.",
+      "OptionA": "20",
+      "OptionB": "61",
+      "OptionC": "60",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Пресметај: 50 + 40.",
+      "OptionA": "50",
+      "OptionB": "40",
+      "OptionC": "10",
+      "OptionD": "90",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Пресметај: 30 + 70.",
+      "OptionA": "100",
+      "OptionB": "30",
+      "OptionC": "70",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 43
+      }
+    },
+    {
+      "Question": "Пресметај: 90 − 20.",
+      "OptionA": "71",
+      "OptionB": "70",
+      "OptionC": "90",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Пресметај: 80 − 30.",
+      "OptionA": "30",
+      "OptionB": "51",
+      "OptionC": "50",
+      "OptionD": "80",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Пресметај: 70 − 50.",
+      "OptionA": "70",
+      "OptionB": "50",
+      "OptionC": "21",
+      "OptionD": "20",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Пресметај: 60 − 10.",
+      "OptionA": "50",
+      "OptionB": "60",
+      "OptionC": "10",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Пресметај: 100 − 40.",
+      "OptionA": "61",
+      "OptionB": "60",
+      "OptionC": "100",
+      "OptionD": "40",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој број се добива кога на 12 ќе додадеме 10?",
+      "OptionA": "12",
+      "OptionB": "2",
+      "OptionC": "22",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој број се добива кога на 25 ќе додадеме 10?",
+      "OptionA": "26",
+      "OptionB": "25",
+      "OptionC": "15",
+      "OptionD": "35",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој број се добива кога на 37 ќе додадеме 10?",
+      "OptionA": "47",
+      "OptionB": "38",
+      "OptionC": "37",
+      "OptionD": "27",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој број се добива кога на 46 ќе додадеме 10?",
+      "OptionA": "36",
+      "OptionB": "56",
+      "OptionC": "47",
+      "OptionD": "46",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој број се добива кога на 59 ќе додадеме 10?",
+      "OptionA": "59",
+      "OptionB": "49",
+      "OptionC": "69",
+      "OptionD": "60",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 45
+      }
+    },
+    {
+      "Question": "Кој број се добива кога од 81 ќе одземеме 10?",
+      "OptionA": "80",
+      "OptionB": "81",
+      "OptionC": "91",
+      "OptionD": "71",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 46
+      }
+    },
+    {
+      "Question": "Кој број се добива кога од 94 ќе одземеме 10?",
+      "OptionA": "84",
+      "OptionB": "93",
+      "OptionC": "94",
+      "OptionD": "85",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 46
+      }
+    },
+    {
+      "Question": "Кој број се добива кога од 70 ќе одземеме 10?",
+      "OptionA": "80",
+      "OptionB": "60",
+      "OptionC": "69",
+      "OptionD": "70",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 46
+      }
+    },
+    {
+      "Question": "Кој број се добива кога од 63 ќе одземеме 10?",
+      "OptionA": "63",
+      "OptionB": "73",
+      "OptionC": "53",
+      "OptionD": "62",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 46
+      }
+    },
+    {
+      "Question": "Кој број се добива кога од 28 ќе одземеме 10?",
+      "OptionA": "27",
+      "OptionB": "28",
+      "OptionC": "38",
+      "OptionD": "18",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 46
+      }
+    },
+    {
+      "Question": "Колку е 12 + 23?",
+      "OptionA": "35",
+      "OptionB": "25",
+      "OptionC": "12",
+      "OptionD": "23",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Колку е 34 + 15?",
+      "OptionA": "15",
+      "OptionB": "49",
+      "OptionC": "39",
+      "OptionD": "34",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Колку е 21 + 46?",
+      "OptionA": "21",
+      "OptionB": "46",
+      "OptionC": "67",
+      "OptionD": "57",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Колку е 42 + 16?",
+      "OptionA": "48",
+      "OptionB": "42",
+      "OptionC": "16",
+      "OptionD": "58",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Колку е 53 + 24?",
+      "OptionA": "77",
+      "OptionB": "67",
+      "OptionC": "53",
+      "OptionD": "24",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Колку е 48 − 16?",
+      "OptionA": "16",
+      "OptionB": "32",
+      "OptionC": "42",
+      "OptionD": "48",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Колку е 79 − 35?",
+      "OptionA": "79",
+      "OptionB": "35",
+      "OptionC": "44",
+      "OptionD": "54",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Колку е 66 − 24?",
+      "OptionA": "52",
+      "OptionB": "66",
+      "OptionC": "24",
+      "OptionD": "42",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Колку е 95 − 43?",
+      "OptionA": "52",
+      "OptionB": "62",
+      "OptionC": "95",
+      "OptionD": "43",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Колку е 87 − 52?",
+      "OptionA": "52",
+      "OptionB": "35",
+      "OptionC": "45",
+      "OptionD": "87",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 54
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 17 + 26.",
+      "OptionA": "17",
+      "OptionB": "26",
+      "OptionC": "43",
+      "OptionD": "33",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 28 + 35.",
+      "OptionA": "53",
+      "OptionB": "28",
+      "OptionC": "35",
+      "OptionD": "63",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 39 + 24.",
+      "OptionA": "63",
+      "OptionB": "53",
+      "OptionC": "39",
+      "OptionD": "24",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 46 + 27.",
+      "OptionA": "27",
+      "OptionB": "73",
+      "OptionC": "63",
+      "OptionD": "46",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 58 + 16.",
+      "OptionA": "58",
+      "OptionB": "16",
+      "OptionC": "74",
+      "OptionD": "64",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 55
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 42 − 17.",
+      "OptionA": "35",
+      "OptionB": "42",
+      "OptionC": "17",
+      "OptionD": "25",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 63 − 28.",
+      "OptionA": "35",
+      "OptionB": "45",
+      "OptionC": "63",
+      "OptionD": "28",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 71 − 46.",
+      "OptionA": "46",
+      "OptionB": "25",
+      "OptionC": "35",
+      "OptionD": "71",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 84 − 57.",
+      "OptionA": "84",
+      "OptionB": "57",
+      "OptionC": "27",
+      "OptionD": "37",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Најди го резултатот: 90 − 36.",
+      "OptionA": "64",
+      "OptionB": "90",
+      "OptionC": "36",
+      "OptionD": "54",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 56
+      }
+    },
+    {
+      "Question": "Ема има 24 боички, а добила уште 18. Колку боички има сега?",
+      "OptionA": "42",
+      "OptionB": "43",
+      "OptionC": "41",
+      "OptionD": "52",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Во автобус имало 53 патници. Слегле 27. Колку останале?",
+      "OptionA": "36",
+      "OptionB": "26",
+      "OptionC": "27",
+      "OptionD": "25",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Мила прочитала 36 страници во понеделник и 29 во вторник. Колку прочитала вкупно?",
+      "OptionA": "64",
+      "OptionB": "75",
+      "OptionC": "65",
+      "OptionD": "66",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Во кошница имало 70 јаболка. Продадени се 36. Колку останале?",
+      "OptionA": "35",
+      "OptionB": "33",
+      "OptionC": "44",
+      "OptionD": "34",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Донеле 28 книги со приказни и 35 со песни. Колку книги донеле?",
+      "OptionA": "63",
+      "OptionB": "64",
+      "OptionC": "62",
+      "OptionD": "73",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Од 62 книги позајмени се 24. Колку останале на полицата?",
+      "OptionA": "48",
+      "OptionB": "38",
+      "OptionC": "39",
+      "OptionD": "37",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Во првата кутија има 17 топчиња, а во втората 46. Колку има вкупно?",
+      "OptionA": "62",
+      "OptionB": "73",
+      "OptionC": "63",
+      "OptionD": "64",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "На приредба има 90 столчиња и 57 гости. Колку столчиња се слободни?",
+      "OptionA": "34",
+      "OptionB": "32",
+      "OptionC": "43",
+      "OptionD": "33",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Направени се 38 сини и 24 жолти знаменца. Колку има вкупно?",
+      "OptionA": "62",
+      "OptionB": "63",
+      "OptionC": "61",
+      "OptionD": "72",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Сара имала 81 налепница, а подарила 35. Колку ѝ останале?",
+      "OptionA": "56",
+      "OptionB": "46",
+      "OptionC": "47",
+      "OptionD": "45",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во □ + 18 = 45?",
+      "OptionA": "26",
+      "OptionB": "37",
+      "OptionC": "27",
+      "OptionD": "28",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во 26 + □ = 60?",
+      "OptionA": "35",
+      "OptionB": "33",
+      "OptionC": "44",
+      "OptionD": "34",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во □ + 35 = 72?",
+      "OptionA": "37",
+      "OptionB": "38",
+      "OptionC": "36",
+      "OptionD": "47",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во 19 + □ = 53?",
+      "OptionA": "44",
+      "OptionB": "34",
+      "OptionC": "35",
+      "OptionD": "33",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во □ − 24 = 38?",
+      "OptionA": "61",
+      "OptionB": "72",
+      "OptionC": "62",
+      "OptionD": "63",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во □ − 17 = 46?",
+      "OptionA": "64",
+      "OptionB": "62",
+      "OptionC": "73",
+      "OptionD": "63",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во 70 − □ = 25?",
+      "OptionA": "45",
+      "OptionB": "46",
+      "OptionC": "44",
+      "OptionD": "55",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во 56 − □ = 29?",
+      "OptionA": "37",
+      "OptionB": "27",
+      "OptionC": "28",
+      "OptionD": "26",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 61
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во □ − 40 = 30?",
+      "OptionA": "69",
+      "OptionB": "80",
+      "OptionC": "70",
+      "OptionD": "71",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 60
+      }
+    },
+    {
+      "Question": "Кој број треба да стои на местото на □ во 48 + □ = 80?",
+      "OptionA": "33",
+      "OptionB": "31",
+      "OptionC": "42",
+      "OptionD": "32",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 57
+      }
+    },
+    {
+      "Question": "Кој број е двојно поголем од 14?",
+      "OptionA": "28",
+      "OptionB": "29",
+      "OptionC": "27",
+      "OptionD": "38",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Удвој го бројот 23.",
+      "OptionA": "56",
+      "OptionB": "46",
+      "OptionC": "47",
+      "OptionD": "45",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Во кутија има 37 картички. Колку има во две исти такви кутии?",
+      "OptionA": "73",
+      "OptionB": "84",
+      "OptionC": "74",
+      "OptionD": "75",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Која е половината од 18?",
+      "OptionA": "10",
+      "OptionB": "8",
+      "OptionC": "19",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "46 жетони се делат на две еднакви групи. Колку има во секоја?",
+      "OptionA": "23",
+      "OptionB": "24",
+      "OptionC": "22",
+      "OptionD": "33",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 67
+      }
+    },
+    {
+      "Question": "Преполови го бројот 80.",
+      "OptionA": "50",
+      "OptionB": "40",
+      "OptionC": "41",
+      "OptionD": "39",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 65
+      }
+    },
+    {
+      "Question": "На 35 додаваме нула. Кој е резултатот?",
+      "OptionA": "34",
+      "OptionB": "45",
+      "OptionC": "35",
+      "OptionD": "36",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Од 42 одземаме нула. Кој број останува?",
+      "OptionA": "43",
+      "OptionB": "41",
+      "OptionC": "52",
+      "OptionD": "42",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 64
+      }
+    },
+    {
+      "Question": "Колку е 9 × 1?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "8",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Колку е 12 : 1?",
+      "OptionA": "22",
+      "OptionB": "12",
+      "OptionC": "13",
+      "OptionD": "11",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "Колку е 2 × 6?",
+      "OptionA": "11",
+      "OptionB": "22",
+      "OptionC": "12",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Колку е 4 × 7?",
+      "OptionA": "29",
+      "OptionB": "27",
+      "OptionC": "38",
+      "OptionD": "28",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Колку е 5 × 8?",
+      "OptionA": "40",
+      "OptionB": "41",
+      "OptionC": "39",
+      "OptionD": "50",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Колку е 10 × 9?",
+      "OptionA": "100",
+      "OptionB": "90",
+      "OptionC": "91",
+      "OptionD": "89",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Колку е 4 + 4 + 4?",
+      "OptionA": "11",
+      "OptionB": "22",
+      "OptionC": "12",
+      "OptionD": "13",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 70
+      }
+    },
+    {
+      "Question": "Во 5 чинии има по 2 сливи. Колку има вкупно?",
+      "OptionA": "11",
+      "OptionB": "9",
+      "OptionC": "20",
+      "OptionD": "10",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 82
+      }
+    },
+    {
+      "Question": "Четири деца добиле по 5 налепници. Колку добиле вкупно?",
+      "OptionA": "20",
+      "OptionB": "21",
+      "OptionC": "19",
+      "OptionD": "30",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Секое од 6 столчиња има по 4 нозе. Колку нозе имаат сите столчиња?",
+      "OptionA": "34",
+      "OptionB": "24",
+      "OptionC": "25",
+      "OptionD": "23",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 94
+      }
+    },
+    {
+      "Question": "Има 8 пакувања со по 10 моливи. Колку моливи има вкупно?",
+      "OptionA": "79",
+      "OptionB": "90",
+      "OptionC": "80",
+      "OptionD": "81",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 86
+      }
+    },
+    {
+      "Question": "Кој производ го добиваме со 5 × 3?",
+      "OptionA": "16",
+      "OptionB": "14",
+      "OptionC": "25",
+      "OptionD": "15",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 90
+      }
+    },
+    {
+      "Question": "Колку е 18 : 2?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "8",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Колку е 24 : 4?",
+      "OptionA": "16",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Колку е 35 : 5?",
+      "OptionA": "6",
+      "OptionB": "17",
+      "OptionC": "7",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "Колку е 80 : 10?",
+      "OptionA": "9",
+      "OptionB": "7",
+      "OptionC": "18",
+      "OptionD": "8",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Колку е 16 : 1?",
+      "OptionA": "16",
+      "OptionB": "17",
+      "OptionC": "15",
+      "OptionD": "26",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 98
+      }
+    },
+    {
+      "Question": "20 јаболка се делат еднакво на 5 деца. Колку добива секое?",
+      "OptionA": "14",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 92
+      }
+    },
+    {
+      "Question": "32 столчиња се распоредуваат во 4 еднакви реда. Колку има во секој ред?",
+      "OptionA": "7",
+      "OptionB": "18",
+      "OptionC": "8",
+      "OptionD": "9",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 96
+      }
+    },
+    {
+      "Question": "Ако 4 × 7 = 28, колку е 28 : 4?",
+      "OptionA": "8",
+      "OptionB": "6",
+      "OptionC": "17",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 80
+      }
+    },
+    {
+      "Question": "Кој број недостига во 40 : □ = 10?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "3",
+      "OptionD": "14",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 88
+      }
+    },
+    {
+      "Question": "Од 16 чорапи правиме парови од по 2 чорапа. Колку парови добиваме?",
+      "OptionA": "18",
+      "OptionB": "8",
+      "OptionC": "9",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 84
+      }
+    },
+    {
+      "Question": "Кој дел од правоаголникот е обоен сино?",
+      "OptionA": "една целина",
+      "OptionB": "ниту еден дел",
+      "OptionC": "една половина",
+      "OptionD": "една четвртина",
+      "CorrectAnswer": "OptionC",
+      "image": "illustrations/grade2/994036cc192167cc.png",
+      "imageAlt": "Правоаголник поделен на четири еднакви делови со обоена површина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "На сликата е обоен еден од четири еднакви дела. Како се вика тој дел?",
+      "OptionA": "една половина",
+      "OptionB": "една целина",
+      "OptionC": "три четвртини",
+      "OptionD": "една четвртина",
+      "CorrectAnswer": "OptionD",
+      "image": "illustrations/grade2/cd55b62d4c446dd8.png",
+      "imageAlt": "Правоаголник поделен на четири еднакви делови со обоена површина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 103
+      }
+    },
+    {
+      "Question": "Кој дел е обоен кога сите четири еднакви делови се сини?",
+      "OptionA": "една целина",
+      "OptionB": "една половина",
+      "OptionC": "една четвртина",
+      "OptionD": "три четвртини",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/889de096ecb9d1a4.png",
+      "imageAlt": "Правоаголник поделен на четири еднакви делови со обоена површина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 105
+      }
+    },
+    {
+      "Question": "Двете обоени четвртини заедно прават:",
+      "OptionA": "три четвртини",
+      "OptionB": "една половина",
+      "OptionC": "една четвртина",
+      "OptionD": "една целина",
+      "CorrectAnswer": "OptionB",
+      "image": "illustrations/grade2/994036cc192167cc.png",
+      "imageAlt": "Правоаголник поделен на четири еднакви делови со обоена површина.",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 108
+      }
+    },
+    {
+      "Question": "Половина од 12 јаболка се зелени. Колку зелени јаболка има?",
+      "OptionA": "5",
+      "OptionB": "16",
+      "OptionC": "6",
+      "OptionD": "7",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 106
+      }
+    },
+    {
+      "Question": "Една четвртина од 20 моливи е црвена. Колку црвени моливи има?",
+      "OptionA": "6",
+      "OptionB": "4",
+      "OptionC": "15",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 106
+      }
+    },
+    {
+      "Question": "Половина од 18 деца избрале игра со топка. Колку деца ја избрале?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "8",
+      "OptionD": "19",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 106
+      }
+    },
+    {
+      "Question": "Една четвртина од 16 налепници е жолта. Колку жолти налепници има?",
+      "OptionA": "14",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "3",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 106
+      }
+    },
+    {
+      "Question": "Колку еднакви четвртини прават една целина?",
+      "OptionA": "3",
+      "OptionB": "14",
+      "OptionC": "4",
+      "OptionD": "5",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 106
+      }
+    },
+    {
+      "Question": "Кој израз претставува ист дел од целината како една половина?",
+      "OptionA": "една четвртина",
+      "OptionB": "три четвртини",
+      "OptionC": "една целина",
+      "OptionD": "две четвртини",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "matematika_2.pdf",
+        "page": 108
+      }
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "title": "Потекло, својства и примена на материјалите",
+  "source": {
+    "book": "prirodni_2.pdf",
+    "year": 2022,
+    "printedPages": [
+      44,
+      54
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кое потекло го има материјалот „Дрво“ во изучената поделба?",
+      "OptionA": "Од растенија",
+      "OptionB": "Од животни",
+      "OptionC": "Од карпи",
+      "OptionD": "Направен од човекот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Памук“ во изучената поделба?",
+      "OptionA": "Направен од човекот",
+      "OptionB": "Од растенија",
+      "OptionC": "Од животни",
+      "OptionD": "Од карпи",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Волна“ во изучената поделба?",
+      "OptionA": "Од карпи",
+      "OptionB": "Направен од човекот",
+      "OptionC": "Од животни",
+      "OptionD": "Од растенија",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Свила“ во изучената поделба?",
+      "OptionA": "Од растенија",
+      "OptionB": "Од карпи",
+      "OptionC": "Направен од човекот",
+      "OptionD": "Од животни",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Камен“ во изучената поделба?",
+      "OptionA": "Од карпи",
+      "OptionB": "Од растенија",
+      "OptionC": "Од животни",
+      "OptionD": "Направен од човекот",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Пластика“ во изучената поделба?",
+      "OptionA": "Од карпи",
+      "OptionB": "Направен од човекот",
+      "OptionC": "Од растенија",
+      "OptionD": "Од животни",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Најлон“ во изучената поделба?",
+      "OptionA": "Од животни",
+      "OptionB": "Од карпи",
+      "OptionC": "Направен од човекот",
+      "OptionD": "Од растенија",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Стиропор“ во изучената поделба?",
+      "OptionA": "Од растенија",
+      "OptionB": "Од животни",
+      "OptionC": "Од карпи",
+      "OptionD": "Направен од човекот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Стакло“ во изучената поделба?",
+      "OptionA": "Направен од човекот",
+      "OptionB": "Од растенија",
+      "OptionC": "Од животни",
+      "OptionD": "Од карпи",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кое потекло го има материјалот „Керамика“ во изучената поделба?",
+      "OptionA": "Од карпи",
+      "OptionB": "Направен од човекот",
+      "OptionC": "Од растенија",
+      "OptionD": "Од животни",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Од кое животно ја добиваме волната?",
+      "OptionA": "Жаба",
+      "OptionB": "Пеперутка",
+      "OptionC": "Овца",
+      "OptionD": "Риба",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој пар материјали потекнува од растенија?",
+      "OptionA": "Волна и свила",
+      "OptionB": "Стакло и најлон",
+      "OptionC": "Пластика и стиропор",
+      "OptionD": "Дрво и памук",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој пар е од животинско потекло?",
+      "OptionA": "Волна и свила",
+      "OptionB": "Дрво и памук",
+      "OptionC": "Стакло и пластика",
+      "OptionD": "Камен и керамика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој пар е направен од човекот?",
+      "OptionA": "Памук и дрво",
+      "OptionB": "Пластика и најлон",
+      "OptionC": "Волна и памук",
+      "OptionD": "Дрво и камен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Која поделба се однесува на потекло?",
+      "OptionA": "Кратки и долги",
+      "OptionB": "Утрински и вечерни",
+      "OptionC": "Природни и вештачки материјали",
+      "OptionD": "Кружни и квадратни",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Што прашуваме за потеклото на волната?",
+      "OptionA": "Колку е долга собата?",
+      "OptionB": "Кој автомобил е најбрз?",
+      "OptionC": "Колку е долг одморот?",
+      "OptionD": "Од каде ја добиваме?",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Дрво и најлон се ставени во група „од растенија“. Што да се премести?",
+      "OptionA": "Најлонот",
+      "OptionB": "Дрвото",
+      "OptionC": "И двете се животни.",
+      "OptionD": "Исти се.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Волна и пластика се ставени во „од животни“. Што не припаѓа?",
+      "OptionA": "Исти се.",
+      "OptionB": "Пластиката",
+      "OptionC": "Волната",
+      "OptionD": "И двете се камења.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој опис разликува предмет од материјал?",
+      "OptionA": "Двете се животни.",
+      "OptionB": "Ниту едното не се користи.",
+      "OptionC": "Масата е предмет, дрвото материјал.",
+      "OptionD": "Дрвото е предмет, масата материјал.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Кој збор именува материјал?",
+      "OptionA": "Чаша",
+      "OptionB": "Маса",
+      "OptionC": "Кошула",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 44
+      }
+    },
+    {
+      "Question": "Низ плочката јасно гледаме предмет зад неа. Кое својство е тоа?",
+      "OptionA": "Проѕирност",
+      "OptionB": "Тврдост",
+      "OptionC": "Мекост",
+      "OptionD": "Еластичност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Гумата се растегнува и се враќа. Кое својство покажува?",
+      "OptionA": "Проѕирност",
+      "OptionB": "Еластичност",
+      "OptionC": "Тврдост",
+      "OptionD": "Мекост",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Капка навлегува во крпата. Кое својство го гледаме?",
+      "OptionA": "Мекост",
+      "OptionB": "Еластичност",
+      "OptionC": "Впивливост",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Капките остануваат над материјалот и не минуваат низ него. Кое својство е корисно за дожд?",
+      "OptionA": "Тврдост",
+      "OptionB": "Мекост",
+      "OptionC": "Еластичност",
+      "OptionD": "Водоотпорност",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Стаклена плоча лесно се крши при пад. Кое својство е тоа?",
+      "OptionA": "Кршливост",
+      "OptionB": "Тврдост",
+      "OptionC": "Мекост",
+      "OptionD": "Еластичност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "На допир површината има многу нерамнини. Кое својство е тоа?",
+      "OptionA": "Еластичност",
+      "OptionB": "Рапавост",
+      "OptionC": "Тврдост",
+      "OptionD": "Мекост",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Памучната вата е пријатна и мека на допир. Што опишуваме?",
+      "OptionA": "Еластичност",
+      "OptionB": "Проѕирност",
+      "OptionC": "Мекост",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Дрвениот блок не се вдлабнува лесно при притисок со прст. Што покажува?",
+      "OptionA": "Мекост",
+      "OptionB": "Еластичност",
+      "OptionC": "Проѕирност",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство е важно за гледање низ прозорец?",
+      "OptionA": "Проѕирност",
+      "OptionB": "Тврдост",
+      "OptionC": "Мекост",
+      "OptionD": "Еластичност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство му треба на гумено ластиче?",
+      "OptionA": "Проѕирност",
+      "OptionB": "Еластичност",
+      "OptionC": "Тврдост",
+      "OptionD": "Мекост",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство на памучна крпа помага при бришење вода?",
+      "OptionA": "Мекост",
+      "OptionB": "Еластичност",
+      "OptionC": "Впивливост",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство на непропустлива ткаенина помага за чадор?",
+      "OptionA": "Тврдост",
+      "OptionB": "Мекост",
+      "OptionC": "Еластичност",
+      "OptionD": "Водоотпорност",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кој збор го опишува стаклото што може да се скрши?",
+      "OptionA": "Кршливост",
+      "OptionB": "Тврдост",
+      "OptionC": "Мекост",
+      "OptionD": "Еластичност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Груба камена површина се разликува од мазна плочка. Кое својство го опишува грубиот дел?",
+      "OptionA": "Еластичност",
+      "OptionB": "Рапавост",
+      "OptionC": "Тврдост",
+      "OptionD": "Мекост",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство на памукот е корисно за удобна маица?",
+      "OptionA": "Еластичност",
+      "OptionB": "Проѕирност",
+      "OptionC": "Мекост",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кое својство на дрвото помага седиштето да нè потпира?",
+      "OptionA": "Мекост",
+      "OptionB": "Еластичност",
+      "OptionC": "Проѕирност",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Лентата по растегнување останала издолжена. Кое својство не го покажала?",
+      "OptionA": "Еластичност",
+      "OptionB": "Тврдост",
+      "OptionC": "Мекост",
+      "OptionD": "Проѕирност",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Крпа ја впила истурената вода. Кое својство е потврдено?",
+      "OptionA": "Еластичност",
+      "OptionB": "Впивливост",
+      "OptionC": "Тврдост",
+      "OptionD": "Мекост",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Низ дебела дрвена врата не гледаме. Кое својство го нема во тој пример?",
+      "OptionA": "Мекост",
+      "OptionB": "Еластичност",
+      "OptionC": "Проѕирност",
+      "OptionD": "Тврдост",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Дожд не минува низ покривката. Кое својство е забележано?",
+      "OptionA": "Тврдост",
+      "OptionB": "Мекост",
+      "OptionC": "Еластичност",
+      "OptionD": "Водоотпорност",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 47
+      }
+    },
+    {
+      "Question": "Кој материјал најмногу одговара за впивлива крпа?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Од што е волнен шал?",
+      "OptionA": "Стакло",
+      "OptionB": "Волна",
+      "OptionC": "Памук",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал одговара за дрвена резба?",
+      "OptionA": "Волна",
+      "OptionB": "Стакло",
+      "OptionC": "Дрво",
+      "OptionD": "Памук",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал одговара за проѕирна тегла?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Од што се прави растегливо ластиче?",
+      "OptionA": "Гума",
+      "OptionB": "Памук",
+      "OptionC": "Волна",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал одговара за камена плоча?",
+      "OptionA": "Дрво",
+      "OptionB": "Камен",
+      "OptionC": "Памук",
+      "OptionD": "Волна",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал одговара за метална лажица?",
+      "OptionA": "Волна",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Памук",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал одговара за пластична тока?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал е соодветен за мека памучна маица?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал се користи за волнена капа?",
+      "OptionA": "Стакло",
+      "OptionB": "Волна",
+      "OptionC": "Памук",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал може да се резба во дрвена фигура?",
+      "OptionA": "Волна",
+      "OptionB": "Стакло",
+      "OptionC": "Дрво",
+      "OptionD": "Памук",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал пропушта поглед во проѕирен прозорец?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал може еластично да врзува предмети?",
+      "OptionA": "Гума",
+      "OptionB": "Памук",
+      "OptionC": "Волна",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал потекнува од карпа и се користи за цврсти плочи?",
+      "OptionA": "Дрво",
+      "OptionB": "Камен",
+      "OptionC": "Памук",
+      "OptionD": "Волна",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал го именува железна шипка?",
+      "OptionA": "Волна",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Памук",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Кој материјал го именува најлонска кеса во групата вештачки материјали?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што од овие најдобро брише истурена вода?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што од овие е природен животински текстилен материјал?",
+      "OptionA": "Стакло",
+      "OptionB": "Волна",
+      "OptionC": "Памук",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што од овие е погодно за дрвен дел на маса?",
+      "OptionA": "Волна",
+      "OptionB": "Стакло",
+      "OptionC": "Дрво",
+      "OptionD": "Памук",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Што од овие одговара за стаклено тело на шише?",
+      "OptionA": "Памук",
+      "OptionB": "Волна",
+      "OptionC": "Дрво",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 51
+      }
+    },
+    {
+      "Question": "Материјал А впива вода, Б не впива. Кој е подобар за крпа?",
+      "OptionA": "А",
+      "OptionB": "Б",
+      "OptionC": "Само бојата одлучува.",
+      "OptionD": "Крпа никогаш не впива.",
+      "CorrectAnswer": "OptionA",
+      "image": "illustrations/grade2/7494c77bc430397d.png",
+      "imageAlt": "Два примерока А и Б со различно однесување на водата.",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "А е проѕирен, Б е непроѕирен. Кој одговара за проѕирен поклопец?",
+      "OptionA": "Оној што повеќе впива.",
+      "OptionB": "А",
+      "OptionC": "Б",
+      "OptionD": "Оној со подолго име.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "А пропушта вода, Б не пропушта. Кој одговара за дождовна покривка?",
+      "OptionA": "Само посветлиот.",
+      "OptionB": "Дождот е цврст.",
+      "OptionC": "Б",
+      "OptionD": "А",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Зошто не е ист материјал најдобар за сè?",
+      "OptionA": "Сите предмети се исти.",
+      "OptionB": "Материјалите немаат својства.",
+      "OptionC": "Секој материјал е жив.",
+      "OptionD": "Предметите имаат различни задачи.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Што е доказ дека крпата е впивлива?",
+      "OptionA": "При споредба впила вода.",
+      "OptionB": "Има долго име.",
+      "OptionC": "Стои до врата.",
+      "OptionD": "Нацртана е со црвено.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Што е доказ дека лентата е еластична?",
+      "OptionA": "Не може да се свитка.",
+      "OptionB": "Се враќа по растегнување.",
+      "OptionC": "Се крши веднаш.",
+      "OptionD": "Има повеќе букви.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Што е доказ дека плочката е проѕирна?",
+      "OptionA": "Квадратна е.",
+      "OptionB": "Стои на маса.",
+      "OptionC": "Се гледа предмет зад неа.",
+      "OptionD": "Тешка е.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Зошто впивлива крпа не одговара најдобро за заштита од дожд?",
+      "OptionA": "Е живо растение.",
+      "OptionB": "Секогаш е стакло.",
+      "OptionC": "Нема својства.",
+      "OptionD": "Впива вода.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Дали само мекоста е доволна за секоја употреба?",
+      "OptionA": "Не, проверуваме и други потребни својства.",
+      "OptionB": "Да, секој мек материјал е најдобар за сè.",
+      "OptionC": "Да, мекоста значи метал.",
+      "OptionD": "Меките материјали никогаш не се користат.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Која реченица го објаснува изборот со својство?",
+      "OptionA": "Избрав дрво бидејќи моливот е син.",
+      "OptionB": "Избрав крпа бидејќи впива вода.",
+      "OptionC": "Избрав крпа бидејќи е вторник.",
+      "OptionD": "Избрав стакло бидејќи името е кратко.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Зошто споредуваме парчиња со слична големина?",
+      "OptionA": "За да добијат исто име.",
+      "OptionB": "За да не ги набљудуваме.",
+      "OptionC": "За појасна споредба на својствата.",
+      "OptionD": "За да станат живи.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "А е проѕирен и кршлив, Б е мек и впивлив. Што одговара за крпа?",
+      "OptionA": "А",
+      "OptionB": "Само проѕирноста е важна.",
+      "OptionC": "Сите крпи се камени.",
+      "OptionD": "Б",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Една површина е мазна, друга груба. Што треба да забележиме?",
+      "OptionA": "Разликата на допир.",
+      "OptionB": "Само имињата.",
+      "OptionC": "Само денот.",
+      "OptionD": "Само бројот на прозорци.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Два предмета се сини. Дали мора да се од ист материјал?",
+      "OptionA": "Да, бојата секогаш го одредува материјалот.",
+      "OptionB": "Не, бојата може да биде иста кај различни материјали.",
+      "OptionC": "Да, сè сино е стакло.",
+      "OptionD": "Да, сè сино е волна.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Како безбедно испитуваме материјали на час?",
+      "OptionA": "Сечеме метал со заби.",
+      "OptionB": "Јадеме непознати материјали.",
+      "OptionC": "Набљудуваме безбедни примероци според упатство.",
+      "OptionD": "Кршиме стакло со раце.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Што е заедничко за памук и волна?",
+      "OptionA": "Се проѕирно стакло.",
+      "OptionB": "Се карпи.",
+      "OptionC": "Се метали.",
+      "OptionD": "Се користат за текстил.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Кој е несоодветен материјал за мек шал?",
+      "OptionA": "Тврдо стакло",
+      "OptionB": "Волна",
+      "OptionC": "Мек памучен текстил",
+      "OptionD": "Мека преѓа",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "А се враќа по растегнување, Б останува издолжен. Кој е еластичен?",
+      "OptionA": "Ниту еден бидејќи имињата се различни.",
+      "OptionB": "А",
+      "OptionC": "Б",
+      "OptionD": "Само масата.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Кој опис одговара на дрвото во лекцијата?",
+      "OptionA": "Меко како лабава вата.",
+      "OptionB": "Проѕирно како прозорец.",
+      "OptionC": "Тврдо и може да се обработува.",
+      "OptionD": "Течно како вода.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Што треба да запишеме покрај името на предметот кога испитуваме материјали?",
+      "OptionA": "Само името на ученикот.",
+      "OptionB": "Само бојата на моливот.",
+      "OptionC": "Само бројот на обувки.",
+      "OptionD": "Материјалот и неговите својства.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 52
+      }
+    },
+    {
+      "Question": "Молив со дрвено тело и гумена гумичка. Од кој материјал е гумичката?",
+      "OptionA": "Гума",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Чанта со текстил и метален патент. Од кој материјал е патентот?",
+      "OptionA": "Пластика",
+      "OptionB": "Метал",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Прозорец со дрвена рамка и стакло. Од кој материјал е рамката?",
+      "OptionA": "Метал",
+      "OptionB": "Пластика",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Прозорец со дрвена рамка и стакло. Од кој материјал е проѕирната плоча?",
+      "OptionA": "Дрво",
+      "OptionB": "Гума",
+      "OptionC": "Метал",
+      "OptionD": "Стакло",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Чадор со метални прачки и ткаенина. Од кој материјал е прачките?",
+      "OptionA": "Метал",
+      "OptionB": "Дрво",
+      "OptionC": "Гума",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Стол со дрвено седиште и метални ногарки. Од кој материјал е седиштето?",
+      "OptionA": "Пластика",
+      "OptionB": "Дрво",
+      "OptionC": "Гума",
+      "OptionD": "Метал",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Стол со дрвено седиште и метални ногарки. Од кој материјал е ногарките?",
+      "OptionA": "Гума",
+      "OptionB": "Пластика",
+      "OptionC": "Метал",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Очила со стаклени делови и пластична рамка. Од кој материјал е рамката?",
+      "OptionA": "Дрво",
+      "OptionB": "Гума",
+      "OptionC": "Метал",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Шише со стаклено тело и метален капак. Од кој материјал е капакот?",
+      "OptionA": "Метал",
+      "OptionB": "Дрво",
+      "OptionC": "Гума",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Шише со стаклено тело и метален капак. Од кој материјал е телото?",
+      "OptionA": "Метал",
+      "OptionB": "Стакло",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Играчка со дрвено тело и гумени тркала. Од кој материјал е тркалата?",
+      "OptionA": "Метал",
+      "OptionB": "Пластика",
+      "OptionC": "Гума",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Ранец со текстилни прерамки и пластична тока. Од кој материјал е токата?",
+      "OptionA": "Дрво",
+      "OptionB": "Гума",
+      "OptionC": "Метал",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Чаша од стакло со гумена обвивка. Од кој материјал е обвивката?",
+      "OptionA": "Гума",
+      "OptionB": "Дрво",
+      "OptionC": "Метал",
+      "OptionD": "Пластика",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Дрвена кутија со метална брава. Од кој материјал е бравата?",
+      "OptionA": "Пластика",
+      "OptionB": "Метал",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Дрвена кутија со метална брава. Од кој материјал е телото?",
+      "OptionA": "Метал",
+      "OptionB": "Пластика",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Играчка со дрвено тело и гумени тркала. Од кој материјал е телото?",
+      "OptionA": "Гума",
+      "OptionB": "Метал",
+      "OptionC": "Пластика",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Очила со стаклени делови и пластична рамка. Од кој материјал е проѕирните стаклени делови?",
+      "OptionA": "Стакло",
+      "OptionB": "Дрво",
+      "OptionC": "Гума",
+      "OptionD": "Метал",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Чаша од стакло со гумена обвивка. Од кој материјал е телото?",
+      "OptionA": "Метал",
+      "OptionB": "Стакло",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Молив со дрвено тело и гумена гумичка. Од кој материјал е телото?",
+      "OptionA": "Метал",
+      "OptionB": "Пластика",
+      "OptionC": "Дрво",
+      "OptionD": "Гума",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    },
+    {
+      "Question": "Метален сад со дрвена рачка. Од кој материјал е рачката?",
+      "OptionA": "Гума",
+      "OptionB": "Метал",
+      "OptionC": "Пластика",
+      "OptionD": "Дрво",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "prirodni_2.pdf",
+        "page": 53
+      }
+    }
+  ]
+}
