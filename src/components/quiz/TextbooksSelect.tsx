@@ -121,9 +121,9 @@ const TextbooksSelect = ({ grade, onBack }: TextbooksSelectProps) => {
 
   return (
     <>
-      <div className="flex flex-col items-center justify-center min-h-screen px-4 py-8">
+      <div className="learning-page textbooks-page flex flex-col items-center justify-center min-h-screen px-4 py-8">
         <div className="w-full max-w-lg flex flex-col h-full">
-          <div className="text-center mb-10 opacity-0 animate-fade-up">
+          <div className="learning-heading text-center mb-10 opacity-0 animate-fade-up">
             <h1 className="text-4xl font-bold tracking-tight text-foreground mb-2 font-display">
               Учебници - {grade.label}
             </h1>
@@ -142,7 +142,7 @@ const TextbooksSelect = ({ grade, onBack }: TextbooksSelectProps) => {
             </p>
           </div>
 
-          <div className="flex flex-col gap-3 flex-1">
+          <div className="learning-list flex flex-col gap-3 flex-1">
             {textbooks.map((book, i) => (
               <a
                 key={book.id}
@@ -150,7 +150,7 @@ const TextbooksSelect = ({ grade, onBack }: TextbooksSelectProps) => {
                 onClick={(e) => handleBookClick(e, book)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-4 w-full rounded-xl border-2 border-border bg-card p-5 text-left transition-all duration-200 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-0.5 active:scale-[0.98] opacity-0 animate-fade-up cursor-pointer"
+                className="learning-card textbook-card group flex items-center gap-4 w-full rounded-xl border-2 border-border bg-card p-5 text-left transition-all duration-200 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-0.5 active:scale-[0.98] opacity-0 animate-fade-up cursor-pointer"
                 style={{ animationDelay: `${100 + i * 80}ms` }}
               >
                 <div
@@ -169,7 +169,7 @@ const TextbooksSelect = ({ grade, onBack }: TextbooksSelectProps) => {
           {/* Back Button */}
           <button
             onClick={onBack}
-            className="mt-8 inline-flex items-center justify-center gap-2 w-full rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-orange-500/20 transition-all duration-200 hover:bg-orange-600 hover:shadow-xl hover:shadow-orange-500/30 hover:-translate-y-0.5 active:scale-[0.97] opacity-0 animate-fade-up"
+            className="learning-action mt-8 inline-flex items-center justify-center gap-2 w-full rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-orange-500/20 transition-all duration-200 hover:bg-orange-600 hover:shadow-xl hover:shadow-orange-500/30 hover:-translate-y-0.5 active:scale-[0.97] opacity-0 animate-fade-up"
             style={{ animationDelay: `${100 + textbooks.length * 80}ms` }}
           >
             <ArrowLeft className="h-4 w-4" />

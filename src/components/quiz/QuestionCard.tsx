@@ -193,7 +193,7 @@ ${question.Question}
   }, [question.Question]);
 
   return (
-    <div className={`flex flex-col items-center justify-center min-h-screen px-4 py-8 ${firstGrade ? "first-grade-question" : ""}`}>
+    <div className={`quiz-page flex flex-col items-center justify-center min-h-screen px-4 py-8 ${firstGrade ? "first-grade-question" : ""}`}>
       {firstGrade && <>
         <audio ref={correctSound} src={`${import.meta.env.BASE_URL}audio/quiz/correct.wav`} preload="auto" data-feedback="correct" />
         <audio ref={incorrectSound} src={`${import.meta.env.BASE_URL}audio/quiz/incorrect.wav`} preload="auto" data-feedback="incorrect" />
