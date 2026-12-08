@@ -56,8 +56,8 @@ const About = () => {
               <h2 className="text-2xl font-bold text-foreground">Контакт</h2>
               <p className="text-foreground">
                 Ако имате прашања или предлози, контактирајте нас на:{" "}
-                <a href="mailto:contact@edu.ida.mk" className="text-primary hover:underline">
-                  contact@edu.ida.mk
+                <a href="mailto:edu.ida.mk@gmail.com" className="text-primary hover:underline">
+                  edu.ida.mk@gmail.com
                 </a>
               </p>
             </div>
