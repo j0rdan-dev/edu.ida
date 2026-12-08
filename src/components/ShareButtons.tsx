@@ -21,7 +21,7 @@ export default function ShareButtons({
   const linkClass = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2";
 
   return (
-    <div role="group" aria-label={label} className={`text-center ${className}`}>
+    <div role="group" aria-label={label} className={`share-buttons text-center ${className}`}>
       <p className="mb-3 text-sm font-semibold text-muted-foreground">{label}</p>
       <div className="flex flex-wrap justify-center gap-3">
         <a

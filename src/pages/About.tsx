@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 
 const About = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="about-page min-h-screen flex flex-col">
       <div className="flex-1">
         <div className="max-w-2xl mx-auto px-4 py-12">
           <Link

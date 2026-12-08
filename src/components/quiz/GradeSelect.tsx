@@ -4,9 +4,9 @@ import { Link } from "react-router-dom";
 
 const GradeSelect = () => {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen px-4 py-8">
+    <div className="learning-page grade-page flex flex-col items-center justify-center min-h-screen px-4 py-8">
       <div className="w-full max-w-lg">
-        <div className="text-center mb-10 opacity-0 animate-fade-up">
+        <div className="learning-heading text-center mb-10 opacity-0 animate-fade-up">
           <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10">
             <GraduationCap className="h-8 w-8 text-primary" />
           </div>
@@ -16,7 +16,7 @@ const GradeSelect = () => {
           <p className="text-muted-foreground font-medium tracking-wide">Учиме заедно со AI и интерактивни тестови.</p>
         </div>
 
-        <div className="flex flex-col gap-3">
+        <div className="learning-list flex flex-col gap-3">
           {grades.map((grade, i) => {
             const hasAiSupport = grade.id === "grade3" || grade.id === "grade4" || grade.id === "grade5";
             return (
@@ -26,7 +26,7 @@ const GradeSelect = () => {
               aria-disabled={!grade.enabled || undefined}
               tabIndex={!grade.enabled ? -1 : undefined}
               onClick={(event) => { if (!grade.enabled) event.preventDefault(); }}
-              className={`group relative flex items-center gap-4 w-full rounded-xl border-2 p-5 text-left transition-all duration-200 opacity-0 animate-fade-up ${
+              className={`learning-card grade-card group relative flex items-center gap-4 w-full rounded-xl border-2 p-5 text-left transition-all duration-200 opacity-0 animate-fade-up ${
                 !grade.enabled
                   ? "border-muted bg-muted/30 cursor-not-allowed opacity-50"
                   : "border-border bg-card hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-0.5 active:scale-[0.98]"
@@ -59,7 +59,7 @@ const GradeSelect = () => {
             href="https://math.srna.mk"
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-4 w-full rounded-xl border-2 border-violet-400 bg-violet-50 p-5 text-left transition-all duration-200 opacity-0 animate-fade-up hover:border-violet-500 hover:shadow-lg hover:shadow-violet-200 hover:-translate-y-0.5 active:scale-[0.98]"
+            className="learning-card external-card group flex items-center gap-4 w-full rounded-xl border-2 border-violet-400 bg-violet-50 p-5 text-left transition-all duration-200 opacity-0 animate-fade-up hover:border-violet-500 hover:shadow-lg hover:shadow-violet-200 hover:-translate-y-0.5 active:scale-[0.98]"
             style={{ animationDelay: `${100 + grades.length * 80}ms` }}
           >
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-violet-100 transition-transform duration-200 group-hover:scale-105">
