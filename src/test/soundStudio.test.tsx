@@ -8,7 +8,8 @@ import SoundStudio from "@/pages/SoundStudio";
 import EducationalGame from "@/pages/EducationalGame";
 import { SOUND_PATH, SOUND_PROGRESS_KEY, readSoundProgress, soundTopics } from "@/data/soundStudio";
 import { barrierModels, bottleFrequency, mediumModels, stringFrequency, transmittedLevel, waveformPath } from "@/data/soundModels";
-import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
+import { educationalGames, readCatalogGameProgress } from "@/data/educationalGames";
+import { gameSocialImagePath } from "@/lib/socialImages";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 
 beforeEach(()=>{localStorage.clear();vi.spyOn(window,"scrollTo").mockImplementation(()=>{});});
@@ -122,7 +123,7 @@ describe("sound studio activities and integration",()=>{
     expect(await screen.findByRole("button",{name:"Отвори го студиото"})).toBeVisible();
     const game=educationalGames.find(item=>item.id==="sound-studio")!;
     expect(getStaticPaths()).toContain(SOUND_PATH);expect(getIndexablePaths()).toContain(SOUND_PATH);
-    expect(getPageMetadata(SOUND_PATH).imagePath).toBe(gameImagePath(game));
+    expect(getPageMetadata(SOUND_PATH).imagePath).toBe(gameSocialImagePath(game));
     expect(readCatalogGameProgress(game)).toEqual({active:false,completed:false});
     localStorage.setItem(SOUND_PROGRESS_KEY,JSON.stringify({active:"hearing",completed:["hearing"]}));
     expect(readCatalogGameProgress(game)).toEqual({active:true,completed:false});

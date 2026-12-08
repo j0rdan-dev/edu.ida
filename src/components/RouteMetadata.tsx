@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { getPageMetadata, getStructuredData, SITE_NAME, SITE_ORIGIN } from "@/lib/seo";
+import { SOCIAL_IMAGE_HEIGHT, SOCIAL_IMAGE_TYPE, SOCIAL_IMAGE_WIDTH } from "@/lib/socialImages";
 
 function upsertMeta(attribute: "name" | "property", key: string, content: string) {
   let element = document.head.querySelector(`meta[${attribute}="${key}"]`);
@@ -40,6 +41,9 @@ const RouteMetadata = () => {
     upsertMeta("property", "og:title", metadata.title);
     upsertMeta("property", "og:description", metadata.description);
     upsertMeta("property", "og:image", imageUrl);
+    upsertMeta("property", "og:image:type", SOCIAL_IMAGE_TYPE);
+    upsertMeta("property", "og:image:width", String(SOCIAL_IMAGE_WIDTH));
+    upsertMeta("property", "og:image:height", String(SOCIAL_IMAGE_HEIGHT));
     upsertMeta("property", "og:image:alt", metadata.imageAlt);
     upsertMeta("name", "twitter:card", "summary_large_image");
     upsertMeta("name", "twitter:title", metadata.title);

@@ -9,6 +9,7 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
+    "generate:social": "node scripts/generate-social-images.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "check:games": "node scripts/check-game-viewport.mjs",

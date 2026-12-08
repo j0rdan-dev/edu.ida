@@ -1,11 +1,14 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { Link, MemoryRouter } from "react-router-dom";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import RouteMetadata from "@/components/RouteMetadata";
 import QuizApp from "@/components/quiz/QuizApp";
 import { grades } from "@/data/categories";
-import { educationalGames, gameImagePath } from "@/data/educationalGames";
+import { educationalGames } from "@/data/educationalGames";
 import { canonicalUrl, getIndexablePaths, getPageMetadata, getStaticPaths, getStructuredData, SITE_ORIGIN } from "@/lib/seo";
+import { gameSocialImagePath, socialImages, SOCIAL_IMAGE_HEIGHT, SOCIAL_IMAGE_WIDTH } from "@/lib/socialImages";
 
 const originalHead = document.head.innerHTML;
 const categoryPath = "/grade/grade3/subject/matematika-3/category/broevi-i-broenje-3/";
@@ -19,18 +22,19 @@ afterEach(() => {
 });
 
 describe("page SEO", () => {
-  it("uses the matching game cover for link previews on every game route", () => {
+  it("uses a matching raster social card for every game, including games with SVG catalog covers", () => {
     for (const game of educationalGames) {
       for (const path of [game.path, game.path.slice(0, -1), `${game.path}?utm_source=share#results`]) {
         const metadata = getPageMetadata(path);
-        expect(metadata.imagePath).toBe(gameImagePath(game));
+        expect(metadata.imagePath).toBe(gameSocialImagePath(game));
         expect(metadata.imageAlt).toContain(game.name);
       }
     }
   });
 
   it("updates both social preview images when navigating between games and home", () => {
-    const [first, second] = educationalGames;
+    const first = educationalGames[0];
+    const second = educationalGames.find(game => game.id === "puppet-theatre")!;
     render(
       <MemoryRouter initialEntries={[first.path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <RouteMetadata />
@@ -38,17 +42,53 @@ describe("page SEO", () => {
         <Link to="/">Home</Link>
       </MemoryRouter>,
     );
-    const expectPreviewImage = (path: string) => {
+    const expectPreviewImage = (route: string) => {
+      const metadata = getPageMetadata(route);
       for (const selector of ['meta[property="og:image"]', 'meta[name="twitter:image"]']) {
         expect(document.head.querySelectorAll(selector)).toHaveLength(1);
-        expect(document.head.querySelector(selector)).toHaveAttribute("content", `${SITE_ORIGIN}${path}`);
+        expect(document.head.querySelector(selector)).toHaveAttribute("content", `${SITE_ORIGIN}${metadata.imagePath}`);
+      }
+      expect(document.head.querySelector('meta[property="og:image:type"]')).toHaveAttribute("content", "image/png");
+      expect(document.head.querySelector('meta[property="og:image:width"]')).toHaveAttribute("content", "1200");
+      expect(document.head.querySelector('meta[property="og:image:height"]')).toHaveAttribute("content", "630");
+      for (const selector of ['meta[property="og:image:alt"]', 'meta[name="twitter:image:alt"]']) {
+        expect(document.head.querySelector(selector)).toHaveAttribute("content", metadata.imageAlt);
       }
     };
-    expectPreviewImage(`/images/games/${first.id}.jpg`);
+    expectPreviewImage(first.path);
     fireEvent.click(screen.getByText("Next game"));
-    expectPreviewImage(`/images/games/${second.id}.jpg`);
+    expectPreviewImage(second.path);
     fireEvent.click(screen.getByText("Home"));
-    expectPreviewImage("/og-home.png");
+    expectPreviewImage("/");
+  });
+
+  it("selects the new social artwork for each page type", () => {
+    const paths = [
+      ["/", socialImages.home],
+      ["/grade/grade1/", socialImages.home],
+      ["/about/", socialImages.about],
+      ["/games/", socialImages.games],
+      ["/games/mission-earth/", socialImages.games],
+      ["/grade/grade3/textbooks/", socialImages.textbooks],
+      ["/grade/grade3/subject/matematika-3/", socialImages.quiz],
+      [categoryPath, socialImages.quiz],
+      [quizPath, socialImages.quiz],
+      [quizPath.replace("quiz/", "results/"), socialImages.results],
+      ["/missing/", socialImages.default],
+    ];
+    for (const [path, image] of paths) expect(getPageMetadata(`${path}?utm_source=share`).imagePath).toBe(image);
+  });
+
+  it("has a real 1200 by 630 PNG for every static route and the fallback", () => {
+    const images = new Set([...getStaticPaths(), "/missing/"].map(path => getPageMetadata(path).imagePath));
+    for (const path of images) {
+      expect(path).toMatch(/^\/images\/social\/playful-v1\/.+\.png$/);
+      const png = readFileSync(join(process.cwd(), "public", path));
+      expect(png.subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
+      expect(png.readUInt32BE(16)).toBe(SOCIAL_IMAGE_WIDTH);
+      expect(png.readUInt32BE(20)).toBe(SOCIAL_IMAGE_HEIGHT);
+      expect(png.length).toBeLessThan(1_000_000);
+    }
   });
 
   it("describes every public catalog URL with grade, subject and topic keywords", () => {

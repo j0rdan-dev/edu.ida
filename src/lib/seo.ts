@@ -1,6 +1,7 @@
 import { grades, textbooksByGrade } from "../data/categories";
 import { EARTH_GAME_PATH } from "../data/earthExpedition";
-import { educationalGames, gameImagePath, GAMES_PATH } from "../data/educationalGames";
+import { educationalGames, GAMES_PATH } from "../data/educationalGames";
+import { gameSocialImagePath, socialImages } from "./socialImages";
 
 export const SITE_ORIGIN = "https://edu.ida.mk";
 export const SITE_NAME = "EDU.IDA";
@@ -50,8 +51,8 @@ export function getPageMetadata(pathname: string): PageMetadata {
     keywords: keywords(...BASE_KEYWORDS, "квизови на македонски", "математика", "македонски јазик", "природни науки", "општество", "прво одделение", "сликовни квизови", "второ одделение", "трето одделение", "четврто одделение", "петто одделение", "електронски учебници"),
     canonicalUrl: canonicalUrl(path),
     robots: INDEX,
-    imagePath: "/og-home.png",
-    imageAlt: "EDU.IDA — интерактивни образовни квизови за ученици",
+    imagePath: socialImages.home,
+    imageAlt: "EDU.IDA — квизови, игри и учебници за љубопитни деца",
     breadcrumbs: [homeCrumb],
   };
   const notFound = (): PageMetadata => ({
@@ -60,7 +61,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     description: "Страницата не постои. Посети ја EDU.IDA за образовни квизови, тестови и учебници за основно образование.",
     keywords: keywords(SITE_NAME, "образовни квизови", "страницата не е пронајдена"),
     robots: NO_INDEX,
-    imagePath: "/og-default.png",
+    imagePath: socialImages.default,
     breadcrumbs: [],
   });
 
@@ -70,6 +71,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     title: "Образовни игри за деца | Учење преку игра | EDU.IDA",
     description: "Образовни игри на македонски. Пребарувај по тема, избери предмет и одделение и вежбај со свое темпо.",
     keywords: keywords(...BASE_KEYWORDS, "образовни игри за деца", "учење преку игра", "игри по предмети", "интерактивни задачи"),
+    imagePath: socialImages.games,
     imageAlt: "EDU.IDA — образовни игри за деца",
     breadcrumbs: [homeCrumb, { name: "Игри", url: base.canonicalUrl }],
   };
@@ -79,7 +81,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     title: `${game.name} | ${game.shortTitle} | Образовна игра | EDU.IDA`,
     description: `${game.description} Образовна игра по ${game.subject.toLocaleLowerCase("mk")} за ${game.gradeLevels.join(" и ")} одделение${game.gradeLevels.includes(1) ? " со слики, звуци и слободна игра." : " со задачи и објаснувања."}`,
     keywords: keywords(...BASE_KEYWORDS, game.name, game.shortTitle, game.subject, "образовна игра за деца", ...game.gradeLevels.map(grade => `${grade} одделение`)),
-    imagePath: gameImagePath(game),
+    imagePath: gameSocialImagePath(game),
     imageAlt: `${game.name} — учење преку игра`,
     breadcrumbs: [homeCrumb, { name: "Игри", url: canonicalUrl(GAMES_PATH) }, { name: game.name, url: base.canonicalUrl }],
   };
@@ -89,6 +91,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     description: "Мисија: Земја сега има пет одделни образовни игри. Отвори ја страницата со игри и избери ја твојата следна авантура.",
     canonicalUrl: canonicalUrl(GAMES_PATH),
     keywords: keywords(...BASE_KEYWORDS, "мисија земја", "географска игра за деца", "физичко-географски карактеристики на Земјата", "континенти", "релјеф", "компас", "Земјини обвивки", "време и клима", "четврто одделение", "петто одделение"),
+    imagePath: socialImages.games,
     imageAlt: "Мисија: Земја — образовна истражувачка игра за деца",
     robots: NO_INDEX,
     breadcrumbs: [],
@@ -98,7 +101,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     title: "За EDU.IDA | Учење преку квизови за деца",
     description: "Запознај ја EDU.IDA, образовна платформа за ученици од основно образование. Нашата мисија е учење преку игра, интерактивни квизови и достапни учебници.",
     keywords: keywords(...BASE_KEYWORDS, "за EDU.IDA", "образовна платформа за деца", "интерактивно учење", "учење дома", "поддршка за родители"),
-    imagePath: "/og-about.png",
+    imagePath: socialImages.about,
     imageAlt: "За EDU.IDA и нашата образовна мисија",
     breadcrumbs: [homeCrumb, { name: "За нас", url: base.canonicalUrl }],
   };
@@ -134,7 +137,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     title: `Учебници за ${gradeLabel} | EDU.IDA`,
     description: `Електронски учебници за ${gradeLabel}: ${(textbooksByGrade[grade.id] || []).map(book => book.label.toLocaleLowerCase("mk").trim()).join(", ")}. Линкови до учебниците на МОН за учење и повторување.`,
     keywords: keywords(SITE_NAME, gradeLabel, `учебници за ${gradeLabel}`, "електронски учебници", "е-учебници", "МОН", "образовни материјали", ...(textbooksByGrade[grade.id] || []).map(book => book.label)),
-    imagePath: "/og-textbooks.png",
+    imagePath: socialImages.textbooks,
     imageAlt: `Електронски учебници за ${gradeLabel}`,
     breadcrumbs: [...gradeCrumbs, { name: "Учебници", url: base.canonicalUrl }],
   };
@@ -150,7 +153,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     description: `Вежбај ${subjectLabel} за ${gradeLabel} со интерактивни квизови и тестови. Избери тема, решавај прашања и провери го знаењето со преглед на одговорите.`,
     keywords: keywords(...gradeKeywords, subjectLabel, `${subjectLabel} за ${gradeLabel}`, `квиз по ${subjectLabel}`, ...subjectKeywords(subject.id)),
     canonicalUrl: canonicalUrl(subjectPath),
-    imagePath: "/og-quiz.png",
+    imagePath: socialImages.quiz,
     imageAlt: `${subject.label} — квизови за ${gradeLabel}`,
     breadcrumbs: [...gradeCrumbs, { name: subject.label, url: canonicalUrl(subjectPath) }],
   };
@@ -176,7 +179,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
     canonicalUrl: isResults ? base.canonicalUrl : categoryUrl,
     // Index the stable mode-selection page, not individual quiz attempts.
     robots: isModeSelection ? INDEX : NO_INDEX,
-    imagePath: isResults ? "/og-results.png" : "/og-quiz.png",
+    imagePath: isResults ? socialImages.results : socialImages.quiz,
     imageAlt: `${isResults ? "Резултати" : "Квиз"}: ${topic}`,
     breadcrumbs: isModeSelection ? [...subjectMeta.breadcrumbs, { name: topic, url: categoryUrl }] : [],
   };

@@ -6,7 +6,8 @@ import SparkActivity from "@/components/games/spark/SparkActivities";
 import EducationalGame from "@/pages/EducationalGame";
 import { SPARK_PATH, SPARK_PROGRESS_KEY, readSparkProgress, sparkTopics } from "@/data/sparkWorkshop";
 import { circuitStatus, magneticTrial, magnetInteraction, seriesCircuit } from "@/data/sparkModels";
-import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
+import { educationalGames, readCatalogGameProgress } from "@/data/educationalGames";
+import { gameSocialImagePath } from "@/lib/socialImages";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 
 beforeEach(()=>{localStorage.clear();vi.spyOn(window,"scrollTo").mockImplementation(()=>{});});
@@ -124,7 +125,7 @@ describe("spark workshop",()=>{
     render(<MemoryRouter initialEntries={[SPARK_PATH]}><Routes><Route path="/games/:slug/" element={<EducationalGame />} /></Routes></MemoryRouter>);
     expect(await screen.findByRole("button",{name:"Влези во работилницата"})).toBeVisible();
     const game=educationalGames.find(item=>item.id==="spark-workshop")!;
-    expect(getIndexablePaths()).toContain(SPARK_PATH);expect(getStaticPaths()).toContain(SPARK_PATH);expect(getPageMetadata(SPARK_PATH).imagePath).toBe(gameImagePath(game));
+    expect(getIndexablePaths()).toContain(SPARK_PATH);expect(getStaticPaths()).toContain(SPARK_PATH);expect(getPageMetadata(SPARK_PATH).imagePath).toBe(gameSocialImagePath(game));
     expect(readCatalogGameProgress(game)).toEqual({active:false,completed:false});
     localStorage.setItem(SPARK_PROGRESS_KEY,JSON.stringify({active:"poles",completed:["builder"]}));expect(readCatalogGameProgress(game)).toEqual({active:true,completed:false});
     localStorage.setItem(SPARK_PROGRESS_KEY,JSON.stringify({active:"compass",completed:sparkTopics.map(topic=>topic.id)}));expect(readCatalogGameProgress(game)).toEqual({active:false,completed:true});

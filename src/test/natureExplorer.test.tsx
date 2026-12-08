@@ -5,7 +5,8 @@ import NatureActivity from "@/components/games/nature/NatureActivities";
 import LivingWorld from "@/pages/LivingWorld";
 import EducationalGame from "@/pages/EducationalGame";
 import { NATURE_PATH, NATURE_PROGRESS_KEY, natureTopics, readNatureProgress } from "@/data/natureExplorer";
-import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
+import { educationalGames, readCatalogGameProgress } from "@/data/educationalGames";
+import { gameSocialImagePath } from "@/lib/socialImages";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 
 beforeEach(() => { localStorage.clear(); vi.spyOn(window, "scrollTo").mockImplementation(() => {}); });
@@ -132,7 +133,7 @@ describe("living world explorer", () => {
     const game = educationalGames.find(item => item.id === "living-world")!;
     expect(getIndexablePaths()).toContain(NATURE_PATH);
     expect(getStaticPaths()).toContain(NATURE_PATH);
-    expect(getPageMetadata(NATURE_PATH).imagePath).toBe(gameImagePath(game));
+    expect(getPageMetadata(NATURE_PATH).imagePath).toBe(gameSocialImagePath(game));
     expect(readCatalogGameProgress(game)).toEqual({ active: false, completed: false });
     localStorage.setItem(NATURE_PROGRESS_KEY, JSON.stringify({ active: "plant-groups", completed: natureTopics.map(topic => topic.id) }));
     expect(readCatalogGameProgress(game)).toEqual({ active: false, completed: true });
