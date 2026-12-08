@@ -25,7 +25,7 @@ const About = () => {
             <div className="space-y-4">
               <h2 className="text-2xl font-bold text-foreground">Наша мисија</h2>
               <p className="text-foreground leading-relaxed">
-                Нашата цел е да им помогнеме на учениците да учат преку интерактивни тестови. Со забавни и ангажирачки вежби, 
+                Нашата цел е да им помогнеме на учениците да учат преку интерактивни тестови. Со забавни и ангажирачки игри, 
                 ние веруваме дека учењето може да биде достапно и пријатно за сите.
               </p>
             </div>
@@ -35,7 +35,7 @@ const About = () => {
               <ul className="space-y-3 text-foreground">
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">✓</span>
-                  <span>Интерактивни квизови за различни предмети и нивоа на образование</span>
+                  <span>Интерактивни тестови за различни предмети и нивоа на образование</span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">✓</span>
@@ -47,7 +47,7 @@ const About = () => {
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">✓</span>
-                  <span>Користувачко-пријатен интерфејс за лесна навигација</span>
+                  <span>Корисничко пријатен интерфејс за лесна навигација</span>
                 </li>
               </ul>
             </div>
