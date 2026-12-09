@@ -6,7 +6,8 @@ import MatterLab from "@/pages/MatterLab";
 import EducationalGame from "@/pages/EducationalGame";
 import { MATTER_PATH, MATTER_PROGRESS_KEY, matterTopics, readMatterProgress } from "@/data/matterLab";
 import { PARTICLE_COUNT, evaporationRemaining, particlePositions, waterHeatingState, waterStateAtTemperature } from "@/data/matterModels";
-import { educationalGames, gameImagePath, readCatalogGameProgress } from "@/data/educationalGames";
+import { educationalGames, readCatalogGameProgress } from "@/data/educationalGames";
+import { gameSocialImagePath } from "@/lib/socialImages";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 
 beforeEach(() => { localStorage.clear(); vi.spyOn(window, "scrollTo").mockImplementation(() => {}); });
@@ -159,7 +160,7 @@ describe("matter laboratory", () => {
     const game = educationalGames.find(item => item.id === "matter-lab")!;
     expect(getIndexablePaths()).toContain(MATTER_PATH);
     expect(getStaticPaths()).toContain(MATTER_PATH);
-    expect(getPageMetadata(MATTER_PATH).imagePath).toBe(gameImagePath(game));
+    expect(getPageMetadata(MATTER_PATH).imagePath).toBe(gameSocialImagePath(game));
     expect(readCatalogGameProgress(game)).toEqual({active:false,completed:false});
     localStorage.setItem(MATTER_PROGRESS_KEY,JSON.stringify({completed:["melting"],active:"particles"}));
     expect(readCatalogGameProgress(game)).toEqual({active:true,completed:false});

@@ -1,5 +1,6 @@
 import { createServer, type Plugin } from "vite";
 import type { PageMetadata } from "../src/lib/seo";
+import { SOCIAL_IMAGE_HEIGHT, SOCIAL_IMAGE_TYPE, SOCIAL_IMAGE_WIDTH } from "../src/lib/socialImages";
 
 const SEO_BLOCK = /<!-- seo:start -->[\s\S]*?<!-- seo:end -->/;
 
@@ -25,6 +26,9 @@ function renderHead(metadata: PageMetadata, structuredData: unknown) {
     meta("property", "og:title", metadata.title),
     meta("property", "og:description", metadata.description),
     meta("property", "og:image", imageUrl),
+    meta("property", "og:image:type", SOCIAL_IMAGE_TYPE),
+    meta("property", "og:image:width", String(SOCIAL_IMAGE_WIDTH)),
+    meta("property", "og:image:height", String(SOCIAL_IMAGE_HEIGHT)),
     meta("property", "og:image:alt", metadata.imageAlt),
     meta("name", "twitter:card", "summary_large_image"),
     meta("name", "twitter:title", metadata.title),
