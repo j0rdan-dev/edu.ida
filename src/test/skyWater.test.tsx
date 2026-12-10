@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import SkyWater from "@/pages/SkyWater";
 import EducationalGame from "@/pages/EducationalGame";
@@ -11,30 +11,53 @@ import { gameSocialImagePath } from "@/lib/socialImages";
 
 beforeEach(()=>{localStorage.clear();vi.spyOn(window,"scrollTo").mockImplementation(()=>{});});
 afterEach(()=>{cleanup();vi.restoreAllMocks();});
-const click=(name:string|RegExp)=>fireEvent.click(screen.getByRole("button",{name}));
-const groupClick=(group:string,name:string)=>fireEvent.click(within(screen.getByRole("group",{name:group})).getByRole("button",{name}));
+function choose(scope:Pick<typeof screen,"queryByRole"|"getByRole">,name:string|RegExp) {
+  const button=scope.queryByRole("button",{name});
+  if(button)return fireEvent.click(button);
+  const option=scope.getByRole("option",{name}) as HTMLOptionElement;
+  fireEvent.change(option.closest("select")!,{target:{value:option.value}});
+}
+const click=(name:string|RegExp)=>choose(screen,name);
+const groupClick=(group:string,name:string)=>choose(within(screen.getByRole("group",{name:group})),name);
 const slider=(name:string,value:number)=>fireEvent.change(screen.getByRole("slider",{name}),{target:{value:String(value)}});
 const record=()=>screen.getByRole("button",{name:"Зачувај откритие"});
+const jump=(id:string)=>fireEvent.change(screen.getByRole("combobox",{name:"Скокни во друг свет"}),{target:{value:id}});
+function explain(assert:(dialog:ReturnType<typeof within>)=>void) {
+  click("Објасни ми");assert(within(screen.getByRole("dialog",{name:"Што се случува во моделот?"})));click("Затвори");
+}
 
 describe("sky and water expedition",()=>{
-  it("opens all thirteen worlds and permits next/previous before earning anything",()=>{
+  it("opens all fourteen worlds and permits next/previous before earning anything",()=>{
     const view=render(<MemoryRouter><SkyWater/></MemoryRouter>);
     const cards=view.container.querySelectorAll<HTMLButtonElement>(".sw-topic-card");
-    expect(cards).toHaveLength(13);fireEvent.click(cards[12]);
+    expect(cards).toHaveLength(14);fireEvent.click(cards[13]);
     expect(screen.getByRole("heading",{level:1,name:"Светот на една карта"})).toHaveFocus();
     expect(record()).toBeDisabled();click("Претходен свет");
     expect(screen.getByRole("heading",{level:1,name:"Огледала на копното"})).toHaveFocus();
-    for(const topic of skyWaterTopics){fireEvent.change(screen.getByRole("combobox"),{target:{value:topic.id}});expect(screen.getByRole("heading",{level:1,name:topic.title})).toBeVisible();}
+    for(const topic of skyWaterTopics){jump(topic.id);expect(screen.getByRole("heading",{level:1,name:topic.title})).toBeVisible();}
     expect(readSkyWaterProgress().completed).toEqual([]);expect(screen.getByRole("button",{name:"Претходен свет"})).toBeEnabled();
   },20000);
 
-  it("shows the dry-air proportions, five thermal layers and ozone inspection",()=>{
-    const view=render(<SkyActivity topic="atmosphere" onDiscover={vi.fn()}/>);
+  it("explores dry-air proportions independently of atmospheric layers",()=>{
+    const earned=vi.fn(),view=render(<SkyActivity topic="atmosphere" onDiscover={earned}/>);
+    expect(view.container.querySelectorAll("[data-air-particle='nitrogen']")).toHaveLength(78);
+    expect(view.container.querySelectorAll("[data-air-particle='oxygen']")).toHaveLength(21);
+    expect(view.container.querySelectorAll("[data-air-particle='other']")).toHaveLength(1);
+    expect(screen.queryByRole("slider",{name:"Лет на истражувачката капсула"})).not.toBeInTheDocument();
+    expect(record()).toBeDisabled();
     for(const gas of ["Азот · 78%","Кислород · 21%","Други гасови · 1%"])click(gas);
+    expect(record()).toBeEnabled();fireEvent.click(record());expect(earned).toHaveBeenCalledTimes(1);
+    explain(dialog=>expect(dialog.getByText(/водната пареа има променлив удел/i)).toBeVisible());
+  });
+
+  it("visits five atmospheric layers and inspects ozone without gas tasks",()=>{
+    const earned=vi.fn();render(<SkyActivity topic="atmosphere-layers" onDiscover={earned}/>);
+    expect(screen.queryByRole("group",{name:"Гасови во сув воздух"})).not.toBeInTheDocument();
     for(const layer of atmosphereLayers)groupClick("Слоеви на атмосферата",layer.name);
     expect(record()).toBeDisabled();click("Вклучи озонска заштита");expect(record()).toBeEnabled();
-    expect(screen.getByText(/Височините и капсулата се шематски/)).toBeVisible();
-    expect(view.container.querySelectorAll("svg circle").length).toBeGreaterThanOrEqual(100);
+    expect(screen.getByRole("img",{name:/Вклучена озонска заштита/})).toBeVisible();
+    explain(dialog=>expect(dialog.getByText(/Височините и капсулата се шематски/)).toBeVisible());
+    fireEvent.click(record());expect(earned).toHaveBeenCalledTimes(1);
   });
 
   it("decreases pressure with altitude and gives saturated humidity for equal bulbs",()=>{
@@ -48,7 +71,7 @@ describe("sky and water expedition",()=>{
     slider("Температура на воздухот",-5);expect(screen.getByRole("img",{name:"Термометар: -5 Целзиусови степени"})).toBeVisible();
     click("Барометар");slider("Надморска височина",3000);
     expect(screen.getByRole("img",{name:new RegExp(`Барометар на 3000 m: ${pressureAtAltitude(3000)} Pa`)})).toBeVisible();
-    click("Психрометар");slider("Влажен термометар",20);expect(screen.getByText(/воздухот во моделот е заситен/)).toBeVisible();
+    click("Психрометар");slider("Влажен термометар",20);explain(dialog=>expect(dialog.getByText(/воздухот во моделот е заситен/)).toBeVisible());
     click("Глобално затоплување");slider("Зголемување на гасовите што задржуваат топлина",80);expect(record()).toBeEnabled();
   });
 
@@ -58,7 +81,7 @@ describe("sky and water expedition",()=>{
     click("Ноќ · копнен ветер");expect(screen.getByRole("img",{name:/Ноќен копнен ветер/})).toBeVisible();
     expect(view.container.querySelector("[data-wind-path]")!.getAttribute("d")).not.toBe(before);
     click("Ветроказ и правец");for(const name of ["Северен ветер","Источен ветер","Јужен ветер","Западен ветер"])click(name);
-    expect(screen.getByText(/Западниот ветер дува од запад кон исток/)).toBeVisible();expect(record()).toBeEnabled();
+    explain(dialog=>expect(dialog.getByText(/Западниот ветер дува од запад кон исток/)).toBeVisible());expect(record()).toBeEnabled();
     slider("Јачина на ветерот во моделот",0);expect(screen.getByText("Без ветер")).toBeVisible();
   });
 
@@ -68,7 +91,7 @@ describe("sky and water expedition",()=>{
     slider("Ладење на влажниот воздух",80);click("Собери 5 mm дожд");click("Собери 5 mm дожд");
     expect(screen.getByRole("img",{name:/дождомер 10 mm/})).toBeVisible();
     for(const name of ["Снег","Град","Магла"]){click(name);slider("Ладење на влажниот воздух",80);}
-    expect(record()).toBeEnabled();expect(screen.getByText(/ситните капки создаваат магла/)).toBeVisible();
+    expect(record()).toBeEnabled();explain(dialog=>expect(dialog.getByText(/ситните капки создаваат магла/)).toBeVisible());
     expect(screen.getByRole("button",{name:"Собери 5 mm дожд"})).toBeDisabled();
   });
 
@@ -78,7 +101,7 @@ describe("sky and water expedition",()=>{
     expect(screen.getByText("11.0 °C")).toBeVisible();click("Планинска препрека");
     const before=view.container.querySelector(".sw-scene")!.innerHTML;click("Без планинска препрека");
     expect(view.container.querySelector(".sw-scene")!.innerHTML).not.toBe(before);expect(record()).toBeEnabled();
-    expect(screen.getByRole("heading",{name:"Клима"})).toBeVisible();
+    explain(dialog=>expect(dialog.getByRole("heading",{name:"Клима"})).toBeVisible());
   });
 
   it("classifies both hemispheres and correctly handles tropical and polar boundaries",()=>{
@@ -87,7 +110,7 @@ describe("sky and water expedition",()=>{
     expect(heatBeltAt(66.5)).toBe("north-cold");expect(heatBeltAt(-66.5)).toBe("south-cold");
     render(<SkyActivity topic="belts" onDiscover={vi.fn()}/>);
     for(const belt of heatBelts)click(belt.name);expect(record()).toBeEnabled();
-    expect(screen.getByText(/исто така има сезонски промени/)).toBeVisible();
+    explain(dialog=>expect(dialog.getByText(/исто така има сезонски промени/)).toBeVisible());
   });
 
   it("links all seven living landscapes to their plants, animals and climate",()=>{
@@ -98,7 +121,7 @@ describe("sky and water expedition",()=>{
     expect(view.container.querySelector(".sw-scene")!.innerHTML).not.toBe(before);
     click("Савана");const wet=view.container.querySelector(".sw-scene")!.innerHTML;click("Сува сезона");
     expect(view.container.querySelector(".sw-scene")!.innerHTML).not.toBe(wet);
-    click("Пустина");expect(screen.getByText(/Има и студени пустини/)).toBeVisible();
+    click("Пустина");explain(dialog=>expect(dialog.getByText(/Има и студени пустини/)).toBeVisible());
   });
 
   it("shows five connected oceans and a 71/29 surface comparison",()=>{
@@ -123,8 +146,9 @@ describe("sky and water expedition",()=>{
   it("changes groundwater recharge, reaches the aquifer and illustrates the water cycle",()=>{
     render(<SkyActivity topic="groundwater" onDiscover={vi.fn()}/>);
     slider("Дожд над пределот",80);slider("Длабочина на бунарот во моделот",170);
-    expect(screen.getByText(/Бунарот допира до заситениот слој/)).toBeVisible();
+    explain(dialog=>expect(dialog.getByText(/Бунарот допира до заситениот слој/)).toBeVisible());
     click("Глина · послабо процедување");expect(record()).toBeEnabled();
+    click("Кружно движење");expect(screen.queryByRole("slider",{name:"Дожд над пределот"})).not.toBeInTheDocument();
     click("Испарување");expect(screen.getByRole("img",{name:/Кружно движење на водата, фаза: испарување/})).toBeVisible();
     click("Кондензација");expect(screen.getByRole("img",{name:/Кружно движење на водата, фаза: кондензација/})).toBeVisible();
     click("Процедување и враќање");expect(screen.getByRole("img",{name:/Подземна вода во пори/})).toBeVisible();
@@ -133,9 +157,9 @@ describe("sky and water expedition",()=>{
   it("keeps river network and basin distinct and follows water underground",()=>{
     render(<SkyActivity topic="rivers" onDiscover={vi.fn()}/>);
     for(const name of ["Извор","Речен тек и корито","Влив","Притока","Речна мрежа"])groupClick("Делови на речната мрежа",name);
-    click("Обои го речниот слив");expect(screen.getByText(/Не е исто што и самите водни текови/)).toBeVisible();
+    click("Обои го речниот слив");explain(dialog=>expect(dialog.getByText(/Не е исто што и самите водни текови/)).toBeVisible());
     for(const name of ["Меандри","Водопад","Понорница"])groupClick("Патување по реката",name);
-    expect(record()).toBeEnabled();expect(screen.getByText(/Водата не исчезнува: продолжува/)).toBeVisible();
+    expect(record()).toBeEnabled();explain(dialog=>expect(dialog.getByText(/Водата не исчезнува: продолжува/)).toBeVisible());
   });
 
   it("conserves the lake balance within capacity and avoids inaccurate lake superlatives",()=>{
@@ -147,21 +171,21 @@ describe("sky and water expedition",()=>{
     slider("Дотек",0);slider("Истек",12);slider("Испарување",6);
     for(let i=0;i<10;i++)click("Набљудувај следен ден");expect(screen.getByText("0 / 100")).toBeVisible();
     click("Посети познати езера");for(const name of ["Касписко Езеро","Бајкалско Езеро","Титикака"])click(name);
-    expect(record()).toBeEnabled();expect(screen.getByText(/Титикака не е највисокото езеро/)).toBeVisible();
+    expect(record()).toBeEnabled();explain(dialog=>expect(dialog.getByText(/Титикака не е највисокото езеро/)).toBeVisible());
   });
 
   it("allows retries and free category changes in the optional map review",()=>{
-    const earned=vi.fn();render(<SkyActivity topic="panorama" onDiscover={earned}/>);
-    click("1 · Азија");expect(screen.getByRole("status")).toHaveTextContent(/Разгледај ја картата/);expect(earned).not.toHaveBeenCalled();
+    const earned=vi.fn(),view=render(<SkyActivity topic="panorama" onDiscover={earned}/>);
+    click("1 · Азија");expect(view.container.querySelector(".sw-answer")).toHaveTextContent(/Разгледај ја картата/);expect(earned).not.toHaveBeenCalled();
     click("2 · Африка");groupClick("Што ќе истражуваш на картата?","Океани");click("A · Тихи Океан");
-    groupClick("Што ќе истражуваш на картата?","Замислени линии");click("Екватор");expect(record()).toBeEnabled();
+    groupClick("Што ќе истражуваш на картата?","Линии");click("Екватор");expect(record()).toBeEnabled();
     fireEvent.click(record());expect(earned).toHaveBeenCalledTimes(1);
   });
 
   it("saves discoveries independently and restores the last world after a retry",()=>{
     localStorage.setItem("edu-ida-continent-explorer-v1","independent");
     const view=render(<MemoryRouter><SkyWater/></MemoryRouter>);click("Ајде на експедиција!");
-    fireEvent.change(screen.getByRole("combobox"),{target:{value:"belts"}});
+    jump("belts");
     for(const belt of heatBelts)click(belt.name);fireEvent.click(record());fireEvent.click(record());
     expect(readSkyWaterProgress().completed).toEqual(["belts"]);click("Од почеток");expect(record()).toBeDisabled();
     expect(localStorage.getItem("edu-ida-continent-explorer-v1")).toBe("independent");view.unmount();
@@ -171,12 +195,34 @@ describe("sky and water expedition",()=>{
 
   it("validates stored progress and stays playable without storage",()=>{
     localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify({completed:["wind","wind",null,4,"unknown","lakes"],active:"wrong"}));
-    expect(readSkyWaterProgress()).toEqual({completed:["wind","lakes"],active:null});
+    expect(readSkyWaterProgress()).toEqual({version:2,completed:["wind","lakes"],active:null});
     localStorage.setItem(SKY_WATER_PROGRESS_KEY,"{");expect(readSkyWaterProgress().completed).toEqual([]);
     vi.spyOn(Storage.prototype,"getItem").mockImplementation(()=>{throw Error("blocked");});
     vi.spyOn(Storage.prototype,"setItem").mockImplementation(()=>{throw Error("blocked");});
     render(<MemoryRouter><SkyWater/></MemoryRouter>);expect(screen.getByText(/Зачувувањето не е достапно/)).toBeVisible();
-    click("Ајде на експедиција!");click("Следен свет");expect(screen.getByRole("heading",{level:1,name:"Метео-работилница"})).toBeVisible();
+    click("Ајде на експедиција!");click("Следен свет");expect(screen.getByRole("heading",{level:1,name:"По слоевите на небото"})).toBeVisible();
+  });
+
+  it("migrates the original combined discovery once while keeping new gas discoveries independent",()=>{
+    localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify({completed:["atmosphere","wind"],active:"atmosphere"}));
+    const migrated=readSkyWaterProgress();
+    expect(migrated).toEqual({version:2,completed:["atmosphere","wind","atmosphere-layers"],active:"atmosphere"});
+    localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify(migrated));expect(readSkyWaterProgress()).toEqual(migrated);
+    localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify({version:2,completed:["atmosphere"],active:"atmosphere"}));
+    expect(readSkyWaterProgress().completed).toEqual(["atmosphere"]);
+  });
+
+  it("opens optional reading without resetting the experiment or saving a discovery",async()=>{
+    const earned=vi.fn();render(<SkyActivity topic="lakes" onDiscover={earned}/>);
+    click("Набљудувај следен ден");expect(screen.getByText("58 / 100")).toBeVisible();slider("Дотек",12);
+    const trigger=screen.getByRole("button",{name:"Објасни ми"});fireEvent.click(trigger);
+    const dialog=screen.getByRole("dialog",{name:"Што се случува во моделот?"});
+    expect(within(dialog).getByText(/Пристигнува повеќе вода отколку што заминува/)).toBeVisible();
+    expect(screen.queryByRole("slider",{name:"Дотек"})).not.toBeInTheDocument();
+    click("Затвори");await waitFor(()=>expect(trigger).toHaveFocus());
+    expect(screen.getByRole("slider",{name:"Дотек"})).toHaveValue("12");
+    expect(screen.getByText("58 / 100")).toBeVisible();click("Набљудувај следен ден");
+    expect(screen.getByText("65 / 100")).toBeVisible();expect(earned).not.toHaveBeenCalled();
   });
 
   it("honors reduced motion and provides a focusable enlarged scene",()=>{

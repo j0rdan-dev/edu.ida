@@ -1,5 +1,5 @@
 // Start npm run dev first. Uses installed Chrome; all model interactions work without animation.
-import { chromium } from "@playwright/test";
+import { chromium, expect } from "@playwright/test";
 import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
@@ -7,72 +7,159 @@ import { tmpdir } from "node:os";
 
 const base=process.env.SKY_WATER_TEST_URL||"http://127.0.0.1:8080";
 const output=process.env.SKY_WATER_SCREENSHOT_DIR||join(tmpdir(),"edu-ida-sky-water-previews");
+const storageKey="edu-ida-sky-water-v1";
+const ids=["atmosphere","atmosphere-layers","instruments","wind","clouds","climate","belts","biomes","oceans","sea-motion","groundwater","rivers","lakes","panorama"];
 await mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||"chrome"});
 try {
   const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:"no-preference"});
-  const errors=[],failed=[];
+  const errors=[],failed=[],layouts=[];
   page.on("pageerror",error=>errors.push(error.message));
   page.on("response",response=>{if(response.url().startsWith(base)&&response.status()>=400)failed.push(`${response.status()} ${response.url()}`);});
-  const ids=["atmosphere","instruments","wind","clouds","climate","belts","biomes","oceans","sea-motion","groundwater","rivers","lakes","panorama"];
-  const titles=["Воздушниот океан","Метео-работилница","Фабрика за ветер","Патувањето на облачето","Зошто тука е постудено?","Пет појаси, една Земја","Кој живее во овој предел?","Синиот дел на планетата","Морето никогаш не мирува","Тајната под нашите нозе","Следи ја реката","Огледала на копното","Светот на една карта"];
-  const click=name=>page.getByRole("button",{name,exact:typeof name==="string"}).click();
-  const choice=(group,name)=>page.getByRole("group",{name:group,exact:true}).getByRole("button",{name,exact:true}).click();
-  const slider=(name,value)=>page.getByRole("slider",{name,exact:true}).fill(String(value));
-  const record=async()=>{assert.equal(await page.getByRole("button",{name:"Зачувај откритие"}).isEnabled(),true);await click("Зачувај откритие");await page.locator(".sw-earned").waitFor();};
-  async function open(index){await page.locator("#sw-topic-select").selectOption(ids[index]);await page.getByRole("heading",{level:1,name:titles[index],exact:true}).waitFor();}
-  async function fit(context){
-    const layout=await page.evaluate(()=>({width:innerWidth,doc:document.documentElement.scrollWidth,small:[...document.querySelectorAll(".sky-water button,.sky-water select,.sky-water input")].filter(el=>el.getClientRects().length).map(el=>({name:el.textContent||el.getAttribute("aria-label"),width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height})).filter(el=>el.width<43.9||el.height<43.9)}));
-    assert.ok(layout.doc<=layout.width+1,`${context}: horizontal overflow ${JSON.stringify(layout)}`);assert.deepEqual(layout.small,[],`${context}: small controls`);
+
+  // Dense choice groups use native selects. Exercise either rendering.
+  async function activate(scope,name){
+    const buttons=scope.getByRole("button",{name,exact:typeof name==="string"});
+    for(const button of await buttons.all())if(await button.isVisible()){await button.click();return;}
+    for(const select of await scope.locator("select:visible").all()){
+      const options=await select.locator("option").evaluateAll(items=>items.map(item=>({value:item.value,label:item.label})));
+      const option=options.find(item=>typeof name==="string"?item.label===name:name.test(item.label));
+      if(option){await select.selectOption(option.value);return;}
+    }
+    assert.fail(`No visible button or select option named ${String(name)}`);
   }
-  await page.goto(`${base}/games/sky-water/`);await page.getByRole("heading",{level:1,name:"Од облак до океан.",exact:true}).waitFor();
+  const click=name=>activate(page,name);
+  const choice=(group,name)=>activate(page.getByRole("group",{name:group,exact:true}),name);
+  const slider=(name,value)=>page.getByRole("slider",{name,exact:true}).fill(String(value));
+  const record=async()=>{
+    const topic=await page.locator("#sw-topic-select").inputValue();
+    assert.equal(await page.getByRole("button",{name:"Зачувај откритие",exact:true}).isEnabled(),true);
+    await click("Зачувај откритие");
+    await page.waitForFunction(({storageKey,topic})=>JSON.parse(localStorage.getItem(storageKey)).completed.includes(topic),{storageKey,topic});
+  };
+  async function open(topic){
+    await page.locator("#sw-topic-select").selectOption(topic);
+    await page.waitForFunction(topic=>document.querySelector("#sw-topic-select")?.value===topic,topic);
+    await page.getByRole("heading",{level:1}).waitFor();
+  }
+  async function fit(context,{vertical=true}={}){
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    const layout=await page.evaluate(()=>{
+      const scene=document.querySelector(".sw-lab .sw-visual-viewport")?.getBoundingClientRect();
+      const pagination=document.querySelector(".sw-pagination")?.getBoundingClientRect();
+      return {
+        width:innerWidth,height:innerHeight,docWidth:document.documentElement.scrollWidth,docHeight:document.documentElement.scrollHeight,
+        scene:scene?{top:scene.top,bottom:scene.bottom,height:scene.height}:null,
+        pagination:pagination?{top:pagination.top,bottom:pagination.bottom}:null,
+        controls:[...document.querySelectorAll(".sw-lab button,.sw-lab select,.sw-lab input")]
+          .filter(el=>el.getClientRects().length)
+          .map(el=>({name:el.getAttribute("aria-label")||el.textContent,top:el.getBoundingClientRect().top,bottom:el.getBoundingClientRect().bottom})),
+        small:[...document.querySelectorAll(".sky-water button,.sky-water select,.sky-water input")]
+          .filter(el=>el.getClientRects().length)
+          .map(el=>({name:el.textContent||el.getAttribute("aria-label"),width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height}))
+          .filter(el=>el.width<43.9||el.height<43.9),
+      };
+    });
+    assert.ok(layout.docWidth<=layout.width+1,`${context}: horizontal overflow ${JSON.stringify(layout)}`);
+    assert.deepEqual(layout.small,[],`${context}: small controls`);
+    if(vertical){
+      const allowance=layout.width<=320||layout.height<=420?100:16;
+      layouts.push({context,overflow:Math.max(0,layout.docHeight-layout.height)});
+      assert.ok(layout.docHeight<=layout.height+allowance,`${context}: exceeds vertical budget of ${allowance}px: ${JSON.stringify(layout)}`);
+      assert.ok(layout.scene&&layout.scene.height>=120,`${context}: model is too small or missing: ${JSON.stringify(layout)}`);
+      assert.ok(layout.scene.top<=Math.min(220,layout.height*.36),`${context}: model starts too far below the top: ${JSON.stringify(layout)}`);
+      assert.ok(layout.scene.bottom<=layout.height-40,`${context}: complete model is outside first viewport: ${JSON.stringify(layout)}`);
+      assert.ok(layout.pagination&&layout.pagination.bottom<=layout.height+1,`${context}: navigation requires scrolling: ${JSON.stringify(layout)}`);
+      assert.deepEqual(layout.controls.filter(control=>control.top<0||control.bottom>layout.height+allowance),[],`${context}: model controls are clipped or outside vertical budget`);
+    }
+  }
+
+  await page.goto(`${base}/games/sky-water/`);
+  await page.getByRole("heading",{level:1,name:"Од облак до океан.",exact:true}).waitFor();
   await page.waitForFunction(()=>Number(document.querySelector("[data-scene-time]")?.getAttribute("data-scene-time"))>.15);
   await click("Пауза на анимации");const paused=await page.locator("[data-scene-time]").getAttribute("data-scene-time");
   await page.waitForTimeout(250);assert.equal(await page.locator("[data-scene-time]").getAttribute("data-scene-time"),paused);
   await page.screenshot({path:join(output,"overview-desktop.png"),fullPage:true});
-  await page.locator(".sw-topic-card").nth(12).click();
-  for(let i=12;i>=0;i--)await open(i);
-  assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem("edu-ida-sky-water-v1")).completed),[]);
+  assert.equal(await page.locator(".sw-topic-card").count(),ids.length);
+  await page.locator(".sw-topic-card").last().click();
+  for(const topic of [...ids].reverse())await open(topic);
+  assert.deepEqual(await page.evaluate(storageKey=>JSON.parse(localStorage.getItem(storageKey)).completed,storageKey),[]);
 
   for(const name of ["Азот · 78%","Кислород · 21%","Други гасови · 1%"])await click(name);
+  await record();
+  await open("atmosphere-layers");
   for(const name of ["Тропосфера","Стратосфера","Мезосфера","Термосфера","Егзосфера"])await choice("Слоеви на атмосферата",name);
   await click("Вклучи озонска заштита");await record();
-  await open(1);await slider("Температура на воздухот",-5);await click("Барометар");await slider("Надморска височина",3000);await click("Психрометар");await slider("Влажен термометар",20);await click("Глобално затоплување");await slider("Зголемување на гасовите што задржуваат топлина",80);await record();
-  await open(2);await click("Ноќ · копнен ветер");await click("Ветроказ и правец");for(const name of ["Северен ветер","Источен ветер","Јужен ветер","Западен ветер"])await click(name);await record();
-  await open(3);await slider("Ладење на влажниот воздух",80);await click("Собери 5 mm дожд");for(const name of ["Снег","Град","Магла"]){await click(name);await slider("Ладење на влажниот воздух",80);}await record();
+  await open("instruments");await slider("Температура на воздухот",-5);await click("Барометар");await slider("Надморска височина",3000);await click("Психрометар");await slider("Влажен термометар",20);await click("Глобално затоплување");await slider("Зголемување на гасовите што задржуваат топлина",80);await record();
+  await open("wind");await click("Ноќ · копнен ветер");await click("Ветроказ и правец");for(const name of ["Северен ветер","Источен ветер","Јужен ветер","Западен ветер"])await click(name);await record();
+  await open("clouds");await slider("Ладење на влажниот воздух",80);await click("Собери 5 mm дожд");for(const name of ["Снег","Град","Магла"]){await click(name);await slider("Ладење на влажниот воздух",80);}await record();
   await click("Град");await slider("Ладење на влажниот воздух",80);await page.screenshot({path:join(output,"hail-desktop.png"),fullPage:true});
-  await open(4);await slider("Географска ширина",70);await click("Надморска височина");await slider("Искачи ја капката",2000);await click("Планинска препрека");await click("Без планинска препрека");await record();
-  await open(5);for(const name of ["Северен студен","Северен умерен","Жежок","Јужен умерен","Јужен студен"])await click(name);await record();
-  await open(6);for(const name of ["Дождовна шума","Савана","Степа","Пустина","Листопадна шума","Тајга","Тундра"])await click(name);await click("Истражи растенија");await click("Пронајди животно");await record();
+  await open("climate");await slider("Географска ширина",70);await click("Надморска височина");await slider("Искачи ја капката",2000);await click("Планинска препрека");await click("Без планинска препрека");await record();
+  await open("belts");for(const name of ["Северен студен","Северен умерен","Жежок","Јужен умерен","Јужен студен"])await click(name);await record();
+  await open("biomes");for(const name of ["Дождовна шума","Савана","Степа","Пустина","Листопадна шума","Тајга","Тундра"])await click(name);await click("Истражи растенија");await click("Пронајди животно");await record();
   await click("Савана");await click("Сува сезона");await page.screenshot({path:join(output,"savanna-desktop.png"),fullPage:true});
-  await open(7);for(const name of ["A · Тихи Океан","B · Атлантски Океан","C · Индиски Океан","D · Јужен Океан","E · Северен Леден Океан"])await click(name);await click("Колку е вода, а колку копно?");await click("Копно · 29 полиња");await record();
-  await open(8);await slider("Ветер над морето",80);await click("Продолжи анимации");
+  await open("oceans");for(const name of ["A · Тихи Океан","B · Атлантски Океан","C · Индиски Океан","D · Јужен Океан","E · Северен Леден Океан"])await click(name);await click("Колку е вода, а колку копно?");await click("Копно · 29 полиња");await record();
+  await open("sea-motion");await slider("Ветер над морето",80);await click("Продолжи анимации");
   const parcel=page.locator("[data-water-parcel='oscillating']");const before=await parcel.getAttribute("transform");await page.waitForTimeout(300);assert.notEqual(await parcel.getAttribute("transform"),before);
   const coordinates=(await parcel.getAttribute("transform")).match(/translate\(([-\d.]+) ([-\d.]+)\)/).slice(1).map(Number);assert.ok(Math.abs(coordinates[0]-330)<9);assert.ok(Math.abs(coordinates[1]-220)<=24.1);
   await click("Пауза на анимации");const still=await parcel.getAttribute("transform");await page.waitForTimeout(180);assert.equal(await parcel.getAttribute("transform"),still);
   await click("Морски струи");await click("Студена Канарска струја");await click("Прилив и одлив");await click("Положба под прав агол");assert.equal(await page.locator("[data-tidal-bulges]").getAttribute("data-tidal-bulges"),"2");await record();
   await page.screenshot({path:join(output,"tides-desktop.png"),fullPage:true});
-  await open(9);await slider("Дожд над пределот",80);await slider("Длабочина на бунарот во моделот",170);await click("Глина · послабо процедување");await record();
+  await open("groundwater");await slider("Дожд над пределот",80);await slider("Длабочина на бунарот во моделот",170);await click("Глина · послабо процедување");await record();
+  await choice("Поглед на водата","Кружно движење");
   for(const name of ["Испарување","Кондензација","Врнежи","Процедување и враќање"])await click(name);
-  await page.screenshot({path:join(output,"groundwater-desktop.png"),fullPage:true});
-  await open(10);for(const name of ["Извор","Речен тек и корито","Влив","Притока","Речна мрежа"])await choice("Делови на речната мрежа",name);await click("Обои го речниот слив");for(const name of ["Меандри","Водопад","Понорница"])await choice("Патување по реката",name);await record();
-  await open(11);await click("Набљудувај следен ден");assert.equal(await page.getByText("58 / 100",{exact:true}).count(),1);await slider("Дотек",0);await click("Набљудувај следен ден");assert.equal(await page.getByText("53 / 100",{exact:true}).count(),1);await click("Посети познати езера");for(const name of ["Касписко Езеро","Бајкалско Езеро","Титикака"])await click(name);await record();
-  await open(12);await click("1 · Азија");assert.equal(await page.getByRole("status").filter({hasText:"Разгледај ја картата"}).count(),1);await click("2 · Африка");await choice("Што ќе истражуваш на картата?","Океани");await click("A · Тихи Океан");await choice("Што ќе истражуваш на картата?","Замислени линии");await click("Екватор");await record();
-  await click("Од почеток");assert.equal(await page.getByRole("button",{name:"Зачувај откритие"}).isDisabled(),true);
-  await page.reload();await click("Продолжи ја експедицијата");await page.getByRole("heading",{level:1,name:titles[12],exact:true}).waitFor();assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem("edu-ida-sky-water-v1")).completed.length),13);
+  await page.screenshot({path:join(output,"water-cycle-desktop.png"),fullPage:true});
+  await open("rivers");for(const name of ["Извор","Речен тек и корито","Влив","Притока","Речна мрежа"])await choice("Делови на речната мрежа",name);await click("Обои го речниот слив");for(const name of ["Меандри","Водопад","Понорница"])await choice("Патување по реката",name);await record();
+  await open("lakes");await click("Набљудувај следен ден");assert.equal(await page.getByText("58 / 100",{exact:true}).count(),1);await slider("Дотек",0);await click("Набљудувај следен ден");assert.equal(await page.getByText("53 / 100",{exact:true}).count(),1);await click("Посети познати езера");for(const name of ["Касписко Езеро","Бајкалско Езеро","Титикака"])await click(name);await record();
+  await open("panorama");await click("1 · Азија");assert.equal(await page.getByRole("status").filter({hasText:"Разгледај ја картата"}).count(),1);await click("2 · Африка");await choice("Што ќе истражуваш на картата?","Океани");await click("A · Тихи Океан");await choice("Што ќе истражуваш на картата?","Линии");await click("Екватор");await record();
+  await click("Од почеток");assert.equal(await page.getByRole("button",{name:"Зачувај откритие",exact:true}).isDisabled(),true);
+  await page.reload();await page.getByRole("button",{name:"Продолжи ја експедицијата",exact:true}).waitFor();await click("Продолжи ја експедицијата");assert.equal(await page.locator("#sw-topic-select").inputValue(),"panorama");assert.equal(await page.evaluate(storageKey=>JSON.parse(localStorage.getItem(storageKey)).completed.length,storageKey),ids.length);
   await click("Пауза на анимации");
+
   for(const [width,height]of [[320,568],[390,844],[768,1024],[1366,768],[844,390]]){
-    await page.setViewportSize({width,height});await click("Карта на патувањето");await fit(`${width} overview`);await page.locator(".sw-topic-card").first().click();
-    for(let i=0;i<13;i++){
-      await open(i);await fit(`${width} ${ids[i]}`);
-      if(width===390&&i===9){await click("Зголеми приказ");const region=page.getByRole("region",{name:"Зголемен приказ со хоризонтално лизгање"});assert.ok(await region.evaluate(el=>el.scrollWidth>el.clientWidth));await region.focus();await page.keyboard.press("ArrowRight");await fit("390 enlarged groundwater");await page.screenshot({path:join(output,"groundwater-mobile.png"),fullPage:true});await click("Намали приказ");}
-      if(width===390&&i===3){await click("Снег");await slider("Ладење на влажниот воздух",80);await page.screenshot({path:join(output,"snow-mobile.png"),fullPage:true});}
+    await page.setViewportSize({width,height});await click("Карта на патувањето");await fit(`${width} overview`,{vertical:false});await page.locator(".sw-topic-card").first().click();
+    const check=name=>fit(`${width}×${height} ${name}`);
+    for(const topic of ids){await open(topic);await check(topic);}
+
+    await open("atmosphere-layers");await slider("Лет на истражувачката капсула",4);await click("Вклучи озонска заштита");await check("layers + ozone");
+    await open("instruments");for(const name of ["Барометар","Психрометар","Глобално затоплување"]){await click(name);await check(`instrument ${name}`);}
+    await open("wind");await click("Ветроказ и правец");await click("Западен ветер");await check("wind compass");
+    await open("clouds");await click("Магла");await slider("Ладење на влажниот воздух",80);await check("fog");
+    await open("climate");await click("Планинска препрека");await click("Без планинска препрека");await check("climate relief");
+    await open("biomes");await click("Листопадна шума");await click("Истражи растенија");await click("Пронајди животно");await click("Зима");await check("deciduous biome with overlays");await click("Савана");await click("Сува сезона");await check("savanna dry season");
+    await open("oceans");await click("Колку е вода, а колку копно?");await click("Копно · 29 полиња");await check("water and land share");
+    await open("sea-motion");await click("Морски струи");await click("Студена Канарска струја");await check("cold current");await click("Прилив и одлив");await click("Положба под прав агол");await check("tides");
+    await open("groundwater");await slider("Дожд над пределот",80);await slider("Длабочина на бунарот во моделот",170);await click("Глина · послабо процедување");await check("groundwater well");await choice("Поглед на водата","Кружно движење");for(const name of ["Испарување","Кондензација","Врнежи","Процедување и враќање"]){await click(name);await check(`water cycle ${name}`);}
+    await open("rivers");await choice("Делови на речната мрежа","Речен тек и корито");await click("Обои го речниот слив");await check("river network and basin");await choice("Патување по реката","Водопад");await check("waterfall");
+    await open("lakes");await slider("Дотек",0);await click("Набљудувај следен ден");await check("lake balance falling");await click("Посети познати езера");await click("Титикака");await check("lake destinations");
+    await open("panorama");await click("1 · Азија");await check("panorama incorrect answer");await click("2 · Африка");await check("panorama correct answer");await choice("Што ќе истражуваш на картата?","Океани");await click("A · Тихи Океан");await check("panorama oceans");
+
+    // Detailed explanations scroll inside the dialog and preserve the working model.
+    await open("instruments");await slider("Температура на воздухот",27);
+    const explanation=page.getByRole("button",{name:"Објасни ми",exact:true}).first();
+    await explanation.click();const dialog=page.getByRole("dialog");await dialog.waitFor();
+    const box=await dialog.boundingBox();assert.ok(box.x>=0&&box.y>=0&&box.x+box.width<=width+1&&box.y+box.height<=height+1,`${width}: explanation dialog outside viewport`);
+    await page.keyboard.press("Tab");assert.equal(await dialog.evaluate(el=>el.contains(document.activeElement)),true);
+    await page.keyboard.press("Escape");await dialog.waitFor({state:"hidden"});
+    await expect(explanation).toBeFocused();
+    assert.equal(await page.getByRole("slider",{name:"Температура на воздухот",exact:true}).inputValue(),"27");
+    await check("instrument after closing explanation");
+
+    if(width===390){
+      await open("groundwater");await page.screenshot({path:join(output,"groundwater-mobile.png"),fullPage:true});
+      await click("Зголеми приказ");const region=page.getByRole("region",{name:"Зголемен приказ со хоризонтално лизгање"});assert.ok(await region.evaluate(el=>el.scrollWidth>el.clientWidth));await region.focus();await page.keyboard.press("ArrowRight");await fit("390 enlarged groundwater",{vertical:false});await click("Намали приказ");
+      await open("clouds");await click("Снег");await slider("Ладење на влажниот воздух",80);await page.screenshot({path:join(output,"snow-mobile.png"),fullPage:true});
+      await open("atmosphere");await page.screenshot({path:join(output,"air-mobile.png"),fullPage:true});
+      await open("atmosphere-layers");await page.screenshot({path:join(output,"atmosphere-layers-mobile.png"),fullPage:true});
     }
+    if(width===768){await open("biomes");await click("Листопадна шума");await page.screenshot({path:join(output,"biome-tablet.png"),fullPage:true});}
+    if(width===844){await open("lakes");await page.screenshot({path:join(output,"lake-landscape.png"),fullPage:true});}
   }
-  await page.emulateMedia({reducedMotion:"reduce"});await page.getByRole("button",{name:"Рачен приказ"}).waitFor();assert.equal(await page.getByRole("button",{name:"Рачен приказ"}).isDisabled(),true);
-  await open(1);await page.getByRole("slider",{name:"Температура на воздухот"}).focus();await page.keyboard.press("ArrowRight");assert.equal(await page.getByRole("slider",{name:"Температура на воздухот"}).inputValue(),"21");
+  await page.emulateMedia({reducedMotion:"reduce"});await page.getByRole("button",{name:"Рачен приказ",exact:true}).waitFor();assert.equal(await page.getByRole("button",{name:"Рачен приказ",exact:true}).isDisabled(),true);
+  await open("instruments");await page.getByRole("slider",{name:"Температура на воздухот",exact:true}).focus();await page.keyboard.press("ArrowRight");assert.equal(await page.getByRole("slider",{name:"Температура на воздухот",exact:true}).inputValue(),"21");
   const reducedFrame=await page.locator("[data-scene-time]").getAttribute("data-scene-time");await page.waitForTimeout(220);assert.equal(await page.locator("[data-scene-time]").getAttribute("data-scene-time"),reducedFrame);
   await page.goto(`${base}/games/?grade=5`);const card=page.getByRole("link",{name:"Играј: Од облак до океан",exact:true});await card.waitFor();assert.equal(await card.getByText("Завршена",{exact:true}).count(),1);
   assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);
-  console.log(`All 13 worlds completed. Free navigation, pause/resume, wave motion, reduced motion, keyboard controls, persistence, catalog and five responsive layouts passed. Screenshots: ${output}`);
+  console.log(`All ${ids.length} worlds completed. Free navigation, pause/resume, wave motion, reduced motion, keyboard controls, persistence, catalog, explanations and ${layouts.length} vertical-fit checks passed. Maximum document overflow: ${Math.max(...layouts.map(item=>item.overflow))}px. Screenshots: ${output}`);
 }finally{await browser.close();}

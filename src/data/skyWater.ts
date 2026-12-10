@@ -2,7 +2,8 @@ export const SKY_WATER_PATH = "/games/sky-water/";
 export const SKY_WATER_PROGRESS_KEY = "edu-ida-sky-water-v1";
 
 export const skyWaterTopics = [
-  { id: "atmosphere", title: "Воздушниот океан", shortTitle: "Атмосфера", group: "Небо", emoji: "🚀", pages: "23–24", lesson: "1.7 · Состав и поделба на атмосферата", description: "Полетај со истражувачката капсула и ѕирни во невидливата обвивка околу Земјата.", task: "Истражи ги гасовите, слоевите и озонската заштита.", idea: "Воздухот е смеса од гасови. Во тропосферата се одвиваат временските појави, а озонот во стратосферата впива дел од штетното ултравиолетово зрачење." },
+  { id: "atmosphere", title: "Воздушниот океан", shortTitle: "Состав на воздухот", group: "Небо", emoji: "🫧", pages: "23–24", lesson: "1.7 · Состав на атмосферата", description: "Ѕирни во невидливиот воздух преку сто разиграни честички.", task: "Допри ги гасовите и спореди колку делови од воздухот зазема секој од нив.", idea: "Сувиот воздух е смеса од приближно 78% азот, 21% кислород и 1% други гасови. Количеството водна пареа е променливо." },
+  { id: "atmosphere-layers", title: "По слоевите на небото", shortTitle: "Слоеви на атмосферата", group: "Небо", emoji: "🚀", pages: "23–24", lesson: "1.7 · Поделба на атмосферата", description: "Полетај со капсулата низ петте слоеви на воздушната обвивка.", task: "Посети ги петте слоеви и вклучи ја озонската заштита.", idea: "Во тропосферата се одвиваат речиси сите временски појави. Озонот во стратосферата впива голем дел од штетното ултравиолетово зрачење." },
   { id: "instruments", title: "Метео-работилница", shortTitle: "Метео-инструменти", group: "Небо", emoji: "🌡️", pages: "25–26", lesson: "1.8 · Метеоролошки елементи", description: "Заврти ги копчињата на малата метеоролошка станица. Секој инструмент има своја приказна.", task: "Измери температура, спореди притисок и откриј што покажуваат двата термометра на психрометарот.", idea: "Термометарот мери температура во °C, барометарот притисок во Pa, а психрометарот ја одредува влажноста преку споредба на сув и влажен термометар." },
   { id: "wind", title: "Фабрика за ветер", shortTitle: "Ветер", group: "Небо", emoji: "🪁", pages: "27–28", lesson: "1.9 · Метеоролошки појави: ветер", description: "Копното и морето не се загреваат еднакво. Помогни му на змејот да го фати ветрето.", task: "Спореди ден и ноќ, промени ја јачината и испробај ги четирите правци на ветерот.", idea: "Ветер е воздух во движење. При нееднакво загревање се создава струење. Ветроказот покажува од каде доаѓа ветерот." },
   { id: "clouds", title: "Патувањето на облачето", shortTitle: "Облаци и врнежи", group: "Небо", emoji: "🌦️", pages: "27–28", lesson: "1.9 · Магла и врнежи", description: "Од невидлива водна пареа до облаче, дожд, снег или град. Следи ја секоја капка.", task: "Олади го воздухот, создај различни врнежи и собери дожд во дождомерот.", idea: "Со ладење на воздухот водната пареа може да кондензира во ситни капки. Облаците и маглата се видливи капки или кристали; водната пареа е невидлива." },
@@ -17,14 +18,18 @@ export const skyWaterTopics = [
   { id: "panorama", title: "Светот на една карта", shortTitle: "Панорама на светот", group: "Панорама", emoji: "🗺️", pages: "42", lesson: "Провери колку научи · слободно вежбање", description: "Собери ги патувањата на една карта. Препознај континенти, океани и замислени линии.", task: "Избери каков вид места ќе бараш. Погрешен обид е само нова можност да откриеш нешто.", idea: "Картата ги поврзува континентите, океаните, екваторот и почетниот меридијан. Можеш да вежбаш во кој било редослед." },
 ] as const;
 export type SkyWaterTopicId = typeof skyWaterTopics[number]["id"];
-export interface SkyWaterProgress { completed: SkyWaterTopicId[]; active: SkyWaterTopicId | null }
+export interface SkyWaterProgress { version: 2; completed: SkyWaterTopicId[]; active: SkyWaterTopicId | null }
 export function readSkyWaterProgress(): SkyWaterProgress {
-  const empty: SkyWaterProgress = { completed: [], active: null };
+  const empty: SkyWaterProgress = { version: 2, completed: [], active: null };
   try {
     const value = JSON.parse(localStorage.getItem(SKY_WATER_PROGRESS_KEY) || "null");
     if (!value || typeof value !== "object") return empty;
     const valid = (id: unknown): id is SkyWaterTopicId => skyWaterTopics.some(topic => topic.id === id);
-    return { completed: Array.isArray(value.completed) ? [...new Set<SkyWaterTopicId>(value.completed.filter(valid))] : [], active: valid(value.active) ? value.active : null };
+    const completed = Array.isArray(value.completed) ? [...new Set<SkyWaterTopicId>(value.completed.filter(valid))] : [];
+    // The original atmosphere activity covered both gas composition and layers.
+    // Versioned saves distinguish those discoveries after splitting the screens.
+    if (value.version !== 2 && completed.includes("atmosphere") && !completed.includes("atmosphere-layers")) completed.push("atmosphere-layers");
+    return { version: 2, completed, active: valid(value.active) ? value.active : null };
   } catch { return empty; }
 }
 
@@ -88,6 +93,6 @@ export const lakeDestinations = [
 
 export const skyWaterGameDetails = {
   id:"sky-water" as const,slug:"sky-water",path:SKY_WATER_PATH,name:"Од облак до океан",shortTitle:"Време, клима и води",
-  description:"Разиграна експедиција со 13 интерактивни светови за атмосферата, времето, климата, живиот свет и водите на Земјата.",
+  description:`Разиграна експедиција со ${skyWaterTopics.length} интерактивни светови за атмосферата, времето, климата, живиот свет и водите на Земјата.`,
   subject:"Природни науки",gradeLevels:[5],color:"sky",imagePath:"/images/games/sky-water.svg",
 };
