@@ -68,6 +68,14 @@ After starting `npm run dev`, run `npm run check:sound` for a complete Chrome pl
 
 Start the development server, then run `npm run check:spark` to complete all twelve stations in Chrome and check retries, valid circuit connections, independent progress, catalog completion, keyboard controls, reduced motion and five responsive sizes. Previews go to the OS temporary directory. Override defaults with `SPARK_TEST_URL`, `SPARK_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL`.
 
+## Continent explorer — Атлас на промените
+
+`/games/continent-explorer/` is a grade-5 interactive atlas covering printed pages 8–22 (PDF pages 9–23) of *Природни науки за V одделение*, lessons 1.1–1.6. Its eight freely selectable screens cover geographic coordinates and hemispheres; continent positions, boundaries and rounded areas; internal forces and mountain/basin formation; volcano structure, eruption and geysers; earthquake hypocenter/epicenter, seafloor displacement, tsunami and the Pacific Ring of Fire; water, wind, freeze/thaw and temperature effects; seven relief types; and igneous, sedimentary and metamorphic rocks. Every topic and previous/next control works before earning any discovery.
+
+Native SVG models respond to labeled sliders and keyboard-accessible buttons. The flat map uses simplified geographic contours and explicitly separates map appearance from numeric area comparisons. Geological models accelerate time and do not predict real earthquakes or eruptions. The rock lab distinguishes solid-state metamorphism from melting and includes both granite → gneiss and limestone → marble. Optional journal discoveries and the last topic are validated and saved independently under `edu-ida-continent-explorer-v1`; blocked storage leaves every activity playable.
+
+Data and source references live in `src/data/continentExplorer.ts`, the page in `src/pages/ContinentExplorer.tsx`, and activities, diagrams and styles in `src/components/games/continents/`. The catalog registry supplies the route metadata, static HTML and sitemap entry. After starting `npm run dev`, run `npm run check:continents` for a complete browser playthrough and checks at five phone, tablet, desktop and landscape sizes. Override with `CONTINENT_TEST_URL`, `CONTINENT_SCREENSHOT_DIR` or `PLAYWRIGHT_CHANNEL`. Screenshots default to the OS temporary directory. Unit coverage is in `src/test/continentExplorer.test.tsx`.
+
 ## Google Analytics
 
 Set `VITE_GA_MEASUREMENT_ID` to your Google Analytics 4 measurement ID (for example, `G-XXXXXXXXXX`) in the environment used to build the app. When it is unset, analytics is disabled. Page views are sent for the initial page and each client-side route change.
