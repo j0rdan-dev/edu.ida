@@ -13,6 +13,7 @@ import { isFirstGradePlayGame } from "@/data/firstGradePlay";
 
 const LivingWorld = lazy(() => import("./LivingWorld"));
 const ContinentExplorer = lazy(() => import("./ContinentExplorer"));
+const SkyWater = lazy(() => import("./SkyWater"));
 const MatterLab = lazy(() => import("./MatterLab"));
 const SoundStudio = lazy(() => import("./SoundStudio"));
 const SparkWorkshop = lazy(() => import("./SparkWorkshop"));
@@ -117,6 +118,7 @@ function StandaloneGame({ game }: { game: EducationalGame }) {
 export default function EducationalGame() {
   const { slug } = useParams();
   const game = educationalGames.find(item => item.slug === slug);
+  if (game?.id === "sky-water") return <Suspense fallback={<div role="status">Експедицијата се подготвува...</div>}><SkyWater /></Suspense>;
   if (game?.id === "continent-explorer") return <Suspense fallback={<div role="status">Атласот се подготвува...</div>}><ContinentExplorer /></Suspense>;
   if (game && isFirstGradePlayGame(game)) return <Suspense fallback={<div role="status">Играчките се подготвуваат...</div>}><FirstGradePlayroom key={game.id} game={game} /></Suspense>;
   if (game?.id === "spark-workshop") return <Suspense fallback={<div role="status">Градот на искрите се подготвува...</div>}><SparkWorkshop /></Suspense>;
