@@ -14,6 +14,8 @@
     "test:watch": "vitest",
     "check:games": "node scripts/check-game-viewport.mjs",
     "check:nature": "node scripts/check-nature-explorer.mjs",
+    "check:continents": "node scripts/check-continent-explorer.mjs",
+    "check:sky-water": "node scripts/check-sky-water.mjs",
     "check:matter": "node scripts/check-matter-lab.mjs",
     "check:sound": "node scripts/check-sound-studio.mjs",
     "check:spark": "node scripts/check-spark-workshop.mjs",
