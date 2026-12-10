@@ -3,6 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { QuizData, QuizQuestion, OptionKey, AnswerRecord, QuizMode } from "@/types/quiz";
 import { Category, Grade, Subject, grades } from "@/data/categories";
 import { getJokerLimitForCategory, getNumberOfQuestionsForCategory } from "@/lib/quizConfig";
+import { useQuizSound } from "@/hooks/useQuizSound";
 import GradeSelect from "./GradeSelect";
 import SubjectSelect from "./SubjectSelect";
 import CategorySelect from "./CategorySelect";
@@ -129,6 +130,7 @@ function getTimeLimitForCategory(category: Category | null): number {
 const QuizApp = () => {
   const location = useLocation();
   const navigate = useNavigate();
+  const { soundEnabled, toggleSound } = useQuizSound();
   const [screen, setScreen] = useState<Screen>("grades");
   const [selectedGrade, setSelectedGrade] = useState<Grade | null>(null);
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
@@ -470,6 +472,8 @@ const QuizApp = () => {
           quizTitle={selectedCategory.label}
           pictureBased={selectedGrade.id === "grade1"}
           jokerLimit={jokerLimit}
+          soundEnabled={soundEnabled}
+          onToggleSound={toggleSound}
           onSelect={(mode) => navigate(pathForQuiz(selectedGrade.id, selectedSubject.id, selectedCategory.id, mode))}
           onBack={() => navigate(pathForSubject(selectedGrade.id, selectedSubject.id))}
         />
@@ -491,6 +495,8 @@ const QuizApp = () => {
           timeLimit={getTimeLimitForCategory(selectedCategory)}
           untimed={selectedCategory.untimed}
           firstGrade={selectedGrade?.id === "grade1"}
+          soundEnabled={soundEnabled}
+          onToggleSound={toggleSound}
           onAnswer={handleAnswer}
           onRestart={handleRestartQuiz}
           onHome={handleHome}

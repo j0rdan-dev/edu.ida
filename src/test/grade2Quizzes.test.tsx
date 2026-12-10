@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { grades } from '@/data/categories';
 import { getNumberOfQuestionsForCategory } from '@/lib/quizConfig';
 import { getPageMetadata } from '@/lib/seo';
@@ -11,6 +11,10 @@ import type { QuizQuestion } from '@/types/quiz';
 
 const grade = grades.find(g => g.id === 'grade2')!;
 const loadBank = (file: string) => JSON.parse(readFileSync(`public/${file.slice(import.meta.env.BASE_URL.length)}`, 'utf8'));
+beforeEach(() => {
+  vi.spyOn(HTMLMediaElement.prototype, 'play').mockResolvedValue();
+  vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {});
+});
 afterEach(() => { cleanup(); vi.useRealTimers(); vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 
 describe('second-grade textbook quizzes', () => {

@@ -2,6 +2,7 @@ import { ArrowLeft, ListChecks, PencilLine, Sparkles } from "lucide-react";
 import { QuizMode } from "@/types/quiz";
 import { DEFAULT_JOKERS_PER_QUIZ } from "@/lib/quizConfig";
 import ShareButtons from "@/components/ShareButtons";
+import QuizSoundToggle from "./QuizSoundToggle";
 
 interface ModeSelectProps {
   quizTitle: string;
@@ -9,6 +10,8 @@ interface ModeSelectProps {
   onBack: () => void;
   jokerLimit?: number;
   pictureBased?: boolean;
+  soundEnabled?: boolean;
+  onToggleSound?: () => void;
 }
 
 const modes = [
@@ -26,7 +29,7 @@ const modes = [
   },
 ];
 
-const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_PER_QUIZ, pictureBased = false }: ModeSelectProps) => (
+const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_PER_QUIZ, pictureBased = false, soundEnabled = true, onToggleSound }: ModeSelectProps) => (
   <div className="learning-page mode-page flex min-h-screen flex-col items-center justify-center px-4 py-8">
     <div className="w-full max-w-lg">
       <div className="learning-heading mb-10 text-center opacity-0 animate-fade-up">
@@ -35,6 +38,10 @@ const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_P
         <p className="text-lg font-semibold text-muted-foreground">Избери начин на решавање</p>
         {pictureBased && <p className="mt-4 rounded-xl bg-primary/5 p-4 text-base text-foreground">10 случајно избрани прашања од 40, со свое темпо. Допри „Слушни“ за да го слушнеш прашањето, па избери слика. Со „Стоп“ можеш да го запреш звукот.</p>}
       </div>
+
+      {onToggleSound && <div className="mb-5 flex justify-center">
+        <QuizSoundToggle enabled={soundEnabled} onToggle={onToggleSound} />
+      </div>}
 
       <div className="learning-list flex flex-col gap-3">
         {modes.map(({ id, label, description, icon: Icon }, index) => (
@@ -49,7 +56,7 @@ const ModeSelect = ({ quizTitle, onSelect, onBack, jokerLimit = DEFAULT_JOKERS_P
             </span>
             <span className="min-w-0">
               <span className="block text-base font-semibold text-foreground">{label}</span>
-              <span className="mt-1 block text-sm text-muted-foreground">{pictureBased ? id === "multiple-choice" ? "Погледни ги сликите и допри го точниот одговор. Ќе слушнеш звук, а по 3 секунди ќе се појави следното прашање." : "Нацртај или кажи го одговорот со помош на возрасен. Допри „Наредно прашање“, па проверете ги сликите во прегледот." : description}</span>
+              <span className="mt-1 block text-sm text-muted-foreground">{pictureBased ? id === "multiple-choice" ? "Погледни ги сликите и допри го точниот одговор. По 3 секунди ќе се појави следното прашање." : "Нацртај или кажи го одговорот со помош на возрасен. Допри „Наредно прашање“, па проверете ги сликите во прегледот." : description}</span>
               {id === "paper" && jokerLimit > 0 && (
                 <span className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-primary/10 px-2.5 py-1.5 text-xs font-semibold text-foreground">
                   <Sparkles className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />

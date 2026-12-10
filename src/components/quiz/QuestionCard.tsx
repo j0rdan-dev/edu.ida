@@ -5,6 +5,7 @@ import { getQuizImageSrc } from "@/lib/quizImages";
 import { useBuddy } from "@/context/BuddyContext";
 import PaperJokerHelp from "./PaperJokerHelp";
 import QuestionNarration from "./QuestionNarration";
+import QuizSoundToggle from "./QuizSoundToggle";
 import "./first-grade-quiz.css";
 
 interface QuestionCardProps {
@@ -22,6 +23,8 @@ interface QuestionCardProps {
   onUseJoker?: () => void;
   untimed?: boolean;
   firstGrade?: boolean;
+  soundEnabled?: boolean;
+  onToggleSound?: () => void;
 }
 
 const optionLabels: Record<OptionKey, string> = {
@@ -36,7 +39,7 @@ const optionKeys: OptionKey[] = ["OptionA", "OptionB", "OptionC", "OptionD"];
 const PAPER_REVEAL_SECONDS = 2;
 const PICTURE_REVEAL_SECONDS = 3;
 
-const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onAnswer, onRestart, onHome, quizTitle, mode = "multiple-choice", jokerUsed = false, jokersRemaining = 0, onUseJoker, untimed = false, firstGrade = false }: QuestionCardProps) => {
+const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onAnswer, onRestart, onHome, quizTitle, mode = "multiple-choice", jokerUsed = false, jokersRemaining = 0, onUseJoker, untimed = false, firstGrade = false, soundEnabled = true, onToggleSound }: QuestionCardProps) => {
   const [selected, setSelected] = useState<OptionKey | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [timeLeft, setTimeLeft] = useState(timeLimit);
@@ -70,6 +73,10 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
   }, []);
 
   useEffect(() => stopFeedback, [stopFeedback]);
+
+  useEffect(() => {
+    if (!soundEnabled) stopFeedback();
+  }, [soundEnabled, stopFeedback]);
 
   const revealAnswer = useCallback((answer: OptionKey | null) => {
     if (hasAnswered.current) return;
@@ -126,7 +133,7 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, timeLimit, onA
   const handleSelect = (key: OptionKey) => {
     if (revealed || hasAnswered.current) return;
     revealAnswer(key);
-    if (firstGrade) {
+    if (soundEnabled) {
       stopFeedback();
       const player = key === question.CorrectAnswer ? correctSound.current : incorrectSound.current;
       if (player) {
@@ -194,14 +201,13 @@ ${question.Question}
 
   return (
     <div className={`quiz-page flex flex-col items-center justify-center min-h-screen px-4 py-8 ${firstGrade ? "first-grade-question" : ""}`}>
-      {firstGrade && <>
-        <audio ref={correctSound} src={`${import.meta.env.BASE_URL}audio/quiz/correct.wav`} preload="auto" data-feedback="correct" />
-        <audio ref={incorrectSound} src={`${import.meta.env.BASE_URL}audio/quiz/incorrect.wav`} preload="auto" data-feedback="incorrect" />
-      </>}
+      <audio ref={correctSound} src={`${import.meta.env.BASE_URL}audio/quiz/correct.wav`} preload="auto" data-feedback="correct" />
+      <audio ref={incorrectSound} src={`${import.meta.env.BASE_URL}audio/quiz/incorrect.wav`} preload="auto" data-feedback="incorrect" />
       <div className="question-content w-full max-w-lg opacity-0 animate-fade-up">
         {/* Quiz Title */}
-        <div className="question-title mb-6">
-          <h3 className="text-center text-sm font-semibold text-primary uppercase tracking-wider">{quizTitle}</h3>
+        <div className="question-title mb-6 flex flex-wrap items-center justify-between gap-2">
+          <h3 className="flex-1 text-center text-sm font-semibold text-primary uppercase tracking-wider">{quizTitle}</h3>
+          {onToggleSound && <QuizSoundToggle enabled={soundEnabled} onToggle={onToggleSound} />}
         </div>
 
         {/* Progress + Timer row */}
