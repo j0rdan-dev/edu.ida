@@ -15,6 +15,7 @@ const LivingWorld = lazy(() => import("./LivingWorld"));
 const ContinentExplorer = lazy(() => import("./ContinentExplorer"));
 const SkyWater = lazy(() => import("./SkyWater"));
 const FlowerLab = lazy(() => import("./FlowerLab"));
+const EcoIsland = lazy(() => import("./EcoIsland"));
 const MatterLab = lazy(() => import("./MatterLab"));
 const SoundStudio = lazy(() => import("./SoundStudio"));
 const SparkWorkshop = lazy(() => import("./SparkWorkshop"));
@@ -119,6 +120,7 @@ function StandaloneGame({ game }: { game: EducationalGame }) {
 export default function EducationalGame() {
   const { slug } = useParams();
   const game = educationalGames.find(item => item.slug === slug);
+  if (game?.id === "eco-island") return <Suspense fallback={<div role="status">Екоостровот се подготвува...</div>}><EcoIsland /></Suspense>;
   if (game?.id === "flower-lab") return <Suspense fallback={<div role="status">Цветната лабораторија се подготвува...</div>}><FlowerLab /></Suspense>;
   if (game?.id === "sky-water") return <Suspense fallback={<div role="status">Експедицијата се подготвува...</div>}><SkyWater /></Suspense>;
   if (game?.id === "continent-explorer") return <Suspense fallback={<div role="status">Атласот се подготвува...</div>}><ContinentExplorer /></Suspense>;

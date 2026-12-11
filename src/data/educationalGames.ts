@@ -14,6 +14,7 @@ import { firstGradePlayGames, isFirstGradePlayGame, readPlayroomProgress } from 
 import { continentExplorerGameDetails, continentTopics, readContinentProgress } from "./continentExplorer";
 import { skyWaterGameDetails, skyWaterTopics, readSkyWaterProgress } from "./skyWater";
 import { flowerLabGameDetails, flowerTopics, readFlowerProgress } from "./flowerLab";
+import { ecoIslandGameDetails, ecoTopics, readEcoProgress } from "./ecoIsland";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -65,11 +66,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "eco-island") {
+    const saved = readEcoProgress();
+    return { active: !!saved.active && saved.completed.length < ecoTopics.length, completed: saved.completed.length === ecoTopics.length };
+  }
   if (game.id === "flower-lab") {
     const saved = readFlowerProgress();
     return { active: !!saved.active && saved.completed.length < flowerTopics.length, completed: saved.completed.length === flowerTopics.length };
