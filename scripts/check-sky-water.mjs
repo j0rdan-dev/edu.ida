@@ -12,15 +12,16 @@ const ids=["atmosphere","atmosphere-layers","instruments","wind","clouds","clima
 await mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||"chrome"});
 try {
-  const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:"no-preference"});
+  const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:"no-preference",hasTouch:true});
   const errors=[],failed=[],layouts=[];
   page.on("pageerror",error=>errors.push(error.message));
   page.on("response",response=>{if(response.url().startsWith(base)&&response.status()>=400)failed.push(`${response.status()} ${response.url()}`);});
 
-  // Dense choice groups use native selects. Exercise either rendering.
+  // Appearance choices are native radios; the long topic menu remains a select.
   async function activate(scope,name){
     const buttons=scope.getByRole("button",{name,exact:typeof name==="string"});
     for(const button of await buttons.all())if(await button.isVisible()){await button.click();return;}
+    for(const radio of await scope.getByRole("radio",{name,exact:typeof name==="string"}).all())if(await radio.isVisible()){await radio.click();return;}
     for(const select of await scope.locator("select:visible").all()){
       const options=await select.locator("option").evaluateAll(items=>items.map(item=>({value:item.value,label:item.label})));
       const option=options.find(item=>typeof name==="string"?item.label===name:name.test(item.label));
@@ -118,9 +119,22 @@ try {
   await click("Пауза на анимации");
 
   for(const [width,height]of [[320,568],[390,844],[768,1024],[1366,768],[844,390]]){
+    console.log(`Checking ${width}×${height} models and controls.`);
     await page.setViewportSize({width,height});await click("Карта на патувањето");await fit(`${width} overview`,{vertical:false});await page.locator(".sw-topic-card").first().click();
     const check=name=>fit(`${width}×${height} ${name}`);
     for(const topic of ids){await open(topic);await check(topic);}
+
+    await open("oceans");
+    await page.getByRole("button",{name:"На картата: Индиски Океан",exact:true}).tap();
+    await expect(page.getByRole("radio",{name:"C · Индиски Океан",exact:true})).toBeChecked();
+    await page.getByRole("button",{name:"На картата: Атлантски Океан",exact:true}).focus();await page.keyboard.press("Enter");
+    await expect(page.getByRole("radio",{name:"B · Атлантски Океан",exact:true})).toBeChecked();
+    await check("ocean selection by touch and keyboard");
+
+    await open("atmosphere-layers");
+    await page.getByRole("button",{name:"Во моделот: Мезосфера",exact:true}).tap();
+    await expect(page.getByRole("radio",{name:"Мезосфера",exact:true})).toBeChecked();
+    await check("layer selection by touch");
 
     await open("atmosphere-layers");await slider("Лет на истражувачката капсула",4);await click("Вклучи озонска заштита");await check("layers + ozone");
     await open("instruments");for(const name of ["Барометар","Психрометар","Глобално затоплување"]){await click(name);await check(`instrument ${name}`);}
@@ -137,7 +151,7 @@ try {
 
     // Detailed explanations scroll inside the dialog and preserve the working model.
     await open("instruments");await slider("Температура на воздухот",27);
-    const explanation=page.getByRole("button",{name:"Објасни ми",exact:true}).first();
+    const explanation=page.getByRole("button",{name:"Дознај повеќе",exact:true}).first();
     await explanation.click();const dialog=page.getByRole("dialog");await dialog.waitFor();
     const box=await dialog.boundingBox();assert.ok(box.x>=0&&box.y>=0&&box.x+box.width<=width+1&&box.y+box.height<=height+1,`${width}: explanation dialog outside viewport`);
     await page.keyboard.press("Tab");assert.equal(await dialog.evaluate(el=>el.contains(document.activeElement)),true);

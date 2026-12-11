@@ -127,6 +127,23 @@ describe("living world explorer", () => {
     expect(screen.getByRole("heading", { level: 1, name: "Што значи да си жив?" })).toBeVisible();
   });
 
+  it("lets students select the pictured representative and retry using the same answer state", () => {
+    const earned = vi.fn();
+    const view = render(<NatureActivity topic="representatives" onDiscover={earned} />);
+    const bee = screen.getByRole("button", { name: "Пчела" });
+    const frog = screen.getByRole("button", { name: "Жаба" });
+    expect(bee.querySelector(".nature-choice-specimen")).toHaveTextContent("🐝");
+    expect(frog.querySelector(".nature-choice-specimen")).toHaveTextContent("🐸");
+    fireEvent.click(frog.querySelector(".nature-choice-specimen")!);
+    expect(frog).toHaveClass("is-retry");
+    expect(screen.getByRole("button", { name: "Разгледај следна група" })).toBeDisabled();
+    fireEvent.click(bee.querySelector(".nature-choice-specimen")!);
+    expect(bee).toHaveClass("is-correct");
+    expect(screen.getByRole("button", { name: "Разгледај следна група" })).toBeEnabled();
+    expect(view.container.querySelector(".nature-representatives")).not.toBeInTheDocument();
+    expect(earned).not.toHaveBeenCalled();
+  });
+
   it("resolves the game route to the explorer and indexes it with its illustration", async () => {
     render(<MemoryRouter initialEntries={[NATURE_PATH]}><Routes><Route path="/games/:slug/" element={<EducationalGame />} /></Routes></MemoryRouter>);
     expect(await screen.findByRole("heading", { level: 1, name: "Тајните на живиот свет." })).toBeVisible();

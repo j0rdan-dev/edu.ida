@@ -91,6 +91,18 @@ describe("continent explorer",() => {
     expect(finish()).toBeEnabled();
   });
 
+  it("selects volcano anatomy directly on the diagram with touch and keyboard",()=>{
+    render(<ContinentActivity topic="volcano" onDiscover={vi.fn()}/>);
+    fireEvent.click(screen.getByRole("button",{name:"На моделот: Лежиште на магма"}));
+    expect(screen.getByRole("button",{name:"Лежиште на магма"})).toHaveAttribute("aria-pressed","true");
+    expect(screen.getByText(/Жешката растопена карпеста материја/)).toBeVisible();
+    fireEvent.keyDown(screen.getByRole("button",{name:"На моделот: Кратер"}),{key:"Enter"});
+    expect(screen.getByRole("button",{name:"Кратер"})).toHaveAttribute("aria-pressed","true");
+    expect(screen.getByText(/Отворот низ кој/)).toBeVisible();
+    click("Вулкански канал");
+    expect(screen.getByRole("button",{name:"На моделот: Вулкански канал"})).toHaveAttribute("aria-pressed","true");
+  });
+
   it("keeps the epicenter above the focus at every depth and qualifies tsunami formation",() => {
     const view = render(<ContinentActivity topic="earthquake" onDiscover={vi.fn()} />);
     slide(100);

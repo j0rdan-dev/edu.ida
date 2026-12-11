@@ -53,13 +53,13 @@ export function FruitFormationScene({ fruit, stage, cutaway }: { fruit: "pepper"
   </Board>;
 }
 
-export function SeedInsideScene({ part, open }: { part: string; open: boolean }) {
+export function SeedInsideScene({ part, open, onSelect }: { part: string; open: boolean; onSelect?: (part: string) => void }) {
   const time = useFlowerTime();
   const selected = { coat: "Семена обвивка", food: "Резервна храна", embryo: "Ембрион — младо растение" }[part];
   return <Board label={`Семе од грав: ${open ? `отворен пресек, ${selected}` : "заштитено со семена обвивка"}`}>
     <g transform={`translate(390 211) rotate(${wave(time, .4) * 1.2})`}>
-      <path d="M-28-139C-189-190-235-22-135 117-54 222 126 165 154 53 186-55 70-43 63-93 60-119 29-129-28-139Z" fill={open ? "#e6b18e" : "#ab735d"} stroke={part === "coat" ? berry : ink} strokeWidth={part === "coat" ? 10 : 5} />
-      {open ? <><path d="M-47-115C-176-140-181-17-104 88-62 141-10 134-18 65-24 19-77-14-47-115Z" fill={part === "food" ? "#f3cb73" : "#ecd9a6"} stroke="#ae9160" strokeWidth="4" /><path d="M-19-105C80-120 124-5 103 65 87 129 21 152 15 82 12 23-46 4-19-105Z" fill={part === "food" ? "#f3cb73" : "#ecd9a6"} stroke="#ae9160" strokeWidth="4" /><g data-seed-embryo="true"><path d="M-14 71Q-73 7-45-58Q-27-105-17-114" fill="none" stroke={part === "embryo" ? berry : green} strokeWidth="13" strokeLinecap="round" /><path d="M-29-91Q-76-152-82-108-67-83-29-91M-29-91Q2-151 21-116 10-82-29-91" fill={part === "embryo" ? "#ca7291" : "#8ca76c"} stroke={ink} strokeWidth="3" /></g></> : <path d="M55-20Q-12 0 17 63" fill="none" stroke="#f1d0a7" strokeWidth="18" strokeLinecap="round" />}
+      <path data-seed-part="coat" onClick={() => onSelect?.("coat")} d="M-28-139C-189-190-235-22-135 117-54 222 126 165 154 53 186-55 70-43 63-93 60-119 29-129-28-139Z" fill={open ? "#e6b18e" : "#ab735d"} stroke={part === "coat" ? berry : ink} strokeWidth={part === "coat" ? 10 : 5} />
+      {open ? <><path data-seed-part="food" onClick={() => onSelect?.("food")} d="M-47-115C-176-140-181-17-104 88-62 141-10 134-18 65-24 19-77-14-47-115Z" fill={part === "food" ? "#f3cb73" : "#ecd9a6"} stroke="#ae9160" strokeWidth="4" /><path data-seed-part="food" onClick={() => onSelect?.("food")} d="M-19-105C80-120 124-5 103 65 87 129 21 152 15 82 12 23-46 4-19-105Z" fill={part === "food" ? "#f3cb73" : "#ecd9a6"} stroke="#ae9160" strokeWidth="4" /><g data-seed-part="embryo" onClick={() => onSelect?.("embryo")} data-seed-embryo="true"><path d="M-14 71Q-73 7-45-58Q-27-105-17-114" fill="none" stroke={part === "embryo" ? berry : green} strokeWidth="13" strokeLinecap="round" /><path d="M-29-91Q-76-152-82-108-67-83-29-91M-29-91Q2-151 21-116 10-82-29-91" fill={part === "embryo" ? "#ca7291" : "#8ca76c"} stroke={ink} strokeWidth="3" /></g></> : <path d="M55-20Q-12 0 17 63" fill="none" stroke="#f1d0a7" strokeWidth="18" strokeLinecap="round" />}
     </g>
     <path d="M590 123h105v158H590" fill="none" stroke="#b2a58f" strokeWidth="2" strokeDasharray="7 6" /><text x="642" y="211" textAnchor="middle" fontSize="29" fill={ink}>× 20</text><Caption>{open ? selected : "Мало семе, заштитен нов живот"}</Caption>
   </Board>;
@@ -110,7 +110,7 @@ export function GerminationScene({ stage, water = true, oxygen = true, warmth = 
   return <Board label={`Грав: ${germinationStages[stage].name}; ${water ? "вода" : "без вода"}, ${oxygen ? "кислород" : "без кислород"}, ${warmth ? "соодветна топлина" : "студено"}${light ? "" : ", темно"}`}>
     <rect x="154" y="80" width="492" height="314" rx="24" fill={light ? "#ffffff80" : "#44304b24"} stroke="#9f90a2" strokeWidth="4" /><path d="M169 268q79-17 143 3t137-2 183 2v107H169Z" fill="#d9c0a0" /><path d="M173 268H630" stroke="#a38767" strokeDasharray="5 5" strokeWidth="2" />
     {water && [0, 1, 2, 3].map(i => <path key={i} d="M0-10C-22 12-9 24 0 24S22 12 0-10Z" fill="#79acb8" opacity=".8" transform={`translate(${211 + i * 119} ${312 + wave(time, 1, i) * 3}) scale(.6)`} />)}
-    {root > 0 && <g fill="none" stroke="#eee4b7" strokeWidth="7" strokeLinecap="round"><path data-growing-root="true" d={`M390 321Q371 ${321 + rootLength * .5} 383 ${321 + rootLength}`} />{stage >= 4 && [0, 1, 2].map(i => <path key={i} d={`M380 ${337 + i * 12}q${i % 2 ? 15 : -15} 4 ${i % 2 ? 27 : -27} ${9 + i * 2}`} strokeWidth="4" />)}</g>}
+    {root > 0 && <g fill="none" stroke="#eee4b7" strokeWidth="7" strokeLinecap="round"><path d={`M390 321Q371 ${321 + rootLength * .5} 383 ${321 + rootLength}`} stroke="#907757" strokeWidth="12" /><path data-growing-root="true" d={`M390 321Q371 ${321 + rootLength * .5} 383 ${321 + rootLength}`} />{stage >= 4 && [0, 1, 2].map(i => <path key={i} d={`M380 ${337 + i * 12}q${i % 2 ? 15 : -15} 4 ${i % 2 ? 27 : -27} ${9 + i * 2}`} strokeWidth="4" />)}</g>}
     {shoot > 0 && <path data-growing-shoot="true" d={`M390 322Q330 ${260 - shoot * 30} 391 ${seedY - 7}`} fill="none" stroke={light ? green : "#b7aa6e"} strokeWidth="10" strokeLinecap="round" />}
     <Bean x={397} y={seedY} scale={size} fill={stage >= 2 ? "#c6b47d" : "#a87861"} open={stage >= 2} />
     {stage === 2 && <path d="M420 268q14 22 10 43" stroke="#654b50" strokeWidth="4" fill="none" />}
@@ -120,14 +120,14 @@ export function GerminationScene({ stage, water = true, oxygen = true, warmth = 
   </Board>;
 }
 
-export function CycleScene({ plant, step, nextYear, winter = false }: { plant: "bean" | "tree" | "tulip"; step: number; nextYear: boolean; winter?: boolean }) {
+export function CycleScene({ plant, step, nextYear, winter = false, onStep }: { plant: "bean" | "tree" | "tulip"; step: number; nextYear: boolean; winter?: boolean; onStep?: (step: number) => void }) {
   const time = useFlowerTime(), perennial = plant !== "bean";
   const stages = cycleStages, selected = winter ? perennial ? "Растението останува живо" : "Остануваат семиња за нова генерација" : nextYear ? perennial ? "Истото растение расте повторно" : "Ново растение од ново семе" : stages[step].name;
   return <Board label={`${plant === "bean" ? "Едногодишен грав" : plant === "tree" ? "Повеќегодишно дрво" : "Повеќегодишно лале"}: ${selected}`}>
     <circle cx="399" cy="209" r="166" fill="#f2e7d7" stroke="#c4b59e" strokeWidth="3" strokeDasharray="7 8" />
     {stages.map((item, i) => {
-      const a = (i * 60 - 90) * Math.PI / 180, x = 399 + Math.cos(a) * 171, y = 209 + Math.sin(a) * 171;
-      return <g key={item.id} transform={`translate(${x} ${y})`}><circle r="29" fill={i === step && !nextYear ? berry : "#fffaf1"} stroke={ink} strokeWidth="3" /><text y="10" textAnchor="middle" fontSize="28" fontWeight="800" fill={i === step && !nextYear ? "#fff" : ink}>{i + 1}</text></g>;
+      const a = (i === 3 ? 65 : i * 60 - 90) * Math.PI / 180, x = 399 + Math.cos(a) * 171, y = 209 + Math.sin(a) * 171;
+      return <g data-cycle-step={i} onClick={() => onStep?.(i)} key={item.id} transform={`translate(${x} ${y})`}><circle r="29" fill={i === step && !nextYear ? berry : "#fffaf1"} stroke={ink} strokeWidth="3" /><text y="10" textAnchor="middle" fontSize="28" fontWeight="800" fill={i === step && !nextYear ? "#fff" : ink}>{i + 1}</text></g>;
     })}
     <path d="M267 340H538" stroke="#9d815d" strokeWidth="4" />
     {winter ? plant === "tree" ? <path d="M399 340V146m0 83-65-41m65 14 64-55m-64 8-33-40" stroke="#92765d" strokeWidth="13" fill="none" strokeLinecap="round" /> : plant === "tulip" ? <>

@@ -9,9 +9,9 @@ const paper = "#fffaf1";
 const clamp = (value: number, min = 0, max = 1) => Math.max(min, Math.min(max, value));
 const loop = (time: number, duration = 6, offset = 0) => ((time / duration + offset) % 1 + 1) % 1;
 
-function Scene({ label, children, night = false }: { label: string; children: ReactNode; night?: boolean }) {
+function Scene({ label, children, night = false, onPartSelect }: { label: string; children: ReactNode; night?: boolean; onPartSelect?: (part: string) => void }) {
   const time = useFlowerTime();
-  return <svg className="fl-scene" viewBox="0 0 800 450" role="img" aria-label={label} data-scene-time={time.toFixed(2)}>
+  return <svg className="fl-scene" viewBox="0 0 800 450" role="img" aria-label={label} data-scene-time={time.toFixed(2)} onClick={onPartSelect ? event => { const part = (event.target as Element).closest("[data-flower-part]")?.getAttribute("data-flower-part"); if (part) onPartSelect(part); } : undefined}>
     <title>{label}</title>
     <rect width="800" height="450" rx="26" fill={night ? "#342c49" : paper} />
     <path d="M32 377Q180 357 313 378T772 371" fill="none" stroke={night ? "#71677c" : "#ded6c7"} strokeWidth="2" strokeDasharray="4 9" />
@@ -91,7 +91,7 @@ export function FlowerPurposeScene({ kind, stage }: { kind: "apple" | "tulip" | 
 const outerLabels: Record<string, string> = { petals: "Венечни ливчиња", sepals: "Чашкини ливчиња", stamen: "Прашник", pistil: "Толчник (плодник)", stalk: "Цветна дршка", receptacle: "Цветна ложа" };
 const innerLabels: Record<string, string> = { stigma: "Устенце", style: "Столпче", ovary: "Плодница", ovule: "Семенов зачеток", anther: "Прашничка кеса", filament: "Прашнички конец" };
 
-export function FlowerAnatomyScene({ part, inside = false }: { part: string; inside?: boolean }) {
+export function FlowerAnatomyScene({ part, inside = false, onSelect }: { part: string; inside?: boolean; onSelect?: (part: string) => void }) {
   const selected = inside ? innerLabels[part] : outerLabels[part];
   const id = useId().replace(/:/g, "");
   const active = (...parts: string[]) => parts.includes(part);
@@ -100,28 +100,28 @@ export function FlowerAnatomyScene({ part, inside = false }: { part: string; ins
   const opacity = (...parts: string[]) => active(...parts) || inside ? 1 : .42;
   const anchors: Record<string, [number, number]> = { petals: [240, 174], sepals: [311, 294], stamen: [267, 152], pistil: [389, 158], stalk: [391, 350], receptacle: [390, 305], stigma: [390, 71], style: [390, 159], ovary: [424, 267], ovule: [407, 270], anther: [267, 113], filament: [279, 197] };
   const anchor = anchors[part] || [390, 180];
-  return <Scene label={`${inside ? "Внатрешност на цвет" : "Делови на цвет"}: ${selected || part}`}>
+  return <Scene label={`${inside ? "Внатрешност на цвет" : "Делови на цвет"}: ${selected || part}. Допрете дел или користете ги изборите под приказот.`} onPartSelect={onSelect}>
     <defs><marker id={`${id}-point`} viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7"><circle cx="5" cy="5" r="4" fill={berry} /></marker></defs>
-    <g opacity={inside ? .15 : opacity("petals")} fill="#d58aa5" stroke={edge("petals")} strokeWidth={width("petals")} strokeLinejoin="round">
+    <g data-flower-part={inside ? undefined : "petals"} opacity={inside ? .15 : opacity("petals")} fill="#d58aa5" stroke={edge("petals")} strokeWidth={width("petals")} strokeLinejoin="round">
       <path d="M364 274C258 263 171 152 185 101C255 70 324 149 364 274Z" /><path d="M395 272C294 193 279 57 339 42C396 65 426 162 395 272Z" /><path d="M399 276C507 260 596 156 581 104C508 73 436 151 399 276Z" /><path d="M384 270C468 192 480 58 423 42C363 65 353 167 384 270Z" />
       <path d="M210 125Q289 166 351 255M554 127Q477 170 414 253" stroke="#fffaf1" strokeOpacity=".5" strokeWidth="3" fill="none" />
     </g>
-    <g opacity={opacity("stalk")}><path d="M390 297V376" stroke={edge("stalk")} strokeWidth={active("stalk") ? 25 : 18} strokeLinecap="round" /><path d="M390 297V376" stroke={leaf} strokeWidth="12" strokeLinecap="round" /></g>
-    <g opacity={inside ? .55 : opacity("sepals")} fill="#95ad7b" stroke={edge("sepals")} strokeWidth={width("sepals")}><path d="M389 304Q302 304 274 263Q344 254 389 304Z" /><path d="M392 304Q483 304 510 263Q439 254 392 304Z" /><path d="M389 305Q351 290 349 263Q390 270 391 304Z" /></g>
-    <g opacity={opacity("stamen", "anther", "filament")}>
-      {[0, 1, 2, 3].map(i => { const x = [266, 311, 465, 511][i], y = [117, 87, 91, 126][i]; return <g key={i}><path d={`M${350 + i * 24} 286Q${x + (i < 2 ? 16 : -16)} 221 ${x} ${y + 12}`} fill="none" stroke={edge("stamen", "filament")} strokeWidth={active("stamen", "filament") ? 10 : 6} /><ellipse cx={x} cy={y} rx="13" ry="26" transform={`rotate(${i < 2 ? -22 : 22} ${x} ${y})`} fill={gold} stroke={edge("stamen", "anther")} strokeWidth={width("stamen", "anther")} /><path d={`M${x - 2} ${y - 17}L${x + 3} ${y + 17}`} stroke="#b87a2c" strokeWidth="2" /></g>; })}
+    <g data-flower-part={inside ? undefined : "stalk"} opacity={opacity("stalk")}><path d="M390 297V376" stroke={edge("stalk")} strokeWidth={active("stalk") ? 25 : 18} strokeLinecap="round" /><path d="M390 297V376" stroke={leaf} strokeWidth="12" strokeLinecap="round" /></g>
+    <g data-flower-part={inside ? undefined : "sepals"} opacity={inside ? .55 : opacity("sepals")} fill="#95ad7b" stroke={edge("sepals")} strokeWidth={width("sepals")}><path d="M389 304Q302 304 274 263Q344 254 389 304Z" /><path d="M392 304Q483 304 510 263Q439 254 392 304Z" /><path d="M389 305Q351 290 349 263Q390 270 391 304Z" /></g>
+    <g data-flower-part={inside ? "filament" : "stamen"} opacity={opacity("stamen", "anther", "filament")}>
+      {[0, 1, 2, 3].map(i => { const x = [266, 311, 465, 511][i], y = [117, 87, 91, 126][i]; return <g key={i}><path d={`M${350 + i * 24} 286Q${x + (i < 2 ? 16 : -16)} 221 ${x} ${y + 12}`} fill="none" stroke={edge("stamen", "filament")} strokeWidth={active("stamen", "filament") ? 10 : 6} /><ellipse data-flower-part={inside ? "anther" : "stamen"} cx={x} cy={y} rx="13" ry="26" transform={`rotate(${i < 2 ? -22 : 22} ${x} ${y})`} fill={gold} stroke={edge("stamen", "anther")} strokeWidth={width("stamen", "anther")} /><path d={`M${x - 2} ${y - 17}L${x + 3} ${y + 17}`} stroke="#b87a2c" strokeWidth="2" /></g>; })}
     </g>
-    <g opacity={opacity("pistil", "stigma", "style", "ovary", "ovule")}>
+    <g data-flower-part={inside ? "ovary" : "pistil"} opacity={opacity("pistil", "stigma", "style", "ovary", "ovule")}>
       <path d="M374 80V206C323 217 316 285 358 298C378 307 405 307 425 298C466 282 456 218 406 206V80Z" fill="#bfd3a4" stroke={edge("pistil")} strokeWidth={width("pistil")} />
       {active("ovary") && <path d="M374 206C323 217 316 285 358 298C378 307 405 307 425 298C466 282 456 218 406 206Z" fill="none" stroke={gold} strokeWidth="8" />}
-      <path d="M383 89V205M397 89V205" stroke={active("style") ? gold : "#86a76e"} strokeWidth={active("style") ? 9 : 4} fill="none" />
-      <path d="M368 64C355 45 373 40 389 54C405 37 427 47 415 64Q407 82 390 79Q372 81 368 64Z" fill="#83a16d" stroke={edge("pistil", "stigma")} strokeWidth={width("pistil", "stigma")} />
+      <path data-flower-part={inside ? "style" : "pistil"} d="M383 89V205M397 89V205" stroke={active("style") ? gold : "#86a76e"} strokeWidth={active("style") ? 9 : 4} fill="none" />
+      <path data-flower-part={inside ? "stigma" : "pistil"} d="M368 64C355 45 373 40 389 54C405 37 427 47 415 64Q407 82 390 79Q372 81 368 64Z" fill="#83a16d" stroke={edge("pistil", "stigma")} strokeWidth={width("pistil", "stigma")} />
       <path d="M389 211V294" stroke="#789b61" strokeWidth="3" />
-      {[[369, 242], [410, 242], [371, 274], [408, 274]].map(([x, y], i) => <g key={i}><path d={`M389 ${y - 7}L${x} ${y}`} stroke={leaf} strokeWidth="2" /><ellipse cx={x} cy={y} rx="13" ry="17" transform={`rotate(${i % 2 ? 20 : -20} ${x} ${y})`} fill="#fff4ca" stroke={edge("ovule")} strokeWidth={width("ovule")} /><circle cx={x} cy={y + 3} r="4" fill={berry} /></g>)}
+      {[[369, 242], [410, 242], [371, 274], [408, 274]].map(([x, y], i) => <g data-flower-part={inside ? "ovule" : "pistil"} key={i}><path d={`M389 ${y - 7}L${x} ${y}`} stroke={leaf} strokeWidth="2" /><ellipse cx={x} cy={y} rx="13" ry="17" transform={`rotate(${i % 2 ? 20 : -20} ${x} ${y})`} fill="#fff4ca" stroke={edge("ovule")} strokeWidth={width("ovule")} /><circle cx={x} cy={y + 3} r="4" fill={berry} /></g>)}
     </g>
-    <ellipse cx="390" cy="307" rx="33" ry="12" fill={leaf} stroke={edge("receptacle")} strokeWidth={width("receptacle")} opacity={opacity("receptacle")} />
+    <ellipse data-flower-part={inside ? undefined : "receptacle"} cx="390" cy="307" rx="33" ry="12" fill={leaf} stroke={edge("receptacle")} strokeWidth={width("receptacle")} opacity={opacity("receptacle")} />
     <path d={`M${anchor[0]} ${anchor[1]}L625 ${Math.min(345, Math.max(114, anchor[1] + 15))}V383`} fill="none" stroke={berry} strokeWidth="3" strokeDasharray="6 5" markerStart={`url(#${id}-point)`} />
-    <Tag x={400} y={412} width={570}>{selected || "Истражи го цветот"}</Tag>
+    <text x="400" y="27" textAnchor="middle" fontSize="23" fontWeight="750" fill={berry}>Допрете дел од цветот</text><Tag x={400} y={412} width={570}>{selected || "Истражи го цветот"}</Tag>
   </Scene>;
 }
 

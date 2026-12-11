@@ -39,7 +39,8 @@ Every topic and activity must be reachable from the beginning. Switching topics 
 The first viewport should show the useful interactive model and its main controls. Aim to fit the activity within the screen, with no scrolling or only a small amount on the smallest devices.
 
 - Use one compact activity header. Avoid stacking branding, navigation rails, topic selectors, introductions, instructions, and large titles before the model.
-- Keep only the navigation and controls needed for the current view. Use labelled selects for choice lists when wrapped buttons would consume too much height.
+- Keep only the navigation and controls needed for the current view. Prefer visible, labelled radio choices for mutually exclusive appearance, mode, and model-part selections whenever they fit on phones and tablets. Make the selected option obvious.
+- Use compact radio grids or, when useful, horizontally swipeable choice rows with a visible scroll cue. Keep every option reachable and the selected option in view. Retain labelled dropdowns for long topic navigation or choice lists that still cannot fit without crowding the model, shrinking touch targets, or adding excessive scrolling.
 - Split crowded activities by concept into separate screens or clearly separated views. Each part must be independently reachable. Air composition and atmospheric layers are an example of concepts that can deserve separate screens.
 - In a view with several modes, show the controls for the selected mode. Preserve experiment state when moving between views where useful.
 - Adapt landscape layouts, often by placing the model beside its controls. Avoid simply shrinking the portrait screen.
@@ -50,6 +51,8 @@ The first viewport should show the useful interactive model and its main control
 
 ### Optional reading and enlarged views
 
+Give optional reading buttons visible action text, such as „Дознај повеќе“, alongside any bulb or information icon. Use clear button styling or a brief contextual prompt so students notice that more explanation is available. Keep the label visible on phones and tablets; an icon or hover tooltip alone is insufficient. Avoid distracting repeated animation to attract attention.
+
 Use accessible dialogs or appropriate disclosure panels for longer material. Dialogs need a clear title, keyboard focus containment, a visible close action, Escape support, and focus restoration to the opener. Allow long reading to scroll inside a viewport-bounded panel. Opening or closing a panel must preserve the experiment and must not accidentally record completion.
 
 ## Implement meaningful motion and accessible controls
@@ -58,6 +61,8 @@ Use accessible dialogs or appropriate disclosure panels for longer material. Dia
 - Connect animation direction, speed, position, or phase to the underlying state. Keep motion bounded and predictable where that matters to the lesson.
 - Provide pause/resume for ongoing animation. Respect reduced-motion preferences with static states or manual steps that retain the learning interactions.
 - Give controls clear labels, visible focus, and keyboard support. Label diagrams and expose meaningful values and outcomes; do not rely on color alone.
+- Let students select meaningful illustrated objects or regions directly by touch or click when they correspond to model choices: for example, an ocean on a map or a part of a flower. Make selectable areas discoverable and give them usable hit targets. Provide a keyboard-accessible equivalent through the visible choices or the diagram controls.
+- Keep diagram selection and visible choices synchronized in both directions. Selecting either must update the same model state, selected control, highlight, feedback, and relevant exploration progress without counting one action twice.
 - Verify that controls, the diagram, and feedback describe the same state. Provide a useful reset behavior.
 
 ## Integrate without disturbing other games
@@ -81,6 +86,8 @@ Use browser checks and screenshots to verify actual layouts. A useful starting p
 - Check document height as well as width. Verify the model appears near the top, essential controls fit or need only minimal scrolling, and navigation remains available.
 - Do not satisfy fit checks by hiding overflow or clipping content. Reduce secondary content or split the activity when a screen is too crowded.
 - Check touch-target sizes, keyboard use, reduced motion, diagram enlargement, dialog closing, focus restoration, and experiment state after closing a panel.
+- Test actual diagram taps or clicks as well as the corresponding choice controls, verifying selection and feedback in both directions. Check radio keyboard navigation, visible selected and focus states, and access to every option in compact grids or swipe rows.
+- Confirm that the more-info action has a visible, readable text label on each target screen size and opens the expected explanation without changing the experiment or recording completion.
 - Verify a student can enter any topic before completing anything. Check saved progress and unavailable-storage behavior where implemented.
 - Review screenshots for legibility, overlaps, excessive introductory space, and controls obscured by sticky navigation. Layout measurements alone are insufficient.
 

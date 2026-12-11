@@ -13,7 +13,7 @@ const viewports = [[320, 568], [390, 844], [768, 1024], [844, 390], [1366, 768]]
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || "chrome" });
 try {
-  const page = await browser.newPage({ viewport: { width: 1366, height: 768 }, reducedMotion: "no-preference" });
+  const page = await browser.newPage({ viewport: { width: 1366, height: 768 }, reducedMotion: "no-preference", hasTouch: true });
   const errors = [], failed = [], layouts = [];
   const watch = target => {
     target.on("pageerror", error => errors.push(error.message));
@@ -22,6 +22,8 @@ try {
   };
   watch(page);
   async function activate(scope, name) {
+    const radio = scope.getByRole("radio", { name, exact: typeof name === "string" });
+    if (await radio.count()) { await radio.first().check(); return; }
     for (const button of await scope.getByRole("button", { name, exact: typeof name === "string" }).all()) {
       if (await button.isVisible()) { await button.click(); return; }
     }
@@ -33,7 +35,7 @@ try {
     assert.fail(`No visible button or select option named ${String(name)}`);
   }
   const click = name => activate(page, name);
-  const choice = (group, name) => activate(page.getByRole("group", { name: group, exact: true }), name);
+  const choice = (group, name) => activate(page.getByRole("radiogroup", { name: group, exact: true }), name);
   const slider = (name, value) => page.getByRole("slider", { name, exact: true }).fill(String(value));
   const scene = () => page.locator(".fl-scene-viewport svg");
   const expectScene = async expression => assert.match(await scene().getAttribute("aria-label"), expression);
@@ -101,18 +103,18 @@ try {
           await fit(`${context} ${select.name}: ${option.name}`);
         }
       }
-      const groups = await page.locator(".fl-controls [role='group']:visible").evaluateAll(elements => elements
+      const groups = await page.locator(".fl-controls [role='radiogroup']:visible").evaluateAll(elements => elements
         .filter(element => !element.querySelector("select"))
-        .map(element => ({ name: element.getAttribute("aria-label"), buttons: [...element.querySelectorAll("button")].map(button => button.getAttribute("aria-label") || button.textContent.trim()) })));
+        .map(element => ({ name: element.getAttribute("aria-label"), buttons: [...element.querySelectorAll("label")].map(label => label.textContent.trim()) })));
       for (const group of groups) {
         assert.ok(group.name, `${context}: unlabelled activity choice group`);
         for (const name of group.buttons) {
           const key = `${group.name}::${name}`;
           if (visited.has(key)) continue;
-          const control = page.getByRole("group", { name: group.name, exact: true }).getByRole("button", { name, exact: true });
+          const control = page.getByRole("radiogroup", { name: group.name, exact: true }).getByRole("radio", { name, exact: true });
           if (!await control.isVisible().catch(() => false)) break;
           visited.add(key); changed = true;
-          await control.click();
+          await control.check();
           await fit(`${context} ${group.name}: ${name}`);
         }
       }
@@ -148,11 +150,15 @@ try {
   }
   await slider("Од пупка до плод", 2); await expectScene(/семиња/); await record();
   await open("parts");
+  await page.locator('.fl-scene-viewport [data-flower-part="sepals"] path').first().tap();
+  await expect(page.getByRole("radio", { name: "Чашкини ливчиња", exact: true })).toBeChecked();
   for (const name of ["Венечни ливчиња", "Чашкини ливчиња", "Прашник", "Толчник", "Цветна дршка", "Цветна ложа"]) {
     await choice("Делови на цветот", name); await expectScene(new RegExp(name));
   }
   await record();
   await open("inside");
+  await page.locator('.fl-scene-viewport [data-flower-part="ovule"]').first().tap();
+  await expect(page.getByRole("radio", { name: "Семенов зачеток", exact: true })).toBeChecked();
   for (const name of ["Устенце", "Столпче", "Плодница", "Семенов зачеток", "Прашничка кеса", "Прашнички конец"]) {
     await choice("Внатрешни делови на цветот", name); await expectScene(new RegExp(name));
   }
@@ -279,7 +285,7 @@ try {
       await fit(`${width}×${height} fully grown seedling`);
     }
     const beforeReading = await saved();
-    const opener = page.getByRole("button", { name: "Објасни ми", exact: true }).first();
+    const opener = page.getByRole("button", { name: "Дознај повеќе", exact: true }).first();
     await opener.click();
     const dialog = page.getByRole("dialog", { name: "Што открива моделот?", exact: true });
     await dialog.waitFor();
@@ -322,7 +328,7 @@ try {
   assert.equal(await page.locator("[data-scene-time]").first().getAttribute("data-scene-time"), still);
   const last = await page.locator("#fl-topic-select").inputValue();
   await page.reload();
-  await click("Продолжи со истражување");
+  await page.getByRole("button", { name: "Продолжи со истражување", exact: true }).waitFor(); await click("Продолжи со истражување");
   assert.equal(await page.locator("#fl-topic-select").inputValue(), last);
   await page.goto(`${base}/games/?grade=5`);
   const catalog = page.getByRole("link", { name: "Играј: Цветна лабораторија", exact: true });

@@ -34,15 +34,16 @@ export const CharacterProvider = ({ children }: { children: ReactNode }) => {
   const [selectedCharacter, setSelectedCharacter] = useState<CharacterId>(() => {
     if (typeof window === "undefined") return "puppy";
 
-    const stored = window.localStorage.getItem(CHARACTER_STORAGE_KEY);
-    if (stored && isCharacterId(stored)) {
-      return stored;
-    }
+    try {
+      const stored = window.localStorage.getItem(CHARACTER_STORAGE_KEY);
+      if (stored && isCharacterId(stored)) return stored;
+    } catch { /* Character selection also works when browser storage is blocked. */ }
     return "puppy";
   });
 
   useEffect(() => {
-    window.localStorage.setItem(CHARACTER_STORAGE_KEY, selectedCharacter);
+    try { window.localStorage.setItem(CHARACTER_STORAGE_KEY, selectedCharacter); }
+    catch { /* Keep the selection in memory for this session. */ }
   }, [selectedCharacter]);
 
   const value = useMemo<CharacterContextValue>(

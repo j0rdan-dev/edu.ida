@@ -7,6 +7,8 @@ const favorable: GerminationConditions = { water: true, oxygen: true, warmth: tr
 afterEach(() => cleanup());
 
 function choose(name: string | RegExp) {
+  const radio = screen.queryByRole("radio", { name });
+  if (radio) return fireEvent.click(radio);
   const button = screen.queryByRole("button", { name });
   if (button) return fireEvent.click(button);
   const option = screen.getByRole("option", { name }) as HTMLOptionElement;
@@ -72,6 +74,18 @@ describe("flower laboratory models", () => {
 });
 
 describe("flower laboratory exploration", () => {
+  it("selects illustrated flower parts by touch and keeps the visible radios synchronized", () => {
+    const { container } = render(<FlowerActivity topic="inside" onDiscover={vi.fn()} />);
+    const ovule = container.querySelector('[data-flower-part="ovule"]')!;
+    fireEvent.click(ovule);
+    expect(screen.getByRole("radio", { name: "Семенов зачеток" })).toBeChecked();
+    expect(screen.getByText(/Содржи јајце-клетка и по оплодување/)).toBeVisible();
+    choose("Прашничка кеса");
+    expect(container.querySelector('svg[aria-label^="Внатрешност на цвет"]')).toHaveAttribute("aria-label", expect.stringContaining("Прашничка кеса"));
+    expect(container.querySelector('.fl-controls select')).toBeNull();
+    expect(screen.getByRole("button", { name: "Дознај повеќе" })).toHaveTextContent("Дознај повеќе");
+  });
+
   it("shows that inconspicuous flowers and inflorescences also produce seeds", () => {
     const onDiscover = vi.fn();
     render(<FlowerActivity topic="purpose" onDiscover={onDiscover} />);
@@ -150,7 +164,7 @@ describe("flower laboratory exploration", () => {
     click("Набљудувај 1 минута");
     expect(screen.getByRole("img", { name: /Ноќно набљудување.*1, 1, 4/ })).toBeVisible();
     expect(record()).toBeEnabled();
-    click("Објасни ми");
+    click("Дознај повеќе");
     expect(within(screen.getByRole("dialog")).getByText(/не се вистински теренски податоци/)).toBeVisible();
   });
 
@@ -290,7 +304,7 @@ describe("flower laboratory exploration", () => {
     const onDiscover = vi.fn();
     render(<FlowerActivity topic="fertilization" onDiscover={onDiscover} />);
     slider("Чекори до оплодување", 2);
-    const opener = screen.getByRole("button", { name: "Објасни ми" });
+    const opener = screen.getByRole("button", { name: "Дознај повеќе" });
     opener.focus();
     fireEvent.click(opener);
     const dialog = screen.getByRole("dialog", { name: "Што открива моделот?" });

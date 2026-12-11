@@ -168,6 +168,9 @@
 .sound-noise-layout {display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:13px;align-items:stretch;}
 .sound-noise-layout .sound-stage {min-height:215px;}
 .sound-noise-layout .sound-scene {height:235px;}
+.sound-scene-choice {cursor:pointer;outline:none;}
+.sound-scene-hit {fill:transparent;stroke:hsl(175 52% 39% / .25);stroke-width:2;stroke-dasharray:5 6;}
+.sound-scene-choice:hover .sound-scene-hit,.sound-scene-choice:focus-visible .sound-scene-hit {fill:hsl(175 52% 39% / .1);stroke:hsl(175 52% 39%);stroke-width:4;stroke-dasharray:none;}
 .sound-db-meter {display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px solid var(--sound-ink);border-radius:15px;background:hsl(168 24% 90%);padding:18px 8px;}
 .sound-db-meter>span:first-child {font-size:10px;font-weight:900;letter-spacing:1.5px;}
 .sound-db-meter output {font-size:48px;font-weight:900;line-height:1.3;margin:12px 0 7px;}

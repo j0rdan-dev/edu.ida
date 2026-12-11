@@ -103,9 +103,9 @@ export function BarrierScene({barrier,gap,level}:{barrier:SoundBarrier;gap:boole
   </svg>;
 }
 
-export function NoiseScene({place}:{place:number}) {
+export function NoiseScene({place,onSelect}:{place:number;onSelect?:(place:number)=>void}) {
   const positions = [[133,192],[329,89],[450,210],[187,80]];
-  return <svg viewBox="0 0 600 310" className="sound-scene" role="img" aria-label="Карта со тивка библиотека, разговор во двор, косилка и концерт">
+  return <svg viewBox="0 0 600 310" className="sound-scene" role={onSelect ? "group" : "img"} aria-label="Карта со тивка библиотека, разговор во двор, косилка и концерт">
     <rect x="32" y="22" width="536" height="263" rx="22" fill="hsl(173 32% 88%)" />
     <path d="M0 261q150-115 303-96t297-81" fill="none" stroke="hsl(39 56% 94%)" strokeWidth="28" strokeLinecap="round" />
     <path d="M75 172h114v73H75Zm-9 0 66-43 66 43" fill="hsl(211 29% 39%)" stroke="hsl(211 29% 30%)" strokeWidth="3" /><path d="M90 192h18v28H90Zm35 0h18v28h-18Zm35 0h16v28h-16Z" fill="hsl(38 80% 78%)" />
@@ -113,6 +113,7 @@ export function NoiseScene({place}:{place:number}) {
     <path d="M407 213h73v27h-73Zm58 0 16-49h20" fill="hsl(39 82% 66%)" stroke="hsl(211 29% 30%)" strokeWidth="4" /><circle cx="421" cy="244" r="11" fill="hsl(211 29% 30%)" /><circle cx="469" cy="244" r="11" fill="hsl(211 29% 30%)" />
     <path d="M147 56h90v66h-90Z" fill="hsl(270 32% 60%)" /><path d="M158 63h18v48h-18Zm50 0h18v48h-18Z" fill="hsl(211 29% 30%)" /><circle cx="167" cy="91" r="6" fill="hsl(173 52% 70%)" /><circle cx="217" cy="91" r="6" fill="hsl(173 52% 70%)" /><path d="M190 69v30m-7 0h14" stroke="hsl(39 82% 76%)" strokeWidth="3" />
     <circle cx={positions[place][0]} cy={positions[place][1]} r="48" fill="none" stroke="hsl(16 78% 59%)" strokeWidth="4" strokeDasharray="8 7" />
+    {onSelect && [{label:"Библиотека",x:64,y:138,w:138,h:128},{label:"Разговор во двор",x:270,y:24,w:122,h:132},{label:"Косилка",x:390,y:158,w:142,h:130},{label:"Концерт",x:127,y:24,w:120,h:104}].map((item,i)=><g key={item.label} className="sound-scene-choice" role="button" tabIndex={0} aria-label={`На картата: ${item.label}`} aria-pressed={place===i} onClick={()=>onSelect(i)} onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();onSelect(i);}}}><title>{item.label} · допри за да слушнеш</title><rect className="sound-scene-hit" x={item.x} y={item.y} width={item.w} height={item.h} rx="15" /></g>)}
   </svg>;
 }
 

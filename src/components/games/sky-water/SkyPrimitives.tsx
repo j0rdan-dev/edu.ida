@@ -1,10 +1,10 @@
 import { useId, type ReactNode } from "react";
 import { useSkyTime, loop } from "./SkyMotion";
 
-export function Scene({ label, children, night = false, height = 420 }: {label: string; children: ReactNode; night?: boolean; height?: number}) {
+export function Scene({ label, children, night = false, height = 420, interactive = false }: {label: string; children: ReactNode; night?: boolean; height?: number; interactive?: boolean}) {
   const id = useId().replace(/:/g,"");
   const time = useSkyTime();
-  return <svg className="sw-scene" viewBox={`0 0 800 ${height}`} role="img" aria-label={label} data-scene-time={time.toFixed(2)}>
+  return <svg className="sw-scene" viewBox={`0 0 800 ${height}`} role={interactive ? "group" : "img"} aria-label={label} data-scene-time={time.toFixed(2)}>
     <defs><linearGradient id={`${id}-sky`} x2="0" y2="1"><stop stopColor={night ? "#23365c" : "#b8e8f6"} /><stop offset="1" stopColor={night ? "#5c6590" : "#effbfa"} /></linearGradient></defs>
     <rect width="800" height={height} rx="16" fill={`url(#${id}-sky)`} />{children}
   </svg>;

@@ -161,6 +161,9 @@
 .atlas-comparison>p{font-size:.85rem;color:var(--atlas-muted);margin:5px 0 18px}
 .atlas-area-row{display:grid;grid-template-columns:170px minmax(0,1fr) 30px;gap:12px;align-items:center;margin:9px 0;font-size:.85rem}
 .atlas-area-row.is-selected{font-weight:900}
+.atlas-part-target{cursor:pointer;touch-action:manipulation}
+.atlas-part-target:focus-visible{outline:3px solid #b74f3b;outline-offset:2px}
+.atlas-part-target:hover rect,.atlas-part-target:focus-visible rect{fill:#ffd28626;stroke:#b74f3b;stroke-width:3px;stroke-dasharray:6 4}
 .atlas-area-row>div{height:20px;background:#f1f4f4;border-radius:2px;overflow:hidden}
 .atlas-area-row i{display:block;height:100%;border-radius:2px;min-width:1px}
 .atlas-area-row>strong{text-align:right;font-variant-numeric:tabular-nums}

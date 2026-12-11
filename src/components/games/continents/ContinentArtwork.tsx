@@ -38,8 +38,8 @@ export function PlateDiagram({ mode, amount }: { mode: "mountain" | "basin"; amo
   </svg>;
 }
 
-export function VolcanoDiagram({ stage, part, geyser }: { stage: number; part: string; geyser: boolean }) {
-  return <svg viewBox="0 0 640 400" role="img" aria-label={geyser ? "Пресек на гејзер: подземната вода се загрева и излегува на површината" : "Пресек на вулкан со лежиште на магма, канал, кратер и купа"}>
+export function VolcanoDiagram({ stage, part, geyser, onSelect }: { stage: number; part: string; geyser: boolean; onSelect?:(part:string)=>void }) {
+  return <svg viewBox="0 0 640 400" role={!geyser&&onSelect?"group":"img"} aria-label={geyser ? "Пресек на гејзер: подземната вода се загрева и излегува на површината" : "Пресек на вулкан со лежиште на магма, канал, кратер и купа"}>
     <rect width="640" height="400" fill="#e8f1f2" /><path d="M0 248H640V400H0Z" fill="#d4b391" />
     {!geyser && <path d="M100 248 282 111H342L530 248Z" fill={stage === 3 ? "#806b64" : "#967b69"} stroke={part === "cone" ? "#c85c48" : "#735c50"} strokeWidth={part === "cone" ? 5 : 2} />}
     <path d="M0 296H640M0 345H640" stroke="#b88f71" strokeWidth="7" />
@@ -50,6 +50,7 @@ export function VolcanoDiagram({ stage, part, geyser }: { stage: number; part: s
       {stage >= 2 && <><path d="M313 110q-25-42-46-45m46 45q20-57 50-67m-50 67V41" fill="none" stroke={stage === 3 ? "#967368" : "#e57843"} strokeWidth="8" strokeLinecap="round" /><path d="M338 121 390 162 424 169 469 215" fill="none" stroke={stage === 3 ? "#5a514d" : "#e57843"} strokeWidth="12" strokeLinecap="round" /><g fill="#a3a4a0" opacity=".65"><circle cx="305" cy="55" r="24" /><circle cx="340" cy="38" r="26" /><circle cx="284" cy="30" r="22" /></g></>}
       <g fontSize="17" fontWeight={part ? "800" : "600"} fill="#244653"><text x="26" y="360">Лежиште на магма</text><path d="M199 353H231" stroke="#244653" /><text x="345" y="310">Вулкански канал</text><path d="M324 300H339" stroke="#244653" /><text x="375" y="111">Кратер</text><path d="M344 108H365" stroke="#244653" /><text x="455" y="245">Купа</text>{stage >= 2 && <text x="458" y="175" fill="#9f392b">{stage === 3 ? "Стврдната лава" : "Лава"}</text>}<text x="274" y="356" fill="#fff">Магма</text></g>
     </>}
+    {!geyser&&onSelect&&<><text x="18" y="30" fontSize="19" fill="#244653" fontWeight="800" pointerEvents="none">☝ Допри дел од вулканот</text>{[{id:"cone",name:"Вулканска купа",x:100,y:135,w:430,h:113},{id:"chamber",name:"Лежиште на магма",x:210,y:300,w:200,h:98},{id:"channel",name:"Вулкански канал",x:267,y:150,w:104,h:170},{id:"crater",name:"Кратер",x:261,y:62,w:104,h:90}].map(target=><g key={target.id} className="atlas-part-target" role="button" tabIndex={0} aria-label={`На моделот: ${target.name}`} aria-pressed={part===target.id} onClick={()=>onSelect(target.id)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();onSelect(target.id);}}}><rect x={target.x} y={target.y} width={target.w} height={target.h} rx="15" fill="transparent"/></g>)}</>}
   </svg>;
 }
 

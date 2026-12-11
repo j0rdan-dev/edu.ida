@@ -14,6 +14,8 @@ afterEach(()=>{cleanup();vi.restoreAllMocks();});
 function choose(scope:Pick<typeof screen,"queryByRole"|"getByRole">,name:string|RegExp) {
   const button=scope.queryByRole("button",{name});
   if(button)return fireEvent.click(button);
+  const radio=scope.queryByRole("radio",{name});
+  if(radio)return fireEvent.click(radio);
   const option=scope.getByRole("option",{name}) as HTMLOptionElement;
   fireEvent.change(option.closest("select")!,{target:{value:option.value}});
 }
@@ -23,7 +25,7 @@ const slider=(name:string,value:number)=>fireEvent.change(screen.getByRole("slid
 const record=()=>screen.getByRole("button",{name:"Зачувај откритие"});
 const jump=(id:string)=>fireEvent.change(screen.getByRole("combobox",{name:"Скокни во друг свет"}),{target:{value:id}});
 function explain(assert:(dialog:ReturnType<typeof within>)=>void) {
-  click("Објасни ми");assert(within(screen.getByRole("dialog",{name:"Што се случува во моделот?"})));click("Затвори");
+  click("Дознај повеќе");assert(within(screen.getByRole("dialog",{name:"Што се случува во моделот?"})));click("Затвори");
 }
 
 describe("sky and water expedition",()=>{
@@ -55,7 +57,7 @@ describe("sky and water expedition",()=>{
     expect(screen.queryByRole("group",{name:"Гасови во сув воздух"})).not.toBeInTheDocument();
     for(const layer of atmosphereLayers)groupClick("Слоеви на атмосферата",layer.name);
     expect(record()).toBeDisabled();click("Вклучи озонска заштита");expect(record()).toBeEnabled();
-    expect(screen.getByRole("img",{name:/Вклучена озонска заштита/})).toBeVisible();
+    expect(screen.getByRole("group",{name:/Вклучена озонска заштита/})).toBeVisible();
     explain(dialog=>expect(dialog.getByText(/Височините и капсулата се шематски/)).toBeVisible());
     fireEvent.click(record());expect(earned).toHaveBeenCalledTimes(1);
   });
@@ -131,6 +133,38 @@ describe("sky and water expedition",()=>{
     const cells=view.container.querySelectorAll(".sw-scene rect[width='31']");expect(cells).toHaveLength(100);
     expect([...cells].filter(cell=>cell.getAttribute("opacity")==="1")).toHaveLength(71);
     click("Копно · 29 полиња");expect([...view.container.querySelectorAll(".sw-scene rect[width='31']")].filter(cell=>cell.getAttribute("opacity")==="1")).toHaveLength(29);
+  });
+
+  it("selects oceans directly on the map with pointer or keyboard and synchronizes the radios",()=>{
+    render(<SkyActivity topic="oceans" onDiscover={vi.fn()}/>);
+    expect(screen.queryByRole("combobox")).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button",{name:"На картата: Индиски Океан"}));
+    expect(screen.getByRole("radio",{name:"C · Индиски Океан"})).toBeChecked();
+    expect(screen.getByRole("button",{name:"На картата: Индиски Океан"})).toHaveAttribute("aria-pressed","true");
+    fireEvent.keyDown(screen.getByRole("button",{name:"На картата: Атлантски Океан"}),{key:"Enter"});
+    expect(screen.getByRole("radio",{name:"B · Атлантски Океан"})).toBeChecked();
+    click("D · Јужен Океан");
+    expect(screen.getByRole("button",{name:"На картата: Јужен Океан"})).toHaveAttribute("aria-pressed","true");
+  });
+
+  it("selects atmospheric bands directly while keeping layer progress and controls in sync",()=>{
+    render(<SkyActivity topic="atmosphere-layers" onDiscover={vi.fn()}/>);
+    fireEvent.click(screen.getByRole("button",{name:"Во моделот: Стратосфера"}));
+    expect(screen.getByRole("radio",{name:"Стратосфера"})).toBeChecked();
+    expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveValue("1");
+    fireEvent.keyDown(screen.getByRole("button",{name:"Во моделот: Егзосфера"}),{key:" "});
+    expect(screen.getByRole("radio",{name:"Егзосфера"})).toBeChecked();
+  });
+
+  it("accepts optional cartography answers through the illustration",()=>{
+    render(<SkyActivity topic="panorama" onDiscover={vi.fn()}/>);
+    fireEvent.click(screen.getByRole("button",{name:"На картата: Африка"}));
+    expect(screen.getByRole("radio",{name:"2 · Африка"})).toBeChecked();
+    groupClick("Што ќе истражуваш на картата?","Океани");
+    fireEvent.click(screen.getByRole("button",{name:"На картата: Тихи Океан"}));
+    groupClick("Што ќе истражуваш на картата?","Линии");
+    fireEvent.keyDown(screen.getByRole("button",{name:"На картата: Екватор"}),{key:"Enter"});
+    expect(record()).toBeEnabled();
   });
 
   it("distinguishes oscillating waves, transporting currents and two-sided tides",()=>{
@@ -215,7 +249,7 @@ describe("sky and water expedition",()=>{
   it("opens optional reading without resetting the experiment or saving a discovery",async()=>{
     const earned=vi.fn();render(<SkyActivity topic="lakes" onDiscover={earned}/>);
     click("Набљудувај следен ден");expect(screen.getByText("58 / 100")).toBeVisible();slider("Дотек",12);
-    const trigger=screen.getByRole("button",{name:"Објасни ми"});fireEvent.click(trigger);
+    const trigger=screen.getByRole("button",{name:"Дознај повеќе"});fireEvent.click(trigger);
     const dialog=screen.getByRole("dialog",{name:"Што се случува во моделот?"});
     expect(within(dialog).getByText(/Пристигнува повеќе вода отколку што заминува/)).toBeVisible();
     expect(screen.queryByRole("slider",{name:"Дотек"})).not.toBeInTheDocument();

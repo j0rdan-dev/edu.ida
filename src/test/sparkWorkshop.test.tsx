@@ -58,11 +58,11 @@ describe("spark workshop",()=>{
     fireEvent.click(cards[1]);
     expect(screen.getByRole("heading",{level:1,name:"Патеката што свети"})).toHaveFocus();
     expect(screen.getByRole("button",{name:"Двата контакта се поврзани со двата пола во затворена патека"})).toBeDisabled();
-    click(/Батерија \+/);click(/Батерија −/);
+    fireEvent.click(screen.getByRole("button",{name:"На сликата: Батерија +"}));fireEvent.click(screen.getByRole("button",{name:"На сликата: Батерија −"}));
     expect(screen.getByText(/Оваа врска ги спојува половите без пат низ потрошувач/)).toBeVisible();
-    click(/Батерија \+/);click(/Долен контакт/);
+    fireEvent.click(screen.getByRole("button",{name:"На сликата: Батерија +"}));fireEvent.click(screen.getByRole("button",{name:"На сликата: Долен контакт"}));
     expect(view.container.querySelector(".spark-state-readout")).not.toHaveClass("is-on");
-    click(/Батерија −/);click(/Страничен контакт/);
+    fireEvent.click(screen.getByRole("button",{name:"На сликата: Батерија −"}));fireEvent.click(screen.getByRole("button",{name:"На сликата: Страничен контакт"}));
     expect(view.container.querySelector(".spark-state-readout")).toHaveClass("is-on");
     click("Доволно е батеријата да биде блиску");expect(readSparkProgress().completed).toEqual([]);
     click("Двата контакта се поврзани со двата пола во затворена патека");
