@@ -52,13 +52,36 @@ describe("sky and water expedition",()=>{
     explain(dialog=>expect(dialog.getByText(/водната пареа има променлив удел/i)).toBeVisible());
   });
 
-  it("visits five atmospheric layers and inspects ozone without gas tasks",()=>{
-    const earned=vi.fn();render(<SkyActivity topic="atmosphere-layers" onDiscover={earned}/>);
+  it("uses the textbook's four atmospheric wrappers with ozone inside the stratosphere",()=>{
+    expect(atmosphereLayers.map(({id,name})=>({id,name}))).toEqual([
+      {id:"troposphere",name:"Тропосфера"},
+      {id:"stratosphere",name:"Стратосфера"},
+      {id:"ionosphere",name:"Јоносфера"},
+      {id:"exosphere",name:"Егзосфера"},
+    ]);
+    const earned=vi.fn(),view=render(<SkyActivity topic="atmosphere-layers" onDiscover={earned}/>);
     expect(screen.queryByRole("group",{name:"Гасови во сув воздух"})).not.toBeInTheDocument();
-    for(const layer of atmosphereLayers)groupClick("Слоеви на атмосферата",layer.name);
-    expect(record()).toBeDisabled();click("Вклучи озонска заштита");expect(record()).toBeEnabled();
-    expect(screen.getByRole("group",{name:/Вклучена озонска заштита/})).toBeVisible();
-    explain(dialog=>expect(dialog.getByText(/Височините и капсулата се шематски/)).toBeVisible());
+    expect(within(screen.getByRole("group",{name:"Слоеви на атмосферата"})).getAllByRole("radio")).toHaveLength(4);
+    expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveAttribute("max","3");
+    expect(view.container.querySelectorAll("[data-atmosphere-layer]")).toHaveLength(4);
+    expect(screen.getByText("Озоносфера",{selector:"text"})).toBeVisible();
+    expect(view.container.querySelector("[data-atmosphere-layer='stratosphere'] [data-ozone-layer='stratosphere']")).toBeInTheDocument();
+    expect(screen.queryByRole("radio",{name:"Мезосфера"})).not.toBeInTheDocument();
+    expect(screen.queryByRole("button",{name:"Во моделот: Термосфера"})).not.toBeInTheDocument();
+    expect(record()).toBeDisabled();click("Прикажи озонска заштита");
+    expect(screen.getByRole("radio",{name:"Стратосфера"})).toBeChecked();
+    expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveValue("1");
+    expect(screen.getByRole("group",{name:/Прикажана озонска заштита/})).toBeVisible();
+    for(const name of ["Стратосфера","Јоносфера"])groupClick("Слоеви на атмосферата",name);
+    expect(record()).toBeDisabled();
+    groupClick("Слоеви на атмосферата","Егзосфера");expect(record()).toBeEnabled();
+    explain(dialog=>{
+      expect(dialog.getByText(/Височините и капсулата се шематски/)).toBeVisible();
+      expect(dialog.queryByText("А јоносферата од учебникот?")).not.toBeInTheDocument();
+    });
+    expect(screen.getByRole("radio",{name:"Егзосфера"})).toBeChecked();
+    click("Скриј озонска заштита");expect(record()).toBeEnabled();
+    click(/^Дневник/);expect(screen.getByRole("dialog",{name:"Твојот патнички дневник"})).toHaveTextContent("5 / 5");click("Затвори");
     fireEvent.click(record());expect(earned).toHaveBeenCalledTimes(1);
   });
 
@@ -152,8 +175,19 @@ describe("sky and water expedition",()=>{
     fireEvent.click(screen.getByRole("button",{name:"Во моделот: Стратосфера"}));
     expect(screen.getByRole("radio",{name:"Стратосфера"})).toBeChecked();
     expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveValue("1");
+    fireEvent.click(screen.getByRole("button",{name:"Во моделот: Јоносфера"}));
+    expect(screen.getByRole("radio",{name:"Јоносфера"})).toBeChecked();
+    expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveValue("2");
     fireEvent.keyDown(screen.getByRole("button",{name:"Во моделот: Егзосфера"}),{key:" "});
     expect(screen.getByRole("radio",{name:"Егзосфера"})).toBeChecked();
+    expect(screen.getByRole("slider",{name:"Лет на истражувачката капсула"})).toHaveValue("3");
+    fireEvent.keyDown(screen.getByRole("button",{name:"Во моделот: Јоносфера"}),{key:"Enter"});
+    expect(screen.getByRole("radio",{name:"Јоносфера"})).toBeChecked();
+    groupClick("Слоеви на атмосферата","Тропосфера");
+    expect(screen.getByRole("button",{name:"Во моделот: Тропосфера"})).toHaveAttribute("aria-pressed","true");
+    slider("Лет на истражувачката капсула",2);
+    expect(screen.getByRole("radio",{name:"Јоносфера"})).toBeChecked();
+    expect(screen.getByRole("button",{name:"Во моделот: Јоносфера"})).toHaveAttribute("aria-pressed","true");
   });
 
   it("accepts optional cartography answers through the illustration",()=>{
@@ -244,6 +278,9 @@ describe("sky and water expedition",()=>{
     localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify(migrated));expect(readSkyWaterProgress()).toEqual(migrated);
     localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify({version:2,completed:["atmosphere"],active:"atmosphere"}));
     expect(readSkyWaterProgress().completed).toEqual(["atmosphere"]);
+    const savedLayers={version:2,completed:["atmosphere-layers","wind"],active:"atmosphere-layers"};
+    localStorage.setItem(SKY_WATER_PROGRESS_KEY,JSON.stringify(savedLayers));
+    expect(readSkyWaterProgress()).toEqual(savedLayers);
   });
 
   it("opens optional reading without resetting the experiment or saving a discovery",async()=>{

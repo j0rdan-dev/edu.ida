@@ -63,14 +63,15 @@ function Atmosphere({onDiscover}:ActivityProps) {
 
 function AtmosphereLayers({onDiscover}:ActivityProps) {
   const [layer,setLayer]=useState(0),[ozone,setOzone]=useState(false),[seen,setSeen]=useState<string[]>(["layer-0"]);
+  const stratosphere=atmosphereLayers.findIndex(item=>item.id==="stratosphere"),total=atmosphereLayers.length+1;
   return <Workbench><Visual><AtmosphereScene view="layers" layer={layer} gas="all" ozone={ozone} onLayerSelect={n=>{setLayer(n);setSeen(old=>add(old,"layer-"+n));}}/></Visual>
-    <Slider label="Лет на истражувачката капсула" min={0} max={4} value={layer} display={atmosphereLayers[layer].name} onChange={n=>{setLayer(n);setSeen(old=>add(old,"layer-"+n));}}/>
+    <Slider label="Лет на истражувачката капсула" min={0} max={atmosphereLayers.length-1} value={layer} display={atmosphereLayers[layer].name} onChange={n=>{setLayer(n);setSeen(old=>add(old,"layer-"+n));}}/>
     <Choices label="Слоеви на атмосферата" items={atmosphereLayers.map((item,i)=>({id:String(i),name:item.name}))} value={String(layer)} onChange={id=>{setLayer(Number(id));setSeen(old=>add(old,"layer-"+id));}}/>
-    <button type="button" className="sw-secondary" aria-pressed={ozone} onClick={()=>{setOzone(old=>!old);setSeen(old=>add(old,"ozone"));}}>{ozone?"Скриј озонска заштита":"Вклучи озонска заштита"}</button>
+    <button type="button" className="sw-secondary" aria-pressed={ozone} onClick={()=>{setOzone(old=>!old);setLayer(stratosphere);setSeen(old=>add(add(old,"layer-"+stratosphere),"ozone"));}}>{ozone?"Скриј озонска заштита":"Прикажи озонска заштита"}</button>
     <Fact>{atmosphereLayers[layer].detail}</Fact>
-    <details className="sw-details"><summary>А јоносферата од учебникот?</summary><p>Јоносферата е област со наелектризирани честички што се преклопува со делови од повисоките слоеви. Не е посебна обвивка со јасна граница како во поедноставен цртеж. Поделбата тука ги прикажува и мезосферата и термосферата.</p></details>
-    <Note>Височините и капсулата се шематски; воздухот станува поредок нагоре. Озонот во стратосферата впива дел од штетното ултравиолетово зрачење.</Note>
-    <Discovery ready={seen.length===6} onDiscover={onDiscover}>Посети ги петте слоеви и вклучи озонска заштита: <strong>{seen.length} / 6</strong>.</Discovery></Workbench>;
+    <details className="sw-details"><summary>Обвивките според учебникот</summary><p>Од Земјата нагоре: тропосфера, стратосфера, јоносфера и егзосфера. Озонскиот слој, наречен озоносфера, се наоѓа во стратосферата. Воздухот е најгуст во тропосферата, а во најоддалечените обвивки е многу разреден.</p></details>
+    <Note>Височините и капсулата се шематски; дебелините не се во размер. Ја следиме поедноставената поделба од учебникот на стр. 23–24. Озонот во стратосферата впива голем дел од штетното ултравиолетово зрачење. Копчето ги прикажува зраците и заштитата; не го создава или отстранува озонскиот слој.</Note>
+    <Discovery ready={seen.length===total} onDiscover={onDiscover}>Посети ги четирите обвивки и прикажи озонска заштита: <strong>{seen.length} / {total}</strong>.</Discovery></Workbench>;
 }
 
 function Instruments({onDiscover}:ActivityProps) {

@@ -29,12 +29,26 @@ export function AtmosphereScene({layer,gas,ozone,view="composition",onLayerSelec
     {Array.from({length:100},(_,i) => <circle key={i} data-air-particle={i<78?"nitrogen":i<99?"oxygen":"other"} cx={58+i%20*36+wave(time,1,i)*1.4} cy={106+Math.floor(i/20)*49+wave(time,.8,i)*1.4} r="13" fill={color(i)} opacity={gas === "all" || gas === (i<78?"nitrogen":i<99?"oxygen":"other") ? 1 : .13} />)}
     {[{id:"nitrogen",label:"Азот · 78%",color:color(0)},{id:"oxygen",label:"Кислород · 21%",color:color(78)},{id:"other",label:"Други · 1%",color:color(99)}].map((item,i)=><g key={item.id} transform={`translate(${22+i*258} 352)`} className={onGasSelect?"sw-map-target":undefined} role={onGasSelect?"button":undefined} tabIndex={onGasSelect?0:undefined} aria-label={onGasSelect?`Во моделот: ${item.label}`:undefined} aria-pressed={onGasSelect?gas===item.id:undefined} onClick={()=>onGasSelect?.(item.id)} onKeyDown={e=>{if(onGasSelect&&(e.key==="Enter"||e.key===" ")){e.preventDefault();onGasSelect(item.id);}}} opacity={gas === "all" || gas === item.id ? 1 : .42}><rect width="242" height="52" rx="16" fill="#ffffffdf" stroke={gas===item.id?"#315f7c":"#8cafbd"} strokeWidth="2"/><circle cx="24" cy="26" r="9" fill={item.color}/><text x="43" y="35" fill="#375b77" fontSize="24" fontWeight="800">{item.label}</text></g>)}
   </Scene>;
-  return <Scene interactive={!!onLayerSelect} label={`Пет слоеви на атмосферата. Избран слој: ${atmosphereLayers[layer].name}${ozone?". Вклучена озонска заштита":""}`}>
-    {atmosphereLayers.map((item,i) => <g key={item.id} className={onLayerSelect?"sw-map-target":undefined} role={onLayerSelect?"button":undefined} tabIndex={onLayerSelect?0:undefined} aria-label={onLayerSelect?`Во моделот: ${item.name}`:undefined} aria-pressed={onLayerSelect?layer===i:undefined} onClick={()=>onLayerSelect?.(i)} onKeyDown={e=>{if(onLayerSelect&&(e.key==="Enter"||e.key===" ")){e.preventDefault();onLayerSelect(i);}}}><path d={`M0 ${345-i*75}Q400 ${315-i*75} 800 ${345-i*75}V${420-i*75}Q400 ${390-i*75} 0 ${420-i*75}Z`} fill={item.color} opacity={layer === i ? 1 : .82} stroke={layer===i?"#fff8bd":undefined} strokeWidth={layer===i?3:0}/><text x="239" y={382-i*75} fontSize={layer===i?31:28} fill="#fff" fontWeight={layer === i ? "900" : "700"}>{item.name}</text></g>)}
+  const layerStep=375/atmosphereLayers.length,stratosphere=atmosphereLayers.findIndex(item=>item.id==="stratosphere"),ozoneY=420-(stratosphere+1)*layerStep+15;
+  return <Scene interactive={!!onLayerSelect} label={`Четири обвивки на атмосферата според учебникот. Избран слој: ${atmosphereLayers[layer].name}. Озоносферата е во стратосферата${ozone?". Прикажана озонска заштита":""}`}>
+    {atmosphereLayers.map((item,i) => {
+      const bottom=420-i*layerStep,top=bottom-layerStep,ozoneY=top+15;
+      return <g key={item.id} data-atmosphere-layer={item.id} className={onLayerSelect?"sw-map-target":undefined} role={onLayerSelect?"button":undefined} tabIndex={onLayerSelect?0:undefined} aria-label={onLayerSelect?`Во моделот: ${item.name}`:undefined} aria-pressed={onLayerSelect?layer===i:undefined} onClick={()=>onLayerSelect?.(i)} onKeyDown={e=>{if(onLayerSelect&&(e.key==="Enter"||e.key===" ")){e.preventDefault();onLayerSelect(i);}}}>
+        <path d={`M0 ${top}Q400 ${top-30} 800 ${top}V${bottom}Q400 ${bottom-30} 0 ${bottom}Z`} fill={item.color} opacity={layer===i?1:.82} stroke={layer===i?"#fff8bd":undefined} strokeWidth={layer===i?3:0}/>
+        <text x="239" y={bottom-38} fontSize={layer===i?31:28} fill="#fff" fontWeight={layer===i?"900":"700"}>{item.name}</text>
+        {item.id==="stratosphere"&&<g data-ozone-layer="stratosphere" pointerEvents="none">
+          <path d={`M15 ${ozoneY}Q400 ${ozoneY-30} 785 ${ozoneY}`} stroke="#ddace1" strokeWidth="13" fill="none"/>
+          <text x="480" y={ozoneY+27} fill="#fff5cf" fontSize="25" fontWeight="900">Озоносфера</text>
+        </g>}
+      </g>;
+    })}
     <path d="M0 409Q400 379 800 409V420H0Z" fill="#65a48b" />
     <Cloud x={694} y={374} scale={.35} />
-    {ozone && <g><path d="M15 283Q400 253 785 283" stroke="#ddace1" strokeWidth="15" fill="none" /><text x="438" y="257" fill="#442f62" fontSize="25" fontWeight="900">Озонска заштита</text>{[0,1,2].map(i => <path key={i} d={`M${640+i*39} 146l-20 55 9 8-18 38`} fill="none" stroke="#ffda79" strokeWidth="5" strokeDasharray="6 6" />)}</g>}
-    <g transform={`translate(137 ${365-layer*75+wave(time,.8)*3}) scale(1.25)`}><path d="M-17 15V-18Q0-47 17-18V15Z" fill="#f4f6e8" stroke="#37516b" strokeWidth="2" /><circle cy="-9" r="10" fill="#7ac8dc" stroke="#37516b" strokeWidth="2" /><path d="m-17 3-9 17h11m32-17 9 17H15" fill="#ecaa7b" stroke="#37516b" strokeWidth="2" /><path d="M-6 17 0 32 6 17" fill="#facb65" /></g>
+    {ozone&&<g data-ozone-protection="visible" pointerEvents="none"><text x="710" y="112" fill="#ffda79" fontSize="23" fontWeight="900">UV</text>{[0,1,2].map(n=>{
+      const x=620+n*55,u=(x-15)/770,y=ozoneY-60*u*(1-u);
+      return <g key={n}><path d={`M${x+34} ${y-110}l-16 44 8 9-26 57`} fill="none" stroke="#ffda79" strokeWidth="5" strokeDasharray="6 6"/><circle cx={x} cy={y} r={7+wave(time,2,n)*1.5} fill="#fff6cb"/></g>;
+    })}</g>}
+    <g data-atmosphere-capsule={atmosphereLayers[layer].id} transform={`translate(137 ${365-layer*layerStep+wave(time,.8)*3}) scale(1.25)`}><path d="M-17 15V-18Q0-47 17-18V15Z" fill="#f4f6e8" stroke="#37516b" strokeWidth="2" /><circle cy="-9" r="10" fill="#7ac8dc" stroke="#37516b" strokeWidth="2" /><path d="m-17 3-9 17h11m32-17 9 17H15" fill="#ecaa7b" stroke="#37516b" strokeWidth="2" /><path d="M-6 17 0 32 6 17" fill="#facb65" /></g>
   </Scene>;
 }
 

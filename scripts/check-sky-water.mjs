@@ -90,8 +90,8 @@ try {
   for(const name of ["Азот · 78%","Кислород · 21%","Други гасови · 1%"])await click(name);
   await record();
   await open("atmosphere-layers");
-  for(const name of ["Тропосфера","Стратосфера","Мезосфера","Термосфера","Егзосфера"])await choice("Слоеви на атмосферата",name);
-  await click("Вклучи озонска заштита");await record();
+  for(const name of ["Тропосфера","Стратосфера","Јоносфера","Егзосфера"])await choice("Слоеви на атмосферата",name);
+  await click("Прикажи озонска заштита");await record();
   await open("instruments");await slider("Температура на воздухот",-5);await click("Барометар");await slider("Надморска височина",3000);await click("Психрометар");await slider("Влажен термометар",20);await click("Глобално затоплување");await slider("Зголемување на гасовите што задржуваат топлина",80);await record();
   await open("wind");await click("Ноќ · копнен ветер");await click("Ветроказ и правец");for(const name of ["Северен ветер","Источен ветер","Јужен ветер","Западен ветер"])await click(name);await record();
   await open("clouds");await slider("Ладење на влажниот воздух",80);await click("Собери 5 mm дожд");for(const name of ["Снег","Град","Магла"]){await click(name);await slider("Ладење на влажниот воздух",80);}await record();
@@ -132,11 +132,31 @@ try {
     await check("ocean selection by touch and keyboard");
 
     await open("atmosphere-layers");
-    await page.getByRole("button",{name:"Во моделот: Мезосфера",exact:true}).tap();
-    await expect(page.getByRole("radio",{name:"Мезосфера",exact:true})).toBeChecked();
-    await check("layer selection by touch");
-
-    await open("atmosphere-layers");await slider("Лет на истражувачката капсула",4);await click("Вклучи озонска заштита");await check("layers + ozone");
+    const layerScene=page.locator(".sw-visual-viewport svg"),layerNames=["Тропосфера","Стратосфера","Јоносфера","Егзосфера"],layerIds=["troposphere","stratosphere","ionosphere","exosphere"];
+    assert.deepEqual(await layerScene.locator("[data-atmosphere-layer]").evaluateAll(items=>items.map(item=>item.getAttribute("data-atmosphere-layer"))),layerIds);
+    await expect(layerScene.locator("[data-atmosphere-layer='stratosphere'] [data-ozone-layer='stratosphere']")).toBeVisible();
+    await expect(layerScene.getByText("Озоносфера",{exact:true})).toBeVisible();
+    for(let i=0;i<layerNames.length;i++){
+      await layerScene.getByRole("button",{name:`Во моделот: ${layerNames[i]}`,exact:true}).tap();
+      await expect(page.getByRole("radio",{name:layerNames[i],exact:true})).toBeChecked();
+      await expect(page.getByRole("slider",{name:"Лет на истражувачката капсула",exact:true})).toHaveValue(String(i));
+      await expect(layerScene.locator("[data-atmosphere-capsule]")).toHaveAttribute("data-atmosphere-capsule",layerIds[i]);
+      assert.ok(await page.locator(".sw-outcome>p").evaluate(element=>element.scrollHeight<=element.clientHeight+1),`${width}: ${layerIds[i]} essential feedback is clipped`);
+      await check(`textbook layer ${layerIds[i]} by touch`);
+      await page.screenshot({path:join(output,`layers-${layerIds[i]}-${width}x${height}.png`),fullPage:true});
+    }
+    await click("Прикажи озонска заштита");await expect(page.getByRole("radio",{name:"Стратосфера",exact:true})).toBeChecked();
+    await expect(layerScene.locator("[data-ozone-protection]")).toBeVisible();await check("layers + ozone");
+    await page.screenshot({path:join(output,`layers-ozone-${width}x${height}.png`),fullPage:true});
+    const layerProgress=await page.evaluate(key=>localStorage.getItem(key),storageKey);
+    const layerExplanation=page.getByRole("button",{name:"Дознај повеќе",exact:true});await layerExplanation.click();
+    await page.getByRole("dialog").getByText("Обвивките според учебникот",{exact:true}).click();
+    await expect(page.getByRole("dialog").getByText(/Од Земјата нагоре: тропосфера, стратосфера, јоносфера и егзосфера/)).toBeVisible();
+    await page.keyboard.press("Escape");await expect(layerExplanation).toBeFocused();
+    await expect(page.getByRole("radio",{name:"Стратосфера",exact:true})).toBeChecked();
+    assert.equal(await page.evaluate(key=>localStorage.getItem(key),storageKey),layerProgress);
+    await click("Скриј озонска заштита");await expect(layerScene.locator("[data-ozone-protection]")).toHaveCount(0);
+    await expect(layerScene.getByText("Озоносфера",{exact:true})).toBeVisible();await check("ozone remains when protection rays are hidden");
     await open("instruments");for(const name of ["Барометар","Психрометар","Глобално затоплување"]){await click(name);await check(`instrument ${name}`);}
     await open("wind");await click("Ветроказ и правец");await click("Западен ветер");await check("wind compass");
     await open("clouds");await click("Магла");await slider("Ладење на влажниот воздух",80);await check("fog");
