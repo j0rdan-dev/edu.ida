@@ -18,6 +18,7 @@
     "check:sky-water": "node scripts/check-sky-water.mjs",
     "check:flowers": "node scripts/check-flower-lab.mjs",
     "check:eco": "node scripts/check-eco-island.mjs",
+    "check:mixtures": "node scripts/check-mixture-studio.mjs",
     "check:matter": "node scripts/check-matter-lab.mjs",
     "check:sound": "node scripts/check-sound-studio.mjs",
     "check:spark": "node scripts/check-spark-workshop.mjs",
