@@ -16,6 +16,7 @@ import { skyWaterGameDetails, skyWaterTopics, readSkyWaterProgress } from "./sky
 import { flowerLabGameDetails, flowerTopics, readFlowerProgress } from "./flowerLab";
 import { ecoIslandGameDetails, ecoTopics, readEcoProgress } from "./ecoIsland";
 import { mixtureStudioGameDetails, mixTopics, readMixProgress } from "./mixtureStudio";
+import { lightTheatreGameDetails, lightTopics, readLightProgress } from "./lightTheatre";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -67,11 +68,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "light-theatre") {
+    const saved = readLightProgress();
+    return { active: !!saved.active && saved.completed.length < lightTopics.length, completed: saved.completed.length === lightTopics.length };
+  }
   if (game.id === "mixture-studio") {
     const saved = readMixProgress();
     return { active: !!saved.active && saved.completed.length < mixTopics.length, completed: saved.completed.length === mixTopics.length };

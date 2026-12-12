@@ -19,6 +19,7 @@
     "check:flowers": "node scripts/check-flower-lab.mjs",
     "check:eco": "node scripts/check-eco-island.mjs",
     "check:mixtures": "node scripts/check-mixture-studio.mjs",
+    "check:light": "node scripts/check-light-theatre.mjs",
     "check:matter": "node scripts/check-matter-lab.mjs",
     "check:sound": "node scripts/check-sound-studio.mjs",
     "check:spark": "node scripts/check-spark-workshop.mjs",
