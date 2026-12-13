@@ -8,13 +8,13 @@ import MovementDuck, { type DuckMovement } from "./MovementDuck";
 type ActivityProps = { onDiscover: () => void };
 type Option = { label: string; correct?: boolean; explanation?: string };
 
-function Question({ question, options, ready = true, onDiscover }: ActivityProps & { question: string; options: Option[]; ready?: boolean }) {
+function Question({ question, options, ready = true, onDiscover, illustrations }: ActivityProps & { question: string; options: Option[]; ready?: boolean; illustrations?: string[] }) {
   const [selected, setSelected] = useState<number | null>(null);
   const correct = selected !== null && options[selected].correct;
   return <div className="nature-question">
     <span className="nature-kicker">ТВОЕТО ОТКРИТИЕ</span><h3>{question}</h3>
     {!ready && <p className="nature-muted">Прво испробај ги сите означени делови од истражувањето.</p>}
-    <div className="nature-choices">{options.map((option, i) => <button type="button" key={option.label} disabled={!ready || !!correct} className={selected === i ? (correct ? "is-correct" : "is-retry") : ""} onClick={() => { setSelected(i); if (option.correct) onDiscover(); }}>{option.label}{selected === i && correct && <Check aria-hidden="true" />}</button>)}</div>
+    <div className={`nature-choices${illustrations ? " nature-picture-choices" : ""}`}>{options.map((option, i) => <button type="button" key={option.label} disabled={!ready || !!correct} className={selected === i ? (correct ? "is-correct" : "is-retry") : ""} onClick={() => { setSelected(i); if (option.correct) onDiscover(); }}>{illustrations && <span className="nature-choice-specimen" aria-hidden="true">{illustrations[i]}</span>}<span>{option.label}</span>{selected === i && correct && <Check aria-hidden="true" />}</button>)}</div>
     <p role="status" className={`nature-feedback${correct ? " is-correct" : ""}`}>{selected !== null ? options[selected].explanation || (correct ? "Точно! Го откри правилото. Станицата е освоена." : "Погледни го приказот уште еднаш и обиди се повторно.") : "Набљудувај, испробај, па провери ја твојата идеја."}</p>
   </div>;
 }
@@ -204,7 +204,7 @@ function Representatives({ onDiscover }: ActivityProps) {
   const [index, setIndex] = useState(0);
   const [solved, setSolved] = useState(false);
   const round = rounds[index];
-  return <><div className="nature-collection-label"><Leaf aria-hidden="true" /><span>ЗБИРКА НА ПРИРОДОНАУЧНИКОТ · {index + 1} / 3</span></div><div className="nature-representatives">{round.choices.map(c => <div key={c.name}><Specimen emoji={c.emoji} label={c.name} large /><h3>{c.name}</h3></div>)}</div><Question key={index} question={`Кој е претставник на групата „${round.group}“?`} options={round.choices.map(c => ({ label: c.name, correct: !!c.correct, explanation: c.correct ? round.fact : "Провери: дали ова животно има ’рбет? Обиди се повторно." }))} onDiscover={() => { setSolved(true); if (index === rounds.length - 1) onDiscover(); }} /><div className="nature-tools">{index < rounds.length - 1 && <button type="button" disabled={!solved} onClick={() => { setIndex(index + 1); setSolved(false); }}>Разгледај следна група</button>}</div></>;
+  return <><div className="nature-collection-label"><Leaf aria-hidden="true" /><span>ЗБИРКА НА ПРИРОДОНАУЧНИКОТ · {index + 1} / 3</span></div><p className="nature-picture-hint">Допри животно за да го избереш.</p><Question key={index} question={`Кој е претставник на групата „${round.group}“?`} illustrations={round.choices.map(c => c.emoji)} options={round.choices.map(c => ({ label: c.name, correct: !!c.correct, explanation: c.correct ? round.fact : "Провери: дали ова животно има ’рбет? Обиди се повторно." }))} onDiscover={() => { setSolved(true); if (index === rounds.length - 1) onDiscover(); }} /><div className="nature-tools">{index < rounds.length - 1 && <button type="button" disabled={!solved} onClick={() => { setIndex(index + 1); setSolved(false); }}>Разгледај следна група</button>}</div></>;
 }
 
 function PlantGroups({ onDiscover }: ActivityProps) {

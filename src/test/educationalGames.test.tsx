@@ -183,7 +183,8 @@ describe("varied educational game sessions", () => {
       game.gradeLevels = [3];
       render(<MemoryRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}><Games /></MemoryRouter>);
       fireEvent.change(screen.getByRole("searchbox", { name: "Пребарај игри" }), { target: { value: "  КОНТИНЕНТИ  " } });
-      expect(screen.getAllByRole("article")).toHaveLength(1);
+      expect(screen.getAllByRole("article")).toHaveLength(2);
+      expect(screen.getByRole("link", { name: "Играј: Атлас на промените" })).toBeVisible();
       expect(screen.getByRole("link", { name: `Играј: ${game.name}` })).toBeVisible();
       fireEvent.change(screen.getByRole("searchbox"), { target: { value: "" } });
       click("Тест предмет");

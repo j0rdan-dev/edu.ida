@@ -802,6 +802,22 @@ export const grades: Grade[] = [
             color: "32 82% 52%",
           },
           {
+            id: "prirodni-nauki-5-karakteristiki-na-zemjata-8-22",
+            label: "Природно-географски карактеристики на Земјата (стр. 8–22)",
+            description: "Дефиниции и поими од учебникот • 100 прашања",
+            file: `${import.meta.env.BASE_URL}data/prirodni_5_zemjata_8_22_100_questions.json`,
+            icon: Earth,
+            color: "32 82% 52%",
+          },
+          {
+            id: "prirodni-nauki-5-karakteristiki-na-zemjata-23-42",
+            label: "Природно-географски карактеристики на Земјата (стр. 23–42)",
+            description: "Дефиниции и поими од учебникот • 100 прашања",
+            file: `${import.meta.env.BASE_URL}data/prirodni_5_zemjata_23_42_100_questions.json`,
+            icon: Earth,
+            color: "32 82% 52%",
+          },
+          {
             id: "prirodni-nauki-5-ciklus-na-cvetnite-rastenija",
             label: "Животен циклус на цветните растенија",
             description: "Цела тема",

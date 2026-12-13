@@ -156,7 +156,7 @@ function WaterCycle({ onComplete }: Props) {
   const [phase,setPhase] = useState(0);
   const [snow,setSnow] = useState(false);
   const { observed,observe } = useObserved(["0"]);
-  return <><WaterCycleScene phase={phase} snow={snow} /><div className="matter-cycle-controls">{cycleSteps.map(({label,action,Icon},i) => <button type="button" key={label} aria-pressed={phase === i} onClick={() => { setPhase(i); observe(String(i)); }}><Icon aria-hidden="true" /><strong>{label}</strong><span>{action}</span>{observed.includes(String(i)) && <Check aria-label="Истражено" />}</button>)}</div>
+  return <><WaterCycleScene phase={phase} snow={snow} onSelect={i => { setPhase(i); observe(String(i)); }} /><div className="matter-cycle-controls">{cycleSteps.map(({label,action,Icon},i) => <button type="button" key={label} aria-pressed={phase === i} onClick={() => { setPhase(i); observe(String(i)); }}><Icon aria-hidden="true" /><strong>{label}</strong><span>{action}</span>{observed.includes(String(i)) && <Check aria-label="Истражено" />}</button>)}</div>
     {phase === 2 && <div className="matter-action-row"><button type="button" className="matter-secondary" aria-pressed={snow} onClick={() => setSnow(!snow)}>{snow ? "Прикажи дожд" : "Прикажи снег"}</button></div>}<p className="matter-explanation">{cycleSteps[phase].text}</p>
     <Checkpoint question="Што се случува со водата по врнежите?" ready={observed.length === 4} answers={[{label:"Се враќа преку копното и реките и повторно кружи",correct:true},{label:"Засекогаш исчезнува"}]} onComplete={onComplete} />
   </>;

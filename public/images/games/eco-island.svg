@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Екоостров</title><desc id="desc">Остров со шума, езеро и поврзани живи суштества.</desc>
+  <defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#c7efec"/><stop offset="1" stop-color="#8dd7d2"/></linearGradient><linearGradient id="land" x2="0" y2="1"><stop stop-color="#f2dd94"/><stop offset="1" stop-color="#d8c071"/></linearGradient><pattern id="ripples" width="92" height="55" patternUnits="userSpaceOnUse"><path d="M13 28q17-12 34 0t34 0" fill="none" stroke="#fff" stroke-width="4" opacity=".35"/></pattern></defs>
+  <rect width="800" height="600" rx="40" fill="url(#sea)"/><rect width="800" height="600" rx="40" fill="url(#ripples)"/>
+  <circle cx="673" cy="99" r="46" fill="#ffe277"/><g stroke="#ffe277" stroke-width="7" stroke-linecap="round"><path d="M673 31V15M673 184v-16M604 99h-16M758 99h-16M624 50l-12-12M734 160l-12-12M625 148l-12 12M733 38l-12 12"/></g>
+  <ellipse cx="395" cy="441" rx="286" ry="102" fill="#429b98" opacity=".22"/><path d="M105 386c-14-59 86-101 118-137 27-30 70-25 96-69 39-66 112-53 147-1 35 50 98 23 132 65 22 27 28 63 70 94 79 59 36 124-59 141-111 22-156-11-252 13-85 22-224-20-252-106Z" fill="url(#land)" stroke="#fff6cf" stroke-width="14"/>
+  <path d="M156 353c56-32 79-45 137-31 54 13 74 39 135 14 81-33 151-16 199 29-54 83-106 49-200 58-113 13-197 14-271-70Z" fill="#80b282"/>
+  <path d="M379 220c-20 31-6 56 31 79 48 29 37 56-6 70-42 13-84 7-101 35" fill="none" stroke="#4daaa8" stroke-width="20" stroke-linecap="round"/><ellipse cx="477" cy="369" rx="78" ry="32" fill="#61bebb" stroke="#d6eee0" stroke-width="8"/>
+  <g stroke="#326b60" stroke-width="11" stroke-linecap="round"><path d="M220 339v-99M293 297v-92M535 296v-93M586 329v-80"/></g>
+  <g fill="#276f65" stroke="#f2dd94" stroke-width="4"><path d="m220 164-54 99h108Z"/><path d="m293 139-49 98h98Z"/><path d="m535 136-50 100h100Z"/><path d="m586 180-47 98h94Z"/></g>
+  <g fill="#5c9a72"><circle cx="220" cy="224" r="41"/><circle cx="293" cy="199" r="37"/><circle cx="535" cy="198" r="39"/><circle cx="586" cy="239" r="34"/></g>
+  <g transform="translate(338 367)"><ellipse cy="11" rx="33" ry="19" fill="#fbf3d7"/><ellipse cx="20" cy="-6" rx="17" ry="19" fill="#fbf3d7"/><path d="M12-17q-10-44 2-41 10 5 6 40M26-21q0-40 13-31 8 8-5 35" fill="#fbf3d7"/><circle cx="26" cy="-9" r="3" fill="#154f4f"/><path d="m35-3 9 3-9 4" fill="#b46857"/></g>
+  <g transform="translate(482 366)"><path d="M-27 0q29-28 59 0-30 27-59 0Z" fill="#ffcc69"/><path d="m-24 0-20-17v34Z" fill="#dd8b51"/><circle cx="20" cy="-3" r="3" fill="#154f4f"/></g>
+  <g fill="none" stroke="#174f4f" stroke-width="4" stroke-linecap="round"><path d="M354 126q14-17 28 0 14-17 28 0M116 178q14-17 28 0 14-17 28 0"/></g>
+  <g transform="translate(163 423)"><circle r="27" fill="#fff9e6"/><path d="M-13 3q4-24 27-22 3 26-21 31M-7 12l17-25" fill="#5c9a72" stroke="#276f65" stroke-width="3"/></g>
+  <path d="M187 423q76 72 156 35t131-30q54 16 94-34" fill="none" stroke="#f8f5dd" stroke-width="5" stroke-dasharray="9 9"/>
+  <g fill="#fef7dc" stroke="#276f65" stroke-width="3"><circle cx="347" cy="455" r="10"/><circle cx="472" cy="430" r="10"/><circle cx="568" cy="393" r="10"/></g>
+</svg>

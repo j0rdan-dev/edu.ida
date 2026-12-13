@@ -117,10 +117,10 @@ export function ComparisonVessel({ amount, enhanced, factor }: { amount: number;
   </svg>;
 }
 
-export function WaterCycleScene({ phase, snow = false }: { phase: number; snow?: boolean }) {
+export function WaterCycleScene({ phase, snow = false, onSelect }: { phase: number; snow?: boolean; onSelect?: (phase: number) => void }) {
   const id = useId();
   const paths = ["M148 255Q102 158 265 106", "M278 95Q316 74 361 97", "M395 130 380 224", "M367 254Q299 316 174 296"];
-  return <svg className="matter-cycle-svg" viewBox="0 0 600 360" role="img" aria-label="Воден циклус: испарување, кондензација, врнежи и враќање преку реките">
+  return <svg className="matter-cycle-svg" viewBox="0 0 600 360" role={onSelect ? "group" : "img"} aria-label="Воден циклус: испарување, кондензација, врнежи и враќање преку реките">
     <defs><linearGradient id={`${id}-sky`} x2="0" y2="1"><stop stopColor="hsl(202 76% 90%)" /><stop offset="1" stopColor="hsl(180 49% 96%)" /></linearGradient><marker id={`${id}-arrow`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="m0 0 10 5-10 5Z" fill="context-stroke" /></marker></defs>
     <rect width="600" height="360" rx="18" fill={`url(#${id}-sky)`} />
     <circle cx="83" cy="70" r="32" fill="hsl(43 96% 66%)" /><circle cx="83" cy="70" r="43" fill="none" stroke="hsl(43 95% 70%)" strokeDasharray="5 8" strokeWidth="4" />
@@ -133,6 +133,7 @@ export function WaterCycleScene({ phase, snow = false }: { phase: number; snow?:
     {phase === 2 && Array.from({ length: 12 }, (_,i) => <g key={i} transform={`translate(${342 + (i % 4) * 26} ${140 + Math.floor(i / 4) * 24})`}><path className="matter-rain" style={{ animationDelay: `${-i * .09}s` }} d={snow ? "M-4 0h8M0-4v8" : "M0 0l-4 10"} stroke={snow ? "white" : "hsl(211 77% 52%)"} strokeWidth="3" strokeLinecap="round" /></g>)}
     {paths.map((path,i) => <path key={path} className={phase === i ? "matter-cycle-route is-active" : "matter-cycle-route"} d={path} fill="none" stroke={phase === i ? "hsl(257 68% 57%)" : "hsl(215 27% 55% / .35)"} strokeWidth={phase === i ? 5 : 2} strokeDasharray={phase === i ? "8 7" : "4 7"} markerEnd={`url(#${id}-arrow)`} />)}
     {phase === 0 && [0,1,2,3,4].map(i => <circle key={i} className="matter-vapor-dot is-active" style={{ animationDelay: `${-i * .23}s` }} cx={150 + i * 16} cy={217 - i * 25} r="4" fill="hsl(248 71% 60%)" />)}
+    {onSelect && [{label:"Испарување",x:27,y:14,w:112,h:112},{label:"Кондензација",x:323,y:23,w:146,h:105},{label:"Врнежи",x:334,y:131,w:122,h:112},{label:"Враќање",x:235,y:245,w:135,h:110}].map((item,i) => <g key={item.label} className="matter-scene-choice" role="button" tabIndex={0} aria-label={`На сликата: ${item.label}`} aria-pressed={phase === i} onClick={() => onSelect(i)} onKeyDown={event => { if(event.key === "Enter" || event.key === " ") { event.preventDefault(); onSelect(i); } }}><title>{item.label} · допри за да истражиш</title><rect className="matter-scene-hit" x={item.x} y={item.y} width={item.w} height={item.h} rx="14" /><circle cx={item.x+19} cy={item.y+19} r="15" fill={phase === i ? "hsl(257 68% 57%)" : "hsl(211 30% 26%)"} /><text x={item.x+19} y={item.y+25} fill="white" textAnchor="middle" fontSize="18" fontWeight="800" pointerEvents="none">{i+1}</text></g>)}
   </svg>;
 }
 

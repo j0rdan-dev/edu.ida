@@ -24,6 +24,7 @@
 .game-play-toolbar { display: flex; align-items: center; gap: 10px; min-height: 56px; }
 .game-tool-button { display: inline-grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; border: 1px solid var(--earth-line); background: hsl(0 0% 100%); border-radius: 12px; color: var(--earth-green); }
 .game-tool-button svg { width: 19px; height: 19px; }
+.game-tool-labelled { display:flex;flex-direction:column;justify-content:center;gap:2px;width:58px;background:hsl(43 90% 91%);font-size:11.5px;font-weight:800;line-height:1.1; }
 .game-tool-button:hover { background: var(--earth-tone); }
 .game-play-name { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; font-size: 16px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .game-play-name > span { font-size: 22px; }

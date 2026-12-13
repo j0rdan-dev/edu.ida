@@ -11,6 +11,12 @@ import { matterLabGameDetails, matterTopics, readMatterProgress } from "./matter
 import { soundStudioGameDetails, soundTopics, readSoundProgress } from "./soundStudio";
 import { sparkWorkshopGameDetails, sparkTopics, readSparkProgress } from "./sparkWorkshop";
 import { firstGradePlayGames, isFirstGradePlayGame, readPlayroomProgress } from "./firstGradePlay";
+import { continentExplorerGameDetails, continentTopics, readContinentProgress } from "./continentExplorer";
+import { skyWaterGameDetails, skyWaterTopics, readSkyWaterProgress } from "./skyWater";
+import { flowerLabGameDetails, flowerTopics, readFlowerProgress } from "./flowerLab";
+import { ecoIslandGameDetails, ecoTopics, readEcoProgress } from "./ecoIsland";
+import { mixtureStudioGameDetails, mixTopics, readMixProgress } from "./mixtureStudio";
+import { lightTheatreGameDetails, lightTopics, readLightProgress } from "./lightTheatre";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -62,11 +68,35 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "light-theatre") {
+    const saved = readLightProgress();
+    return { active: !!saved.active && saved.completed.length < lightTopics.length, completed: saved.completed.length === lightTopics.length };
+  }
+  if (game.id === "mixture-studio") {
+    const saved = readMixProgress();
+    return { active: !!saved.active && saved.completed.length < mixTopics.length, completed: saved.completed.length === mixTopics.length };
+  }
+  if (game.id === "eco-island") {
+    const saved = readEcoProgress();
+    return { active: !!saved.active && saved.completed.length < ecoTopics.length, completed: saved.completed.length === ecoTopics.length };
+  }
+  if (game.id === "flower-lab") {
+    const saved = readFlowerProgress();
+    return { active: !!saved.active && saved.completed.length < flowerTopics.length, completed: saved.completed.length === flowerTopics.length };
+  }
+  if (game.id === "sky-water") {
+    const saved = readSkyWaterProgress();
+    return { active: !!saved.active && saved.completed.length < skyWaterTopics.length, completed: saved.completed.length === skyWaterTopics.length };
+  }
+  if (game.id === "continent-explorer") {
+    const saved = readContinentProgress();
+    return { active: !!saved.active && saved.completed.length < continentTopics.length, completed: saved.completed.length === continentTopics.length };
+  }
   if (isFirstGradePlayGame(game)) return readPlayroomProgress(game.id);
   if (game.id === "spark-workshop") {
     const saved = readSparkProgress();

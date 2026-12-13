@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">Светлосен театар</title><desc id="description">Театарска сцена со призма, спектар, огледало и кукла што создава сенка.</desc>
+  <defs>
+    <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#232943"/><stop offset="1" stop-color="#161b34"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff7e9" stop-opacity=".85"/><stop offset="1" stop-color="#71d1d1" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#ffd66d" stop-opacity=".28"/><stop offset="1" stop-color="#ffd66d" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="800" height="600" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="600" fill="url(#stage)"/>
+    <ellipse cx="398" cy="340" rx="370" ry="270" fill="url(#spot)"/>
+    <path d="M0 0H184Q168 75 143 132T73 213L0 234Z" fill="#e98f8a"/>
+    <path d="M800 0H616Q632 75 657 132T727 213L800 234Z" fill="#e98f8a"/>
+    <path d="M35 0Q42 95 10 192M92 0Q102 110 55 192M146 0Q148 61 119 114M765 0Q758 95 790 192M708 0Q698 110 745 192M654 0Q652 61 681 114" fill="none" stroke="#c96d76" stroke-width="16"/>
+    <path d="M0 0H800V36Q600 76 400 35Q200 76 0 36Z" fill="#c96d76"/>
+    <path d="M0 496Q400 459 800 496V600H0Z" fill="#313650"/>
+    <path d="M0 553H800M0 584H800" stroke="#fff7e9" stroke-opacity=".1" stroke-width="3"/>
+    <ellipse cx="276" cy="491" rx="140" ry="17" fill="#0b1025" opacity=".4"/>
+    <path d="M80 302 266 293 266 320 80 338Z" fill="#fff7e9" opacity=".18"/>
+    <path d="M82 319 275 305" stroke="#fff7e9" stroke-width="8"/>
+    <g transform="rotate(-4 70 321)"><rect x="27" y="286" width="90" height="66" rx="17" fill="#71d1d1" stroke="#fff7e9" stroke-width="5"/><rect x="111" y="292" width="23" height="54" rx="6" fill="#ffd66d"/><path d="M45 306H88M45 330H76" stroke="#161b34" stroke-width="6" stroke-linecap="round"/></g>
+    <path d="m221 415 103-213 105 213Z" fill="url(#glass)" stroke="#fff7e9" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m324 202 27 213M221 415 351 373 429 415" fill="none" stroke="#71d1d1" stroke-width="4"/>
+    <g fill="none" stroke-width="12" opacity=".95">
+      <path d="M363 300 651 236" stroke="#ed7b80"/><path d="M365 310 656 265" stroke="#f4a45d"/><path d="M369 320 661 294" stroke="#ffd66d"/><path d="M374 330 666 323" stroke="#9bd8a3"/><path d="M379 340 671 352" stroke="#71d1d1"/><path d="M384 350 676 381" stroke="#889be1"/><path d="M389 360 681 410" stroke="#b19adc"/>
+    </g>
+    <g transform="translate(574 139) rotate(12)"><rect x="-44" y="-65" width="88" height="142" rx="16" fill="url(#glass)" stroke="#ffd66d" stroke-width="8"/><path d="M-26-44 19-4M-27-16 27 32" stroke="#fff7e9" stroke-opacity=".8" stroke-width="6" stroke-linecap="round"/></g>
+    <rect x="492" y="420" width="218" height="107" rx="15" fill="#fff7e9"/>
+    <g fill="#161b34"><path d="m571 441-15-26-8 38q-14 15-9 36 5 24 35 23 27-1 31-27 4-19-9-34l-11-32-11 22Z" opacity=".2" transform="translate(55 4)"/><path d="m536 438-11-22-7 31q-11 12-7 29 4 20 28 19 22-1 25-22 3-16-7-28l-9-27-9 19Z"/><path d="M534 489v58" stroke="#161b34" stroke-width="7" stroke-linecap="round"/></g>
+    <circle cx="528" cy="458" r="3" fill="#fff7e9"/><circle cx="545" cy="458" r="3" fill="#fff7e9"/>
+    <g fill="#ffd66d"><path d="m177 130 7 17 18 2-14 12 4 19-15-10-16 10 4-19-14-12 18-2Z"/><path d="m452 112 5 12 14 2-10 9 3 14-12-7-11 7 2-14-10-9 14-2Z"/><circle cx="717" cy="151" r="5"/><circle cx="208" cy="230" r="5"/></g>
+  </g>
+</svg>

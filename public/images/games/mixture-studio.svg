@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">Мешалница</title><desc id="description">Шарени чаши за мешање, сито и кристали во истражувачка работилница.</desc>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2547aa" stroke-opacity=".08" stroke-width="2"/></pattern><linearGradient id="water" x2="0" y2="1"><stop stop-color="#a7dcf2"/><stop offset="1" stop-color="#7096dc"/></linearGradient><linearGradient id="orange" x2="0" y2="1"><stop stop-color="#f7c881"/><stop offset="1" stop-color="#f39d4e"/></linearGradient></defs>
+  <rect width="800" height="600" rx="52" fill="#f7f8ff"/><rect width="800" height="600" rx="52" fill="url(#grid)"/>
+  <path d="M66 471H730" stroke="#172a48" stroke-width="8" stroke-linecap="round"/><ellipse cx="322" cy="474" rx="215" ry="19" fill="#2547aa" opacity=".08"/>
+  <path d="M152 174H365L346 445Q345 463 324 463H192Q170 463 169 445Z" fill="white" stroke="#2547aa" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M163 288Q210 271 261 289T357 285L346 443Q345 451 324 451H192Q179 451 178 439Z" fill="url(#water)"/>
+  <path d="M152 174H366M174 213H210M177 252H203M181 329H214M185 369H211" fill="none" stroke="#2547aa" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#d7f15f" stroke="#172a48" stroke-width="3"><path d="m207 399 12-19 22 10-5 23-20 5Z"/><path d="m262 420 18-13 18 14-7 23-23-4Z"/><path d="m289 368 16-12 21 12-10 24-21-3Z"/></g>
+  <g fill="#f39d4e"><circle cx="228" cy="331" r="9"/><circle cx="276" cy="307" r="8"/><circle cx="313" cy="341" r="9"/><circle cx="224" cy="368" r="7"/><circle cx="272" cy="366" r="7"/></g>
+  <g transform="rotate(18 329 224)"><rect x="322" y="95" width="15" height="232" rx="7" fill="#d7f15f" stroke="#172a48" stroke-width="5"/><ellipse cx="329" cy="328" rx="23" ry="36" fill="#d7f15f" stroke="#172a48" stroke-width="5"/></g>
+  <path d="M424 305H597L581 448Q580 461 565 461H456Q441 461 440 447Z" fill="white" stroke="#2547aa" stroke-width="7"/>
+  <path d="M436 352Q478 341 521 354T590 351L580 447Q579 453 565 453H456Q447 453 447 444Z" fill="url(#orange)"/>
+  <path d="M422 304H599" stroke="#2547aa" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(-12 523 209)"><path d="M430 186Q522 157 615 186L576 249Q522 267 469 249Z" fill="#d7f15f" stroke="#172a48" stroke-width="7"/><ellipse cx="523" cy="187" rx="93" ry="22" fill="white" stroke="#172a48" stroke-width="7"/><path d="M448 183H596M457 195H585M471 170V205M493 166V208M516 165V210M540 166V210M564 170V205M585 175V201" stroke="#2547aa" stroke-width="3"/><path d="M614 186H690" stroke="#172a48" stroke-width="14" stroke-linecap="round"/></g>
+  <g fill="#2547aa" opacity=".6"><circle cx="496" cy="279" r="5"/><circle cx="533" cy="286" r="4"/><circle cx="553" cy="275" r="4"/></g>
+  <g transform="translate(650 414) rotate(-13)" stroke="#172a48" stroke-width="5" stroke-linejoin="round"><path d="m0-48 39 20v44L0 39-38 16v-44Z" fill="#d7f15f"/><path d="M-38-28 0-6l39-22M0-6v45" fill="none"/></g>
+  <g transform="translate(641 337) rotate(12) scale(.6)" stroke="#172a48" stroke-width="5" stroke-linejoin="round"><path d="m0-48 39 20v44L0 39-38 16v-44Z" fill="#f39d4e"/><path d="M-38-28 0-6l39-22M0-6v45" fill="none"/></g>
+  <g fill="none" stroke="#2547aa" stroke-width="6" stroke-linecap="round"><path d="M97 245v24M85 257h24M663 112v24M651 124h24"/><path d="m696 263 8 13 15 3-11 11 2 16-14-8-14 8 3-16-12-11 16-3Z" fill="#d7f15f"/></g>
+  <rect x="80" y="72" width="130" height="55" rx="12" transform="rotate(-5 80 72)" fill="#d7f15f" stroke="#172a48" stroke-width="4"/><path d="m113 97 11 11 25-23M166 91h22M164 105h20" fill="none" stroke="#172a48" stroke-width="6" stroke-linecap="round"/>
+</svg>

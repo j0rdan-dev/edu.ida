@@ -1,0 +1,1223 @@
+{
+  "sourceFile": "prirodni_5.pdf",
+  "sourceSha256": "f858e3594d253ed3e0dce8e2eeaa8b40d5795c93b0c0ac003d7498e0d88b46c1",
+  "topic": "Природно-географски карактеристики на Земјата",
+  "printedPages": [
+    23,
+    42
+  ],
+  "pdfPages": [
+    24,
+    43
+  ],
+  "quizFile": "public/data/prirodni_5_zemjata_23_42_100_questions.json",
+  "categoryId": "prirodni-nauki-5-karakteristiki-na-zemjata-23-42",
+  "notes": [
+    "Only the supplied printed pages 23–42 were used. PDF page numbers are printed page + 1.",
+    "Definitions and completion sentences preserve the words of the book; only line breaks and typographic spacing are normalized. The quoted prefix and correct option together form each definition.",
+    "Page 42 reviews earlier geography lessons. It was inspected but supplies no additional definition for the selected lessons; the bank uses answer evidence from pages 23–41.",
+    "The question about the stratosphere follows the preceding paragraph about the troposphere. The ozone-layer question follows the statement about ozone protecting Earth from harmful sun rays.",
+    "The photograph labelled ветроказ on page 27 shows a cup instrument; it is not used as an identification image. The text-defined instrument name is tested in a completion question.",
+    "Images are original textbook figure crops embedded as base64 PNGs. Figure captions that reveal identification answers are excluded. Charts retain their legends for reading questions.",
+    "No outside research prompts, experiments requiring observations, new geographical examples, or facts from pages before 23 or after 42 are used.",
+    "Correct-answer positions and distractors are shuffled using a fixed seed, with exactly 25 correct answers per option key."
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "page": 24,
+      "pdfPage": 25,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Атмосфера е …“",
+      "correctAnswer": "воздушната обвивка на Земјата.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Атмосфера е воздушната обвивка на Земјата."
+    },
+    {
+      "questionNumber": 2,
+      "page": 24,
+      "pdfPage": 25,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е воздушната обвивка на Земјата.“",
+      "correctAnswer": "Атмосфера",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Атмосфера е воздушната обвивка на Земјата."
+    },
+    {
+      "questionNumber": 3,
+      "page": 24,
+      "pdfPage": 25,
+      "kind": "completion",
+      "question": "Дополни: „Воздухот е смеса од повеќе ________ и други материи.“",
+      "correctAnswer": "гасови",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Воздухот е смеса од повеќе гасови и други материи."
+    },
+    {
+      "questionNumber": 4,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "image",
+      "question": "Кој гас зафаќа 78% во прикажаниот состав на атмосферата?",
+      "correctAnswer": "азот",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Дијаграмот прикажува 78% азот, 21% кислород и 1% јаглерод диоксид и други гасови.",
+      "figure": {
+        "page": 23,
+        "rect": [
+          692,
+          444,
+          503,
+          670
+        ],
+        "alt": "Кружен дијаграм за составот на атмосферата со проценти и легенда.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 5,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "completion",
+      "question": "Дополни: „Атмосферата ја штити нашата планета од ________.“",
+      "correctAnswer": "претерано загревање и ладење",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Атмосферата ја штити нашата планета од претерано загревање и ладење."
+    },
+    {
+      "questionNumber": 6,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "term-completion",
+      "question": "Дополни: „Најниската обвивка се нарекува ________.“",
+      "correctAnswer": "тропосфера",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Најниската обвивка се нарекува тропосфера."
+    },
+    {
+      "questionNumber": 7,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "recall",
+      "question": "Во која обвивка воздухот е најгуст и се формираат облаци и различни врнежи?",
+      "correctAnswer": "тропосфера",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Најниската обвивка се нарекува тропосфера. Воздухот во неа е најгуст и во неа се одвива кружното движење на водата, се формираат облаци и различни врнежи, дува ветер, летаат птици и сл."
+    },
+    {
+      "questionNumber": 8,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "recall",
+      "question": "Како се нарекува обвивката над тропосферата, во која воздухот е поредок?",
+      "correctAnswer": "стратосфера",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Над неа е стратосферата. Воздухот во оваа обвивка е поредок."
+    },
+    {
+      "questionNumber": 9,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "recall",
+      "question": "Како се нарекува слојот од гасот озон што ја заштитува Земјата од штетните сончеви зраци?",
+      "correctAnswer": "озоносфера",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Во неа има слој од гасот озон што ја заштитува Земјата од штетните сончеви зраци. Затоа овој слој се нарекува и озоносфера."
+    },
+    {
+      "questionNumber": 10,
+      "page": 23,
+      "pdfPage": 24,
+      "kind": "recall",
+      "question": "Кои се најоддалечените обвивки од Земјата наведени во лекцијата?",
+      "correctAnswer": "Јоносферата и егзосферата",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Јоносферата и егзосферата се најоддалечените обвивки од Земјата и во нив воздухот е многу разреден."
+    },
+    {
+      "questionNumber": 11,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „време е …“",
+      "correctAnswer": "моменталната состојба на атмосферата над некое место.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "време е моменталната состојба на атмосферата над некое место."
+    },
+    {
+      "questionNumber": 12,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "recall",
+      "question": "Кои метеоролошки елементи се наведени во лекцијата?",
+      "correctAnswer": "температура на воздух, воздушен притисок, влажност на воздух",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Времето зависи од повеќе метеоролошки елементи, како: температура на воздух, воздушен притисок, влажност на воздух и др."
+    },
+    {
+      "questionNumber": 13,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "recall",
+      "question": "Како е наречено зголемувањето на температурата на воздухот во тропосферата предизвикано од човековите активности и прекумерната употреба на фосилните горива?",
+      "correctAnswer": "глобално затоплување",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Човековите активности на површината на Земјата (индустрија, сообраќај, ширење на градови) и прекумерната употреба на фосилните горива (јаглен, нафта, земен гас) предизвикуваат зголемување на температурата на воздухот во тропосферата, особено во близина на Земјата. Ваквата појава е наречена глобално затоплување."
+    },
+    {
+      "questionNumber": 14,
+      "page": 26,
+      "pdfPage": 27,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Температура на воздух е …“",
+      "correctAnswer": "степен на загреаност на воздухот.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Температура на воздух е степен на загреаност на воздухот."
+    },
+    {
+      "questionNumber": 15,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "recall",
+      "question": "Во која единица се изразува воздушниот или атмосферскиот притисок?",
+      "correctAnswer": "паскали (Pa)",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Тој се мери со инструментот барометар и се изразува во паскали (Pa)."
+    },
+    {
+      "questionNumber": 16,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "image",
+      "question": "Кој инструмент од сликата служи за мерење на температурата на воздухот?",
+      "correctAnswer": "термометар",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Температурата на воздухот се мери со инструментот термометар, а се изразува во Целзиусови степени (°C).",
+      "figure": {
+        "page": 25,
+        "rect": [
+          135,
+          807,
+          240,
+          500
+        ],
+        "alt": "Фотографија на инструмент со течност во тесна цевка и температурни скали.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 17,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "completion",
+      "question": "Дополни: „Температурата на воздухот се мери со инструментот термометар, а се изразува во ________.“",
+      "correctAnswer": "Целзиусови степени (°C)",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Температурата на воздухот се мери со инструментот термометар, а се изразува во Целзиусови степени (°C)."
+    },
+    {
+      "questionNumber": 18,
+      "page": 26,
+      "pdfPage": 27,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Воздушен или атмосферски притисок е …“",
+      "correctAnswer": "притисокот што го врши воздухот врз телата на Земјата.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Воздушен или атмосферски притисок е притисокот што го врши воздухот врз телата на Земјата."
+    },
+    {
+      "questionNumber": 19,
+      "page": 25,
+      "pdfPage": 26,
+      "kind": "image",
+      "question": "Кој е прикажаниот инструмент за мерење воздушен притисок?",
+      "correctAnswer": "барометар",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Тој се мери со инструментот барометар и се изразува во паскали (Pa).",
+      "figure": {
+        "page": 26,
+        "rect": [
+          136,
+          135,
+          323,
+          315
+        ],
+        "alt": "Фотографија на кружен мерен инструмент со стрелка и скала.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 20,
+      "page": 26,
+      "pdfPage": 27,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Влажност на воздух е …“",
+      "correctAnswer": "количеството на водна пара во воздухот.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Влажност на воздух е количеството на водна пара во воздухот."
+    },
+    {
+      "questionNumber": 21,
+      "page": 26,
+      "pdfPage": 27,
+      "kind": "term-completion",
+      "question": "Дополни: „Количеството на водна пара во воздухот се нарекува ________.“",
+      "correctAnswer": "влажност на воздух",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Количеството на водна пара во воздухот се нарекува влажност на воздух."
+    },
+    {
+      "questionNumber": 22,
+      "page": 26,
+      "pdfPage": 27,
+      "kind": "image",
+      "question": "Како се вика прикажаниот инструмент за мерење влажност на воздухот?",
+      "correctAnswer": "психрометар",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Влажноста на воздухот се мери со инструментот психрометар.",
+      "figure": {
+        "page": 26,
+        "rect": [
+          998,
+          135,
+          200,
+          331
+        ],
+        "alt": "Фотографија на мерен инструмент со две вертикални цевки на заедничка подлога.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 23,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Метеоролошки појави се …“",
+      "correctAnswer": "оние што се појавуваат повремено и се мерат само кога се случуваат.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Метеоролошки појави се оние што се појавуваат повремено и се мерат само кога се случуваат."
+    },
+    {
+      "questionNumber": 24,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "recall",
+      "question": "Кои метеоролошки појави се наведени во лекцијата?",
+      "correctAnswer": "ветер, магла, врнежи",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Вакви појави се: ветер, магла, врнежи."
+    },
+    {
+      "questionNumber": 25,
+      "page": 28,
+      "pdfPage": 29,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Ветер е …“",
+      "correctAnswer": "струење на воздухот.",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Ветер е струење на воздухот."
+    },
+    {
+      "questionNumber": 26,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "term-completion",
+      "question": "Дополни: „Струењето на воздухот се нарекува ________.“",
+      "correctAnswer": "ветер",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Струењето на воздухот се нарекува ветер."
+    },
+    {
+      "questionNumber": 27,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "completion",
+      "question": "Дополни: „Правецот на ветерот се мери со инструментот ________.“",
+      "correctAnswer": "ветроказ",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Правецот на ветерот се мери со инструментот ветроказ."
+    },
+    {
+      "questionNumber": 28,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "term-completion",
+      "question": "Дополни: „Со кондензација на водната пареа во приземните слоеви на тропосферата се создава ________, а во повисоките делови се создаваат облаци.“",
+      "correctAnswer": "магла",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Со кондензација на водната пареа во приземните слоеви на тропосферата се создава магла, а во повисоките делови се создаваат облаци."
+    },
+    {
+      "questionNumber": 29,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "completion",
+      "question": "Дополни: „Со кондензација на водната пареа во приземните слоеви на тропосферата се создава магла, а во повисоките делови се создаваат ________.“",
+      "correctAnswer": "облаци",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Со кондензација на водната пареа во приземните слоеви на тропосферата се создава магла, а во повисоките делови се создаваат облаци."
+    },
+    {
+      "questionNumber": 30,
+      "page": 28,
+      "pdfPage": 29,
+      "kind": "term-completion",
+      "question": "Дополни: „Водните капки што се создаваат во облаците се наречени ________.“",
+      "correctAnswer": "врнежи",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Водните капки што се создаваат во облаците се наречени врнежи."
+    },
+    {
+      "questionNumber": 31,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "image",
+      "question": "Кој е прикажаниот инструмент за мерење на количеството врнежи?",
+      "correctAnswer": "дождомер",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Количеството врнежи се мери со инструментот дождомер, а се изразува во милиметри (mm).",
+      "figure": {
+        "page": 27,
+        "rect": [
+          708,
+          1144,
+          487,
+          315
+        ],
+        "alt": "Фотографија на проѕирен сад со мерна скала поставен надвор.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 32,
+      "page": 27,
+      "pdfPage": 28,
+      "kind": "completion",
+      "question": "Дополни: „Количеството врнежи се мери со инструментот дождомер, а се изразува во ________.“",
+      "correctAnswer": "милиметри (mm)",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Количеството врнежи се мери со инструментот дождомер, а се изразува во милиметри (mm)."
+    },
+    {
+      "questionNumber": 33,
+      "page": 29,
+      "pdfPage": 30,
+      "kind": "recall",
+      "question": "Со какво набљудување се определува средната состојба на атмосферата, односно климата?",
+      "correctAnswer": "Со повеќегодишно набљудување на метеоролошките елементи и појави над одреден простор",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Со повеќегодишно набљудување на метеоролошките елементи и појави над одреден простор може да се определи средната состојба на атмосферата. Дали се сеќаваш дека ова се нарекува клима?"
+    },
+    {
+      "questionNumber": 34,
+      "page": 31,
+      "pdfPage": 32,
+      "kind": "completion",
+      "question": "Дополни: „________ се фактори што влијаат врз одликите на климата.“",
+      "correctAnswer": "Оддалеченоста од екваторот, надморската височина и релјефот",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Оддалеченоста од екваторот, надморската височина и релјефот се фактори што влијаат врз одликите на климата."
+    },
+    {
+      "questionNumber": 35,
+      "page": 29,
+      "pdfPage": 30,
+      "kind": "completion",
+      "question": "Дополни: „Со оддалечување од екваторот климата станува ________, бидејќи загревањето е помало.“",
+      "correctAnswer": "постудена",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Со оддалечување од екваторот климата станува постудена, бидејќи загревањето е помало."
+    },
+    {
+      "questionNumber": 36,
+      "page": 29,
+      "pdfPage": 30,
+      "kind": "image",
+      "question": "Што претставуваат високите планини за движењето на воздушните маси, како на сликата?",
+      "correctAnswer": "препрека за движење на воздушните маси",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Високите планини претставуваат препрека за движење на воздушните маси.",
+      "figure": {
+        "page": 29,
+        "rect": [
+          315,
+          1194,
+          702,
+          486
+        ],
+        "alt": "Шема на движење на воздушни маси над планина, со врнежи на страната кон морето.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 37,
+      "page": 29,
+      "pdfPage": 30,
+      "kind": "completion",
+      "question": "Дополни: „Со зголемување на надморската височина температурата на воздухот ________, а се зголемува количеството врнежи.“",
+      "correctAnswer": "се намалува",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Со зголемување на надморската височина температурата на воздухот се намалува, а се зголемува количеството врнежи."
+    },
+    {
+      "questionNumber": 38,
+      "page": 31,
+      "pdfPage": 32,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Топлински појаси се …“",
+      "correctAnswer": "предели на Земјата што се издвоени според аголот под кој паѓаат сончевите зраци и нивното загревање.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Топлински појаси се предели на Земјата што се издвоени според аголот под кој паѓаат сончевите зраци и нивното загревање."
+    },
+    {
+      "questionNumber": 39,
+      "page": 30,
+      "pdfPage": 31,
+      "kind": "completion",
+      "question": "Дополни: „Поради различното загревање, на Земјата се разликуваат ________ топлински појаси.“",
+      "correctAnswer": "пет",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Поради различното загревање, на Земјата се разликуваат пет топлински појаси."
+    },
+    {
+      "questionNumber": 40,
+      "page": 30,
+      "pdfPage": 31,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се простира на север и југ од екваторот.“",
+      "correctAnswer": "Жешкиот топлински појас",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Жешкиот топлински појас се простира на север и југ од екваторот."
+    },
+    {
+      "questionNumber": 41,
+      "page": 30,
+      "pdfPage": 31,
+      "kind": "recall",
+      "question": "Кое годишно време е наведено за жешкиот топлински појас?",
+      "correctAnswer": "лето",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Затоа тука има само едно годишно време – лето."
+    },
+    {
+      "questionNumber": 42,
+      "page": 31,
+      "pdfPage": 32,
+      "kind": "recall",
+      "question": "Во кои топлински појаси има смена на четири годишни времиња?",
+      "correctAnswer": "северниот и јужниот умерен топлински појас",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "На север од жешкиот појас – на северната хемисфера се наоѓа северниот умерен топлински појас, а на југ од жешкиот појас – на јужната хемисфера се наоѓа јужниот умерен топлински појас. Во овие појаси, сончевите зраци во текот на годината паѓаат под различен агол, па затоа и загревањето е различно. Поради ова, во овие предели има смена на четири годишни времиња: пролет, лето, есен и зима."
+    },
+    {
+      "questionNumber": 43,
+      "page": 31,
+      "pdfPage": 32,
+      "kind": "term-completion",
+      "question": "Дополни: „Во пределите околу Северниот Пол се наоѓа ________, а во пределите околу Јужниот Пол е јужниот студен топлински појас.“",
+      "correctAnswer": "северниот студен топлински појас",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Во пределите околу Северниот Пол се наоѓа северниот студен топлински појас, а во пределите околу Јужниот Пол е јужниот студен топлински појас."
+    },
+    {
+      "questionNumber": 44,
+      "page": 31,
+      "pdfPage": 32,
+      "kind": "recall",
+      "question": "Под каков агол паѓаат сончевите зраци во студените топлински појаси?",
+      "correctAnswer": "под мал агол",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Овде сончевите зраци паѓаат под мал агол и се добива најмалку топлина од Сонцето."
+    },
+    {
+      "questionNumber": 45,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Екваторски дождовни шуми се …“",
+      "correctAnswer": "густи и непроодни шуми што се наоѓаат околу екваторот.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Екваторски дождовни шуми се густи и непроодни шуми што се наоѓаат околу екваторот."
+    },
+    {
+      "questionNumber": 46,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се густи и непроодни шуми што се наоѓаат околу екваторот.“",
+      "correctAnswer": "Екваторски дождовни шуми",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Екваторски дождовни шуми се густи и непроодни шуми што се наоѓаат околу екваторот."
+    },
+    {
+      "questionNumber": 47,
+      "page": 32,
+      "pdfPage": 33,
+      "kind": "image",
+      "question": "Кои шуми се прикажани на сликата и се развиваат при топла и влажна клима околу екваторот?",
+      "correctAnswer": "екваторски дождовни шуми",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Во вакви услови се формирани густи и непроодни шуми што се наречени екваторски дождовни шуми.",
+      "figure": {
+        "page": 32,
+        "rect": [
+          708,
+          758,
+          487,
+          315
+        ],
+        "alt": "Фотографија на густа зелена шума од учебникот.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 48,
+      "page": 32,
+      "pdfPage": 33,
+      "kind": "recall",
+      "question": "Кои растенија се наведени како претставници на екваторските дождовни шуми?",
+      "correctAnswer": "палми, лијани, бамбуси, тиково дрво",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Претставници на растителниот свет се палми, лијани, бамбуси, тиково дрво, а од животните се сретнуваат мајмуни, крокодили, змии, различни птици и инсекти."
+    },
+    {
+      "questionNumber": 49,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Савани се …“",
+      "correctAnswer": "тревни области со високи треви и помалку дрвја.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Савани се тревни области со високи треви и помалку дрвја."
+    },
+    {
+      "questionNumber": 50,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се тревни области со високи треви и помалку дрвја.“",
+      "correctAnswer": "Савани",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Савани се тревни области со високи треви и помалку дрвја."
+    },
+    {
+      "questionNumber": 51,
+      "page": 32,
+      "pdfPage": 33,
+      "kind": "image",
+      "question": "Која тревна област со високи треви и помалку дрвја е прикажана на сликата?",
+      "correctAnswer": "савана",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Тука има тревни области со високи треви и помалку дрвја што се наречени савани.",
+      "figure": {
+        "page": 32,
+        "rect": [
+          135,
+          1371,
+          487,
+          313
+        ],
+        "alt": "Фотографија на тревен предел со ретки дрвја.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 52,
+      "page": 32,
+      "pdfPage": 33,
+      "kind": "recall",
+      "question": "Кои животни се наведени во лекцијата за саваните?",
+      "correctAnswer": "Слонови, жирафи, лавови, зебри",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Слонови, жирафи, лавови, зебри се дел од животинскиот свет."
+    },
+    {
+      "questionNumber": 53,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Степи се …“",
+      "correctAnswer": "тревни области со ниска трева.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Степи се тревни области со ниска трева."
+    },
+    {
+      "questionNumber": 54,
+      "page": 33,
+      "pdfPage": 34,
+      "kind": "image",
+      "question": "Која тревна област со ниска трева е прикажана на сликата?",
+      "correctAnswer": "степа",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Тука има тревни области со ниска трева што се наречени степи.",
+      "figure": {
+        "page": 33,
+        "rect": [
+          709,
+          135,
+          487,
+          313
+        ],
+        "alt": "Фотографија на простран тревен предел со ниска трева.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 55,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Пустини се …“",
+      "correctAnswer": "предели во кои врнежи ретко има.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Пустини се предели во кои врнежи ретко има."
+    },
+    {
+      "questionNumber": 56,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се предели во кои врнежи ретко има.“",
+      "correctAnswer": "Пустини",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Пустини се предели во кои врнежи ретко има."
+    },
+    {
+      "questionNumber": 57,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Тајга се …“",
+      "correctAnswer": "предели со иглолисни шуми од бор и елка што се наоѓаат на преминот од северниот умерен кон северниот студен топлински појас.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Тајга се предели со иглолисни шуми од бор и елка што се наоѓаат на преминот од северниот умерен кон северниот студен топлински појас."
+    },
+    {
+      "questionNumber": 58,
+      "page": 33,
+      "pdfPage": 34,
+      "kind": "image",
+      "question": "Како се нарекуваат прикажаните иглолисни шуми од бор и елка од северните предели?",
+      "correctAnswer": "тајга",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Во овие предели иглолисните шуми од бор и елка се наречени тајга.",
+      "figure": {
+        "page": 33,
+        "rect": [
+          135,
+          1364,
+          487,
+          313
+        ],
+        "alt": "Фотографија на северна иглолисна шума од учебникот.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 59,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Тундра е …“",
+      "correctAnswer": "мочуришна област во студените појаси во кои растат мовови, лишаи, поларни брези и поларни врби.",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Тундра е мочуришна област во студените појаси во кои растат мовови, лишаи, поларни брези и поларни врби."
+    },
+    {
+      "questionNumber": 60,
+      "page": 34,
+      "pdfPage": 35,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е мочуришна област во студените појаси во кои растат мовови, лишаи, поларни брези и поларни врби.“",
+      "correctAnswer": "Тундра",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Тундра е мочуришна област во студените појаси во кои растат мовови, лишаи, поларни брези и поларни врби."
+    },
+    {
+      "questionNumber": 61,
+      "page": 35,
+      "pdfPage": 36,
+      "kind": "term-completion",
+      "question": "Дополни: „Дали помниш дека водната обвивка се нарекува ________?“",
+      "correctAnswer": "хидросфера",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Дали помниш дека водната обвивка се нарекува хидросфера?"
+    },
+    {
+      "questionNumber": 62,
+      "page": 37,
+      "pdfPage": 38,
+      "kind": "completion",
+      "question": "Дополни: „Светското море го сочинуваат ________ на планетата Земја.“",
+      "correctAnswer": "сите океани и мориња",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Светското море го сочинуваат сите океани и мориња на планетата Земја."
+    },
+    {
+      "questionNumber": 63,
+      "page": 35,
+      "pdfPage": 36,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Океан е …“",
+      "correctAnswer": "дел од Светското море и претставува голема водна површина што ги раздвојува континентите.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Океан е дел од Светското море и претставува голема водна површина што ги раздвојува континентите."
+    },
+    {
+      "questionNumber": 64,
+      "page": 37,
+      "pdfPage": 38,
+      "kind": "completion",
+      "question": "Дополни: „Има ________ океани на планетата Земја: Тихи Океан (Пацифик), Атлантски Океан, Индиски Океан, Јужен Океан и Северен Леден Океан.“",
+      "correctAnswer": "пет",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Има пет океани на планетата Земја: Тихи Океан (Пацифик), Атлантски Океан, Индиски Океан, Јужен Океан и Северен Леден Океан."
+    },
+    {
+      "questionNumber": 65,
+      "page": 35,
+      "pdfPage": 36,
+      "kind": "recall",
+      "question": "Кој океан е најголем според табелата „Големина на океаните“?",
+      "correctAnswer": "Тихи Океан (Пацифик)",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Тихи Океан (Пацифик) – 167 милиони km²; Атлантски Океан – 83 милиони km²; Индиски Океан – 75 милиони km²; Јужен Океан (Антарктички) – 20 милиони km²; Северен Леден Океан (Арктички) – 14 милиони km²."
+    },
+    {
+      "questionNumber": 66,
+      "page": 35,
+      "pdfPage": 36,
+      "kind": "recall",
+      "question": "Кој океан е најмал според табелата „Големина на океаните“?",
+      "correctAnswer": "Северен Леден Океан (Арктички)",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Северен Леден Океан (Арктички) – 14 милиони km². Другите наведени океани имаат поголема површина."
+    },
+    {
+      "questionNumber": 67,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "completion",
+      "question": "Дополни: „Морињата се дел од Светското море и претставуваат ________.“",
+      "correctAnswer": "помали водни површини од океаните",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Морињата се дел од Светското море и претставуваат помали водни површини од океаните."
+    },
+    {
+      "questionNumber": 68,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "recall",
+      "question": "Меѓу кои континенти се наоѓа Средоземното Море?",
+      "correctAnswer": "Европа, Азија и Африка",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Така, Средоземно Море е меѓу Европа, Азија и Африка, Црвено Море е меѓу континентите Африка и Азија."
+    },
+    {
+      "questionNumber": 69,
+      "page": 37,
+      "pdfPage": 38,
+      "kind": "completion",
+      "question": "Дополни: „Водата во океаните и морињата се движи во вид на ________.“",
+      "correctAnswer": "бранови, морски струи, прилив и одлив",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Водата во океаните и морињата се движи во вид на бранови, морски струи, прилив и одлив."
+    },
+    {
+      "questionNumber": 70,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Бранови се …“",
+      "correctAnswer": "движења што се јавуваат поради појава на ветер над морската шир.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Бранови се движења што се јавуваат поради појава на ветер над морската шир."
+    },
+    {
+      "questionNumber": 71,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "completion",
+      "question": "Дополни: „Од ________ зависи височината на брановите.“",
+      "correctAnswer": "јачината на ветерот",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Од јачината на ветерот зависи височината на брановите."
+    },
+    {
+      "questionNumber": 72,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "term-completion",
+      "question": "Дополни: „Наизменичното издигнување и спуштање на нивото на морската вода под влијание на привлечната сила на Сонцето и Месечината се нарекува ________.“",
+      "correctAnswer": "прилив и одлив",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Наизменичното издигнување и спуштање на нивото на морската вода под влијание на привлечната сила на Сонцето и Месечината се нарекува прилив и одлив."
+    },
+    {
+      "questionNumber": 73,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "term-completion",
+      "question": "Дополни: „За време на ________ нивото на водата се подигнува, а за време на одлив морското ниво се спушта.“",
+      "correctAnswer": "прилив",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "За време на прилив нивото на водата се подигнува, а за време на одлив морското ниво се спушта."
+    },
+    {
+      "questionNumber": 74,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "term-completion",
+      "question": "Дополни: „За време на прилив нивото на водата се подигнува, а за време на ________ морското ниво се спушта.“",
+      "correctAnswer": "одлив",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "За време на прилив нивото на водата се подигнува, а за време на одлив морското ниво се спушта."
+    },
+    {
+      "questionNumber": 75,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Морските струи се …“",
+      "correctAnswer": "хоризонтални движења на водата што настануваат под влијание на постојаните ветрови.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Морските струи се хоризонтални движења на водата што настануваат под влијание на постојаните ветрови."
+    },
+    {
+      "questionNumber": 76,
+      "page": 36,
+      "pdfPage": 37,
+      "kind": "image",
+      "question": "Што означуваат црвените стрелки во легендата на картата?",
+      "correctAnswer": "Топли струи",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Легендата на картата „Топли и студени морски струи“ ги означува топлите струи со црвени, а студените со сини стрелки.",
+      "figure": {
+        "page": 36,
+        "rect": [
+          170,
+          1207,
+          993,
+          477
+        ],
+        "alt": "Карта со црвени и сини стрелки за морски струи и легенда за нивното значење.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 77,
+      "page": 38,
+      "pdfPage": 39,
+      "kind": "completion",
+      "question": "Дополни: „Преку ________ водата повторно се враќа на Земјата.“",
+      "correctAnswer": "врнежите",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Преку врнежите водата повторно се враќа на Земјата."
+    },
+    {
+      "questionNumber": 78,
+      "page": 38,
+      "pdfPage": 39,
+      "kind": "completion",
+      "question": "Дополни: „Дел од водата од врнежите што паѓа на копното се процедува во ________.“",
+      "correctAnswer": "подземните слоеви",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Дел од водата од врнежите што паѓа на копното се процедува во подземните слоеви."
+    },
+    {
+      "questionNumber": 79,
+      "page": 39,
+      "pdfPage": 40,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Подземна вода е …“",
+      "correctAnswer": "водата што се наоѓа под површината на Земјата.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Подземна вода е водата што се наоѓа под површината на Земјата."
+    },
+    {
+      "questionNumber": 80,
+      "page": 39,
+      "pdfPage": 40,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е водата што се наоѓа под површината на Земјата.“",
+      "correctAnswer": "Подземна вода",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Подземна вода е водата што се наоѓа под површината на Земјата."
+    },
+    {
+      "questionNumber": 81,
+      "page": 38,
+      "pdfPage": 39,
+      "kind": "recall",
+      "question": "Кога количеството подземни води е поголемо според лекцијата?",
+      "correctAnswer": "кога има повеќе врнежи",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Количеството на подземни води е поголемо кога има повеќе врнежи, а помало кога нема врнежи."
+    },
+    {
+      "questionNumber": 82,
+      "page": 39,
+      "pdfPage": 40,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Извор е …“",
+      "correctAnswer": "место каде што подземната вода излегува на површината на Земјата.",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Извор е место каде што подземната вода излегува на површината на Земјата."
+    },
+    {
+      "questionNumber": 83,
+      "page": 39,
+      "pdfPage": 40,
+      "kind": "image",
+      "question": "Кој поим го означува местото каде што подземната вода излегува на површината, како на сликата?",
+      "correctAnswer": "извор",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "На местото каде што подземната вода излегува на површината на Земјата се формира извор.",
+      "figure": {
+        "page": 39,
+        "rect": [
+          724,
+          135,
+          473,
+          428
+        ],
+        "alt": "Пресек низ земјиште со подземна вода што излегува на површината.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 84,
+      "page": 39,
+      "pdfPage": 40,
+      "kind": "completion",
+      "question": "Дополни: „До подземна вода човекот може да дојде и со копање ________.“",
+      "correctAnswer": "бунари",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "До подземна вода човекот може да дојде и со копање бунари."
+    },
+    {
+      "questionNumber": 85,
+      "page": 41,
+      "pdfPage": 42,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Реките се …“",
+      "correctAnswer": "истечни води на копното што имаат извор, речен тек и влив.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Реките се истечни води на копното што имаат извор, речен тек и влив."
+    },
+    {
+      "questionNumber": 86,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „Реката тече низ вдлабнатина што се нарекува ________.“",
+      "correctAnswer": "речно корито",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Реката тече низ вдлабнатина што се нарекува речно корито."
+    },
+    {
+      "questionNumber": 87,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Речен тек е …“",
+      "correctAnswer": "патот на реката од изворот до вливот.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Речен тек е патот на реката од изворот до вливот."
+    },
+    {
+      "questionNumber": 88,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е патот на реката од изворот до вливот.“",
+      "correctAnswer": "Речен тек",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Речен тек е патот на реката од изворот до вливот."
+    },
+    {
+      "questionNumber": 89,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „Местото каде што реката се ________а во друга река, езеро или море се нарекува влив.“",
+      "correctAnswer": "влив",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Местото каде што реката се влива во друга река, езеро или море се нарекува влив."
+    },
+    {
+      "questionNumber": 90,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „Реката што се влива во друга река се нарекува ________.“",
+      "correctAnswer": "притока",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Реката што се влива во друга река се нарекува притока."
+    },
+    {
+      "questionNumber": 91,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „Главната река со сите нејзини притоки ја сочинуваат ________.“",
+      "correctAnswer": "речната мрежа",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Главната река со сите нејзини притоки ја сочинуваат речната мрежа."
+    },
+    {
+      "questionNumber": 92,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „________ ја опфаќа површината на земјиштето од кое сета вода се слива во главната река.“",
+      "correctAnswer": "Речниот слив",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Речниот слив ја опфаќа површината на земјиштето од кое сета вода се слива во главната река."
+    },
+    {
+      "questionNumber": 93,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "image",
+      "question": "Како се нарекуваат свиоците на речното корито прикажани на сликата?",
+      "correctAnswer": "меандри",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Реките што течат низ низини имаат бавен тек, па затоа речното корито им е извиено и формира меандри.",
+      "figure": {
+        "page": 40,
+        "rect": [
+          136,
+          1120,
+          486,
+          202
+        ],
+        "alt": "Фотографија на река со повеќе големи свиоци на коритото.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 94,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "image",
+      "question": "Која појава е прикажана таму каде што водата паѓа преку отсек на речното корито?",
+      "correctAnswer": "Водопад",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Водопад може да се појави доколку на речното корито има отсек преку кој паѓа водата.",
+      "figure": {
+        "page": 40,
+        "rect": [
+          709,
+          1121,
+          486,
+          171
+        ],
+        "alt": "Фотографија на речна вода што паѓа преку карпест отсек.",
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 95,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "term-completion",
+      "question": "Дополни: „Некои реки не успеваат да стигнат до вливот, туку нивната вода понира (се губи) низ пропусливите слоеви. Ваквите реки се наречени ________.“",
+      "correctAnswer": "понорници",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Некои реки не успеваат да стигнат до вливот, туку нивната вода понира (се губи) низ пропусливите слоеви. Ваквите реки се наречени понорници."
+    },
+    {
+      "questionNumber": 96,
+      "page": 40,
+      "pdfPage": 41,
+      "kind": "recall",
+      "question": "Која река од лекцијата се наоѓа во Африка?",
+      "correctAnswer": "Нил",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Реката Нил е најдолга река на Земјата и се наоѓа во Африка, реката Амазон е најдолга во Јужна Америка, а Јангцекјанг е најдолга во Азија. Натписот под фотографијата ја сместува Нијагара во Северна Америка."
+    },
+    {
+      "questionNumber": 97,
+      "page": 41,
+      "pdfPage": 42,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Езеро е …“",
+      "correctAnswer": "вдлабнатина на копното исполнета со вода што не е поврзана со Светското море.",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Езеро е вдлабнатина на копното исполнета со вода што не е поврзана со Светското море."
+    },
+    {
+      "questionNumber": 98,
+      "page": 41,
+      "pdfPage": 42,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е вдлабнатина на копното исполнета со вода што не е поврзана со Светското море.“",
+      "correctAnswer": "Езеро",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Езеро е вдлабнатина на копното исполнета со вода што не е поврзана со Светското море."
+    },
+    {
+      "questionNumber": 99,
+      "page": 41,
+      "pdfPage": 42,
+      "kind": "term-completion",
+      "question": "Дополни: „Вдлабнатината на езерото се нарекува ________.“",
+      "correctAnswer": "езерски басен",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Вдлабнатината на езерото се нарекува езерски басен."
+    },
+    {
+      "questionNumber": 100,
+      "page": 41,
+      "pdfPage": 42,
+      "kind": "recall",
+      "question": "Кое езеро е најдлабоко во светот според лекцијата?",
+      "correctAnswer": "Бајкалското Езеро",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "најдлабоко во светот е Бајкалското Езеро (во Азија)"
+    }
+  ]
+}

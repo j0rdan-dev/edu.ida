@@ -68,8 +68,8 @@ export default function GamePlayScreen({ game, mission, index, count, completed,
       <button type="button" className="game-tool-button" aria-label="Поставки на играта" onClick={onBack}><ArrowLeft aria-hidden="true" /></button>
       <span className="game-play-name"><span aria-hidden="true">{game.emoji}</span><span className="game-play-label">{game.shortTitle}</span></span>
       <span className="game-play-round" aria-label={`Откритие ${index + 1} од ${count}`}>{index + 1}<span> / {count}</span></span>
-      <button type="button" className="game-tool-button" aria-label="Мала помош?" onClick={event => openSupport("hint", event.currentTarget)}><Lightbulb aria-hidden="true" /></button>
-      <button type="button" className="game-tool-button" aria-label="Потсети се на лекцијата" onClick={event => openSupport("lesson", event.currentTarget)}><BookOpen aria-hidden="true" /></button>
+      <button type="button" className="game-tool-button game-tool-labelled" aria-label="Мала помош?" onClick={event => openSupport("hint", event.currentTarget)}><Lightbulb aria-hidden="true" /><span>Помош</span></button>
+      <button type="button" className="game-tool-button game-tool-labelled" aria-label="Потсети се на лекцијата" onClick={event => openSupport("lesson", event.currentTarget)}><BookOpen aria-hidden="true" /><span>Лекција</span></button>
     </header>
     <progress className="earth-progress game-play-progress" value={completed} max={count} aria-label="Напредок на играта" />
 
