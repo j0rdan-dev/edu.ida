@@ -1,0 +1,1195 @@
+{
+  "sourceFile": "prirodni_5.pdf",
+  "sourceSha256": "f858e3594d253ed3e0dce8e2eeaa8b40d5795c93b0c0ac003d7498e0d88b46c1",
+  "topic": "Природно-географски карактеристики на Земјата",
+  "printedPages": [
+    8,
+    22
+  ],
+  "pdfPages": [
+    9,
+    23
+  ],
+  "quizFile": "public/data/prirodni_5_zemjata_8_22_100_questions.json",
+  "categoryId": "prirodni-nauki-5-karakteristiki-na-zemjata-8-22",
+  "notes": [
+    "Only printed pages 8–22 of the supplied textbook were used. PDF page numbers are printed page + 1.",
+    "Definitions and completion sentences preserve textbook words. Only line breaks and typographic spacing are normalized; definition prefixes and correct options together reproduce source text.",
+    "Questions about definitions cover the learning vocabulary, with additional recall and original-figure reading questions from the same pages.",
+    "Illustrations are original textbook crops embedded as PNG data URIs. Captions giving an identification answer are excluded, while explanatory diagram labels remain.",
+    "Public question records contain only Question, OptionA, OptionB, OptionC, OptionD, CorrectAnswer, and optional image. All provenance is kept in this separate file.",
+    "No outside research, personal observations or unsupported experiment outcomes are required. The page 22 activity question asks which properties the printed activity names.",
+    "Correct answer positions are shuffled with exactly 25 answers per key. Distractors are shuffled independently."
+  ],
+  "questions": [
+    {
+      "questionNumber": 1,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Напоредници или паралели се …“",
+      "correctAnswer": "замислени кружни линии.",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Напоредници или паралели се замислени кружни линии."
+    },
+    {
+      "questionNumber": 2,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се замислени кружни линии.“",
+      "correctAnswer": "Напоредници или паралели",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Напоредници или паралели се замислени кружни линии."
+    },
+    {
+      "questionNumber": 3,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Екваторот претставува …“",
+      "correctAnswer": "почетен и најдолг напоредник, кој е еднакво оддалечен од Северниот и Јужниот Пол.",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Екваторот претставува почетен и најдолг напоредник, кој е еднакво оддалечен од Северниот и Јужниот Пол."
+    },
+    {
+      "questionNumber": 4,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "completion",
+      "question": "Дополни: „Екваторот ја дели Земјата на ________.“",
+      "correctAnswer": "северна и јужна полутопка",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Екваторот ја дели Земјата на северна и јужна полутопка."
+    },
+    {
+      "questionNumber": 5,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "recall",
+      "question": "Која вредност ја има екваторот?",
+      "correctAnswer": "0°",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Тој има вредност 0°, која е запишана на левиот и на десниот раб на географската карта."
+    },
+    {
+      "questionNumber": 6,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "completion",
+      "question": "Дополни: „Сите точки што се наоѓаат на север од екваторот припаѓаат на ________, а оние што се на југ од него припаѓаат на јужната полутопка.“",
+      "correctAnswer": "северната полутопка",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Сите точки што се наоѓаат на север од екваторот припаѓаат на северната полутопка, а оние што се на југ од него припаѓаат на јужната полутопка."
+    },
+    {
+      "questionNumber": 7,
+      "page": 8,
+      "pdfPage": 9,
+      "kind": "completion",
+      "question": "Дополни: „Сите точки што се наоѓаат на север од екваторот припаѓаат на северната полутопка, а оние што се на југ од него припаѓаат на ________.“",
+      "correctAnswer": "јужната полутопка",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Сите точки што се наоѓаат на север од екваторот припаѓаат на северната полутопка, а оние што се на југ од него припаѓаат на јужната полутопка."
+    },
+    {
+      "questionNumber": 8,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Меридијани се …“",
+      "correctAnswer": "замислени полукружни линии што ги поврзуваат Северниот и Јужниот Пол на Земјата.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Меридијани се замислени полукружни линии што ги поврзуваат Северниот и Јужниот Пол на Земјата."
+    },
+    {
+      "questionNumber": 9,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се замислени полукружни линии што ги поврзуваат Северниот и Јужниот Пол на Земјата.“",
+      "correctAnswer": "Меридијани",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Меридијани се замислени полукружни линии што ги поврзуваат Северниот и Јужниот Пол на Земјата."
+    },
+    {
+      "questionNumber": 10,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "recall",
+      "question": "Кое место е избрано со меѓународен договор за низ него да минува почетниот меридијан?",
+      "correctAnswer": "опсерваторијата Гринич во Лондон (Велика Британија)",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Со меѓународен договор, за почетен меридијан се смета оној што минува низ опсерваторијата Гринич во Лондон (Велика Британија)."
+    },
+    {
+      "questionNumber": 11,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "completion",
+      "question": "Дополни: „Почетниот меридијан ја дели Земјата на ________.“",
+      "correctAnswer": "источна и западна полутопка",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Почетниот меридијан ја дели Земјата на источна и западна полутопка."
+    },
+    {
+      "questionNumber": 12,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "completion",
+      "question": "Дополни: „Точките што се наоѓаат на исток од почетниот меридијан припаѓаат на ________, додека оние што се наоѓаат на запад се на западната полутопка.“",
+      "correctAnswer": "источната полутопка",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Точките што се наоѓаат на исток од почетниот меридијан припаѓаат на источната полутопка, додека оние што се наоѓаат на запад се на западната полутопка."
+    },
+    {
+      "questionNumber": 13,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "completion",
+      "question": "Дополни: „Точките што се наоѓаат на исток од почетниот меридијан припаѓаат на источната полутопка, додека оние што се наоѓаат на запад се на ________.“",
+      "correctAnswer": "западната полутопка",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Точките што се наоѓаат на исток од почетниот меридијан припаѓаат на источната полутопка, додека оние што се наоѓаат на запад се на западната полутопка."
+    },
+    {
+      "questionNumber": 14,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "completion",
+      "question": "Дополни: „Географската положба се определува во однос на ________.“",
+      "correctAnswer": "екваторот и почетниот меридијан",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Географската положба се определува во однос на екваторот и почетниот меридијан."
+    },
+    {
+      "questionNumber": 15,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „континент е …“",
+      "correctAnswer": "голема копнена површина опкружена со океани и мориња.",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "континент е голема копнена површина опкружена со океани и мориња."
+    },
+    {
+      "questionNumber": 16,
+      "page": 9,
+      "pdfPage": 10,
+      "kind": "image",
+      "question": "Која Земјина полутопка е прикажана на сликата со Северна и Јужна Америка во средината?",
+      "correctAnswer": "западна полутопка",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Третиот глобус на страницата е означен како западна полутопка.",
+      "figure": {
+        "page": 9,
+        "rect": [
+          678,
+          575,
+          252,
+          255
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 17,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Кој континент е најголем според табелата во учебникот?",
+      "correctAnswer": "Азија",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Азија – 44 милиони km²; Африка – 30 милиони km²; Северна Америка – 24 милиони km²; Јужна Америка – 18 милиони km²; Антарктик – 14 милиони km²; Европа – 10 милиони km²; Австралија со Океанија – 9 милиони km²."
+    },
+    {
+      "questionNumber": 18,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Кој континент е најмал според табелата во учебникот?",
+      "correctAnswer": "Австралија со Океанија",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Австралија со Океанија – 9 милиони km². Другите континенти во табелата имаат поголема површина."
+    },
+    {
+      "questionNumber": 19,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Кој е вториот по големина континент според учебникот?",
+      "correctAnswer": "Африка",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Вториот по големина континент, Африка излегува на два океана: на запад е Атлантскиот Океан, а на исток е Индискиот Океан."
+    },
+    {
+      "questionNumber": 20,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Со кој океан Азија граничи на север?",
+      "correctAnswer": "Северниот Леден Океан",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Азија е најголем континент на Земјата, кој на север граничи со Северниот Леден Океан, на исток со Тихиот Океан, на југ со Индискиот Океан, а на запад има копнена граница со Европа."
+    },
+    {
+      "questionNumber": 21,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Со кој континент Азија има копнена граница на запад?",
+      "correctAnswer": "Европа",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "а на запад има копнена граница со Европа."
+    },
+    {
+      "questionNumber": 22,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Кои океани се на запад и на исток од Африка, по тој редослед?",
+      "correctAnswer": "Атлантскиот Океан и Индискиот Океан",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "на запад е Атлантскиот Океан, а на исток е Индискиот Океан."
+    },
+    {
+      "questionNumber": 23,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Кој океан ги заплискува Северна и Јужна Америка на запад?",
+      "correctAnswer": "Тихиот Океан",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Континентите Северна и Јужна Америка на запад ги заплискуваат водите на Тихиот Океан, а на исток излегуваат на Атлантскиот Океан."
+    },
+    {
+      "questionNumber": 24,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "Со кој океан Антарктик граничи на север според учебникот?",
+      "correctAnswer": "Јужниот Океан",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Најјужно откриениот континент, Антарктик, на север граничи со Јужниот Океан."
+    },
+    {
+      "questionNumber": 25,
+      "page": 10,
+      "pdfPage": 11,
+      "kind": "recall",
+      "question": "На кој океан Австралија со Океанија излегува на север и исток?",
+      "correctAnswer": "Тихиот Океан",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Најмалиот континент Австралија со Океанија на запад и југ излегува на Индискиот Океан, а на север и исток на Тихиот Океан."
+    },
+    {
+      "questionNumber": 26,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Релјеф е …“",
+      "correctAnswer": "надворешен изглед на Земјата.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Релјеф е надворешен изглед на Земјата."
+    },
+    {
+      "questionNumber": 27,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е надворешен изглед на Земјата.“",
+      "correctAnswer": "Релјеф",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Релјеф е надворешен изглед на Земјата."
+    },
+    {
+      "questionNumber": 28,
+      "page": 11,
+      "pdfPage": 12,
+      "kind": "recall",
+      "question": "Кои форми се сменуваат на континентите и под океаните и морињата?",
+      "correctAnswer": "Возвишенија, вдлабнатини и рамници",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Возвишенија, вдлабнатини и рамници се сменуваат на континентите и под океаните и морињата."
+    },
+    {
+      "questionNumber": 29,
+      "page": 11,
+      "pdfPage": 12,
+      "kind": "term-completion",
+      "question": "Дополни: „Денес, цврстата карпеста обвивка на површината на Земјата се нарекува ________.“",
+      "correctAnswer": "литосфера",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Денес, цврстата карпеста обвивка на површината на Земјата се нарекува литосфера."
+    },
+    {
+      "questionNumber": 30,
+      "page": 11,
+      "pdfPage": 12,
+      "kind": "recall",
+      "question": "Каде литосферата е потенка, а каде подебела?",
+      "correctAnswer": "потенка под океаните, а подебела кај континентите",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Дали помниш дека таа е потенка под океаните, а подебела кај континентите?"
+    },
+    {
+      "questionNumber": 31,
+      "page": 11,
+      "pdfPage": 12,
+      "kind": "completion",
+      "question": "Дополни: „Литосферата е составена од повеќе ________ што имаат различна големина и форма.“",
+      "correctAnswer": "плочи",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Литосферата е составена од повеќе плочи што имаат различна големина и форма."
+    },
+    {
+      "questionNumber": 32,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "term-completion",
+      "question": "Дополни: „Движењата на плочите се познати како ________.“",
+      "correctAnswer": "тектонски движења",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Движењата на плочите се познати како тектонски движења."
+    },
+    {
+      "questionNumber": 33,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "completion",
+      "question": "Дополни: „Врз формирањето на крупните релјефни форми на Земјата дејствуваат ________.“",
+      "correctAnswer": "внатрешни сили",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Врз формирањето на крупните релјефни форми на Земјата дејствуваат внатрешни сили."
+    },
+    {
+      "questionNumber": 34,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "recall",
+      "question": "Во што се претворени деловите на Земјината површина што се издигнати под влијание на внатрешните сили?",
+      "correctAnswer": "планини",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Под влијание на внатрешните сили делови на Земјината површина се издигнати и претворени во планини, а делови се спуштени и претворени во котлини."
+    },
+    {
+      "questionNumber": 35,
+      "page": 12,
+      "pdfPage": 13,
+      "kind": "recall",
+      "question": "Во што се претворени деловите на Земјината површина што се спуштени под влијание на внатрешните сили?",
+      "correctAnswer": "котлини",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "а делови се спуштени и претворени во котлини."
+    },
+    {
+      "questionNumber": 36,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "completion",
+      "question": "Дополни: „магмата, која е ________, ги топи карпите“",
+      "correctAnswer": "усвитена маса",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "магмата, која е усвитена маса, ги топи карпите"
+    },
+    {
+      "questionNumber": 37,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "recall",
+      "question": "Кои сили се вулканите и земјотресите според лекцијата?",
+      "correctAnswer": "внатрешни сили",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Тие се внатрешни сили што дејствуваат врз формирање на релјефот."
+    },
+    {
+      "questionNumber": 38,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "recall",
+      "question": "Во кој појас има најмногу вулкани и земјотреси според учебникот?",
+      "correctAnswer": "„Огнен појас“",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Најмногу вулкани и земјотреси има во т.н. „Огнен појас“, кој ги опфаќа источните делови на Азија и западните делови на континентите Северна Америка и Јужна Америка."
+    },
+    {
+      "questionNumber": 39,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Вулкан е …“",
+      "correctAnswer": "место на површината на Земјата на кое од внатрешноста на Земјата се исфрла лава, гасови, пепел, чад.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Вулкан е место на површината на Земјата на кое од внатрешноста на Земјата се исфрла лава, гасови, пепел, чад."
+    },
+    {
+      "questionNumber": 40,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е место на површината на Земјата на кое од внатрешноста на Земјата се исфрла лава, гасови, пепел, чад.“",
+      "correctAnswer": "Вулкан",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Вулкан е место на површината на Земјата на кое од внатрешноста на Земјата се исфрла лава, гасови, пепел, чад."
+    },
+    {
+      "questionNumber": 41,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "term-completion",
+      "question": "Дополни: „Отворот на вулканот се нарекува ________.“",
+      "correctAnswer": "кратер",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Отворот на вулканот се нарекува кратер."
+    },
+    {
+      "questionNumber": 42,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "image",
+      "question": "Што го поврзува кратерот со лежиштето на магмата, како на шемата?",
+      "correctAnswer": "Вулканскиот канал",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Вулканскиот канал го поврзува кратерот со лежиштето на магмата.",
+      "figure": {
+        "page": 13,
+        "rect": [
+          137,
+          1309,
+          511,
+          374
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 43,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "completion",
+      "question": "Дополни: „Лежиштето на магма се наоѓа во ________ и оттука магмата тргнува кон површината на Земјата.“",
+      "correctAnswer": "подлабоките слоеви на литосферата",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Лежиштето на магма се наоѓа во подлабоките слоеви на литосферата и оттука магмата тргнува кон површината на Земјата."
+    },
+    {
+      "questionNumber": 44,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "term-completion",
+      "question": "Дополни: „Кога магмата ќе излезе на површината на Земјата се нарекува ________.“",
+      "correctAnswer": "лава",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Кога магмата ќе излезе на површината на Земјата се нарекува лава."
+    },
+    {
+      "questionNumber": 45,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "term-completion",
+      "question": "Дополни: „Исфрлањето лава, пепел, гасови, чад на површината на Земјата се нарекува ________.“",
+      "correctAnswer": "вулканска ерупција",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Исфрлањето лава, пепел, гасови, чад на површината на Земјата се нарекува вулканска ерупција."
+    },
+    {
+      "questionNumber": 46,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "term-completion",
+      "question": "Дополни: „Со напластување, ладење и зацврстување на лавата се создава релјефно возвишение што се нарекува ________.“",
+      "correctAnswer": "вулканска купа",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Со напластување, ладење и зацврстување на лавата се создава релјефно возвишение што се нарекува вулканска купа."
+    },
+    {
+      "questionNumber": 47,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "image",
+      "question": "Што исфрлаат гејзерите повремено, како на фотографијата?",
+      "correctAnswer": "млазови топла вода во височина",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Овие извори, како водоскок, повремено исфрлаат млазови топла вода во височина.",
+      "figure": {
+        "page": 14,
+        "rect": [
+          592,
+          534,
+          609,
+          401
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 48,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "recall",
+      "question": "Како се нарекуваат изворите во вулкански области што повремено исфрлаат млазови топла вода во височина?",
+      "correctAnswer": "гејзери",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Во областите каде што има вулкани можат да се појават извори што се наречени гејзери. Овие извори, како водоскок, повремено исфрлаат млазови топла вода во височина."
+    },
+    {
+      "questionNumber": 49,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Земјотреси се …“",
+      "correctAnswer": "брзи и ненадејни потреси на делови од Земјината кора.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Земјотреси се брзи и ненадејни потреси на делови од Земјината кора."
+    },
+    {
+      "questionNumber": 50,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се брзи и ненадејни потреси на делови од Земјината кора.“",
+      "correctAnswer": "Земјотреси",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Земјотреси се брзи и ненадејни потреси на делови од Земјината кора."
+    },
+    {
+      "questionNumber": 51,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "term-completion",
+      "question": "Дополни: „Местото каде што настанува земјотресот во внатрешноста на Земјата се нарекува ________.“",
+      "correctAnswer": "хипоцентар",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Местото каде што настанува земјотресот во внатрешноста на Земјата се нарекува хипоцентар."
+    },
+    {
+      "questionNumber": 52,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Епицентар е …“",
+      "correctAnswer": "точката на површината на Земјата што се наоѓа над хипоцентарот и во која земјотресот се чувствува најсилно.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Епицентар е точката на површината на Земјата што се наоѓа над хипоцентарот и во која земјотресот се чувствува најсилно."
+    },
+    {
+      "questionNumber": 53,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е точката на површината на Земјата што се наоѓа над хипоцентарот и во која земјотресот се чувствува најсилно.“",
+      "correctAnswer": "Епицентар",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Епицентар е точката на површината на Земјата што се наоѓа над хипоцентарот и во која земјотресот се чувствува најсилно."
+    },
+    {
+      "questionNumber": 54,
+      "page": 14,
+      "pdfPage": 15,
+      "kind": "image",
+      "question": "Кои места на земјотресот се означени на шемата во внатрешноста и на површината на Земјата?",
+      "correctAnswer": "Хипоцентар и епицентар",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Местото каде што настанува земјотресот во внатрешноста на Земјата се нарекува хипоцентар. Епицентар е точката на површината на Земјата што се наоѓа над хипоцентарот и во која земјотресот се чувствува најсилно.",
+      "figure": {
+        "page": 14,
+        "rect": [
+          133,
+          1151,
+          638,
+          512
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 55,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "term-completion",
+      "question": "Дополни: „Како последица на силните земјотреси што се јавуваат под морското дно можат да се формираат високи бранови што се наречени ________.“",
+      "correctAnswer": "цунами",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Како последица на силните земјотреси што се јавуваат под морското дно можат да се формираат високи бранови што се наречени цунами."
+    },
+    {
+      "questionNumber": 56,
+      "page": 15,
+      "pdfPage": 16,
+      "kind": "image",
+      "question": "Која појава е прикажана на шемата со силен земјотрес под морското дно и високи бранови?",
+      "correctAnswer": "цунами",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Како последица на силните земјотреси што се јавуваат под морското дно можат да се формираат високи бранови што се наречени цунами.",
+      "figure": {
+        "page": 15,
+        "rect": [
+          578,
+          142,
+          618,
+          327
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 57,
+      "page": 13,
+      "pdfPage": 14,
+      "kind": "recall",
+      "question": "Што претставуваат вулканите и силните земјотреси кога предизвикуваат материјални штети и човечко страдање?",
+      "correctAnswer": "природни катастрофи",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Вулканите и силните земјотреси што предизвикуваат материјални штети и човечко страдање претставуваат природни катастрофи."
+    },
+    {
+      "questionNumber": 58,
+      "page": 17,
+      "pdfPage": 18,
+      "kind": "completion",
+      "question": "Дополни: „________ се надворешни сили што го формираат релјефот.“",
+      "correctAnswer": "Сончевата топлина, водата и ветерот",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Сончевата топлина, водата и ветерот се надворешни сили што го формираат релјефот."
+    },
+    {
+      "questionNumber": 59,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "completion",
+      "question": "Дополни: „Запомни дека внатрешните и надворешните сили дејствуваат постојано на Земјината површина, па затоа релјефот ________.“",
+      "correctAnswer": "постојано се менува",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Запомни дека внатрешните и надворешните сили дејствуваат постојано на Земјината површина, па затоа релјефот постојано се менува."
+    },
+    {
+      "questionNumber": 60,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "recall",
+      "question": "Како влијаат повисоките температури на воздухот врз карпите?",
+      "correctAnswer": "ги шират карпите",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Повисоките температури на воздухот ги шират карпите, додека пониските температури ги собираат."
+    },
+    {
+      "questionNumber": 61,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "recall",
+      "question": "Како влијаат пониските температури на воздухот врз карпите?",
+      "correctAnswer": "ги собираат карпите",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Повисоките температури на воздухот ги шират карпите, додека пониските температури ги собираат."
+    },
+    {
+      "questionNumber": 62,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "completion",
+      "question": "Дополни: „Ваквото наизменично ширење и собирање на карпите предизвикува нивно ________.“",
+      "correctAnswer": "разорување",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Ваквото наизменично ширење и собирање на карпите предизвикува нивно разорување."
+    },
+    {
+      "questionNumber": 63,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "recall",
+      "question": "Што предизвикува ширењето на мразот во пукнатините на карпите?",
+      "correctAnswer": "проширување на пукнатините, а потоа и распукување на карпите",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Мразот има својство постепено да се шири, па затоа прво предизвикува проширување на пукнатините, а потоа и распукување на карпите."
+    },
+    {
+      "questionNumber": 64,
+      "page": 17,
+      "pdfPage": 18,
+      "kind": "definition",
+      "question": "Избери ја точната дефиниција од учебникот: „Ерозија е …“",
+      "correctAnswer": "процес на разорување на карпите",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Ерозија е процес на разорување на карпите"
+    },
+    {
+      "questionNumber": 65,
+      "page": 17,
+      "pdfPage": 18,
+      "kind": "term-completion",
+      "question": "Дополни: „________ е процес на разорување на карпите, а акумулација е процес на напластување на разорениот материјал.“",
+      "correctAnswer": "Ерозија",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Ерозија е процес на разорување на карпите, а акумулација е процес на напластување на разорениот материјал."
+    },
+    {
+      "questionNumber": 66,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "recall",
+      "question": "Како се нарекува процесот на напластување на разорениот карпест материјал?",
+      "correctAnswer": "акумулација",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Процесот на напластување на разорениот карпест материјал е познат како акумулација."
+    },
+    {
+      "questionNumber": 67,
+      "page": 17,
+      "pdfPage": 18,
+      "kind": "term-completion",
+      "question": "Дополни: „Ерозија е процес на разорување на карпите, а ________ е процес на напластување на разорениот материјал.“",
+      "correctAnswer": "акумулација",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Ерозија е процес на разорување на карпите, а акумулација е процес на напластување на разорениот материјал."
+    },
+    {
+      "questionNumber": 68,
+      "page": 16,
+      "pdfPage": 17,
+      "kind": "recall",
+      "question": "Со помош на што раздробениот карпест материјал се пренесува од едно место на друго?",
+      "correctAnswer": "водата и ветерот",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Со помош на водата и ветерот раздробениот карпест материјал се пренесува од едно место на друго, па се врши негово напластување."
+    },
+    {
+      "questionNumber": 69,
+      "page": 17,
+      "pdfPage": 18,
+      "kind": "recall",
+      "question": "Кој одговор точно ја опишува разликата меѓу ерозија и акумулација според учебникот?",
+      "correctAnswer": "Ерозија е процес на разорување на карпите, а акумулација е процес на напластување на разорениот материјал.",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Ерозија е процес на разорување на карпите, а акумулација е процес на напластување на разорениот материјал."
+    },
+    {
+      "questionNumber": 70,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се формира под дејство на вулканските ерупции.“",
+      "correctAnswer": "Вулканскиот релјеф",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Вулканскиот релјеф се формира под дејство на вулканските ерупции."
+    },
+    {
+      "questionNumber": 71,
+      "page": 18,
+      "pdfPage": 19,
+      "kind": "image",
+      "question": "Кој тип релјеф настанува со стврднување на лавата, како на фотографијата?",
+      "correctAnswer": "вулкански релјеф",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Релјефните форми што се настанати со стврднување на исфрлената лава од вулканите го сочинуваат вулканскиот релјеф.",
+      "figure": {
+        "page": 18,
+        "rect": [
+          710,
+          575,
+          485,
+          249
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 72,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "completion",
+      "question": "Дополни: „Морскиот и езерскиот релјеф го формираат ________.“",
+      "correctAnswer": "брановите",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Морскиот и езерскиот релјеф го формираат брановите."
+    },
+    {
+      "questionNumber": 73,
+      "page": 18,
+      "pdfPage": 19,
+      "kind": "image",
+      "question": "Кој тип релјеф го формираат брановите покрај морскиот брег, како на сликата?",
+      "correctAnswer": "морски релјеф",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Релјефните форми настанати покрај морињата се дел од морскиот релјеф, а релјефните форми покрај езерата се дел од езерскиот релјеф.",
+      "figure": {
+        "page": 18,
+        "rect": [
+          137,
+          963,
+          485,
+          313
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 74,
+      "page": 18,
+      "pdfPage": 19,
+      "kind": "recall",
+      "question": "На кој тип релјеф припаѓаат релјефните форми создадени од брановите покрај езерата?",
+      "correctAnswer": "езерски релјеф",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "релјефните форми покрај езерата се дел од езерскиот релјеф."
+    },
+    {
+      "questionNumber": 75,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се формира под влијание на ветерот во пустините.“",
+      "correctAnswer": "Пустинскиот релјеф",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Пустинскиот релјеф се формира под влијание на ветерот во пустините."
+    },
+    {
+      "questionNumber": 76,
+      "page": 18,
+      "pdfPage": 19,
+      "kind": "image",
+      "question": "Кој тип релјеф прикажува фотографијата со песочни форми создадени под влијание на ветерот?",
+      "correctAnswer": "пустински релјеф",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Пустинскиот релјеф се формира под влијание на ветерот во пустините.",
+      "figure": {
+        "page": 18,
+        "rect": [
+          711,
+          1372,
+          484,
+          309
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 77,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "completion",
+      "question": "Дополни: „Поради ниските температури снегот се напластува и преминува во ________.“",
+      "correctAnswer": "мраз",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Поради ниските температури снегот се напластува и преминува во мраз."
+    },
+    {
+      "questionNumber": 78,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "recall",
+      "question": "Како се нарекуваат мразниците што настануваат со напластување на снегот и негово преминување во мраз?",
+      "correctAnswer": "глечери",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Поради ниските температури снегот се напластува и преминува во мраз. Вака се формираат мразници или глечери."
+    },
+    {
+      "questionNumber": 79,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "term-completion",
+      "question": "Дополни: „________ го формираат глечерите.“",
+      "correctAnswer": "Ледничкиот или глацијален релјеф",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Ледничкиот или глацијален релјеф го формираат глечерите."
+    },
+    {
+      "questionNumber": 80,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "image",
+      "question": "Кој тип релјеф го создаваат движењето и работата на глечерите, како на фотографијата?",
+      "correctAnswer": "леднички или глацијален релјеф",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Релјефните форми што настануваат со движењето и работата на глечерите го формираат ледничкиот или глацијалниот релјеф.",
+      "figure": {
+        "page": 19,
+        "rect": [
+          710,
+          602,
+          485,
+          311
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 81,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се формира под дејство на речната вода.“",
+      "correctAnswer": "Речниот релјеф",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Речниот релјеф се формира под дејство на речната вода."
+    },
+    {
+      "questionNumber": 82,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "image",
+      "question": "Кој тип релјеф го формира водата од реките, како на фотографијата?",
+      "correctAnswer": "речен релјеф",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Речниот релјеф се формира со помош на водата од реките.",
+      "figure": {
+        "page": 19,
+        "rect": [
+          137,
+          1055,
+          485,
+          345
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 83,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "recall",
+      "question": "Каде речната вода го напластува карпестиот материјал?",
+      "correctAnswer": "на места каде што се намалува брзината на речната вода",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Водата го поткопува карпестиот материјал околу реката и го напластува на места каде што се намалува брзината на речната вода."
+    },
+    {
+      "questionNumber": 84,
+      "page": 20,
+      "pdfPage": 21,
+      "kind": "term-completion",
+      "question": "Дополни: „________ се формира од вода што ги раствора карпите.“",
+      "correctAnswer": "Карстниот релјеф",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Карстниот релјеф се формира од вода што ги раствора карпите."
+    },
+    {
+      "questionNumber": 85,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "image",
+      "question": "Какви релјефни форми се пештерите прикажани во учебникот?",
+      "correctAnswer": "подземни карстни форми",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Натписот под фотографијата гласи: Пештерите се подземни карстни форми.",
+      "figure": {
+        "page": 19,
+        "rect": [
+          711,
+          1372,
+          484,
+          309
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 86,
+      "page": 19,
+      "pdfPage": 20,
+      "kind": "completion",
+      "question": "Дополни: „Карстен релјеф настанува на карпи што се раствораат со ________.“",
+      "correctAnswer": "вода",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Карстен релјеф настанува на карпи што се раствораат со вода."
+    },
+    {
+      "questionNumber": 87,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "completion",
+      "question": "Дополни: „Карпите според начинот на настанување се делат на ________.“",
+      "correctAnswer": "вулкански, напластени и изменети",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Карпите според начинот на настанување се делат на вулкански, напластени и изменети."
+    },
+    {
+      "questionNumber": 88,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "recall",
+      "question": "Од што е составена литосферата, односно цврстата карпеста обвивка на Земјата?",
+      "correctAnswer": "различни карпи",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Литосферата или цврстата карпеста обвивка на Земјата е составена од различни карпи."
+    },
+    {
+      "questionNumber": 89,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "term-completion",
+      "question": "Дополни: „________ настануваат со ладење и стврднување на лава или магма.“",
+      "correctAnswer": "Вулканските карпи",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Вулканските карпи настануваат со ладење и стврднување на лава или магма."
+    },
+    {
+      "questionNumber": 90,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "recall",
+      "question": "Кој список содржи само вулкански карпи наведени во текстот?",
+      "correctAnswer": "Гранит, базалт, диорит, дијабаз, габро",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Гранит, базалт, диорит, дијабаз, габро претставуваат вулкански карпи."
+    },
+    {
+      "questionNumber": 91,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "image",
+      "question": "На фотографијата е гранит. Во која група карпи спаѓа според учебникот?",
+      "correctAnswer": "вулкански карпи",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Гранит, базалт, диорит, дијабаз, габро претставуваат вулкански карпи.",
+      "figure": {
+        "page": 21,
+        "rect": [
+          164,
+          772,
+          300,
+          169
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 92,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "term-completion",
+      "question": "Дополни: „________ настануваат со напластување на раздробен материјал на копнена или во водна средина.“",
+      "correctAnswer": "Напластените карпи",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Напластените карпи настануваат со напластување на раздробен материјал на копнена или во водна средина."
+    },
+    {
+      "questionNumber": 93,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "recall",
+      "question": "Кој список содржи само претставници на напластените карпи наведени во текстот?",
+      "correctAnswer": "Песок, глина, готварска сол, варовник",
+      "correctAnswerKey": "OptionD",
+      "answerEvidence": "Песок, глина, готварска сол, варовник се претставници на напластените карпи."
+    },
+    {
+      "questionNumber": 94,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "recall",
+      "question": "Во каква карпа се претвора напластениот материјал кога ќе стврдне?",
+      "correctAnswer": "напластена карпа",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Кога вака напластениот материјал ќе стврдне се формира напластена карпа."
+    },
+    {
+      "questionNumber": 95,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "term-completion",
+      "question": "Дополни: „________ настануваат со промена на вулкански или напластени карпи под дејство на големи притисоци и високи температури.“",
+      "correctAnswer": "Изменетите карпи",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "Изменетите карпи настануваат со промена на вулкански или напластени карпи под дејство на големи притисоци и високи температури."
+    },
+    {
+      "questionNumber": 96,
+      "page": 21,
+      "pdfPage": 22,
+      "kind": "recall",
+      "question": "Што ја предизвикува преобразбата на веќе формираните карпи во изменети карпи?",
+      "correctAnswer": "Високите температури и големите притисоци",
+      "correctAnswerKey": "OptionB",
+      "answerEvidence": "Изменетите карпи настануваат со преобразба на веќе формираните вулкански или напластени карпи. Високите температури и големите притисоци што владеат во внатрешните слоеви на Земјата ги променуваат физичките и хемиските својства на порано настанатите карпи и создаваат нов вид карпа."
+    },
+    {
+      "questionNumber": 97,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "completion",
+      "question": "Дополни: „На пример, со промена на својствата на вулканската карпа гранит се добива изменета карпа ________“",
+      "correctAnswer": "гнајс",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "На пример, со промена на својствата на вулканската карпа гранит се добива изменета карпа гнајс"
+    },
+    {
+      "questionNumber": 98,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "completion",
+      "question": "Дополни: „со промена на својствата на напластената карпа варовник се добива изменетата карпа ________.“",
+      "correctAnswer": "мермер",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "со промена на својствата на напластената карпа варовник се добива изменетата карпа мермер."
+    },
+    {
+      "questionNumber": 99,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "image",
+      "question": "На фотографијата е мермер. Од која карпа настанува со промена на својствата?",
+      "correctAnswer": "варовник",
+      "correctAnswerKey": "OptionA",
+      "answerEvidence": "со промена на својствата на напластената карпа варовник се добива изменетата карпа мермер.",
+      "figure": {
+        "page": 22,
+        "rect": [
+          536,
+          140,
+          275,
+          180
+        ],
+        "coordinateSystem": [
+          1336,
+          1856
+        ]
+      }
+    },
+    {
+      "questionNumber": 100,
+      "page": 22,
+      "pdfPage": 23,
+      "kind": "recall",
+      "question": "Кои својства на карпите се анализираат во активноста во учебникот?",
+      "correctAnswer": "боја, тврдост и рапавост",
+      "correctAnswerKey": "OptionC",
+      "answerEvidence": "Анализирај ги карпите по боја, тврдост и рапавост."
+    }
+  ]
+}

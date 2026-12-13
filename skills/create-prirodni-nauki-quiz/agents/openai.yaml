@@ -1,0 +1,4 @@
+interface:
+  display_name: "Природни науки Quiz"
+  short_description: "Create textbook quizzes from a grade and page range"
+  default_prompt: "Use $create-prirodni-nauki-quiz with my document, grade, start_page, and end_page to create a 100-question Macedonian quiz pool."
