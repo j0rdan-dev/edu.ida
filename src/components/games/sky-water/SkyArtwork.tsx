@@ -1,5 +1,6 @@
 import { useId } from "react";
 import { atmosphereLayers, biomes, heatBelts, heatBeltAt, humidityFromBulbs, pressureAtAltitude, type BiomeId } from "@/data/skyWater";
+import type { HabitatInfoSection } from "@/data/skyWaterHabitats";
 import { useSkyTime, loop, wave } from "./SkyMotion";
 import { Animal, Cloud, Drop, FlowDots, Scene, SceneLabel, Sun, Tree } from "./SkyPrimitives";
 
@@ -171,14 +172,25 @@ export function BeltScene({latitude}: {latitude:number}) {
   </Scene>;
 }
 
-export function BiomeScene({biome,plants,animals,season}: {biome:BiomeId;plants:boolean;animals:boolean;season:number}) {
+function HabitatInfoSpot({ section, title, caption, x, y, width, height, captionY, onInspect }: {
+  section: HabitatInfoSection; title: string; caption: string; x: number; y: number; width: number; height: number; captionY: number;
+  onInspect: (section: HabitatInfoSection, trigger: SVGGElement) => void;
+}) {
+  return <g className="sw-habitat-hotspot" data-biome-info-target={section} role="button" tabIndex={0} aria-label={`Во пределот: ${title}`} aria-haspopup="dialog" onClick={event=>onInspect(section,event.currentTarget)} onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();onInspect(section,event.currentTarget);}}}>
+    <rect className="sw-habitat-touch" x={x} y={y} width={width} height={height} rx="18"/>
+    <rect x={x+8} y={captionY-27} width={section==="characteristics"?138:section==="wildlife"?142:112} height="36" rx="12" fill="#fffdf2" stroke="#6b9bab" strokeWidth="2" pointerEvents="none"/>
+    <text x={x+20} y={captionY} fill="#275e77" fontSize="24" fontWeight="900" pointerEvents="none">{caption} +</text>
+  </g>;
+}
+
+export function BiomeScene({biome,plants,animals,season,onInspect}: {biome:BiomeId;plants:boolean;animals:boolean;season:number;onInspect?:(section:HabitatInfoSection,trigger:SVGGElement)=>void}) {
   const time=useSkyTime();
   const info=biomes.find(b=>b.id===biome)!;
   const desert=biome === "desert";
   const drySavanna=biome === "savanna" && season === 2;
   const cold=biome === "tundra" || biome === "taiga";
   const treeColor=biome === "deciduous" ? ["#85b282","#5caa81","#dfaa5d","#a3b3a5"][season] : "#60a68a";
-  return <Scene label={`${info.name}: ${info.plant}; ${info.animal}; ${info.rain}`}>
+  return <Scene interactive={!!onInspect} label={`${info.name}: ${info.plant}; ${info.animal}; ${info.rain}`}><g data-biome={biome} data-biome-season={season} data-biome-plants={plants} data-biome-animals={animals}>
     <Sun x={680} y={70} r={desert?39:27} />
     {biome !== "desert" && <Cloud x={156+wave(time,.2)*9} y={84} scale={biome === "rainforest" ? 1.2 : .6} color={biome === "rainforest" ? "#d7e3e6" : "#fff"} />}
     <path d="M0 280Q170 219 339 292T640 268 800 289V420H0Z" fill={desert ? "#dfbe7e" : drySavanna ? "#d5c388" : cold ? "#b5cac3" : "#9cc292"} />
@@ -190,7 +202,12 @@ export function BiomeScene({biome,plants,animals,season}: {biome:BiomeId;plants:
     {biome === "rainforest" && <path d="M340 329q-79 41-20 91h110q-100-54-36-91Z" fill="#8ac9d1" />}
     <Animal kind={biome === "rainforest" ? "toucan" : biome === "savanna" ? "giraffe" : biome === "steppe" ? "hare" : biome === "desert" ? "camel" : biome === "deciduous" ? "fox" : biome === "taiga" ? "bear" : "arctic"} x={412} y={biome === "rainforest" ? 264+wave(time,1)*2 : 351+wave(time,1.5)*2} scale={1.15} />
     {plants && <><path d="M82 197H222V244H82Z" fill="#fffdf2" stroke="#91b7ae" strokeWidth="2" /><SceneLabel x={152} y={227} anchor="middle">Растенија</SceneLabel></>}
-    {animals && <><rect x="460" y="196" width="220" height="44" rx="14" fill="#fffdf2" stroke="#91b7ae" strokeWidth="2" /><SceneLabel x={570} y={225} anchor="middle">{info.animal}</SceneLabel><path d="m475 240-29 40" fill="none" stroke="#83a99b" strokeWidth="2" /></>}
+    {animals && <><rect x="278" y={biome==="rainforest"?135:170} width="244" height="44" rx="14" fill="#fffdf2" stroke="#91b7ae" strokeWidth="2" /><SceneLabel x={400} y={biome==="rainforest"?164:199} anchor="middle">{info.animal}</SceneLabel><path d={`M400 ${biome==="rainforest"?179:214}L412 ${biome==="rainforest"?226:302}`} fill="none" stroke="#83a99b" strokeWidth="2" /></>}
     {biome === "deciduous" && season === 2 && Array.from({length:9},(_,i) => <ellipse key={i} cx={70+i*76+wave(time,1,i)*7} cy={180+loop(time,7,i/9)*160} rx="4" ry="8" fill="#e4ae60" />)}
-  </Scene>;
+    {onInspect&&<><g aria-hidden="true"><circle cx="704" cy="172" r="26" fill="#dceff0" stroke="#377c96" strokeWidth="3"/><ellipse cx="704" cy="172" rx="12" ry="26" fill="none" stroke="#377c96" strokeWidth="2"/><path d="M678 172H730M682 158Q704 170 726 158M682 186Q704 174 726 186" fill="none" stroke="#377c96" strokeWidth="2"/></g>
+      <HabitatInfoSpot section="characteristics" title="Одлики на пределот" caption="Одлики" x={35} y={15} width={205} height={145} captionY={143} onInspect={onInspect}/>
+      <HabitatInfoSpot section="wildlife" title="Растенија и животни" caption="Жив свет" x={285} y={biome==="rainforest"?180:235} width={250} height={170} captionY={biome==="rainforest"?337:265} onInspect={onInspect}/>
+      <HabitatInfoSpot section="locations" title="Каде во светот?" caption="Каде?" x={610} y={115} width={170} height={145} captionY={242} onInspect={onInspect}/>
+    </>}
+  </g></Scene>;
 }

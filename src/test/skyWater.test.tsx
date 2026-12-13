@@ -141,7 +141,7 @@ describe("sky and water expedition",()=>{
   it("links all seven living landscapes to their plants, animals and climate",()=>{
     const view=render(<SkyActivity topic="biomes" onDiscover={vi.fn()}/>);
     for(const biome of biomes)click(biome.name);expect(record()).toBeDisabled();
-    click("Истражи растенија");click("Пронајди животно");expect(record()).toBeEnabled();
+    click("Растенија и животни");click("Истражи растенија");click("Пронајди животно");click("Затвори");expect(record()).toBeEnabled();
     click("Листопадна шума");const before=view.container.querySelector(".sw-scene")!.innerHTML;click("Зима");
     expect(view.container.querySelector(".sw-scene")!.innerHTML).not.toBe(before);
     click("Савана");const wet=view.container.querySelector(".sw-scene")!.innerHTML;click("Сува сезона");

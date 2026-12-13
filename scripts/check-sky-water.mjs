@@ -9,11 +9,18 @@ const base=process.env.SKY_WATER_TEST_URL||"http://127.0.0.1:8080";
 const output=process.env.SKY_WATER_SCREENSHOT_DIR||join(tmpdir(),"edu-ida-sky-water-previews");
 const storageKey="edu-ida-sky-water-v1";
 const ids=["atmosphere","atmosphere-layers","instruments","wind","clouds","climate","belts","biomes","oceans","sea-motion","groundwater","rivers","lakes","panorama"];
+const habitatNames=["Дождовна шума","Савана","Степа","Пустина","Листопадна шума","Тајга","Тундра"];
+const habitatIds=["rainforest","savanna","steppe","desert","deciduous","taiga","tundra"];
+const habitatSections=[
+  {id:"characteristics",title:"Одлики на пределот",headings:["Одлики"]},
+  {id:"wildlife",title:"Растенија и животни",headings:["Растенија","Животни"]},
+  {id:"locations",title:"Каде во светот?",headings:["Примери во светот"]},
+];
 await mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||"chrome"});
 try {
   const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:"no-preference",hasTouch:true});
-  const errors=[],failed=[],layouts=[];
+  const errors=[],failed=[],layouts=[],habitatPanels=[];
   page.on("pageerror",error=>errors.push(error.message));
   page.on("response",response=>{if(response.url().startsWith(base)&&response.status()>=400)failed.push(`${response.status()} ${response.url()}`);});
 
@@ -32,6 +39,49 @@ try {
   const click=name=>activate(page,name);
   const choice=(group,name)=>activate(page.getByRole("group",{name:group,exact:true}),name);
   const slider=(name,value)=>page.getByRole("slider",{name,exact:true}).fill(String(value));
+  const exploreHabitatWildlife=async()=>{
+    await click("Растенија и животни");await click("Истражи растенија");await click("Пронајди животно");await click("Затвори");
+  };
+  const habitatState=()=>page.locator(".sw-visual-viewport [data-biome]").evaluate(element=>
+    ["data-biome","data-biome-season","data-biome-plants","data-biome-animals"].map(name=>element.getAttribute(name)));
+
+  // Every habitat has three independently reachable reading panels. Test both
+  // the compact native controls and the illustrated touch/keyboard controls.
+  async function checkHabitatPanel({width,height,biome,title,section,opener,diagram=false,method="tap",snapshot,progress}) {
+    const context=`${width}×${height} ${biome} ${section} ${diagram?method:"native"}`;
+    const targetBox=await opener.boundingBox();
+    assert.ok(targetBox&&targetBox.width>=43.9&&targetBox.height>=43.9,`${context}: opener smaller than 44px`);
+    if(diagram&&method!=="tap") {
+      await opener.focus();await page.keyboard.press(method);
+    } else await opener.tap();
+    const dialog=page.getByRole("dialog",{name:`${biome} · ${title}`,exact:true});
+    await expect(dialog).toBeVisible();
+    for(const heading of habitatSections.find(item=>item.id===section).headings)
+      await expect(dialog.getByRole("heading",{name:heading,exact:true})).toBeVisible();
+    await expect(dialog.getByText(/Природни науки · V одделение · стр\. \d+(?:–\d+)?/)).toBeVisible();
+    const box=await dialog.boundingBox();
+    assert.ok(box&&box.x>=0&&box.y>=0&&box.x+box.width<=width+1&&box.y+box.height<=height+1,`${context}: dialog outside viewport`);
+    const small=await dialog.locator("button:visible,[role='button']:visible").evaluateAll(elements=>elements
+      .map(element=>({name:element.getAttribute("aria-label")||element.textContent,width:element.getBoundingClientRect().width,height:element.getBoundingClientRect().height}))
+      .filter(element=>element.width<43.9||element.height<43.9));
+    assert.deepEqual(small,[],`${context}: small dialog controls`);
+    const body=dialog.locator(".sw-popup-body");
+    await expect(body).toBeVisible();
+    await body.evaluate(element=>{element.scrollTop=element.scrollHeight;});
+    assert.ok(await body.evaluate(element=>element.scrollTop+element.clientHeight>=element.scrollHeight-2),`${context}: final reading is unreachable`);
+    await page.keyboard.press("Tab");assert.ok(await dialog.evaluate(element=>element.contains(document.activeElement)),`${context}: focus escaped dialog`);
+    if((width===390&&(!diagram||section==="wildlife"))||(width===844&&biome==="Листопадна шума"&&!diagram)) {
+      const imageName=`habitat-${habitatIds[habitatNames.indexOf(biome)]}-${section}-${diagram?method:"native"}-${width}x${height}`;
+      if(await body.evaluate(element=>element.scrollHeight>element.clientHeight+1))
+        await page.screenshot({path:join(output,`${imageName}-end.png`),fullPage:true});
+      await body.evaluate(element=>{element.scrollTop=0;});
+      await page.screenshot({path:join(output,`${imageName}.png`),fullPage:true});
+    }
+    await page.keyboard.press("Escape");await expect(dialog).toBeHidden();await expect(opener).toBeFocused();
+    assert.deepEqual(await habitatState(),snapshot,`${context}: reading altered experiment`);
+    assert.equal(await page.evaluate(key=>localStorage.getItem(key),storageKey),progress,`${context}: reading altered saved progress`);
+    habitatPanels.push(context);
+  }
   const record=async()=>{
     const topic=await page.locator("#sw-topic-select").inputValue();
     assert.equal(await page.getByRole("button",{name:"Зачувај откритие",exact:true}).isEnabled(),true);
@@ -60,13 +110,28 @@ try {
           .filter(el=>el.getClientRects().length)
           .map(el=>({name:el.textContent||el.getAttribute("aria-label"),width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height}))
           .filter(el=>el.width<43.9||el.height<43.9),
+        radioRows:[...document.querySelectorAll(".sw-radio-choices")]
+          .filter(element=>element.getClientRects().length&&element.scrollWidth>element.clientWidth+1)
+          .map(element=>{
+            const row=element.getBoundingClientRect(),selected=element.querySelector("input:checked")?.parentElement;
+            const selectedBox=selected?.getBoundingClientRect(),cue=element.closest(".sw-choice-wrap")?.querySelector(".sw-radio-hint");
+            const cueBox=cue?.getBoundingClientRect(),cueStyle=cue?getComputedStyle(cue):null;
+            return {
+              name:element.getAttribute("aria-label"),hasSelection:!!selected,selected:selected?.textContent,
+              rowLeft:row.left,rowRight:row.right,selectedLeft:selectedBox?.left,selectedRight:selectedBox?.right,
+              selectedVisible:!!selectedBox&&selectedBox.left>=row.left-1&&selectedBox.right<=row.right+1,
+              swipeCueVisible:!!cueBox&&cueBox.width>0&&cueBox.height>0&&cueStyle?.visibility!=="hidden"&&cueStyle?.display!=="none"&&cueStyle?.opacity!=="0"&&/Лизгај/.test(cue.textContent),
+            };
+          }),
       };
     });
     assert.ok(layout.docWidth<=layout.width+1,`${context}: horizontal overflow ${JSON.stringify(layout)}`);
     assert.deepEqual(layout.small,[],`${context}: small controls`);
+    assert.deepEqual(layout.radioRows.filter(row=>row.hasSelection&&!row.selectedVisible),[],`${context}: selected radio is clipped in its scrollable row`);
+    assert.deepEqual(layout.radioRows.filter(row=>!row.swipeCueVisible),[],`${context}: scrollable radio row needs a visible swipe cue`);
     if(vertical){
       const allowance=layout.width<=320||layout.height<=420?100:16;
-      layouts.push({context,overflow:Math.max(0,layout.docHeight-layout.height)});
+      layouts.push({context,overflow:Math.max(0,layout.docHeight-layout.height),radioRows:layout.radioRows});
       assert.ok(layout.docHeight<=layout.height+allowance,`${context}: exceeds vertical budget of ${allowance}px: ${JSON.stringify(layout)}`);
       assert.ok(layout.scene&&layout.scene.height>=120,`${context}: model is too small or missing: ${JSON.stringify(layout)}`);
       assert.ok(layout.scene.top<=Math.min(220,layout.height*.36),`${context}: model starts too far below the top: ${JSON.stringify(layout)}`);
@@ -98,7 +163,7 @@ try {
   await click("Град");await slider("Ладење на влажниот воздух",80);await page.screenshot({path:join(output,"hail-desktop.png"),fullPage:true});
   await open("climate");await slider("Географска ширина",70);await click("Надморска височина");await slider("Искачи ја капката",2000);await click("Планинска препрека");await click("Без планинска препрека");await record();
   await open("belts");for(const name of ["Северен студен","Северен умерен","Жежок","Јужен умерен","Јужен студен"])await click(name);await record();
-  await open("biomes");for(const name of ["Дождовна шума","Савана","Степа","Пустина","Листопадна шума","Тајга","Тундра"])await click(name);await click("Истражи растенија");await click("Пронајди животно");await record();
+  await open("biomes");for(const name of habitatNames)await click(name);await exploreHabitatWildlife();await record();
   await click("Савана");await click("Сува сезона");await page.screenshot({path:join(output,"savanna-desktop.png"),fullPage:true});
   await open("oceans");for(const name of ["A · Тихи Океан","B · Атлантски Океан","C · Индиски Океан","D · Јужен Океан","E · Северен Леден Океан"])await click(name);await click("Колку е вода, а колку копно?");await click("Копно · 29 полиња");await record();
   await open("sea-motion");await slider("Ветер над морето",80);await click("Продолжи анимации");
@@ -161,7 +226,25 @@ try {
     await open("wind");await click("Ветроказ и правец");await click("Западен ветер");await check("wind compass");
     await open("clouds");await click("Магла");await slider("Ладење на влажниот воздух",80);await check("fog");
     await open("climate");await click("Планинска препрека");await click("Без планинска препрека");await check("climate relief");
-    await open("biomes");await click("Листопадна шума");await click("Истражи растенија");await click("Пронајди животно");await click("Зима");await check("deciduous biome with overlays");await click("Савана");await click("Сува сезона");await check("savanna dry season");
+    await open("biomes");await click("Листопадна шума");await exploreHabitatWildlife();await click("Зима");await check("deciduous biome with overlays");await click("Савана");await click("Сува сезона");await check("savanna dry season");
+    for(const [index,biome] of habitatNames.entries()) {
+      await choice("Природен предел",biome);
+      if(biome==="Листопадна шума")await click("Зима");
+      if(biome==="Савана")await click("Сува сезона");
+      const snapshot=await habitatState(),progress=await page.evaluate(key=>localStorage.getItem(key),storageKey);
+      assert.deepEqual(snapshot,[habitatIds[index],biome==="Листопадна шума"?"3":biome==="Савана"?"2":"1","true","true"]);
+      for(const [sectionIndex,{id:section,title}] of habitatSections.entries()) {
+        const native=page.getByRole("button",{name:title,exact:true});
+        await checkHabitatPanel({width,height,biome,title,section,opener:native,snapshot,progress});
+        const diagram=page.getByRole("button",{name:`Во пределот: ${title}`,exact:true});
+        await expect(diagram).toHaveAttribute("data-biome-info-target",section);
+        const method=["tap","Enter","Space"][(index+sectionIndex)%3];
+        await checkHabitatPanel({width,height,biome,title,section,opener:diagram,diagram:true,method,snapshot,progress});
+      }
+      await check(`habitat ${habitatIds[index]} after closing information panels`);
+      if(width===390||width===768||width===844&&biome==="Листопадна шума")
+        await page.screenshot({path:join(output,`habitat-scene-${habitatIds[index]}-${width}x${height}.png`),fullPage:true});
+    }
     await open("oceans");await click("Колку е вода, а колку копно?");await click("Копно · 29 полиња");await check("water and land share");
     await open("sea-motion");await click("Морски струи");await click("Студена Канарска струја");await check("cold current");await click("Прилив и одлив");await click("Положба под прав агол");await check("tides");
     await open("groundwater");await slider("Дожд над пределот",80);await slider("Длабочина на бунарот во моделот",170);await click("Глина · послабо процедување");await check("groundwater well");await choice("Поглед на водата","Кружно движење");for(const name of ["Испарување","Кондензација","Врнежи","Процедување и враќање"]){await click(name);await check(`water cycle ${name}`);}
@@ -195,5 +278,5 @@ try {
   const reducedFrame=await page.locator("[data-scene-time]").getAttribute("data-scene-time");await page.waitForTimeout(220);assert.equal(await page.locator("[data-scene-time]").getAttribute("data-scene-time"),reducedFrame);
   await page.goto(`${base}/games/?grade=5`);const card=page.getByRole("link",{name:"Играј: Од облак до океан",exact:true});await card.waitFor();assert.equal(await card.getByText("Завршена",{exact:true}).count(),1);
   assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);
-  console.log(`All ${ids.length} worlds completed. Free navigation, pause/resume, wave motion, reduced motion, keyboard controls, persistence, catalog, explanations and ${layouts.length} vertical-fit checks passed. Maximum document overflow: ${Math.max(...layouts.map(item=>item.overflow))}px. Screenshots: ${output}`);
+  console.log(`All ${ids.length} worlds completed. Free navigation, pause/resume, wave motion, reduced motion, keyboard controls, persistence, catalog, explanations, ${habitatPanels.length} habitat information panel checks and ${layouts.length} vertical-fit checks passed. Maximum document overflow: ${Math.max(...layouts.map(item=>item.overflow))}px. Screenshots: ${output}`);
 }finally{await browser.close();}
