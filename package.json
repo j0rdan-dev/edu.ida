@@ -24,6 +24,7 @@
     "check:sound": "node scripts/check-sound-studio.mjs",
     "check:spark": "node scripts/check-spark-workshop.mjs",
     "check:body": "node scripts/check-body-explorer.mjs",
+    "check:health": "node scripts/check-healthy-habits.mjs",
     "check:data": "node scripts/check-quiz-data.mjs",
     "generate:grade1": "node scripts/generate-grade1.mjs",
     "generate:grade2": "node scripts/generate-grade2.mjs",

@@ -18,6 +18,7 @@ import { ecoIslandGameDetails, ecoTopics, readEcoProgress } from "./ecoIsland";
 import { mixtureStudioGameDetails, mixTopics, readMixProgress } from "./mixtureStudio";
 import { lightTheatreGameDetails, lightTopics, readLightProgress } from "./lightTheatre";
 import { bodyExplorerGameDetails, bodyTopics, readBodyProgress } from "./bodyExplorer";
+import { healthyHabitsGameDetails, healthTopics, readHealthProgress } from "./healthyHabits";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -69,11 +70,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "healthy-habits") {
+    const saved = readHealthProgress();
+    return { active: !!saved.active && saved.completed.length < healthTopics.length, completed: saved.completed.length === healthTopics.length };
+  }
   if (game.id === "body-explorer") {
     const saved = readBodyProgress();
     return { active: !!saved.active && saved.completed.length < bodyTopics.length, completed: saved.completed.length === bodyTopics.length };
