@@ -18,12 +18,14 @@ function sharedMessage(service: string, label = "Сподели") {
 }
 
 describe("sharing", () => {
-  it.each(["quiz", "results"])("shares the stable quiz page from a %s route and preserves encoded text", (route) => {
+  it.each(["quiz", "results"])("tags the stable quiz page from a %s route for each share service and preserves encoded text", (route) => {
     const text = "Квиз: Дропки & проценти 50% + ½";
-    render(<ShareButtons text={text} path={`/grade/4/subject/math/category/fractions/${route}/?mode=paper&private=value#answer`} />);
+    render(<ShareButtons text={text} path={`/grade/4/subject/math/category/fractions/${route}/?mode=paper&private=value&utm_source=old&utm_campaign=old#answer`} />);
     for (const service of ["Viber", "WhatsApp"]) {
-      expect(sharedMessage(service)).toBe(`${text}\nhttps://edu.ida.mk/grade/4/subject/math/category/fractions/`);
+      expect(sharedMessage(service)).toBe(`${text}\nhttps://edu.ida.mk/grade/4/subject/math/category/fractions/?utm_source=${service.toLowerCase()}&utm_medium=social&utm_campaign=share_button`);
     }
+    const facebook = new URL(screen.getByRole("link", { name: "Сподели на Facebook" }).getAttribute("href")!);
+    expect(facebook.searchParams.get("u")).toBe("https://edu.ida.mk/grade/4/subject/math/category/fractions/?utm_source=facebook&utm_medium=social&utm_campaign=share_button");
     expect(screen.getByRole("link", { name: "Сподели на Viber" })).toHaveAttribute("href", expect.stringMatching(/^viber:\/\/forward\?text=/));
     expect(screen.getByRole("link", { name: "Сподели на WhatsApp" })).toHaveAttribute("rel", "noopener noreferrer");
   });
