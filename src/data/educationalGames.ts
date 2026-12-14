@@ -19,6 +19,7 @@ import { mixtureStudioGameDetails, mixTopics, readMixProgress } from "./mixtureS
 import { lightTheatreGameDetails, lightTopics, readLightProgress } from "./lightTheatre";
 import { bodyExplorerGameDetails, bodyTopics, readBodyProgress } from "./bodyExplorer";
 import { healthyHabitsGameDetails, healthTopics, readHealthProgress } from "./healthyHabits";
+import { forceParkGameDetails, forceTopics, readForceProgress } from "./forcePark";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -70,11 +71,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, forceParkGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "force-park") {
+    const saved = readForceProgress();
+    return { active: !!saved.active && saved.completed.length < forceTopics.length, completed: saved.completed.length === forceTopics.length };
+  }
   if (game.id === "healthy-habits") {
     const saved = readHealthProgress();
     return { active: !!saved.active && saved.completed.length < healthTopics.length, completed: saved.completed.length === healthTopics.length };
