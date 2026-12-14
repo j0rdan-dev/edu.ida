@@ -38,10 +38,6 @@ function playPrompt(mission: GameMission) {
   if (mission.kind === "measurement") return mission.shortPrompt;
   if (mission.kind === "data") return mission.shortPrompt;
   if (mission.kind === "compass") return "Следи ги насоките по ред. Едно притискање = едно поле.";
-  if (mission.kind === "spheres") return "На која Земјина обвивка ѝ припаѓа ова откритие?";
-  if (mission.kind === "temperature") return "Прочитај го термометарот. Едно мало деление = 2 °C.";
-  if (mission.kind === "rain") return "Колку дожд наврнало? Едно мало деление = 2 mm.";
-  if (mission.kind === "climate") return "Дали белешката опишува време или клима?";
   return mission.prompt;
 }
 

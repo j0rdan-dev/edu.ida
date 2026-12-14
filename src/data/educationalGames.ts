@@ -1,4 +1,4 @@
-import { earthChapters, earthMissions, readEarthProgress, type ContinentId, type EarthChapterId, type EarthMission, type SphereId, type TerrainId } from "./earthExpedition";
+import { earthChapters, earthMissions, readEarthProgress, type ContinentId, type EarthChapterId, type EarthMission, type TerrainId } from "./earthExpedition";
 import { COORDINATE_ROUND_COUNT, coordinateGameDetails, createCoordinateRounds, type CoordinateMission } from "./coordinateGame";
 import { SYMMETRY_ROUND_COUNT, symmetryGameDetails, createSymmetryRounds, type SymmetryMission } from "./symmetryGame";
 import { SHAPES_ROUND_COUNT, shapesGameDetails, createShapesRounds, type ShapesMission } from "./shapesGame";
@@ -46,18 +46,6 @@ const gameDetails: Record<EarthChapterId, { slug: string; name: string; descript
     description: "Вежбај ги страните на светот и следи насоки на карта.",
     subject: "Природни науки", gradeLevels: [4, 5],
     lesson: ["Компасот ни помага да ги определиме страните на светот: север, исток, југ и запад.", "На нашата карта север е горе, исток е десно, југ е долу, а запад е лево. Едно притискање значи едно поле.", "Следи ги насоките по ред. Секоја завршена делница се означува со штикла. Ако скршнеш, врати се на патеката или тргни повторно од кампот."],
-  },
-  spheres: {
-    slug: "earth-spheres", name: "Чувари на Земјата", action: "Подреди ги откритијата",
-    description: "Поврзи ги поимите со четирите Земјини обвивки.",
-    subject: "Природни науки", gradeLevels: [4, 5],
-    lesson: ["Литосферата е цврстата карпеста обвивка на Земјата. Хидросферата ги опфаќа водите, вклучувајќи го и мразот.", "Атмосферата е гасовитата обвивка околу Земјата. Биосферата го опфаќа живиот свет: растенија, животни и други живи организми.", "Обвивките се поврзани. Рибата живее во вода, но како жив организам припаѓа на биосферата. Подреди го предметот што е именуван во задачата."],
-  },
-  weather: {
-    slug: "weather-lab", name: "Мала метео-станица", action: "Мери и набљудувај",
-    description: "Читај мерни скали и разликувај време од клима.",
-    subject: "Природни науки", gradeLevels: [4, 5],
-    lesson: ["Термометарот мери температура во Целзиусови степени (°C). Дождомерот го мери количеството врнежи во милиметри (mm). На нашите инструменти секое мало деление вреди 2 единици.", "Прво најди ги големите ознаки, па изброј ги малите деленија до врвот на столбот. Намести го одговорот со лизгачот или со копчињата − и +.", "Времето ја опишува атмосферата во одредено место и момент. Климата ги опишува вообичаените услови низ долг период, најчесто со набљудувања од најмалку 30 години."],
   },
 };
 
@@ -158,38 +146,10 @@ const terrainDiscoveries: { id: string; answer: TerrainId; title: string; clue: 
   { id: "sea-boat", answer: "sea", title: "Со брод околу островот", clue: "Бродот плови надвор од брегот на островот, по водата што е поврзана со океанот. Каде е?", fact: "Бродот е на море. Морската вода е солена, а водата во реките најчесто е слатка." },
 ];
 
-const sphereDiscoveries: { id: string; answer: SphereId; item: string; emoji: string; fact: string }[] = [
-  { id: "granite", answer: "lithosphere", item: "Гранитна карпа", emoji: "🪨", fact: "Гранитот е карпа и е дел од литосферата, цврстата карпеста обвивка." },
-  { id: "sand", answer: "lithosphere", item: "Минерални зрнца песок", emoji: "🏖️", fact: "Минералните зрнца песок настануваат со распаѓање на карпи. Ги поврзуваме со литосферата." },
-  { id: "volcano", answer: "lithosphere", item: "Изладена вулканска карпа", emoji: "🌋", fact: "Кога лавата се лади, се создава карпа. Таа е дел од цврстата карпеста обвивка." },
-  { id: "ice", answer: "hydrosphere", item: "Мраз во глечер", emoji: "🧊", fact: "Мразот е замрзната вода. Глечерите се дел од хидросферата иако водата во нив е цврста." },
-  { id: "ocean", answer: "hydrosphere", item: "Океанска вода", emoji: "🌊", fact: "Океаните се најголемите водни површини и се дел од хидросферата." },
-  { id: "groundwater", answer: "hydrosphere", item: "Подземна вода", emoji: "💧", fact: "И водата под Земјината површина припаѓа на хидросферата. Не е важна само водата што ја гледаме." },
-  { id: "oxygen", answer: "atmosphere", item: "Кислород во воздухот", emoji: "💨", fact: "Кислородот е еден од гасовите во воздухот. Воздушната обвивка е атмосферата." },
-  { id: "breeze", answer: "atmosphere", item: "Воздухот што го движи змејот", emoji: "🪁", fact: "Ветерот е воздух во движење. Воздухот е дел од атмосферата; змејот само ни помага да го забележиме." },
-  { id: "nitrogen", answer: "atmosphere", item: "Азот во воздухот", emoji: "🎈", fact: "Најголемиот дел од воздухот е азот. Тој е дел од гасовитата обвивка, атмосферата." },
-  { id: "fish", answer: "biosphere", item: "Жива риба во реката", emoji: "🐟", fact: "Рибата е жив организам и припаѓа на биосферата. Водата во која живее е дел од хидросферата." },
-  { id: "oak", answer: "biosphere", item: "Жив даб во шумата", emoji: "🌳", fact: "Дабот е растение. Растенијата се дел од живиот свет, односно биосферата." },
-  { id: "mushroom", answer: "biosphere", item: "Печурка во шумата", emoji: "🍄", fact: "И габите се живи организми. Биосферата опфаќа многу повеќе од животни и растенија." },
-];
-
-const climateObservations = [
-  { id: "today-rain", answer: "weather", text: "Денес попладне во нашиот град врне дожд и дува слаб ветер." },
-  { id: "morning-cold", answer: "weather", text: "Утрово термометарот во училишниот двор покажува 6 °C." },
-  { id: "snow-now", answer: "weather", text: "Во моментов на планината паѓа снег." },
-  { id: "tomorrow-sun", answer: "weather", text: "Прогнозата за утре најавува сончево време и температура до 24 °C." },
-  { id: "long-winters", answer: "climate", text: "Набљудувањата во последните 30 години покажуваат дека зимите во овој крај обично се студени и снежни." },
-  { id: "coast-summer", answer: "climate", text: "Во ова крајбрежно место летата вообичаено се суви. Тоа се повторува низ многу децении." },
-  { id: "desert-years", answer: "climate", text: "Долгогодишните мерења покажуваат дека во овој пустински предел вообичаено има многу малку врнежи." },
-  { id: "mountain-years", answer: "climate", text: "Податоците собирани 40 години покажуваат дека на оваа планина летата обично се свежи." },
-] as const;
-
 export const gameQuestionBank: EarthMission[] = [
-  ...earthMissions.filter(mission => !["compass", "temperature", "rain"].includes(mission.kind)),
+  ...earthMissions.filter(mission => mission.kind !== "compass"),
   ...atlasDiscoveries.map(item => ({ id: item.id, chapter: "atlas" as const, kind: "atlas" as const, answer: item.answer, title: item.title, prompt: item.clue, hint: item.hint, explanation: item.fact })),
   ...terrainDiscoveries.map(item => ({ id: item.id, chapter: "terrain" as const, kind: "terrain" as const, answer: item.answer, title: item.title, prompt: item.clue, hint: item.fact, explanation: item.fact })),
-  ...sphereDiscoveries.map(item => ({ id: item.id, chapter: "spheres" as const, kind: "spheres" as const, answer: item.answer, item: item.item, emoji: item.emoji, title: "Каде припаѓа откритието?", prompt: `Подреди го откритието „${item.item}“ во соодветната Земјина обвивка.`, hint: item.fact, explanation: item.fact })),
-  ...climateObservations.map(item => ({ id: item.id, chapter: "weather" as const, kind: "climate" as const, answer: item.answer, observation: item.text, title: "Време или клима?", prompt: "Прочитај ја белешката. Дали опишува одреден момент или вообичаени услови низ многу години?", hint: item.answer === "weather" ? "Побарај зборови како денес, утре, утрово или во моментов." : "Набљудувањата од многу години ни помагаат да ја опишеме климата.", explanation: item.answer === "weather" ? "Ова е опис на времето: условите во одредено место и момент. И прогнозата за утре се однесува на времето." : "Ова е опис на климата: вообичаените услови утврдени со набљудување низ долг период." })),
 ];
 
 function makeCompass(seed: number, index: number, difficulty: Difficulty, random: () => number): EarthMission {
@@ -235,21 +195,6 @@ export function createGameRounds(gameId: GameId, difficulty: Difficulty, seed: n
   const random = seededRandom(seed);
   const count = roundCount(difficulty);
   if (gameId === "compass") return Array.from({ length: count }, (_, index) => makeCompass(seed, index, difficulty, random));
-  if (gameId === "weather") {
-    const observations = shuffle(gameQuestionBank.filter(mission => mission.kind === "climate"), random);
-    const kinds = shuffle(["temperature", "rain", "climate", "temperature", "rain", ...difficulty === "challenge" ? ["climate", "temperature", "climate"] : []], random);
-    return kinds.map((kind, index): EarthMission => {
-      if (kind === "climate") return observations.pop()!;
-      const thermometer = kind === "temperature";
-      const answer = (Math.floor(random() * (thermometer ? 19 : 9)) + 1) * 2;
-      const unit = thermometer ? "°C" : "mm";
-      return { id: `${kind}-${seed}-${index}`, chapter: "weather", kind: thermometer ? "temperature" : "rain", answer, unit,
-        title: thermometer ? "Прочитај ја температурата" : "Колку дожд наврнало?",
-        prompt: `Секое мало деление означува 2 ${unit}. Прочитај го врвот на ${thermometer ? "црвениот" : "синиот"} столб, па намести го одговорот.`,
-        hint: `Почни од нулата и брои по 2: столбот стигнува до ${answer / 2}. мало деление.`,
-        explanation: `${thermometer ? "Термометарот" : "Дождомерот"} покажува ${answer} ${unit}. ${thermometer ? "Со термометар мериме температура во Целзиусови степени." : "Со дождомер го мериме количеството врнежи во милиметри."}` };
-    });
-  }
   // Cover different concepts before offering another clue about the same answer.
   const pool = shuffle(gameQuestionBank.filter(mission => mission.chapter === gameId), random);
   const answers = new Set<string>();

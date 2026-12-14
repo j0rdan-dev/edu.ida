@@ -6,7 +6,7 @@ import Games from "@/pages/Games";
 import EducationalGame from "@/pages/EducationalGame";
 import Header from "@/components/Header";
 import MissionActivity from "@/components/games/earth/MissionActivity";
-import { EARTH_GAME_PATH, EARTH_PROGRESS_KEY, earthMissions, type EarthMission } from "@/data/earthExpedition";
+import { EARTH_GAME_PATH, EARTH_PROGRESS_KEY, earthMissions } from "@/data/earthExpedition";
 import { createGameRounds, educationalGames, roundGames, gameProgressKey, GAMES_PATH, readGameProgress, roundCount, type GameId, type GameSession, type GameMission } from "@/data/educationalGames";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 import { axisLabels } from "@/data/symmetryGame";
@@ -28,17 +28,11 @@ const seedGame = (id: GameId, seed = 42) => {
 };
 const continentNames = { asia: "Азија", europe: "Европа", africa: "Африка", antarctica: "Антарктик", australia: "Австралија со Океанија", "north-america": "Северна Америка", "south-america": "Јужна Америка" };
 const terrainNames = { mountain: "Планина", hill: "Рид", plain: "Рамница", river: "Река", lake: "Езеро", sea: "Море" };
-const sphereNames = { lithosphere: "Литосфера", hydrosphere: "Хидросфера", atmosphere: "Атмосфера", biosphere: "Биосфера" };
 
 function solve(mission: GameMission) {
   if (mission.kind === "atlas") click(`Избери ${continentNames[mission.answer]}`);
   else if (mission.kind === "terrain") click(`Избери ${terrainNames[mission.answer]}`);
-  else if (mission.kind === "spheres") click(new RegExp(`^${sphereNames[mission.answer]}`));
-  else if (mission.kind === "climate") click(mission.answer === "weather" ? /^Време/ : /^Клима/);
-  else if (mission.kind === "temperature" || mission.kind === "rain") {
-    fireEvent.change(screen.getByRole("slider"), { target: { value: String(mission.answer) } });
-    click("Провери го мерењето");
-  } else if (mission.kind === "coordinates") {
+  else if (mission.kind === "coordinates") {
     const map = screen.getByRole("group", { name: "Координатна мрежа" });
     let [x, y] = mission.start;
     const destinations = mission.route.length ? mission.route.map(step => step.position) : mission.task === "read" ? [] : [mission.target];
@@ -138,7 +132,6 @@ describe("varied educational game sessions", () => {
         expect(new Set(rounds.map(round => round.id)).size).toBe(rounds.length);
         expect(rounds.every(round => round.chapter === game.id && round.hint && round.explanation)).toBe(true);
         signatures.add(JSON.stringify(rounds));
-        if (game.id === "weather") expect(new Set(rounds.map(round => round.kind))).toEqual(new Set(["temperature", "rain", "climate"]));
         if (game.id === "compass") {
           for (const round of rounds) {
             if (round.kind !== "compass") throw new Error("Expected compass round");
@@ -158,8 +151,8 @@ describe("varied educational game sessions", () => {
     expect(signatures.size).toBe(80);
   });
 
-  it("covers every continent, landform and sphere in challenge sessions", () => {
-    for (const [id, answerCount] of [["atlas", 7], ["terrain", 6], ["spheres", 4]] as const) {
+  it("covers every continent and landform in challenge sessions", () => {
+    for (const [id, answerCount] of [["atlas", 7], ["terrain", 6]] as const) {
       const rounds = createGameRounds(id, "challenge", 784);
       expect(new Set(rounds.map(round => "answer" in round ? round.answer : null)).size).toBe(answerCount);
     }
@@ -304,23 +297,7 @@ describe("varied educational game sessions", () => {
     expect(screen.getByRole("img")).toHaveAccessibleName(new RegExp(`Истражувачот е во колона ${mission.start![0] + 1}, ред ${mission.start![1] + 1}`));
   });
 
-  it("uses dynamic instrument descriptions and accessible measurement step buttons", () => {
-    const onResult = vi.fn();
-    const mission: EarthMission = { id: "reading", chapter: "weather", kind: "rain", answer: 6, unit: "mm", title: "", prompt: "", hint: "", explanation: "" };
-    render(<MissionActivity mission={mission} disabled={false} selected="" onResult={onResult} />);
-    expect(screen.getByRole("img")).toHaveAccessibleName(/на 3. мало деление/);
-    expect(screen.getByRole("button", { name: "Намали го мерењето за 2" })).toBeDisabled();
-    for (let i = 0; i < 3; i++) click("Зголеми го мерењето за 2");
-    expect(screen.getByRole("slider")).toHaveValue("6");
-    click("Провери го мерењето"); expect(onResult).toHaveBeenCalledWith(true, "6");
-  });
-
-  it("restores completed instrument readings and compass checkpoints after a reload", () => {
-    const thermometer: EarthMission = { id: "completed-reading", chapter: "weather", kind: "temperature", answer: 24, unit: "°C", title: "", prompt: "", hint: "", explanation: "" };
-    render(<MissionActivity mission={thermometer} disabled selected="24" onResult={vi.fn()} />);
-    expect(screen.getByRole("slider")).toHaveValue("24");
-    expect(screen.getByRole("slider")).toBeDisabled();
-    cleanup();
+  it("restores completed compass checkpoints after a reload", () => {
     const compass = createGameRounds("compass", "challenge", 91)[0];
     render(<MissionActivity mission={compass} disabled selected="arrived" onResult={vi.fn()} />);
     expect(screen.getByRole("status")).toHaveTextContent("3 / 3 делници");
@@ -342,10 +319,10 @@ describe("varied educational game sessions", () => {
   it("keeps games playable when storage is unavailable", () => {
     vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => { throw new Error("Unavailable"); });
     vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => { throw new Error("Unavailable"); });
-    renderGame("earth-spheres"); click("Ајде да играме");
+    renderGame("continents"); click("Ајде да играме");
     expect(screen.getByText(/Зачувувањето не е достапно/)).toBeVisible();
-    const item = screen.getByRole("region", { name: "Една поврзана планета" });
-    expect(within(item).getAllByRole("button")).toHaveLength(4);
+    const item = screen.getByRole("region", { name: "Светот одозгора" });
+    expect(within(item).getByRole("button", { name: "Избери Азија" })).toBeVisible();
   });
 
   it("provides public metadata and static entry pages for the catalog and every game", () => {

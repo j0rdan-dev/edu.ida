@@ -6,14 +6,11 @@ export const earthChapters = [
   { id: "atlas", title: "Светот одозгора", shortTitle: "Континенти", badge: "Светски патник", emoji: "🌍", color: "mint", takeaway: "Азија е најголемиот континент. Нашата држава е во Европа, а Антарктик е околу Јужниот Пол." },
   { id: "terrain", title: "Читај го пределот", shortTitle: "Релјеф и води", badge: "Ловец на предели", emoji: "⛰️", color: "peach", takeaway: "Планината е високо возвишување. Реката тече, а езерото е водна површина во копнена вдлабнатина." },
   { id: "compass", title: "Следи го компасот", shortTitle: "Страни на светот", badge: "Мајстор за насоки", emoji: "🧭", color: "yellow", takeaway: "На оваа карта север е горе, југ е долу, исток е десно, а запад е лево." },
-  { id: "spheres", title: "Една поврзана планета", shortTitle: "Земјини обвивки", badge: "Пријател на Земјата", emoji: "🌱", color: "lavender", takeaway: "Литосфера: цврстата карпеста обвивка. Хидросфера: водите. Атмосфера: гасовитата обвивка. Биосфера: живиот свет." },
-  { id: "weather", title: "Мала метео-станица", shortTitle: "Време и клима", badge: "Метео-истражувач", emoji: "🌤️", color: "sky", takeaway: "Термометарот мери температура, дождомерот врнежи. Времето е состојбата сега, а климата ги опишува вообичаените услови низ многу години." },
 ] as const;
 
 export type EarthChapterId = typeof earthChapters[number]["id"];
 export type ContinentId = "north-america" | "south-america" | "europe" | "africa" | "asia" | "australia" | "antarctica";
 export type TerrainId = "mountain" | "hill" | "plain" | "river" | "lake" | "sea";
-export type SphereId = "lithosphere" | "hydrosphere" | "atmosphere" | "biosphere";
 
 interface MissionBase {
   id: string;
@@ -28,10 +25,6 @@ export type EarthMission = MissionBase & (
   | { kind: "atlas"; answer: ContinentId }
   | { kind: "terrain"; answer: TerrainId }
   | { kind: "compass"; destination: readonly [number, number]; destinationName: string; start?: readonly [number, number]; gridSize?: number; route?: { position: readonly [number, number]; instruction: string }[] }
-  | { kind: "spheres"; answer: SphereId; item: string; emoji: string }
-  | { kind: "temperature"; answer: number; unit: string }
-  | { kind: "rain"; answer: number; unit: string }
-  | { kind: "climate"; answer: "weather" | "climate"; observation: string }
 );
 
 export const earthMissions: EarthMission[] = [
@@ -88,48 +81,6 @@ export const earthMissions: EarthMission[] = [
     title: "Тајната шумска патека", prompt: "Од кампот оди два чекора на запад, а потоа еден на југ. Таму те чека шумската станица.",
     hint: "На оваа карта запад е лево, а југ е долу. Следи ја патеката: ← ← ↓.",
     explanation: "Одлична ориентација! Ги поврза запад и југ во една патека. Компасот ни помага да ги определиме страните на светот.",
-  },
-  {
-    id: "rock-sphere", chapter: "spheres", kind: "spheres", answer: "lithosphere", item: "Карпа од планината", emoji: "🪨",
-    title: "Подреди ги откритијата", prompt: "Во истражувачката торба имаш карпа. На која Земјина обвивка ѝ припаѓа? Избери ја соодветната кутија.",
-    hint: "Името на цврстата карпеста обвивка започнува со „лито“.",
-    explanation: "Карпите се дел од литосферата — цврстата надворешна обвивка на Земјата.",
-  },
-  {
-    id: "water-sphere", chapter: "spheres", kind: "spheres", answer: "hydrosphere", item: "Вода од езерото", emoji: "💧",
-    title: "Порака во капка вода", prompt: "Во следното шишенце има вода од езерото. Каде ќе ја подредиш?",
-    hint: "„Хидро“ е поврзано со вода. Барај ја кутијата за водите на Земјата.",
-    explanation: "Хидросферата ги опфаќа водите на Земјата: океаните, морињата, реките, езерата и другите води.",
-  },
-  {
-    id: "air-sphere", chapter: "spheres", kind: "spheres", answer: "atmosphere", item: "Воздух околу нас", emoji: "💨",
-    title: "Невидливото откритие", prompt: "Воздухот не го гледаш, но можеш да го почувствуваш кога дува ветер. На која обвивка ѝ припаѓа?",
-    hint: "Барај ја гасовитата обвивка што ја опкружува нашата планета.",
-    explanation: "Атмосферата е гасовитата обвивка околу Земјата. Ветерот е движење на воздухот.",
-  },
-  {
-    id: "life-sphere", chapter: "spheres", kind: "spheres", answer: "biosphere", item: "Пеперутка во градината", emoji: "🦋",
-    title: "Планета полна со живот", prompt: "Пеперутката е живо суштество. Во која кутија за Земјините обвивки ќе ја подредиш?",
-    hint: "Размислувај за живиот организам, а не за воздухот низ кој лета. „Био“ е поврзано со живот.",
-    explanation: "Биосферата го опфаќа живиот свет. Во неа припаѓаат животните, растенијата и другите живи организми.",
-  },
-  {
-    id: "temperature", chapter: "weather", kind: "temperature", answer: 18, unit: "°C",
-    title: "Ти си метеоролог!", prompt: "Прочитај го термометарот. Меѓу две големи ознаки има пет мали чекори, секој по 2 °C. Намести го лизгачот на измерената температура.",
-    hint: "Врвот на црвениот столб е еден мал чекор под 20 °C. Тоа е 18 °C.",
-    explanation: "Термометарот покажува 18 °C. Со термометар ја мериме температурата, а °C означува Целзиусови степени.",
-  },
-  {
-    id: "rain", chapter: "weather", kind: "rain", answer: 8, unit: "mm",
-    title: "Колку дожд наврнало?", prompt: "Во дождомерот се собрала вода. Секое мало деление означува 2 mm. Прочитај ја висината на синиот столб и намести го лизгачот.",
-    hint: "Синиот столб е на четвртото мало деление над нулата: 2, 4, 6, 8 mm.",
-    explanation: "Дождомерот покажува 8 mm. Со дождомер го мериме количеството врнежи, најчесто изразено во милиметри.",
-  },
-  {
-    id: "climate", chapter: "weather", kind: "climate", answer: "climate", observation: "Во ова место летата вообичаено се топли и суви. Ова го покажуваат набљудувања низ многу години.",
-    title: "Денес или низ годините?", prompt: "Прочитај ја белешката од метео-дневникот. Дали таа го опишува времето или климата?",
-    hint: "Белешката зборува за вообичаени услови низ многу години, а не само за денешниот ден.",
-    explanation: "Ова е опис на климата. Времето ја опишува состојбата на атмосферата во одредено место и момент; климата ги опишува вообичаените услови низ долг период.",
   },
 ];
 
