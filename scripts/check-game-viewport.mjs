@@ -11,7 +11,7 @@ const browser = await chromium.launch({ headless: true, channel: process.env.PLA
 const page = await browser.newPage({ viewport: { width: 375, height: 667 }, reducedMotion: "reduce" });
 const errors = [];
 page.on("pageerror", error => errors.push(error.message));
-const names = { asia: "Азија", europe: "Европа", africa: "Африка", antarctica: "Антарктик", australia: "Австралија со Океанија", "north-america": "Северна Америка", "south-america": "Јужна Америка", mountain: "Планина", hill: "Рид", plain: "Рамница", river: "Река", lake: "Езеро", sea: "Море", lithosphere: "Литосфера", hydrosphere: "Хидросфера", atmosphere: "Атмосфера", biosphere: "Биосфера" };
+const names = { asia: "Азија", europe: "Европа", africa: "Африка", antarctica: "Антарктик", australia: "Австралија со Океанија", "north-america": "Северна Америка", "south-america": "Јужна Америка", mountain: "Планина", hill: "Рид", plain: "Рамница", river: "Река", lake: "Езеро", sea: "Море" };
 
 async function checkFit(context) {
   const layout = await page.evaluate(() => {
@@ -33,12 +33,7 @@ async function checkFit(context) {
 
 async function solve(mission) {
   if (mission.kind === "atlas" || mission.kind === "terrain") await page.getByRole("button", { name: `Избери ${names[mission.answer]}`, exact: true }).click();
-  else if (mission.kind === "spheres") await page.getByRole("button", { name: new RegExp(`^${names[mission.answer]}`) }).click();
-  else if (mission.kind === "climate") await page.getByRole("button", { name: mission.answer === "weather" ? /^Време/ : /^Клима/ }).click();
-  else if (mission.kind === "temperature" || mission.kind === "rain") {
-    await page.getByRole("slider").fill(String(mission.answer));
-    await page.getByRole("button", { name: "Провери го мерењето" }).click();
-  } else if (mission.kind === "coordinates") {
+  else if (mission.kind === "coordinates") {
     let [x, y] = mission.start;
     if (mission.task === "plot") {
       const point = await page.locator(".coordinate-board svg").evaluate((svg, target) => {

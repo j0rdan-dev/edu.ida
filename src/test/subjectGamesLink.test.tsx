@@ -12,7 +12,7 @@ beforeEach(() => localStorage.clear());
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 describe('games access from subject selection', () => {
-  it.each([1, 4, 5])('links grade %s to its games after the subjects and before textbooks', number => {
+  it.each([1, 3, 4, 5])('links grade %s to its games after the subjects and before textbooks', number => {
     const grade = gradeFor(number);
     render(<MemoryRouter><SubjectSelect grade={grade} onBack={vi.fn()} /></MemoryRouter>);
 
@@ -26,7 +26,7 @@ describe('games access from subject selection', () => {
     ]);
   });
 
-  it.each([2, 3])('keeps the subjects and textbooks available without a games link for grade %s', number => {
+  it.each([2])('keeps the subjects and textbooks available without a games link for grade %s', number => {
     const grade = gradeFor(number);
     render(<MemoryRouter><SubjectSelect grade={grade} onBack={vi.fn()} /></MemoryRouter>);
 

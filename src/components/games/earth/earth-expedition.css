@@ -151,40 +151,6 @@
 .earth-direction-pad button:hover:not(:disabled) { background: hsl(44 93% 85%); }
 .earth-go-north { grid-column: 2; grid-row: 1; }.earth-go-west { grid-column: 1; grid-row: 2; }.earth-go-east { grid-column: 3; grid-row: 2; }.earth-go-south { grid-column: 2; grid-row: 3; }
 .earth-pad-center { grid-column: 2; grid-row: 2; display: grid; place-items: center; font-size: 31px; }
-.earth-sphere-activity { padding: 27px 23px 5px; text-align: center; }
-.earth-small-label { font-size: 9px; font-weight: 800; letter-spacing: 1.3px; color: var(--earth-muted); }
-.earth-discovery-item { width: min(290px, 100%); margin: 17px auto 0; padding: 21px 14px; border: 2px dashed hsl(35 63% 67%); border-radius: 17px; background: hsl(43 93% 94%); transform: rotate(-2deg); }
-.earth-discovery-item > span { display: block; font-size: 64px; line-height: 1.5; }
-.earth-discovery-item strong { display: block; font-size: 15px; margin-top: 3px; }
-.earth-sort-arrow { display: block; margin: 17px auto 8px; width: 20px; color: var(--earth-muted); }
-.earth-sort-instruction { font-size: 12px; color: var(--earth-muted); margin-bottom: 14px; font-weight: 700; }
-.earth-sphere-boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
-.earth-sphere-box { padding: 19px 8px 16px; border-radius: 15px; background: var(--earth-tone); border: 2px solid transparent; }
-.earth-sphere-box > svg { display: block; margin: 0 auto 10px; width: 30px; height: 30px; color: var(--earth-accent); }
-.earth-sphere-box > strong { display: block; font-size: 14px; margin-bottom: 5px; }
-.earth-sphere-box > span { display: block; font-size: 10px; color: var(--earth-muted); }
-.earth-sphere-box:hover:not(:disabled), .earth-sphere-box.is-picked { border-color: var(--earth-accent); }
-.earth-weather-activity { padding: 19px 25px 25px; }
-.earth-instrument-heading { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; font-weight: 800; }
-.earth-instrument-heading svg { width: 22px; color: hsl(36 83% 49%); }
-.earth-instrument { width: 100%; height: 285px; display: block; margin: 7px auto 0; }
-.earth-reading-control { max-width: 350px; margin: 0 auto; }
-.earth-reading-control label { display: block; font-size: 12px; font-weight: 700; text-align: center; }
-.earth-reading-control output { display: block; text-align: center; font-size: 30px; font-weight: 800; margin: 5px 0 6px; }
-.earth-reading-control output > span { font-size: 18px; }
-.earth-reading-control input { accent-color: var(--earth-green); width: 100%; height: 44px; cursor: pointer; }
-.earth-range-labels { display: flex; justify-content: space-between; font-size: 10px; color: var(--earth-muted); margin-top: -2px; margin-bottom: 17px; }
-.earth-reading-control .earth-primary-button { width: 100%; }
-.earth-climate-activity { padding: 30px 25px; }
-.earth-weather-diary { position: relative; padding: 23px 23px 27px; background: repeating-linear-gradient(hsl(44 88% 95%), hsl(44 88% 95%) 31px, hsl(37 33% 83%) 32px); border: 1px solid hsl(38 48% 79%); border-radius: 5px 15px 15px 5px; box-shadow: -5px 0 0 hsl(169 26% 38%); }
-.earth-weather-diary > span { display: block; font-size: 43px; margin-bottom: 14px; }
-.earth-weather-diary blockquote { font-size: 19px; font-weight: 700; line-height: 1.7; margin-top: 14px; }
-.earth-climate-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
-.earth-climate-choices button { border: 2px solid var(--earth-line); border-bottom-width: 4px; border-radius: 15px; padding: 20px 10px; background: hsl(0 0% 100%); }
-.earth-climate-choices button:hover:not(:disabled), .earth-climate-choices button.is-picked { background: hsl(151 42% 93%); border-color: var(--earth-green); }
-.earth-climate-choices button > span { display: block; font-size: 42px; margin-bottom: 9px; }
-.earth-climate-choices strong { display: block; font-size: 16px; }
-.earth-climate-choices small { display: block; font-size: 10px; margin-top: 7px; color: var(--earth-muted); }
 .earth-finish { text-align: center; padding: 50px 10px 15px; }
 .earth-medal { position: relative; display: grid; place-items: center; width: 115px; height: 115px; margin: 0 auto 25px; border-radius: 50%; background: hsl(44 92% 85%); border: 7px double hsl(35 81% 59%); transform: rotate(-6deg); }
 .earth-medal > svg { width: 56px; height: 56px; color: hsl(31 75% 38%); }
@@ -221,8 +187,7 @@
   .earth-chapter-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin-bottom: 17px; }.earth-chapter-nav button { border-radius: 9px; min-height: 67px; font-size: 11px; font-weight: 800; padding: 7px 5px; line-height: 1.4; }.earth-chapter-nav button > span:first-child { font-size: 21px; }.earth-progress { margin: 15px 0 17px; }
   .earth-play-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "brief" "activity" "feedback"; gap: 15px; }.earth-mission-brief { padding: 20px; }.earth-mission-brief h1 { font-size: 23px; margin-bottom: 12px; }.earth-mission-prompt { font-size: 14px; line-height: 1.8; }.earth-hint-button { margin-top: 14px; }.earth-feedback { padding: 21px; }
   .earth-activity-title { padding: 14px 15px; }.earth-activity-title > span { font-size: 12px; }.earth-map-legend { padding-inline: 12px; gap: 7px; }.earth-map-legend button { font-size: 12px; padding: 7px; gap: 6px; }.earth-map-legend button > span { width: 23px; height: 23px; }.earth-map-caption { font-size: 9px; }
-  .earth-compass-activity { padding: 14px 15px 4px; }.earth-trail-grid { max-width: 310px; }.earth-sphere-activity { padding: 23px 15px 5px; }.earth-sphere-box { padding: 18px 6px 15px; }.earth-sphere-box > strong { font-size: 13px; }.earth-sphere-box > span { font-size: 9px; }
-  .earth-weather-activity { padding: 20px; }.earth-instrument { height: 270px; }.earth-climate-activity { padding: 25px 20px; }.earth-weather-diary blockquote { font-size: 17px; }.earth-climate-choices small { font-size: 9px; }
+  .earth-compass-activity { padding: 14px 15px 4px; }.earth-trail-grid { max-width: 310px; }
   .earth-finish { padding-top: 35px; }.earth-finish > p:not(.earth-eyebrow) { font-size: 13px; }.earth-field-notes > div { grid-template-columns: 1fr; }.earth-finish-actions { flex-direction: column; }.earth-field-notes h2 { font-size: 21px; }
 }
 @media (prefers-reduced-motion: reduce) {

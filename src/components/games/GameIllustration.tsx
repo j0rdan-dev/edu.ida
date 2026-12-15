@@ -1,4 +1,4 @@
-import { CloudSun, Compass, Leaf, Mountain, Waves, Wind } from "lucide-react";
+import { Compass } from "lucide-react";
 import type { GameId } from "@/data/educationalGames";
 import { IslandLandscape } from "./earth/EarthArtwork";
 
@@ -63,7 +63,6 @@ export default function GameIllustration({ gameId }: { gameId: GameId }) {
     </> : gameId === "compass" ? <>
       <div className="game-compass-rose"><span>С</span><span>И</span><span>Ј</span><span>З</span><Compass strokeWidth={1.1} /></div>
       <span className="game-art-pin">📍</span><span className="game-art-spark">✧</span>
-    </> : gameId === "spheres" ? <div className="game-sphere-art"><span><Mountain /></span><span><Waves /></span><span><Wind /></span><span><Leaf /></span><b>🌍</b></div>
-      : <><CloudSun className="game-weather-art" strokeWidth={1.2} /><span className="game-weather-reading">18°</span><span className="game-art-spark">✧</span></>}
+    </> : null}
   </div>;
 }
