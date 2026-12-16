@@ -21,6 +21,7 @@ import { bodyExplorerGameDetails, bodyTopics, readBodyProgress } from "./bodyExp
 import { healthyHabitsGameDetails, healthTopics, readHealthProgress } from "./healthyHabits";
 import { forceParkGameDetails, forceTopics, readForceProgress } from "./forcePark";
 import { materialWorkshopGameDetails, readWorkshopProgress, workshopTopics } from "./materialWorkshop";
+import { spaceObservatoryGameDetails, readSpaceProgress, spaceTopics } from "./spaceObservatory";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -60,11 +61,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, forceParkGameDetails, materialWorkshopGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, forceParkGameDetails, materialWorkshopGameDetails, spaceObservatoryGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "space-observatory") {
+    const saved = readSpaceProgress();
+    return { active: !!saved.active && saved.completed.length < spaceTopics.length, completed: saved.completed.length === spaceTopics.length };
+  }
   if (game.id === "material-workshop") {
     const saved = readWorkshopProgress();
     return { active: !!saved.active && saved.completed.length < workshopTopics.length, completed: saved.completed.length === workshopTopics.length };
