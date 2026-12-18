@@ -44,6 +44,47 @@ The screens cover shared life processes, breathing, animal and plant movement, p
 
 After starting `npm run dev`, run `npm run check:nature` to complete all 15 activities in Chrome and verify retries, persistence, catalog completion, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. It saves screenshots to the OS temporary directory. `NATURE_TEST_URL`, `PLAYWRIGHT_CHANNEL`, and `NATURE_SCREENSHOT_DIR` can override the defaults.
 
+## Macedonia geography map — Македонија на дланка
+
+`/games/macedonia-map/` is a full viewport geography game for grades 4 and 5. Its 36 freely accessible places include 16 cities, 12 mountain anchors and eight rivers. Compact floating layer controls, search, direct map selection, labels, keyboard navigation, wheel/pinch zoom and dragging support exploration. An optional “find it” mode offers hints and records correct discoveries without locking any place. The title bar and inline place picker are replaced by compact floating controls and a search dialog.
+
+The country fits closely to its actual geographic bounds; phones start closer and retain a whole-country reset. Shaded land edges and faceted mountain markers provide a switchable 3D appearance. Relief is schematic, not a measured elevation surface. Mountain points identify representative named peaks rather than range boundaries. Selected details, source reading and related places remain available in accessible dialogs. Independent progress uses `edu-ida-macedonia-map-v1`.
+
+Content and projection live in `src/data/macedoniaGeography.ts`, geographic outlines in `src/data/macedoniaGeometry.ts`, the page in `src/pages/MacedoniaMap.tsx`, and the renderer in `src/components/games/macedonia-map/`. Geometry remains in WGS84 longitude/latitude and uses a north-up local equirectangular projection with cosine latitude correction. River courses are generalized; interruptions in the source remain separate, with existing reservoirs shown for context. No unverified flow animation is used.
+
+Data provenance:
+
+- Country, neighboring outlines and natural lakes: [Natural Earth 1:10m](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/), including its European lake supplement; [public domain terms](https://www.naturalearthdata.com/about/terms-of-use/).
+- Rivers and city footprint anchors: [Agency for Spatial Planning public GIS](https://portal.app.gov.mk/arcgis/rest/services/APP/PPRM/MapServer), layers 16 and 17. River queries request `where=1=1`, `outFields=OBJECTID,IME`, `outSR=4326`, `returnGeometry=true`, `f=json`, paginated in batches of 2000. Reservoir context comes from layer 14 existing records (`Status='sostojba'`), including Debar, Tikveš and Globočica; planned reservoirs are excluded.
+- Mountain anchors: named peak coordinates from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright); heights and geographic learning facts checked against [State Statistical Office geographic data](https://www.stat.mk/media/4rajhcwf/sg-sy2026-web.pdf) and the official sources linked inside the game. Coordinates and elevations are approximate teaching references.
+
+Run `npm run check:macedonia` with a local Vite server for the browser checks. `MACEDONIA_TEST_URL`, `MACEDONIA_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL` override the server, screenshot directory and browser. A static preview keeps the full sweep independent of development reloads.
+
+## Grade 3 space observatory — Малата вселенска опсерваторија
+
+`/games/space-observatory/` uses printed pages 94–104 (PDF pages 98–108) of *Природни науки 3*. All 16 topics are available immediately. Students manipulate original SVG models, pause animation, use manual controls, enlarge diagrams, and optionally save discoveries in their own device's journal.
+
+| Textbook pages | Topic and action | Observable learning |
+| --- | --- | --- |
+| 94 | Select celestial bodies; trace light; move the same star farther away | Stars emit light, planets reflect it; apparent size changes with distance |
+| 95–99 | Follow orbits, inspect eight planet passports, compare diameters, build a planet sequence | Planet order, features, rocky/gas/ice composition, relative orbital periods and sizes; Pluto is a dwarf planet |
+| 100 | Switch natural/artificial satellites; follow a comet or a meteor | Satellites orbit planets; comet tails point away from the Sun; meteoroid, meteor and meteorite differ |
+| 101 | Move the Moon; change phase; inspect craters/day/night; align a lunar eclipse | Synchronous rotation, reflected light, phases versus Earth's shadow, surface extremes and relative diameter |
+| 102–103 | Choose a destination and three story stages; revisit any model | Classify bodies and describe an imagined journey using observed properties |
+| 104 | Select eleven illustrated glossary words | Connect each term to a model and everyday explanation |
+
+`src/data/spaceObservatory.ts` keeps content, physical ratios, model calculations and validated progress under `edu-ida-space-observatory-v1`. The page and scenes live in `src/pages/SpaceObservatory.tsx` and `src/components/games/space-observatory/`. Orbits compress distances and use circular planetary paths; the diameter comparison uses a common scale. Moon phases and eclipses are separate models. The optional reading gives model limitations and NASA sources, correcting outdated textbook moon counts, Pluto's classification, and the gas/ice giant distinction.
+
+Run `npm run check:space` with Vite running for the browser checks. `SPACE_TEST_URL`, `SPACE_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL` select the server, screenshot destination and browser.
+
+## Grade 3 material workshop — Чудесната работилница
+
+`/games/material-workshop/` draws from printed pages 73–92 (PDF pages 77–96) of *Природни науки 3*. Its 16 freely selectable stations explore material origins and uses, unchanged mass after reshaping, melting/freezing, a butter water bath, an observation notebook, reversible changes, dissolving and recovering sugar, burning, and fire prevention. A safety poster and nine illustrated glossary terms reinforce the investigations. Discoveries record exploration and never unlock topics.
+
+`src/data/materialWorkshop.ts` contains the content, schematic phase and sugar-recovery models, and validated progress under `edu-ida-material-workshop-v1`. The independent page, controls and original SVG scenes live in `src/pages/MaterialWorkshop.tsx` and `src/components/games/material-workshop/`. Heating controls are illustrative, without a temperature scale. Difficult-to-reverse physical changes are distinguished from changes that create other materials. Fire scenes teach children to move away, tell an adult, leave safely and stay outside; emergency calls are simulated. The optional reading links official safety and science sources.
+
+Run `npm run check:workshop` with Vite running to check all stations, busy modes, pause and reduced motion, dialogs, persistence, touch targets and phone/tablet/landscape layouts. `WORKSHOP_TEST_URL`, `PLAYWRIGHT_CHANNEL` and `WORKSHOP_SCREENSHOT_DIR` override the local server, browser and screenshot directory.
+
 ## Matter laboratory — Лабораторија на промените
 
 `/games/matter-lab/` is a visual laboratory for grade 4 covering printed pages 82–102 of *Природни науки за IV одделение*. Its ten freely selectable screens cover classification of the three states, particle behavior and containers, melting/freezing, evaporation/condensation, thermometer readings, a chocolate water bath, three controlled evaporation comparisons, water states, the natural water cycle, and a miniature cycle in a jar. Students manipulate conditions and record conclusions in a laboratory journal.

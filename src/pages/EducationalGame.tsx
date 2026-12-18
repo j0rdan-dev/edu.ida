@@ -18,6 +18,9 @@ const FlowerLab = lazy(() => import("./FlowerLab"));
 const BodyExplorer = lazy(() => import("./BodyExplorer"));
 const HealthyHabits = lazy(() => import("./HealthyHabits"));
 const ForcePark = lazy(() => import("./ForcePark"));
+const MaterialWorkshop = lazy(() => import("./MaterialWorkshop"));
+const SpaceObservatory = lazy(() => import("./SpaceObservatory"));
+const MacedoniaMap = lazy(() => import("./MacedoniaMap"));
 const EcoIsland = lazy(() => import("./EcoIsland"));
 const MixtureStudio = lazy(() => import("./MixtureStudio"));
 const LightTheatre = lazy(() => import("./LightTheatre"));
@@ -125,6 +128,9 @@ function StandaloneGame({ game }: { game: EducationalGame }) {
 export default function EducationalGame() {
   const { slug } = useParams();
   const game = educationalGames.find(item => item.slug === slug);
+  if (game?.id === "material-workshop") return <Suspense fallback={<div role="status">Работилницата се подготвува...</div>}><MaterialWorkshop /></Suspense>;
+  if (game?.id === "space-observatory") return <Suspense fallback={<div role="status">Опсерваторијата се подготвува...</div>}><SpaceObservatory /></Suspense>;
+  if (game?.id === "macedonia-map") return <Suspense fallback={<div role="status">Картата се подготвува...</div>}><MacedoniaMap /></Suspense>;
   if (game?.id === "force-park") return <Suspense fallback={<div role="status">Паркот на силите се подготвува...</div>}><ForcePark /></Suspense>;
   if (game?.id === "healthy-habits") return <Suspense fallback={<div role="status">Градот на добрите навики се подготвува...</div>}><HealthyHabits /></Suspense>;
   if (game?.id === "body-explorer") return <Suspense fallback={<div role="status">Атласот на телото се подготвува...</div>}><BodyExplorer /></Suspense>;
