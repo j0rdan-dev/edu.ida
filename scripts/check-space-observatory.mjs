@@ -107,7 +107,15 @@ try {
     for (const radio of radios) { await choose(radio.name); await pause(); await inspect(`${topic.id}-choice-${mode++}`); }
     for (const slider of await page.locator('.so-controls input[type=range]').all()) for (const endpoint of ['min', 'max']) { await slider.fill(await slider.getAttribute(endpoint)); await pause(); await inspect(`${topic.id}-range-${mode++}`); }
     const targets = await page.locator('.so-visual [role=button]').all();
-    for (let i = 0; i < targets.length; i++) { await targets[i].click(); await pause(); await inspect(`${topic.id}-diagram-${mode++}`); }
+    for (let i = 0; i < targets.length; i++) {
+      if (topic.id === 'solar-system') {
+        // Planet glyphs sit above all hit rectangles so a visible planet remains tappable.
+        const box = await targets[i].boundingBox(), name = (await targets[i].getAttribute('aria-label')).replace('На моделот: ', '');
+        await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+        await expect(page.getByRole('combobox', { name: 'Следи планета', exact: true }).locator('option:checked')).toHaveText(name);
+      } else await targets[i].click();
+      await pause(); await inspect(`${topic.id}-diagram-${mode++}`);
+    }
     assert.deepEqual((await stored()).completed, [], 'exploring must never automatically record completion');
     await persist();
   });
@@ -123,11 +131,36 @@ try {
     await page.getByRole('slider', { name: 'Патека низ фазите', exact: true }).fill('25');
     await expect(page.getByRole('radio', { name: 'Прва четврт', exact: true })).toBeChecked();
   });
+  await verify('solar-visible-planet-taps-at-different-times', async () => {
+    await open('solar-system');
+    for (const [width, height] of sizes) {
+      await page.setViewportSize({ width, height });
+      for (const value of [0, 25, 50, 75, 100]) {
+        await page.getByRole('slider', { name: 'Време во моделот', exact: true }).fill(String(value));
+        for (const target of await page.locator('.so-visual [role=button]').all()) {
+          const box = await target.boundingBox(), name = (await target.getAttribute('aria-label')).replace('На моделот: ', '');
+          await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+          await expect(page.getByRole('combobox', { name: 'Следи планета', exact: true }).locator('option:checked')).toHaveText(name);
+        }
+        await fit(`solar-time-${value}`);
+      }
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
+  });
   await verify('enlarged-model-dialog', async () => {
     await open('moon-phases'); const range = page.locator('.so-controls input[type=range]'); await range.fill('50');
+    const baseWidth = await page.locator('.so-scene-viewport > svg').evaluate(element => element.getBoundingClientRect().width);
     const before = await snapshot(), zoom = page.getByRole('button', { name: 'Зголеми модел', exact: true });
     await zoom.click(); await expect(page.getByRole('dialog')).toBeVisible();
-    await expect(page.getByRole('dialog').getByRole('img')).toBeVisible();
+    const dialog = page.getByRole('dialog'), region = dialog.getByRole('region', { name: 'Зголемен модел со поместување', exact: true });
+    const enlarged = dialog.getByRole('img'); await expect(enlarged).toBeVisible();
+    const size = await enlarged.boundingBox(); assert.ok(size.width >= 640 && size.width > baseWidth);
+    for (const target of await enlarged.locator('[role=button]').all()) {
+      const rectangle = await target.boundingBox(); assert.ok(rectangle.width >= 44 && rectangle.height >= 44, 'enlarged diagram touch targets');
+    }
+    await region.focus(); await page.keyboard.press('ArrowRight');
+    await expect.poll(() => region.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
+    for (let i = 0; i < 7; i++) { await page.keyboard.press('Tab'); assert.ok(await dialog.evaluate(element => element.contains(document.activeElement))); }
     await page.keyboard.press('Escape'); await expect(zoom).toBeFocused(); assert.deepEqual(await snapshot(), before);
   });
   for (const id of ['solar-system', 'satellites', 'moon-motion', 'moon-phases', 'lunar-eclipse', 'comet', 'meteor']) await verify(`${id}-animation-and-manual-pause`, async () => {

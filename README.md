@@ -44,6 +44,22 @@ The screens cover shared life processes, breathing, animal and plant movement, p
 
 After starting `npm run dev`, run `npm run check:nature` to complete all 15 activities in Chrome and verify retries, persistence, catalog completion, asset loading and touch controls at five phone, tablet, desktop and landscape sizes. It saves screenshots to the OS temporary directory. `NATURE_TEST_URL`, `PLAYWRIGHT_CHANNEL`, and `NATURE_SCREENSHOT_DIR` can override the defaults.
 
+## Macedonia geography map — Македонија на дланка
+
+`/games/macedonia-map/` is a full viewport geography game for grades 4 and 5. Its 36 freely accessible places include 16 cities, 12 mountain anchors and eight rivers. Compact floating layer controls, search, direct map selection, labels, keyboard navigation, wheel/pinch zoom and dragging support exploration. An optional “find it” mode offers hints and records correct discoveries without locking any place. The title bar and inline place picker are replaced by compact floating controls and a search dialog.
+
+The country fits closely to its actual geographic bounds; phones start closer and retain a whole-country reset. Shaded land edges and faceted mountain markers provide a switchable 3D appearance. Relief is schematic, not a measured elevation surface. Mountain points identify representative named peaks rather than range boundaries. Selected details, source reading and related places remain available in accessible dialogs. Independent progress uses `edu-ida-macedonia-map-v1`.
+
+Content and projection live in `src/data/macedoniaGeography.ts`, geographic outlines in `src/data/macedoniaGeometry.ts`, the page in `src/pages/MacedoniaMap.tsx`, and the renderer in `src/components/games/macedonia-map/`. Geometry remains in WGS84 longitude/latitude and uses a north-up local equirectangular projection with cosine latitude correction. River courses are generalized; interruptions in the source remain separate, with existing reservoirs shown for context. No unverified flow animation is used.
+
+Data provenance:
+
+- Country, neighboring outlines and natural lakes: [Natural Earth 1:10m](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/), including its European lake supplement; [public domain terms](https://www.naturalearthdata.com/about/terms-of-use/).
+- Rivers and city footprint anchors: [Agency for Spatial Planning public GIS](https://portal.app.gov.mk/arcgis/rest/services/APP/PPRM/MapServer), layers 16 and 17. River queries request `where=1=1`, `outFields=OBJECTID,IME`, `outSR=4326`, `returnGeometry=true`, `f=json`, paginated in batches of 2000. Reservoir context comes from layer 14 existing records (`Status='sostojba'`), including Debar, Tikveš and Globočica; planned reservoirs are excluded.
+- Mountain anchors: named peak coordinates from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright); heights and geographic learning facts checked against [State Statistical Office geographic data](https://www.stat.mk/media/4rajhcwf/sg-sy2026-web.pdf) and the official sources linked inside the game. Coordinates and elevations are approximate teaching references.
+
+Run `npm run check:macedonia` with a local Vite server for the browser checks. `MACEDONIA_TEST_URL`, `MACEDONIA_SCREENSHOT_DIR` and `PLAYWRIGHT_CHANNEL` override the server, screenshot directory and browser. A static preview keeps the full sweep independent of development reloads.
+
 ## Grade 3 space observatory — Малата вселенска опсерваторија
 
 `/games/space-observatory/` uses printed pages 94–104 (PDF pages 98–108) of *Природни науки 3*. All 16 topics are available immediately. Students manipulate original SVG models, pause animation, use manual controls, enlarge diagrams, and optionally save discoveries in their own device's journal.

@@ -28,6 +28,7 @@
     "check:force": "node scripts/check-force-park.mjs",
     "check:workshop": "node scripts/check-material-workshop.mjs",
     "check:space": "node scripts/check-space-observatory.mjs",
+    "check:macedonia": "node scripts/check-macedonia-map.mjs",
     "check:data": "node scripts/check-quiz-data.mjs",
     "generate:grade1": "node scripts/generate-grade1.mjs",
     "generate:grade2": "node scripts/generate-grade2.mjs",

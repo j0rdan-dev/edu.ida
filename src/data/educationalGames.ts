@@ -22,6 +22,7 @@ import { healthyHabitsGameDetails, healthTopics, readHealthProgress } from "./he
 import { forceParkGameDetails, forceTopics, readForceProgress } from "./forcePark";
 import { materialWorkshopGameDetails, readWorkshopProgress, workshopTopics } from "./materialWorkshop";
 import { spaceObservatoryGameDetails, readSpaceProgress, spaceTopics } from "./spaceObservatory";
+import { macedoniaMapGameDetails, readMacedoniaProgress, mapFeatures } from "./macedoniaGeography";
 
 export const GAMES_PATH = "/games/";
 export type GameId = EarthChapterId | "coordinates" | "symmetry" | "shapes" | "fractions" | "measurement" | "data";
@@ -61,11 +62,15 @@ export const roundGames = [
   { ...dataGameDetails, path: `${GAMES_PATH}${dataGameDetails.slug}/` },
 ];
 export type EducationalGame = typeof roundGames[number];
-export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, forceParkGameDetails, materialWorkshopGameDetails, spaceObservatoryGameDetails, ...firstGradePlayGames];
+export const educationalGames = [...roundGames, livingWorldGameDetails, matterLabGameDetails, soundStudioGameDetails, sparkWorkshopGameDetails, continentExplorerGameDetails, skyWaterGameDetails, flowerLabGameDetails, ecoIslandGameDetails, mixtureStudioGameDetails, lightTheatreGameDetails, bodyExplorerGameDetails, healthyHabitsGameDetails, forceParkGameDetails, materialWorkshopGameDetails, spaceObservatoryGameDetails, macedoniaMapGameDetails, ...firstGradePlayGames];
 export type CatalogGame = typeof educationalGames[number];
 export const gameImagePath = (game: { id: string; imagePath?: string }) => game.imagePath || `/images/games/${game.id}.jpg`;
 
 export function readCatalogGameProgress(game: CatalogGame) {
+  if (game.id === "macedonia-map") {
+    const saved = readMacedoniaProgress();
+    return { active: saved.visited.length > 0 && saved.visited.length < mapFeatures.length, completed: saved.visited.length === mapFeatures.length };
+  }
   if (game.id === "space-observatory") {
     const saved = readSpaceProgress();
     return { active: !!saved.active && saved.completed.length < spaceTopics.length, completed: saved.completed.length === spaceTopics.length };

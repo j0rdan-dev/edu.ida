@@ -118,10 +118,11 @@ describe("space observatory open exploration", () => {
     for (const value of [0, 12, 30, 50, 68, 88, 100]) {
       slide("Патување на кометата", value);
       const transform = scene().querySelector('[data-comet-x] g[transform]')!.getAttribute("transform")!;
-      const match = transform.match(/translate\(([-\d.]+) ([-\d.]+)\) rotate\(([-\d.]+)\)/)!;
+      const match = transform.match(/translate\(([^)]+)\) rotate\(([^)]+)\)/)!;
+      const position = match[1].split(/[ ,]+/).map(Number);
       const sun = [...scene().children].find(element => element.tagName.toLowerCase() === "g" && element.hasAttribute("transform"))!;
-      const sunPosition = sun.getAttribute("transform")!.match(/translate\(([-\d.]+) ([-\d.]+)\)/)!;
-      const dx = Number(match[1]) - Number(sunPosition[1]), dy = Number(match[2]) - Number(sunPosition[2]), angle = Number(match[3]) * Math.PI / 180;
+      const sunPosition = sun.getAttribute("transform")!.match(/translate\(([^)]+)\)/)![1].split(/[ ,]+/).map(Number);
+      const dx = position[0] - sunPosition[0], dy = position[1] - sunPosition[1], angle = Number(match[2]) * Math.PI / 180;
       const length = Math.hypot(dx, dy);
       expect(Math.cos(angle) * dx / length + Math.sin(angle) * dy / length).toBeCloseTo(1, 8);
     }
@@ -170,7 +171,7 @@ describe("space observatory open exploration", () => {
     expect(screen.getByRole("slider", { name: "Круг на Месечината" })).toHaveAttribute("aria-valuetext", "27.3 од 27,3 дена");
     choose("Околу Сонцето");
     expect(fact()).toHaveTextContent("Месечината ја придружува");
-    expect(screen.getByRole("slider", { name: "Круг на Месечината" })).toHaveAttribute("aria-valuetext", "365.3 од 365,25 дена");
+    expect(screen.getByRole("slider", { name: "Круг на Месечината" })).toHaveAttribute("aria-valuetext", "365.3 земјини дена");
     expect(scene()).toHaveAccessibleName(/Сонцето|Сонце/);
     choose("Околу Земјата");
     expect(screen.getByRole("slider", { name: "Круг на Месечината" })).toHaveValue("100");
@@ -184,6 +185,27 @@ describe("space observatory open exploration", () => {
     choose("Метеорски дожд"); expect(screen.getByRole("radio", { name: "Метеорски дожд" })).toBeChecked();
     slide("Пат низ атмосферата", 100); expect(fact()).toHaveTextContent("метеорит");
     expect(fact()).toHaveTextContent("Многу тела исчезнуваат");
+  });
+
+  it("starts the meteor glow inside the drawn atmosphere and places the surviving fragment on the surface", () => {
+    mount(); topic("meteor");
+    const positions: number[][] = [];
+    for (const value of [0, 34, 35, 50, 79, 80, 100]) {
+      slide("Пат низ атмосферата", value);
+      const body = scene().querySelector<SVGGElement>("[data-meteor-stage]")!;
+      const x = Number(body.dataset.meteorX), y = Number(body.dataset.meteorY), scale = Number(body.dataset.meteorScale);
+      const t = (x + 10) / 500, drawnSurface = 295 - 360 * t * (1 - t), atmosphereTop = drawnSurface - 40;
+      const actualRock = body.querySelector("g[transform]")!.getAttribute("transform")!.match(/translate\(([^)]+)\)/)![1].split(/[ ,]+/).map(Number);
+      expect(actualRock).toEqual([x, y]);
+      expect(Number(body.dataset.meteorSurfaceY)).toBeCloseTo(drawnSurface, 8);
+      if (value < 35) expect(y).toBeLessThan(atmosphereTop);
+      else {
+        expect(y).toBeGreaterThanOrEqual(atmosphereTop);
+        expect(y + 12 * scale).toBeLessThanOrEqual(drawnSurface + .000001);
+        if (value >= 80) { expect(y + 12 * scale).toBeCloseTo(drawnSurface, 8); positions.push([x, y]); }
+      }
+    }
+    expect(positions[0]).toEqual(positions[1]);
   });
 
   it("makes the requested glossary terms reachable without recording automatic completion", () => {

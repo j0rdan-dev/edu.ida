@@ -10,11 +10,11 @@ const clamp = (value: number, low = 0, high = 100) => Math.min(high, Math.max(lo
 type Change = (patch: Partial<SpaceExperiment>) => void;
 
 function Caption({ x = 240, y = 28, children, width = 380, color = ink, size = 20 }: { x?: number; y?: number; children: ReactNode; width?: number; color?: string; size?: number }) {
-  return <g><rect x={x - width / 2} y={y - 21} width={width} height="38" rx="19" fill="#1c294a" stroke={`${color}38`} /><text x={x} y={y + 5} textAnchor="middle" fill={color} fontSize={size} fontWeight="800">{children}</text></g>;
+  return <g pointerEvents="none"><rect x={x - width / 2} y={y - 21} width={width} height="38" rx="19" fill="#1c294a" stroke={`${color}38`} /><text x={x} y={y + 5} textAnchor="middle" fill={color} fontSize={size} fontWeight="800">{children}</text></g>;
 }
 
 function Note({ x = 240, y = 281, children, color = muted, size = 17 }: { x?: number; y?: number; children: ReactNode; color?: string; size?: number }) {
-  return <text x={x} y={y} textAnchor="middle" fill={color} fontSize={size} fontWeight="650">{children}</text>;
+  return <text pointerEvents="none" x={x} y={y} textAnchor="middle" fill={color} fontSize={size} fontWeight="650">{children}</text>;
 }
 
 function Starfield() {
@@ -116,9 +116,9 @@ function SunDistance({ state, onChange, time }: { state: SpaceExperiment; onChan
 function SolarSystem({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
   const selected = planets.find(item => item.id === state.selection) || planets[2], days = (state.value + state.step * 100) * 20;
   return <><Caption width={341}>Осум планети околу една ѕвезда</Caption><g transform="translate(240 153)">{planets.map((planet, i) => <ellipse key={planet.id} rx={35 + i * 26} ry={23 + i * 13} fill="none" stroke={selected.id === planet.id ? "#ceb98a" : "#526183"} strokeWidth={selected.id === planet.id ? 2 : 1} opacity={selected.id === planet.id ? .85 : .4} />)}<Sun x={0} y={0} r={20} />{planets.map((planet, i) => {
-    const orbit = planetOrbit(planet.id, days), angle = orbit.angle + i * 2.4, unitX = Math.cos(angle), unitY = -Math.sin(angle), x = unitX * (35 + i * 26), y = unitY * (23 + i * 13), r = [7,9,10,8,16,13,11,10][i];
-    return <g key={planet.id} data-orbit-body={planet.id} data-orbit-x={unitX} data-orbit-y={unitY} data-orbit-period={planet.periodDays}><Hit name={planet.name} x={x - 36} y={y - 36} width={72} height={72} ring={false} active={selected.id === planet.id} onSelect={() => onChange({ selection: planet.id })}>{selected.id === planet.id && <circle cx={x} cy={y} r={r + 7} fill="none" stroke={amber} strokeWidth="2.5" />}<PlanetGlyph id={planet.id} x={x} y={y} r={r} /></Hit></g>;
-  })}</g><Note x={240} y={280} color={amber} size={18}>{selected.name} · {selected.periodDays < 1000 ? `${selected.periodDays} дена` : `${Math.round(selected.periodDays / 365.25)} земни години`} за една обиколка</Note><Note x={240} y={298} size={12}>Растојанијата и големините се поедноставени.</Note></>;
+    const orbit = planetOrbit(planet.id, days), angle = orbit.angle + i * 2.4, unitX = Math.cos(angle), unitY = -Math.sin(angle), x = unitX * (35 + i * 26), y = unitY * (23 + i * 10), r = [7,9,10,8,16,13,11,10][i];
+    return <g key={planet.id} data-orbit-body={planet.id} data-orbit-x={unitX} data-orbit-y={unitY} data-orbit-period={planet.periodDays}><Hit name={planet.name} x={x - 36} y={y - 36} width={72} height={72} ring={false} active={selected.id === planet.id} onSelect={() => onChange({ selection: planet.id })}>{selected.id === planet.id && <circle cx={x} cy={y} r={r + 7} fill="none" stroke={amber} strokeWidth="2.5" />}</Hit></g>;
+  })}{planets.map((planet, i) => { const angle = planetOrbit(planet.id, days).angle + i * 2.4; return <g key={planet.id} aria-hidden="true" style={{ cursor: "pointer" }} onClick={event => { event.stopPropagation(); onChange({ selection: planet.id }); }}><PlanetGlyph id={planet.id} x={Math.cos(angle) * (35 + i * 26)} y={-Math.sin(angle) * (23 + i * 10)} r={[7,9,10,8,16,13,11,10][i]} /></g>; })}</g><Note x={240} y={280} color={amber} size={18}>{selected.name} · {selected.periodDays < 1000 ? `${selected.periodDays} дена` : `${Math.round(selected.periodDays / 365.25)} земни години`} за една обиколка</Note><Note x={240} y={298} size={12}>Растојанијата и големините се поедноставени.</Note></>;
 }
 
 function PlanetProfile({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
@@ -141,14 +141,14 @@ function PlanetOrder({ state, onChange }: { state: SpaceExperiment; onChange: Ch
 
 function Satellites({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
   const angle = state.value / 100 * TAU, natural = state.selection !== "artificial", moonX = 240 + Math.cos(angle) * 136, moonY = 143 - Math.sin(angle) * 60;
-  return <><Caption width={377} size={natural ? 20 : 18}>{natural ? "Природен сателит: Месечината" : "Вештачки сателит: направен од луѓе"}</Caption><ellipse cx="240" cy="143" rx="136" ry="60" fill="none" stroke="#6f82aa" strokeWidth="2" strokeDasharray="4 7" /><PlanetGlyph id="earth" x={240} y={143} r={50} /><Hit name="Сателит: следна положба" x={moonX - 40} y={moonY - 40} width={80} height={80} ring={false} active onSelect={() => onChange({ value: (state.value + 20) % 100 })}>{natural ? <Moon x={moonX} y={moonY} r={22} /> : <Satellite x={moonX} y={moonY} scale={.66} angle={-state.value * 3.6} />}</Hit><Hit name="Природен" x={25} y={224} width={196} height={72} active={natural} onSelect={() => onChange({ selection: "natural", mode: "natural" })}><Moon x={53} y={260} r={15} /><Note x={139} y={267} color={natural ? amber : ink} size={18}>природен</Note></Hit><Hit name="Вештачки" x={259} y={224} width={196} height={72} active={!natural} onSelect={() => onChange({ selection: "artificial", mode: "artificial" })}><Satellite x={293} y={260} scale={.44} /><Note x={376} y={267} color={!natural ? amber : ink} size={18}>вештачки</Note></Hit><Arrow x={343} y={179} dx={-18} dy={17} color={blue} /></>;
+  return <><Caption width={377} size={natural ? 20 : 18}>{natural ? "Природен сателит: Месечината" : "Вештачки сателит: направен од луѓе"}</Caption><ellipse cx="240" cy="143" rx="136" ry="60" fill="none" stroke="#6f82aa" strokeWidth="2" strokeDasharray="4 7" /><PlanetGlyph id="earth" x={240} y={143} r={50} /><Hit name="Сателит: следна положба" x={moonX - 40} y={moonY - 40} width={80} height={80} ring={false} active onSelect={() => onChange({ value: (state.value + 20) % 100 })}>{natural ? <Moon x={moonX} y={moonY} r={22} /> : <Satellite x={moonX} y={moonY} scale={.66} angle={-state.value * 3.6} />}</Hit><Hit name="Природен" x={25} y={224} width={196} height={72} active={natural} onSelect={() => onChange({ selection: "natural", mode: "natural" })}><Moon x={53} y={260} r={15} /><Note x={139} y={267} color={natural ? amber : ink} size={18}>природен</Note></Hit><Hit name="Вештачки" x={259} y={224} width={196} height={72} active={!natural} onSelect={() => onChange({ selection: "artificial", mode: "artificial" })}><Satellite x={293} y={260} scale={.44} /><Note x={376} y={267} color={!natural ? amber : ink} size={18}>вештачки</Note></Hit><Arrow x={343} y={179} dx={18} dy={-17} color={blue} /></>;
 }
 
 function MoonMotion({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
   const model = moonModel(state.value), x = 246 + model.x * 128, y = 154 + model.y * 84, towardEarth = Math.atan2(154 - y, 246 - x), markX = x + Math.cos(towardEarth) * 15, markY = y + Math.sin(towardEarth) * 15;
   if (state.mode === "system") {
-    const earthAngle = state.value / 100 * TAU, earthX = 240 - Math.cos(earthAngle) * 145, earthY = 152 - Math.sin(earthAngle) * 78, moonAngle = earthAngle * 365.25 / 27.3, moonX = earthX - Math.cos(moonAngle) * 30, moonY = earthY - Math.sin(moonAngle) * 25;
-    return <><Caption width={392}>Земјата и Месечината околу Сонцето</Caption><ellipse cx="240" cy="152" rx="145" ry="78" fill="none" stroke="#677ca6" strokeWidth="2" strokeDasharray="4 7" /><Sun x={240} y={152} r={29} /><g data-system-earth-x={earthX} data-system-earth-y={earthY} data-system-moon-x={moonX} data-system-moon-y={moonY}><ellipse cx={earthX} cy={earthY} rx="30" ry="25" fill="none" stroke="#b9b4db" strokeWidth="1.3" strokeDasharray="3 5" /><Hit name="Земја и Месечина: следна положба" x={earthX - 36} y={earthY - 36} width={72} height={72} ring={false} onSelect={() => onChange({ value: (state.value + 12.5) % 100 })}><PlanetGlyph id="earth" x={earthX} y={earthY} r={20} /><Moon x={moonX} y={moonY} r={8} /></Hit></g><Arrow x={365} y={191} dx={-24} dy={24} color={blue} /><Note y={267} color={ink} size={18}>Месечината ја следи Земјата на пат околу Сонцето.</Note><Note y={290} size={15}>Една земјина година · растојанијата се скратени.</Note></>;
+    const earthAngle = (state.value + state.step * 100) / 100 * TAU, earthX = 240 - Math.cos(earthAngle) * 145, earthY = 152 - Math.sin(earthAngle) * 78, moonAngle = earthAngle * 365.25 / 27.3, moonX = earthX - Math.cos(moonAngle) * 30, moonY = earthY - Math.sin(moonAngle) * 25;
+    return <><Caption width={392}>Земјата и Месечината околу Сонцето</Caption><ellipse cx="240" cy="152" rx="145" ry="78" fill="none" stroke="#677ca6" strokeWidth="2" strokeDasharray="4 7" /><Sun x={240} y={152} r={29} /><g data-system-earth-x={earthX} data-system-earth-y={earthY} data-system-moon-x={moonX} data-system-moon-y={moonY}><ellipse cx={earthX} cy={earthY} rx="30" ry="25" fill="none" stroke="#b9b4db" strokeWidth="1.3" strokeDasharray="3 5" /><Hit name="Земја и Месечина: следна положба" x={earthX - 36} y={earthY - 36} width={72} height={72} ring={false} onSelect={() => onChange({ value: (state.value + 12.5) % 100 })}><PlanetGlyph id="earth" x={earthX} y={earthY} r={20} /><Moon x={moonX} y={moonY} r={8} rotation={Math.atan2(earthY - moonY, earthX - moonX) * 180 / Math.PI} /></Hit></g><Arrow x={365} y={191} dx={-24} dy={24} color={blue} /><Note y={267} color={ink} size={18}>Месечината ја следи Земјата на пат околу Сонцето.</Note><Note y={290} size={15}>Една земјина година · растојанијата се скратени.</Note></>;
   }
   return <><Caption width={395}>Се врти и се движи околу Земјата</Caption><ellipse cx="246" cy="154" rx="128" ry="84" fill="none" stroke="#677ca6" strokeWidth="2" strokeDasharray="4 7" /><PlanetGlyph id="earth" x={246} y={154} r={48} /><path d={`M246 154 ${x} ${y}`} fill="none" stroke={amber} strokeDasharray="4 5" opacity=".45" /><Hit name="Месечина: следна положба" x={x - 38} y={y - 38} width={76} height={76} ring={false} onSelect={() => onChange({ value: (state.value + 12.5) % 100 })}><g data-moon-facing-angle={towardEarth} data-moon-marker-x={markX - x} data-moon-marker-y={markY - y}><Moon x={x} y={y} r={27} rotation={towardEarth * 180 / Math.PI} /><circle cx={markX} cy={markY} r="5" fill={amber} stroke={navy} strokeWidth="1.5" /></g></Hit><g><circle cx="61" cy="256" r="5" fill={amber} /><Note x={257} y={263} color={ink} size={18}>Истата страна е свртена кон Земјата.</Note></g><Note y={288} size={15}>Околу 27,3 дена за една обиколка и едно вртење.</Note><Arrow x={365} y={194} dx={-28} dy={24} color={blue} /></>;
 }
@@ -174,9 +174,32 @@ function CometScene({ state, onChange }: { state: SpaceExperiment; onChange: Cha
 }
 
 function MeteorScene({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
+  const clip = `${useId().replace(/:/g, "")}-meteor-air`;
   const stage = meteorStage(state.value), progress = state.value / 100, shower = state.mode === "shower";
-  const flight = clamp((state.value - 35) / 45, 0, 1), x = stage === "space" ? 75 + state.value / 35 * 105 : 180 + flight * 120, y = stage === "space" ? 66 + state.value / 35 * 102 : 168 + flight * 42;
-  return <><Caption width={390}>{stage === "space" ? "Во вселената: мало камено тело" : stage === "atmosphere" ? "Во воздухот: метеорски блесок" : "До површината: метеорит"}</Caption><path d="M-10 277Q240 45 490 277" fill="none" stroke="#8bc9e0" strokeWidth="35" opacity=".13" /><path d="M-10 295Q240 115 490 295" fill="#334c62" stroke="#9bd7f6" strokeWidth="3" /><path d="M0 279q130-105 269-33l66-3q64 15 145 50v7H0Z" fill="#28414f" /><Note x={400} y={193} color={blue} size={17}>воздух</Note><Note x={396} y={275} color="#b3cfbb" size={17}>Земја</Note>{shower && [0,1,2].map(i => { const offset = (progress * 1.7 + i * .23) % 1, sx = 170 + i * 65 + offset * 20, sy = 177 + offset * 28; return <g key={i} opacity={offset > .2 && offset < .9 ? .8 : .2}><path d={`M${sx - 30} ${sy - 18}l30 18`} stroke={amber} strokeWidth="3" strokeLinecap="round" /><Rock x={sx} y={sy} scale={.32} glowing /></g>; })}<g data-meteor-stage={stage}>{stage === "space" ? <Rock x={x} y={y} scale={.86} /> : stage === "atmosphere" ? <g><path d={`M${x - 54} ${y - 19}L${x} ${y}`} stroke={amber} strokeWidth="15" opacity=".16" strokeLinecap="round" fill="none" /><path d={`M${x - 42} ${y - 15}L${x} ${y}`} stroke="#ffd17d" strokeWidth="5" strokeLinecap="round" /><Rock x={x} y={y} glowing scale={.7 - flight * .35} /></g> : <Rock x={300} y={210} scale={.35} />}</g><Hit name="Патување на мало небесно тело: следен дел" x={16} y={49} width={320} height={197} ring={false} onSelect={() => onChange({ value: (state.value + 20) > 100 ? 0 : state.value + 20 })} /><Note x={196} y={284} color={amber} size={17}>Ова не е ѕвезда што паѓа.</Note></>;
+  const surfaceAt = (x: number) => { const t = (x + 10) / 500; return 295 - 360 * t * (1 - t); };
+  const flight = clamp((state.value - 35) / 45, 0, 1), approach = clamp(state.value / 35, 0, 1);
+  const x = stage === "space" ? 75 + approach * 155 : 230 + flight * 70;
+  const surfaceY = surfaceAt(x), airTopY = surfaceY - 40, scale = stage === "space" ? .86 : .86 - flight * .51;
+  const y = stage === "space" ? 66 + approach * (surfaceAt(230) - 40 - 66) : airTopY + flight * (40 - 12 * .35);
+  const airPath = "M-10 255Q240 75 490 255L490 295Q240 115-10 295Z";
+  return <>
+    <Caption width={390}>{stage === "space" ? "Во вселената: мало камено тело" : stage === "atmosphere" ? "Во воздухот: метеорски блесок" : "До површината: метеорит"}</Caption>
+    <defs><clipPath id={clip}><path d={airPath} /></clipPath></defs>
+    <path d={airPath} fill="#8bc9e0" opacity=".16" />
+    <path d="M-10 295Q240 115 490 295" fill="#334c62" stroke="#9bd7f6" strokeWidth="3" />
+    <path d="M0 279q130-105 269-33l66-3q64 15 145 50v7H0Z" fill="#28414f" />
+    <Note x={400} y={193} color={blue} size={17}>воздух</Note><Note x={396} y={275} color="#b3cfbb" size={17}>Земја</Note>
+    {shower && <g clipPath={`url(#${clip})`}>{[0, 1, 2].map(i => {
+      const offset = (progress * 1.7 + i * .23) % 1, sx = 170 + i * 65 + offset * 20, sy = surfaceAt(sx) - 32 + offset * 18;
+      return <g key={i} opacity={offset > .2 && offset < .9 ? .8 : .2}><path d={`M${sx - 30} ${sy - 18}l30 18`} stroke={amber} strokeWidth="3" strokeLinecap="round" /><Rock x={sx} y={sy} scale={.32} glowing /></g>;
+    })}</g>}
+    <g data-meteor-stage={stage} data-meteor-x={x} data-meteor-y={y} data-meteor-scale={scale} data-meteor-surface-y={surfaceY} data-meteor-air-top-y={airTopY}>
+      <Rock x={x} y={y} scale={scale} />
+      {stage === "atmosphere" && <g clipPath={`url(#${clip})`}><path d={`M${x - 54} ${y - 19}L${x} ${y}`} stroke={amber} strokeWidth="15" opacity=".16" strokeLinecap="round" fill="none" /><path d={`M${x - 42} ${y - 15}L${x} ${y}`} stroke="#ffd17d" strokeWidth="5" strokeLinecap="round" /><Rock x={x} y={y} glowing scale={scale} /></g>}
+    </g>
+    <Hit name="Патување на мало небесно тело: следен дел" x={16} y={49} width={320} height={197} ring={false} onSelect={() => onChange({ value: (state.value + 20) > 100 ? 0 : state.value + 20 })} />
+    <Note x={196} y={284} color={amber} size={17}>Ова не е ѕвезда што паѓа.</Note>
+  </>;
 }
 
 function SpaceStory({ state, onChange }: { state: SpaceExperiment; onChange: Change }) {
