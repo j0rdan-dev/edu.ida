@@ -30,6 +30,8 @@
     "check:space": "node scripts/check-space-observatory.mjs",
     "check:macedonia": "node scripts/check-macedonia-map.mjs",
     "check:data": "node scripts/check-quiz-data.mjs",
+    "generate:opstinski": "node scripts/generate-opstinski-quizzes.mjs",
+    "check:opstinski": "node scripts/generate-opstinski-quizzes.mjs --check",
     "generate:grade1": "node scripts/generate-grade1.mjs",
     "generate:grade2": "node scripts/generate-grade2.mjs",
     "check:grade2": "node scripts/check-grade2.mjs",
