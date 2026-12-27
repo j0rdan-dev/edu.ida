@@ -1,9 +1,9 @@
 export type Coordinate = [number, number];
-export type MapCategory = "all" | "mountain" | "river" | "city";
+export type MapCategory = "all" | "mountain" | "river" | "city" | "basin";
 export interface MapFeature {
   id: string;
   name: string;
-  kind: "mountain" | "river" | "city";
+  kind: Exclude<MapCategory, "all">;
   coordinate: Coordinate;
   lines?: Coordinate[][];
   description: string;
@@ -42,6 +42,7 @@ const riverLines: Record<string, Coordinate[][]> = {
 /** City points are approximate label anchors (centroids of official city
  * footprints), not administrative boundaries or surveyed city centers.
  * Mountain points identify a representative named peak, not the whole range.
+ * Basin points are approximate teaching anchors within the basin, not boundaries.
  * Elevations are approximate metres above sea level. */
 export const mapFeatures: MapFeature[] = [
   { id: "skopje", name: "Скопје", kind: "city", coordinate: [21.44791, 41.99238], description: "Главниот град е во Скопската Котлина, на двата брега на Вардар.", region: "Север", related: ["vardar", "tetovo", "veles"] },
@@ -82,11 +83,22 @@ export const mapFeatures: MapFeature[] = [
   { id: "crn-drim", name: "Црн Дрим", kind: "river", coordinate: [20.64224, 41.26347], lines: riverLines["crn-drim"], description: "Истекува од Охридското Езеро во Струга; преку Дрим водите стигнуваат до Јадранското Море.", region: "Запад", related: ["struga", "ohrid", "debar", "radika"] },
   { id: "radika", name: "Радика", kind: "river", coordinate: [20.61992, 41.66484], lines: riverLines.radika, description: "Планинска река во западниот дел, притока на Црн Дрим преку Дебарското Езеро.", region: "Запад", related: ["korab", "bistra", "debar", "crn-drim"] },
   { id: "strumica-river", name: "Струмица", kind: "river", coordinate: [22.77674, 41.43441], lines: riverLines["strumica-river"], description: "Тече кон Бугарија и се влева во Струма, во сливот на Егејското Море.", region: "Југоисток", related: ["strumica-city", "belasica", "plackovica"] },
+
+  { id: "pelagonija", name: "Пелагонија", kind: "basin", coordinate: [21.44, 41.19], description: "Пространа котлина во јужниот дел на земјата, со Битола, Прилеп и Црна Река.", region: "Југ", related: ["bitola", "prilep", "crna", "baba"] },
+  { id: "polog", name: "Полог", kind: "basin", coordinate: [21.02, 41.9], description: "Котлина под Шар Планина, со Тетово, Гостивар и горниот тек на Вардар.", region: "Северозапад", related: ["tetovo", "gostivar", "shar", "vardar"] },
+  { id: "skopska-kotlina", name: "Скопска Котлина", kind: "basin", coordinate: [21.54, 42.03], description: "Котлина во северниот дел на земјата, низ која тече Вардар; тука се наоѓа Скопје.", region: "Север", related: ["skopje", "vardar", "treska"] },
+  { id: "kumanovska-kotlina", name: "Кумановска Котлина", kind: "basin", coordinate: [21.79, 42.16], description: "Котлина во североисточниот дел на земјата, околу Куманово, во сливот на Пчиња.", region: "Североисток", related: ["kumanovo", "pcinja", "skopska-kotlina"] },
+  { id: "tikveska-kotlina", name: "Тиквешка Котлина", kind: "basin", coordinate: [22.08, 41.48], description: "Котлина во средишниот јужен дел, околу Кавадарци и Неготино, позната по лозјата.", region: "Средишен југ", related: ["kavadarci", "vardar", "crna"] },
+  { id: "strumicka-kotlina", name: "Струмичка Котлина", kind: "basin", coordinate: [22.76, 41.48], description: "Котлина северно од Беласица, со градот Струмица и реката Струмица.", region: "Југоисток", related: ["strumica-city", "strumica-river", "belasica"] },
+  { id: "kocanska-kotlina", name: "Кочанска Котлина", kind: "basin", coordinate: [22.4, 41.88], description: "Котлина по средниот тек на Брегалница, околу Кочани, северно од Плачковица.", region: "Исток", related: ["bregalnica", "plackovica", "stip"] },
+  { id: "ovce-pole", name: "Овче Поле", kind: "basin", coordinate: [21.98, 41.88], description: "Котлина во источниот средишен дел на земјата, околу Свети Николе, северозападно од Штип.", region: "Средишен исток", related: ["stip", "bregalnica", "veles"] },
+  { id: "kicevska-kotlina", name: "Кичевска Котлина", kind: "basin", coordinate: [21.02, 41.54], description: "Котлина во западниот дел на земјата, околу Кичево, во сливот на Треска.", region: "Запад", related: ["kicevo", "treska", "bistra"] },
+  { id: "prespanska-kotlina", name: "Преспанска Котлина", kind: "basin", coordinate: [21.04, 41.02], description: "Котлина со Преспанското Езеро, источно од Галичица и западно од Баба Планина.", region: "Југозапад", related: ["galicica", "baba", "ohrid"] },
 ];
 
 export const mapChallenges: { id: string; target: string; prompt: string; hint: string }[] = mapFeatures.map(feature => ({
   id: `find-${feature.id}`, target: feature.id,
-  prompt: `Пронајди ${feature.kind === "city" ? "го градот" : feature.kind === "river" ? "ја реката" : "ја планината"} ${feature.name}.`,
+  prompt: `Пронајди ${feature.kind === "city" ? "го градот" : feature.kind === "river" ? "ја реката" : feature.kind === "basin" ? "ја котлината" : "ја планината"} ${feature.name}.`,
   hint: `${feature.region}. ${feature.description}`,
 }));
 
@@ -109,6 +121,7 @@ export function readMacedoniaProgress(): MacedoniaProgress {
 }
 
 export const mapSources = [
+  { name: "Министерство за животна средина · Котлини и релјеф", url: "https://portal.mdt.gov.mk/post-body-files/sektor-za-priroda-file-yXbA.pdf" },
   { name: "Државен завод за статистика · Географска карта и податоци", url: "https://www.stat.mk/media/4rajhcwf/sg-sy2026-web.pdf" },
   { name: "Агенција за планирање на просторот · Географски податоци", url: "https://portal.app.gov.mk/arcgis/rest/services/APP/PPRM/MapServer" },
   { name: "Министерство за животна средина · Реки и речни сливови", url: "https://portal.mdt.gov.mk/post-body-files/sektor-za-prostorno-planiranje-file-mWJk.pdf" },
@@ -118,7 +131,7 @@ export const mapSources = [
 
 export const macedoniaMapGameDetails = {
   id: "macedonia-map" as const, slug: "macedonia-map", path: MACEDONIA_PATH,
-  name: "Македонија на дланка", shortTitle: "Планини, реки и градови",
-  description: "Истражи ја картата на Македонија: планини, реки и градови со слободно движење и откривање.",
+  name: "Македонија на дланка", shortTitle: "Планини, реки, градови и котлини",
+  description: "Истражи ја картата на Македонија: планини, реки, градови и котлини со слободно движење и откривање.",
   subject: "Општество", gradeLevels: [4, 5], color: "sage", imagePath: "/images/games/macedonia-map.svg",
 };

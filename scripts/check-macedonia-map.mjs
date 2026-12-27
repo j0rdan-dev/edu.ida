@@ -119,12 +119,33 @@ try {
     assert.ok(Number(await page.locator('.mk-map-canvas').getAttribute('data-map-zoom')) > 1.5); assert.deepEqual(await stored(), { visited: [], found: [] }); await click('Цела карта');
   });
   const groups = [];
-  for (const [name, count] of [['Градови', 16], ['Планини', 12], ['Реки', 8]]) await verify(`filter-${count}`, async () => {
+  for (const [name, count] of [['Градови', 16], ['Планини', 12], ['Реки', 8], ['Котлини', 10]]) await verify(`filter-${count}`, async () => {
     await layer(name); await expect(map().getByRole('button')).toHaveCount(count); await inspect(`filter-${count}`);
     await click('Пребарај места'); const features = await page.getByRole('combobox', { name: 'Избери место', exact: true }).locator('option').evaluateAll(options => options.filter(option => option.value).map(option => ({ id: option.value, name: option.textContent })));
     assert.equal(features.length, count); groups.push({ name, features }); await page.keyboard.press('Escape');
   });
-  assert.equal(groups.flatMap(group => group.features).length, 36);
+  assert.equal(groups.flatMap(group => group.features).length, 46);
+  for (const [width, height] of [[320, 568], [1366, 768]]) await verify(`click-map-names-${width}x${height}`, async () => {
+    await page.setViewportSize({ width, height });
+    for (const group of groups) {
+      await closePlace(); await layer(group.name); await click('Цела карта'); await settle();
+      const label = map().locator('[data-map-label]').first();
+      await expect(label).toBeVisible();
+      const id = await label.getAttribute('data-map-label'), feature = group.features.find(item => item.id === id);
+      await label.locator('rect').click({ position: { x: 8, y: 2 } });
+      await expect(note().getByRole('heading', { name: feature.name, exact: true })).toBeVisible();
+      await expect(map().getByRole('button', { name: `На картата: ${feature.name}`, exact: true })).toHaveAttribute('aria-pressed', 'true');
+      await map().locator(`[data-map-label="${id}"] text`).click();
+      await expect(note().getByRole('heading', { name: feature.name, exact: true })).toBeVisible();
+    }
+    await closePlace(); await click('Цела карта');
+    const label = map().locator('[data-map-label]').first(), box = await label.boundingBox();
+    const before = await stored();
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await page.mouse.down(); await page.mouse.move(box.x + box.width / 2 + 60, box.y + box.height / 2 + 40, { steps: 6 }); await page.mouse.up();
+    await expect(note()).toHaveCount(0); assert.deepEqual(await stored(), before);
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
   for (const group of groups) for (const feature of group.features) await verify(`place-${feature.id}`, async () => {
     await layer(group.name); await searchSelect(feature.id); await expect(note().getByRole('heading', { name: feature.name, exact: true })).toBeVisible();
     await expect(map().getByRole('button', { name: `На картата: ${feature.name}`, exact: true })).toHaveAttribute('aria-pressed', 'true');
@@ -149,13 +170,13 @@ try {
   });
   await verify('optional-find-wrong-hint-correct-and-free-return', async () => {
     await click('Пронајди'); await expect(page.getByRole('button', { name: 'Прикажи имиња', exact: true })).toBeDisabled(); await expect(page.locator('[data-map-label]')).toHaveCount(0);
-    const target = (await mission().locator('strong').textContent()).replace(/^Пронајди (?:го градот|ја реката|ја планината) /, '').replace(/\.$/, '');
+    const target = (await mission().locator('strong').textContent()).replace(/^Пронајди (?:го градот|ја реката|ја планината|ја котлината) /, '').replace(/\.$/, '');
     const wrongButton = await map().getByRole('button').evaluateAll((elements, target) => elements.find(element => element.getAttribute('aria-label') !== `На картата: ${target}`)?.getAttribute('aria-label'), target);
     assert.ok(wrongButton); await page.getByRole('button', { name: wrongButton, exact: true }).focus(); await page.keyboard.press('Enter');
     await expect(mission().getByRole('status')).toContainText('пробај повторно'); assert.deepEqual((await stored()).found, []);
     await click('Насока'); await inspect('find-hint', true); await page.getByRole('button', { name: `На картата: ${target}`, exact: true }).focus(); await page.keyboard.press('Enter');
     await expect(mission().getByRole('status')).toContainText('Точно!'); assert.equal((await stored()).found.length, 1); await inspect('find-correct');
-    await click('Нова цел'); await inspect('find-next'); await click('Истражувај'); await layer('Сè'); await expect(map().getByRole('button')).toHaveCount(36);
+    await click('Нова цел'); await inspect('find-next'); await click('Истражувај'); await layer('Сè'); await expect(map().getByRole('button')).toHaveCount(46);
   });
   await verify('search-case-empty-results-and-dialog-focus', async () => {
     const search = page.getByRole('button', { name: 'Пребарај места', exact: true }); await search.click();
@@ -164,11 +185,11 @@ try {
     await page.keyboard.press('Escape'); await expect(search).toBeFocused();
   });
   await verify('progress-reload-and-unavailable-storage', async () => {
-    const before = await stored(); assert.equal(before.visited.length, 36); await page.reload(); await expect(page.getByRole('button', { name: 'Пребарај места', exact: true })).toBeVisible(); assert.deepEqual(await stored(), before);
+    const before = await stored(); assert.equal(before.visited.length, 46); await page.reload(); await expect(page.getByRole('button', { name: 'Пребарај места', exact: true })).toBeVisible(); assert.deepEqual(await stored(), before);
     const blocked = await browser.newPage({ viewport: { width: 320, height: 568 } }); watchErrors(blocked); await blocked.addInitScript(() => { Storage.prototype.getItem = () => { throw new Error('blocked'); }; Storage.prototype.setItem = () => { throw new Error('blocked'); }; });
     await blocked.goto(`${base}/games/macedonia-map/`); await blocked.getByRole('button', { name: 'Пребарај места', exact: true }).click(); await blocked.getByRole('combobox', { name: 'Избери место', exact: true }).selectOption('skopje');
     await expect(blocked.getByRole('heading', { name: 'Скопје', exact: true })).toBeVisible(); await blocked.getByRole('button', { name: 'За картата и изворите', exact: true }).click(); await expect(blocked.getByRole('dialog')).toContainText('Зачувувањето не е достапно'); await blocked.close();
   });
-  console.log(JSON.stringify({ places: 36, layoutStates: layouts.length, failures: failures.length, errors, screenshots: output }, null, 2));
+  console.log(JSON.stringify({ places: 46, layoutStates: layouts.length, failures: failures.length, errors, screenshots: output }, null, 2));
   assert.deepEqual(errors, [], 'browser errors'); assert.deepEqual(failures, [], 'map browser failures; inspect failures.json');
 } finally { await persist(); await browser.close(); }

@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { MACEDONIA_PATH, MACEDONIA_PROGRESS_KEY, mapChallenges, mapFeatures } from "@/data/macedoniaGeography";
+import { MACEDONIA_PATH, MACEDONIA_PROGRESS_KEY, mapChallenges, mapFeatures, projectMacedonia } from "@/data/macedoniaGeography";
 import { educationalGames, readCatalogGameProgress } from "@/data/educationalGames";
 import { getIndexablePaths, getPageMetadata, getStaticPaths } from "@/lib/seo";
 import MacedoniaMap from "@/pages/MacedoniaMap";
@@ -13,7 +13,7 @@ const click = (name: string) => fireEvent.click(screen.getByRole("button", { nam
 const layer = (name: string) => fireEvent.click(screen.getByRole("radio", { name }));
 const saved = () => JSON.parse(localStorage.getItem(MACEDONIA_PROGRESS_KEY)!);
 const canvas = () => document.querySelector(".mk-map-canvas")!;
-const map = () => screen.getByRole("group", { name: "Географска карта на Македонија со планини, реки и градови" });
+const map = () => screen.getByRole("group", { name: "Географска карта на Македонија со планини, реки, градови и котлини" });
 const note = () => screen.getByRole("complementary", { name: "За избраното место" });
 const mission = () => screen.getByRole("complementary", { name: "Цел на патувањето" });
 const selectPlace = (id: string) => { click("Пребарај места"); fireEvent.change(screen.getByRole("combobox", { name: "Избери место" }), { target: { value: id } }); };
@@ -24,13 +24,13 @@ describe("open geographic map", () => {
     mount();
     expect(document.querySelector(".mk-header")).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { level: 1, name: "Географска карта на Македонија" })).toBeInTheDocument();
-    expect(within(map()).getAllByRole("button")).toHaveLength(36);
-    expect(screen.getAllByRole("radio")).toHaveLength(4);
+    expect(within(map()).getAllByRole("button")).toHaveLength(mapFeatures.length);
+    expect(screen.getAllByRole("radio")).toHaveLength(5);
     expect(screen.getByRole("button", { name: "Пребарај места" })).toBeEnabled();
     expect(saved()).toEqual({ visited: [], found: [] });
   });
 
-  it.each([["Планини", "mountain", 12], ["Реки", "river", 8], ["Градови", "city", 16]] as const)("filters %s without recording exploration", (name, kind, count) => {
+  it.each([["Планини", "mountain", 12], ["Реки", "river", 8], ["Градови", "city", 16], ["Котлини", "basin", 10]] as const)("filters %s without recording exploration", (name, kind, count) => {
     mount(); layer(name);
     expect(within(map()).getAllByRole("button")).toHaveLength(count);
     click("Пребарај места");
@@ -39,7 +39,7 @@ describe("open geographic map", () => {
     click("Затвори"); expect(saved()).toEqual({ visited: [], found: [] });
   });
 
-  it("lets all 36 places be explored directly from search before any target has been found", () => {
+  it("lets all places be explored directly from search before any target has been found", () => {
     mount();
     for (const feature of mapFeatures) {
       selectPlace(feature.id);
@@ -69,6 +69,35 @@ describe("open geographic map", () => {
     expect(river).toHaveAttribute("aria-pressed", "true"); expect(saved().visited).toEqual(["vardar"]);
   });
 
+  it.each([["Градови", "skopje"], ["Планини", "korab"], ["Реки", "vardar"], ["Котлини", "pelagonija"]])("selects the exact place when its name or label background is clicked in %s", (category, id) => {
+    mount(); layer(category);
+    const feature = mapFeatures.find(item => item.id === id)!;
+    const other = mapFeatures.find(item => item.kind === feature.kind && item.id !== id)!;
+    vi.spyOn(map(), "getBoundingClientRect").mockReturnValue({ left: 0, top: 0, width: 800, height: 600 } as DOMRect);
+    // Even if a label lies nearer another marker, its own place must win.
+    const [x, y, width, height] = map().getAttribute("viewBox")!.split(" ").map(Number);
+    const [otherX, otherY] = projectMacedonia(...other.coordinate);
+    for (const tag of ["text", "rect"]) {
+      const label = map().querySelector(`[data-map-label="${id}"] ${tag}`)!;
+      expect(label).not.toBeNull();
+      fireEvent.click(label, { detail: 1, clientX: (otherX - x) / width * 800, clientY: (otherY - y) / height * 600 });
+      expect(within(note()).getByRole("heading", { name: feature.name })).toBeVisible();
+      expect(screen.getByRole("button", { name: `На картата: ${feature.name}` })).toHaveAttribute("aria-pressed", "true");
+    }
+    expect(saved().visited).toEqual([id]);
+    expect(saved().found).toEqual([]);
+  });
+
+  it("lets basin markers be selected with the keyboard and connected to related places", () => {
+    mount(); layer("Котлини");
+    fireEvent.keyDown(screen.getByRole("button", { name: "На картата: Пелагонија" }), { key: "Enter" });
+    expect(note()).toHaveTextContent("Котлина · Југ");
+    click("Дознај повеќе");
+    fireEvent.click(within(screen.getByRole("dialog")).getByRole("button", { name: "Битола" }));
+    expect(within(note()).getByRole("heading", { name: "Битола" })).toBeVisible();
+    expect(saved().visited).toEqual(["pelagonija", "bitola"]);
+  });
+
   it("searches Macedonian names without case sensitivity and explains an empty result", () => {
     mount(); click("Пребарај места");
     const input = screen.getByRole("searchbox", { name: "Пребарај место" });
@@ -83,7 +112,7 @@ describe("open geographic map", () => {
     mount(); selectPlace("skopje"); layer("Планини");
     expect(screen.queryByRole("complementary", { name: "За избраното место" })).not.toBeInTheDocument();
     expect(saved().visited).toEqual(["skopje"]); layer("Сè");
-    expect(within(map()).getAllByRole("button")).toHaveLength(36);
+    expect(within(map()).getAllByRole("button")).toHaveLength(mapFeatures.length);
   });
 
   it("switches label visibility and hides every map label in optional find mode", () => {
@@ -114,7 +143,7 @@ describe("open geographic map", () => {
     click(`На картата: ${target.name}`); click(`На картата: ${target.name}`);
     expect(within(mission()).getByRole("status")).toHaveTextContent("Точно!");
     expect(saved().found).toEqual([target.id]); click("Истражувај"); layer("Сè");
-    expect(within(map()).getAllByRole("button")).toHaveLength(36);
+    expect(within(map()).getAllByRole("button")).toHaveLength(mapFeatures.length);
   });
 
   it("changes the visual relief without moving the map or recording a discovery", () => {

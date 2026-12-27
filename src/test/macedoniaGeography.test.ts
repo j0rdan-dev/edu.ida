@@ -45,12 +45,13 @@ describe("Macedonia school map projection", () => {
 });
 
 describe("Macedonia geographic learning features", () => {
-  it("covers16cities,12mountains and8rivers with distinct IDs and usable geographic facts", () => {
-    expect(mapFeatures).toHaveLength(36);
-    expect(featureIds.size).toBe(36);
+  it("covers 16 cities, 12 mountains, 8 rivers and 10 basins with distinct IDs and usable geographic facts", () => {
+    expect(mapFeatures).toHaveLength(46);
+    expect(featureIds.size).toBe(46);
     expect(mapFeatures.filter(feature => feature.kind === "city")).toHaveLength(16);
     expect(mapFeatures.filter(feature => feature.kind === "mountain")).toHaveLength(12);
     expect(mapFeatures.filter(feature => feature.kind === "river")).toHaveLength(8);
+    expect(mapFeatures.filter(feature => feature.kind === "basin")).toHaveLength(10);
     for (const feature of mapFeatures) {
       expect(feature.name.trim().length).toBeGreaterThan(1);
       expect(feature.description.trim().length).toBeGreaterThan(15);
@@ -89,6 +90,9 @@ describe("Macedonia geographic learning features", () => {
       expect(featureIds.has(challenge.target)).toBe(true);
       expect(challenge.prompt.trim()).not.toBe("");
       expect(challenge.hint.trim()).not.toBe("");
+      if (mapFeatures.find(feature => feature.id === challenge.target)?.kind === "basin") {
+        expect(challenge.prompt).toContain("Пронајди ја котлината");
+      }
     }
   });
 
