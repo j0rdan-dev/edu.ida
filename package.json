@@ -32,6 +32,8 @@
     "check:data": "node scripts/check-quiz-data.mjs",
     "generate:grade4-makedonski": "node scripts/generate-grade4-makedonski.mjs",
     "check:grade4-makedonski": "node scripts/generate-grade4-makedonski.mjs --check",
+    "generate:grade5-makedonski": "node scripts/generate-grade5-makedonski.mjs",
+    "check:grade5-makedonski": "node scripts/generate-grade5-makedonski.mjs --check",
     "generate:opstinski": "node scripts/generate-opstinski-quizzes.mjs",
     "check:opstinski": "node scripts/generate-opstinski-quizzes.mjs --check",
     "generate:grade1": "node scripts/generate-grade1.mjs",

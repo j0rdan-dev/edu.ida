@@ -1,5 +1,31 @@
 # Quiz data review
 
+## Fifth-grade Македонски јазик — 2026-12-27
+
+Replaced the fifth-grade subject's nine active banks with 348 questions based on the user-supplied `makedonski_5.pdf` (2023 edition): 128 definition/rule questions and 220 original application questions. The catalog now loads separate `public/data/grade5/makedonski-*.json` files through the existing category IDs. The questions require no textbook poem, short story, character, author, plot, or literary passage.
+
+| Topic | Definitions/rules | Applications | Total |
+| --- | ---: | ---: | ---: |
+| Значење на зборовите | 8 | 23 | 31 |
+| Гласови, слогови и акцент | 12 | 22 | 34 |
+| Глаголи | 16 | 34 | 50 |
+| Реченици и структура | 8 | 25 | 33 |
+| Именки | 18 | 22 | 40 |
+| Придавки | 14 | 28 | 42 |
+| Лични, показни и прашални заменки | 12 | 21 | 33 |
+| Комбинирани теми | 34 | 24 | 58 |
+| Интерпункциски знаци | 6 | 21 | 27 |
+
+All 47 definition/rule excerpts were compared directly against text extracted from the supplied PDF. The comparison ignores layout whitespace only; wording, capitalization, and punctuation must match. This preserves even unusual wording and typography in the source. Each focused bank asks for an exact quotation and a completion of the same original wording. The combined bank reviews each relevant quotation once. Only explanations actually present in this edition are presented as textbook quotations.
+
+Application tasks use new, self-contained examples: classify collective/material/abstract nouns; distinguish a collective noun from a plural form; derive and agree material adjectives; infer comparisons from lengths and heights; distinguish personal and demonstrative pronouns with the same form; select demonstratives using explicit distance; agree interrogative pronouns; change verb person, number, tense, and imperative forms; identify subjects after the predicate and complete future predicates; add adverbial modifiers; diagnose agreement errors; compare synonyms, antonyms, homonyms, and figurative meaning; locate stress; transfer words across lines; and edit punctuation and direct speech. Each question has four distinct choices, with correct positions balanced within one question per bank. Quiz attempts continue to select ten random questions.
+
+Authoring sources: `scripts/grade5-makedonski/definitions.mjs` and `exercises.mjs`. Regenerate with `npm run generate:grade5-makedonski`; verify generated output with `npm run check:grade5-makedonski`. The separate `docs/grade5-makedonski-source-map.json` records every printed page, question type, and definition ID. Printed page + 2 is the PDF page in this edition. References for application questions identify the lesson being applied, not the source of their original examples. The supplied PDF and its full extraction are not bundled with the app.
+
+To repeat the independent wording comparison, use `npm run check:grade5-makedonski -- --textbook-pages <extracted-pages.json>`. The input is an array of `{ "page": <one-based PDF page>, "text": "<extracted page text>" }`. `npm run check:data` also validates the new banks with the repository-wide structural checks.
+
+Validation passed: all 47 PDF quotations, generated-data consistency, repository-wide data validation, and production build. Of 32 existing configuration, SEO, and paper-mode tests, 31 passed. The remaining paper-mode test at `src/test/paperQuiz.test.tsx:252` expects the default timer to expire after 60 seconds; the unchanged app default is 180 seconds. The same test fails with the original catalog from `HEAD`. A browser check opened all nine fifth-grade routes in multiple-choice and paper mode at phone width, verified that each loads its intended bank without horizontal overflow or runtime/network errors, advanced paper questions, and completed a ten-question multiple-choice attempt with a 100% score.
+
 ## Fourth-grade Македонски јазик — 2026-12-27
 
 Replaced the fourth-grade subject's nine active quiz banks with 443 questions based on the supplied `makedonski_4.pdf` (2022 edition): 99 definition/rule questions and 344 original application questions. The former banks had 659 questions; this revision removes story/poem recall, padded true/false items, and repetitive or ambiguous questions. All examples are self-contained and require no knowledge of a textbook poem, story, character, or plot.
@@ -20,7 +46,7 @@ The 37 source excerpts preserve the textbook's exact wording and capitalization,
 
 Application tasks include editing incorrect agreement, changing person/number/tense, matching pronouns to speakers and referents, selecting short pronoun forms in context, distinguishing word classes, finding subjects after the verb and compound subjects, choosing punctuation for a stated intention, and preserving or reversing meaning in a new sentence. Each question has four distinct choices. Generated banks contain no page references in question text or `source` properties; textbook references are retained in the authoring sources and separate source map. Correct answer positions are balanced within one question per bank. Quiz attempts retain the existing random ten-question selection.
 
-Fourth and fifth grade previously shared the same `4-*.json` files. The revised fourth-grade catalog uses `public/data/grade4/makedonski-*.json`; fifth grade continues to use its existing files. Category IDs and URLs are preserved.
+Fourth and fifth grade previously shared the same `4-*.json` files. The revised fourth-grade catalog uses `public/data/grade4/makedonski-*.json`; the fifth-grade revision above now uses its own independently reviewed banks. Category IDs and URLs are preserved.
 
 Editable sources are `scripts/grade4-makedonski/definitions.mjs` and `exercises.mjs`. Run `npm run generate:grade4-makedonski` to regenerate the nine banks and `docs/grade4-makedonski-source-map.json`. The source map identifies the printed page, question type, and source definition for each item. PDF page numbers are printed page + 1. Run `npm run check:grade4-makedonski` to check generated files against their sources and `npm run check:data` for the repository-wide structural audit.
 
