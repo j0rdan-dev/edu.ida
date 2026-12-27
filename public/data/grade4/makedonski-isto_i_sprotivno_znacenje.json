@@ -1,0 +1,396 @@
+{
+  "source": {
+    "book": "makedonski_4.pdf",
+    "edition": 2022,
+    "printedPages": [
+      26,
+      26
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за зборовите со исто или слично значење од учебникот (стр. 26)?",
+      "OptionA": "Понекогаш зборовите може да се различни, но да имаат слично, па дури и исто значење.",
+      "OptionB": "Понекогаш зборовите може да се различни, но да имаат само спротивно значење.",
+      "OptionC": "Понекогаш зборовите може да се различни, но да имаат секогаш различно значење.",
+      "OptionD": "Понекогаш зборовите може да се различни, но да имаат само преносно значење.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Мојот другар ми помогна со задачата.“, со кој збор можеш да го замениш зборот „другар“ и да го задржиш значењето?",
+      "OptionA": "непријател",
+      "OptionB": "пријател",
+      "OptionC": "помош",
+      "OptionD": "соседство",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 26): „Понекогаш зборовите може да се различни, но да имаат ___ значење.“",
+      "OptionA": "само преносно",
+      "OptionB": "само спротивно",
+      "OptionC": "слично, па дури и исто",
+      "OptionD": "секогаш различно",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Целото семејство дојде на прославата.“, со кој збор можеш да го замениш зборот „семејство“ и да го задржиш значењето?",
+      "OptionA": "училиште",
+      "OptionB": "одделение",
+      "OptionC": "населба",
+      "OptionD": "фамилија",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за зборовите со спротивно значење од учебникот (стр. 26)?",
+      "OptionA": "За зборовите можеме да кажеме и збор спротивен по значење.",
+      "OptionB": "За зборовите можеме да кажеме и збор еднаков по значење.",
+      "OptionC": "За зборовите можеме да кажеме и збор сличен по значење.",
+      "OptionD": "За зборовите можеме да кажеме и збор ист по значење.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Таа е многу умна ученичка.“, со кој збор можеш да го замениш зборот „умна“ и да го задржиш значењето?",
+      "OptionA": "бавна",
+      "OptionB": "паметна",
+      "OptionC": "гласна",
+      "OptionD": "висока",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 26): „За зборовите можеме да кажеме и збор ___ по значење.“",
+      "OptionA": "ист",
+      "OptionB": "еднаков",
+      "OptionC": "спротивен",
+      "OptionD": "сличен",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Малото дете е радосно.“, со кој збор можеш да го замениш зборот „радосно“ и да го задржиш значењето?",
+      "OptionA": "уморно",
+      "OptionB": "тивко",
+      "OptionC": "тажно",
+      "OptionD": "весело",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Пред куќата има голем двор.“, со кој збор можеш да го замениш зборот „голем“ и да го задржиш значењето?",
+      "OptionA": "простран",
+      "OptionB": "плиток",
+      "OptionC": "тесен",
+      "OptionD": "мал",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Пешачевме по тесниот пат.“, со кој збор можеш да го замениш зборот „пат“ и да го задржиш значењето?",
+      "OptionA": "рид",
+      "OptionB": "друм",
+      "OptionC": "мост",
+      "OptionD": "брег",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Нашата татковина е убава.“, со кој збор можеш да го замениш зборот „татковина“ и да го задржиш значењето?",
+      "OptionA": "населба",
+      "OptionB": "улица",
+      "OptionC": "родина",
+      "OptionD": "граница",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Ова е моја голема желба.“, со кој збор можеш да го замениш зборот „желба“ и да го задржиш значењето?",
+      "OptionA": "кавга",
+      "OptionB": "наредба",
+      "OptionC": "забрана",
+      "OptionD": "мечта",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Ученичката постигна голем успех.“, со кој збор можеш да го замениш зборот „успех“ и да го задржиш значењето?",
+      "OptionA": "постигнување",
+      "OptionB": "неуспех",
+      "OptionC": "обид",
+      "OptionD": "прашање",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „На патеката лежи крупен камен.“, со кој збор можеш да го замениш зборот „крупен“ и да го задржиш значењето?",
+      "OptionA": "мек",
+      "OptionB": "голем",
+      "OptionC": "лесен",
+      "OptionD": "ситен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „топла“ во „Водата во чашата е топла.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "длабока",
+      "OptionB": "бистра",
+      "OptionC": "студена",
+      "OptionD": "чиста",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „тежок“ во „Ранецот е тежок.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "голем",
+      "OptionB": "полн",
+      "OptionC": "црвен",
+      "OptionD": "лесен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „широка“ во „Патеката е широка.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "тесна",
+      "OptionB": "права",
+      "OptionC": "рамна",
+      "OptionD": "долга",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „точен“ во „Одговорот е точен.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "напишан",
+      "OptionB": "неточен",
+      "OptionC": "краток",
+      "OptionD": "јасен",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „отворен“ во „Прозорецот е отворен.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "голем",
+      "OptionB": "стаклен",
+      "OptionC": "затворен",
+      "OptionD": "чист",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „почетокот“ во „Ова е почетокот на натпреварот.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "текот",
+      "OptionB": "резултатот",
+      "OptionC": "делот",
+      "OptionD": "крајот",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „полна“ во „Горната полица е полна.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "празна",
+      "OptionB": "дрвена",
+      "OptionC": "нова",
+      "OptionD": "висока",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „длабока“ во „Реката тука е длабока.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "брза",
+      "OptionB": "плитка",
+      "OptionC": "широка",
+      "OptionD": "студена",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „светло“ во „Во собата е светло.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "чисто",
+      "OptionB": "тивко",
+      "OptionC": "темно",
+      "OptionD": "топло",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Замени го само зборот „влезе“ во „Марко влезе во училницата.“ со збор со спротивно значење. Кој збор ќе го избереш?",
+      "OptionA": "седна",
+      "OptionB": "дојде",
+      "OptionC": "пристигна",
+      "OptionD": "излезе",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој пар покажува исто или слично значење?",
+      "OptionA": "другар – пријател",
+      "OptionB": "ден – ноќ",
+      "OptionC": "висок – низок",
+      "OptionD": "стар – млад",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој пар покажува спротивно значење?",
+      "OptionA": "татковина – родина",
+      "OptionB": "близу – далеку",
+      "OptionC": "ум – памет",
+      "OptionD": "семејство – фамилија",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Ученикот запишал „убав – лош“ како спротивен пар. Која замена го прави парот точен?",
+      "OptionA": "убав – мил",
+      "OptionB": "убав – добар",
+      "OptionC": "убав – грд",
+      "OptionD": "убав – прекрасен",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој збор НЕ припаѓа во групата зборови со слично значење „радосен, весел, среќен“?",
+      "OptionA": "весел",
+      "OptionB": "среќен",
+      "OptionC": "радосен",
+      "OptionD": "тажен",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Која реченица го задржува значењето на „Мојот пријател е весел“?",
+      "OptionA": "Мојот другар е радосен.",
+      "OptionB": "Мојот непријател е радосен.",
+      "OptionC": "Мојот пријател е лут.",
+      "OptionD": "Мојот другар е тажен.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Која реченица има спротивно значење на „Кутијата е празна“?",
+      "OptionA": "Кутијата е стара.",
+      "OptionB": "Кутијата е полна.",
+      "OptionC": "Кутијата е мала.",
+      "OptionD": "Кутијата е лесна.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Во „Тој зборува тивко“, кој збор изразува спротивен начин на зборување?",
+      "OptionA": "јасно",
+      "OptionB": "полека",
+      "OptionC": "гласно",
+      "OptionD": "разбирливо",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    },
+    {
+      "Question": "Кој пар има ист однос како „ден – ноќ“?",
+      "OptionA": "ум – памет",
+      "OptionB": "семејство – фамилија",
+      "OptionC": "другар – пријател",
+      "OptionD": "топло – студено",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 26
+      }
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "source": {
+    "book": "makedonski_4.pdf",
+    "edition": 2022,
+    "printedPages": [
+      131,
+      134
+    ]
+  },
+  "Questions": [
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за глаголите од учебникот (стр. 132)?",
+      "OptionA": "ЗБОРОВИТЕ СО КОИ СЕ ОЗНАЧУВА ДЕЈСТВО СЕ ВИКААТ ГЛАГОЛИ.",
+      "OptionB": "ЗБОРОВИТЕ СО КОИ СЕ ОЗНАЧУВА ОСОБИНА СЕ ВИКААТ ГЛАГОЛИ.",
+      "OptionC": "ЗБОРОВИТЕ СО КОИ СЕ ОЗНАЧУВА ИМЕ СЕ ВИКААТ ГЛАГОЛИ.",
+      "OptionD": "ЗБОРОВИТЕ СО КОИ СЕ ОЗНАЧУВА ПРЕДМЕТ СЕ ВИКААТ ГЛАГОЛИ.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Промени го „Таа чита“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас читаш",
+      "OptionB": "Јас читам",
+      "OptionC": "Јас читаме",
+      "OptionD": "Јас чита",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 132): „ЗБОРОВИТЕ СО КОИ СЕ ОЗНАЧУВА ___ СЕ ВИКААТ ГЛАГОЛИ.“",
+      "OptionA": "ПРЕДМЕТ",
+      "OptionB": "ОСОБИНА",
+      "OptionC": "ДЕЈСТВО",
+      "OptionD": "ИМЕ",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Промени го „Ние читаме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти читаме",
+      "OptionB": "Ти чита",
+      "OptionC": "Ти читате",
+      "OptionD": "Ти читаш",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за дејството означено со глагол од учебникот (стр. 132)?",
+      "OptionA": "Дејството што се означува со глаголот се поврзува со вршител на дејството и со време на вршење на дејството.",
+      "OptionB": "Дејството што се означува со глаголот се поврзува со род на придавката и со број на вршење на дејството.",
+      "OptionC": "Дејството што се означува со глаголот се поврзува со број на буквите и со должина на вршење на дејството.",
+      "OptionD": "Дејството што се означува со глаголот се поврзува со боја на предметот и со големина на вршење на дејството.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Промени го „Тие читаат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние читам",
+      "OptionB": "Ние читаме",
+      "OptionC": "Ние читаат",
+      "OptionD": "Ние читате",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 132): „Дејството што се означува со глаголот се поврзува со ___ на вршење на дејството.“",
+      "OptionA": "боја на предметот и со големина",
+      "OptionB": "род на придавката и со број",
+      "OptionC": "вршител на дејството и со време",
+      "OptionD": "број на буквите и со должина",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 132
+      }
+    },
+    {
+      "Question": "Промени го „Јас читам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие читаат",
+      "OptionB": "Вие читаш",
+      "OptionC": "Вие читам",
+      "OptionD": "Вие читате",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за лицата во говорната ситуација од учебникот (стр. 133)?",
+      "OptionA": "Во говорната ситуација разликуваме три лица: прво, второ и трето лице.",
+      "OptionB": "Во говорната ситуација разликуваме три лица: кратко, долго и средно лице.",
+      "OptionC": "Во говорната ситуација разликуваме три лица: машко, женско и средно лице.",
+      "OptionD": "Во говорната ситуација разликуваме три лица: сегашно, минато и идно лице.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти читаш“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие читаш",
+      "OptionB": "Тие читаат",
+      "OptionC": "Тие читам",
+      "OptionD": "Тие чита",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 133): „Во говорната ситуација разликуваме три лица: ___ лице.“",
+      "OptionA": "сегашно, минато и идно",
+      "OptionB": "кратко, долго и средно",
+      "OptionC": "прво, второ и трето",
+      "OptionD": "машко, женско и средно",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Јас читам“?",
+      "OptionA": "прво лице множина",
+      "OptionB": "второ лице еднина",
+      "OptionC": "трето лице еднина",
+      "OptionD": "прво лице еднина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Кој одговор го пренесува дословно објаснувањето за менувањето на глаголите по лица од учебникот (стр. 133)?",
+      "OptionA": "Глаголите ги менуваме по лица во зависност од тоа кој го врши дејството.",
+      "OptionB": "Глаголите ги менуваме по лица во зависност од тоа колку букви има зборот.",
+      "OptionC": "Глаголите ги менуваме по лица во зависност од тоа каква боја има предметот.",
+      "OptionD": "Глаголите ги менуваме по лица во зависност од тоа како се пишува именката.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Таа црта“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас црташ",
+      "OptionB": "Јас цртам",
+      "OptionC": "Јас цртаме",
+      "OptionD": "Јас црта",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Дополни го извадокот точно како во учебникот (стр. 133): „Глаголите ги менуваме по лица во зависност од тоа ___.“",
+      "OptionA": "како се пишува именката",
+      "OptionB": "колку букви има зборот",
+      "OptionC": "кој го врши дејството",
+      "OptionD": "каква боја има предметот",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ние цртаме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти цртаме",
+      "OptionB": "Ти црта",
+      "OptionC": "Ти цртате",
+      "OptionD": "Ти црташ",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Тие цртаат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние цртаме",
+      "OptionB": "Ние цртате",
+      "OptionC": "Ние цртам",
+      "OptionD": "Ние цртаат",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Јас цртам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие црташ",
+      "OptionB": "Вие цртате",
+      "OptionC": "Вие цртам",
+      "OptionD": "Вие цртаат",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти црташ“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие црташ",
+      "OptionB": "Тие цртам",
+      "OptionC": "Тие цртаат",
+      "OptionD": "Тие црта",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Ти црташ“?",
+      "OptionA": "трето лице еднина",
+      "OptionB": "прво лице множина",
+      "OptionC": "прво лице еднина",
+      "OptionD": "второ лице еднина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Таа плива“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас пливам",
+      "OptionB": "Јас пливаме",
+      "OptionC": "Јас плива",
+      "OptionD": "Јас пливаш",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ние пливаме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти пливаме",
+      "OptionB": "Ти пливаш",
+      "OptionC": "Ти плива",
+      "OptionD": "Ти пливате",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Тие пливаат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние пливате",
+      "OptionB": "Ние пливам",
+      "OptionC": "Ние пливаме",
+      "OptionD": "Ние пливаат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Јас пливам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие пливаш",
+      "OptionB": "Вие пливам",
+      "OptionC": "Вие пливаат",
+      "OptionD": "Вие пливате",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти пливаш“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие пливаат",
+      "OptionB": "Тие пливаш",
+      "OptionC": "Тие пливам",
+      "OptionD": "Тие плива",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Таа плива“?",
+      "OptionA": "второ лице еднина",
+      "OptionB": "трето лице еднина",
+      "OptionC": "прво лице множина",
+      "OptionD": "прво лице еднина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Таа носи“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас носиме",
+      "OptionB": "Јас носи",
+      "OptionC": "Јас носам",
+      "OptionD": "Јас носиш",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ние носиме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти носиме",
+      "OptionB": "Ти носи",
+      "OptionC": "Ти носите",
+      "OptionD": "Ти носиш",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Тие носат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние носиме",
+      "OptionB": "Ние носите",
+      "OptionC": "Ние носам",
+      "OptionD": "Ние носат",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Јас носам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие носиш",
+      "OptionB": "Вие носите",
+      "OptionC": "Вие носам",
+      "OptionD": "Вие носат",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти носиш“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие носиш",
+      "OptionB": "Тие носам",
+      "OptionC": "Тие носат",
+      "OptionD": "Тие носи",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Ние носиме“?",
+      "OptionA": "второ лице еднина",
+      "OptionB": "трето лице еднина",
+      "OptionC": "прво лице еднина",
+      "OptionD": "прво лице множина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Таа пишува“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас пишувам",
+      "OptionB": "Јас пишуваме",
+      "OptionC": "Јас пишува",
+      "OptionD": "Јас пишуваш",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ние пишуваме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти пишуваме",
+      "OptionB": "Ти пишуваш",
+      "OptionC": "Ти пишува",
+      "OptionD": "Ти пишувате",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Тие пишуваат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние пишувате",
+      "OptionB": "Ние пишувам",
+      "OptionC": "Ние пишуваме",
+      "OptionD": "Ние пишуваат",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Јас пишувам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие пишуваш",
+      "OptionB": "Вие пишувам",
+      "OptionC": "Вие пишуваат",
+      "OptionD": "Вие пишувате",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти пишуваш“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие пишуваат",
+      "OptionB": "Тие пишуваш",
+      "OptionC": "Тие пишувам",
+      "OptionD": "Тие пишува",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Вие пишувате“?",
+      "OptionA": "второ лице еднина",
+      "OptionB": "второ лице множина",
+      "OptionC": "трето лице еднина",
+      "OptionD": "прво лице еднина",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Таа пее“ во прво лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Јас пееме",
+      "OptionB": "Јас пее",
+      "OptionC": "Јас пеам",
+      "OptionD": "Јас пееш",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ние пееме“ во второ лице еднина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ти пееме",
+      "OptionB": "Ти пее",
+      "OptionC": "Ти пеете",
+      "OptionD": "Ти пееш",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Тие пеат“ во прво лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Ние пееме",
+      "OptionB": "Ние пеете",
+      "OptionC": "Ние пеам",
+      "OptionD": "Ние пеат",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Јас пеам“ во второ лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Вие пееш",
+      "OptionB": "Вие пеете",
+      "OptionC": "Вие пеам",
+      "OptionD": "Вие пеат",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Промени го „Ти пееш“ во трето лице множина, сегашно време. Кој запис е точен?",
+      "OptionA": "Тие пееш",
+      "OptionB": "Тие пеам",
+      "OptionC": "Тие пеат",
+      "OptionD": "Тие пее",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Во кое лице и број е глаголот во „Тие пеат“?",
+      "OptionA": "второ лице еднина",
+      "OptionB": "трето лице еднина",
+      "OptionC": "прво лице еднина",
+      "OptionD": "трето лице множина",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 133
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас читав“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре ќе читам.",
+      "OptionB": "Јас вчера ќе читам.",
+      "OptionC": "Јас утре читав.",
+      "OptionD": "Јас утре читам.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „читам“?",
+      "OptionA": "читам",
+      "OptionB": "читав",
+      "OptionC": "ќе читам",
+      "OptionD": "ќе читав",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас пливав“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре пливам.",
+      "OptionB": "Јас вчера ќе пливам.",
+      "OptionC": "Јас утре ќе пливам.",
+      "OptionD": "Јас утре пливав.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „пливам“?",
+      "OptionA": "ќе пливав",
+      "OptionB": "пливам",
+      "OptionC": "ќе пливам",
+      "OptionD": "пливав",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас цртав“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре ќе цртам.",
+      "OptionB": "Јас утре цртав.",
+      "OptionC": "Јас утре цртам.",
+      "OptionD": "Јас вчера ќе цртам.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „цртам“?",
+      "OptionA": "ќе цртам",
+      "OptionB": "цртав",
+      "OptionC": "ќе цртав",
+      "OptionD": "цртам",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас пишував“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас вчера ќе пишувам.",
+      "OptionB": "Јас утре пишував.",
+      "OptionC": "Јас утре ќе пишувам.",
+      "OptionD": "Јас утре пишувам.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „пишувам“?",
+      "OptionA": "пишувам",
+      "OptionB": "ќе пишувам",
+      "OptionC": "ќе пишував",
+      "OptionD": "пишував",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас играв“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре ќе играм.",
+      "OptionB": "Јас утре играм.",
+      "OptionC": "Јас вчера ќе играм.",
+      "OptionD": "Јас утре играв.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „играм“?",
+      "OptionA": "ќе играв",
+      "OptionB": "играв",
+      "OptionC": "играм",
+      "OptionD": "ќе играм",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас патував“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре патував.",
+      "OptionB": "Јас утре патувам.",
+      "OptionC": "Јас утре ќе патувам.",
+      "OptionD": "Јас вчера ќе патувам.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „патувам“?",
+      "OptionA": "ќе патувам",
+      "OptionB": "ќе патував",
+      "OptionC": "патувам",
+      "OptionD": "патував",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас пеев“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре ќе пеам.",
+      "OptionB": "Јас вчера ќе пеам.",
+      "OptionC": "Јас утре пеев.",
+      "OptionD": "Јас утре пеам.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „пеам“?",
+      "OptionA": "пеам",
+      "OptionB": "пеев",
+      "OptionC": "ќе пеам",
+      "OptionD": "ќе пеев",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Вчера кажа „Јас работев“. Како ќе го искажеш истото дејство како план за утре?",
+      "OptionA": "Јас утре работам.",
+      "OptionB": "Јас вчера ќе работам.",
+      "OptionC": "Јас утре ќе работам.",
+      "OptionD": "Јас утре работев.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во дневник пишуваш за вчерашниот ден. Со што ќе дополниш „Јас вчера ___“ за глаголот „работам“?",
+      "OptionA": "ќе работев",
+      "OptionB": "работам",
+      "OptionC": "ќе работам",
+      "OptionD": "работев",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој збор го означува дејството во „Возачот вози автобус.“?",
+      "OptionA": "вози",
+      "OptionB": "Возачот",
+      "OptionC": "автобус",
+      "OptionD": "возач",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Кој збор го означува дејството во „Градинарката сади цвеќе.“?",
+      "OptionA": "цвеќе",
+      "OptionB": "сади",
+      "OptionC": "градина",
+      "OptionD": "Градинарката",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Кој збор го означува дејството во „Малата птица лета.“?",
+      "OptionA": "лет",
+      "OptionB": "Малата",
+      "OptionC": "лета",
+      "OptionD": "птица",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Кој збор го означува дејството во „Вредниот ученик учи.“?",
+      "OptionA": "Вредниот",
+      "OptionB": "ученик",
+      "OptionC": "училиште",
+      "OptionD": "учи",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 131
+      }
+    },
+    {
+      "Question": "Што треба да се поправи во „Ние чита книга“?",
+      "OptionA": "„чита“ да стане „читаме“.",
+      "OptionB": "„книга“ да стане „книги“, без друга промена.",
+      "OptionC": "Да се додаде само прашалник.",
+      "OptionD": "„Ние“ да стане „Јас“, без друга промена.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Која реченица правилно го поврзува вршителот со дејството?",
+      "OptionA": "Децата трчаш во дворот.",
+      "OptionB": "Децата трчаат во дворот.",
+      "OptionC": "Децата трча во дворот.",
+      "OptionD": "Децата трчам во дворот.",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Кој запис правилно го искажува идното дејство?",
+      "OptionA": "Утре ќецртам.",
+      "OptionB": "Утре ќе цртав.",
+      "OptionC": "Утре ќе цртам.",
+      "OptionD": "Вчера ќе цртам.",
+      "CorrectAnswer": "OptionC",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Во „Тие вчера играа, а утре ќе пливаат“, по кој ред се употребени времињата?",
+      "OptionA": "Идно, па сегашно.",
+      "OptionB": "Минато, па сегашно.",
+      "OptionC": "Сегашно, па минато.",
+      "OptionD": "Минато, па идно.",
+      "CorrectAnswer": "OptionD",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Сега ги набљудуваш птиците. Која реченица го опишува дејството што се врши сега?",
+      "OptionA": "Птиците летаат.",
+      "OptionB": "Птиците долетаа вчера.",
+      "OptionC": "Птиците летаа.",
+      "OptionD": "Птиците ќе летаат.",
+      "CorrectAnswer": "OptionA",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    },
+    {
+      "Question": "Која група содржи само глаголи?",
+      "OptionA": "шетач, игра, тетратка",
+      "OptionB": "шета, игра, пишува",
+      "OptionC": "шета, шарен, книга",
+      "OptionD": "дете, ученик, училиште",
+      "CorrectAnswer": "OptionB",
+      "source": {
+        "book": "makedonski_4.pdf",
+        "page": 134
+      }
+    }
+  ]
+}

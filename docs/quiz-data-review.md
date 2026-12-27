@@ -1,5 +1,33 @@
 # Quiz data review
 
+## Fourth-grade Македонски јазик — 2026-12-27
+
+Replaced the fourth-grade subject's nine active quiz banks with 443 questions based on the supplied `makedonski_4.pdf` (2022 edition): 99 definition/rule questions and 344 original application questions. The former banks had 659 questions; this revision removes story/poem recall, padded true/false items, and repetitive or ambiguous questions. All examples are self-contained and require no knowledge of a textbook poem, story, character, or plot.
+
+| Topic | Definitions/rules | Applications | Total |
+| --- | ---: | ---: | ---: |
+| Зборови со исто и спротивно значење | 4 | 28 | 32 |
+| Гласови, букви, збор, слогови | 10 | 36 | 46 |
+| Глаголи | 8 | 62 | 70 |
+| Реченици и структура | 14 | 38 | 52 |
+| Именки | 16 | 42 | 58 |
+| Придавки | 6 | 36 | 42 |
+| Лични заменки | 6 | 36 | 42 |
+| Комбинирани теми | 25 | 40 | 65 |
+| Интерпункциски знаци | 10 | 26 | 36 |
+
+The 37 source excerpts preserve the textbook's exact wording and capitalization, including its uppercase noun/verb definitions. Only PDF layout whitespace is normalized. The focused banks ask students to recognize an exact quotation and complete a missing passage from that quotation. The combined bank reviews 25 relevant definitions once each. Distractors change substantive parts of the definition; students never need to choose between equivalent paraphrases. Rules are included where the book supplies a rule rather than a formal definition. Definitions not present in this edition are not presented as textbook quotations.
+
+Application tasks include editing incorrect agreement, changing person/number/tense, matching pronouns to speakers and referents, selecting short pronoun forms in context, distinguishing word classes, finding subjects after the verb and compound subjects, choosing punctuation for a stated intention, and preserving or reversing meaning in a new sentence. Each question has four distinct choices and a textbook page reference. Correct answer positions are balanced within one question per bank. Quiz attempts retain the existing random ten-question selection.
+
+Fourth and fifth grade previously shared the same `4-*.json` files. The revised fourth-grade catalog uses `public/data/grade4/makedonski-*.json`; fifth grade continues to use its existing files. Category IDs and URLs are preserved.
+
+Editable sources are `scripts/grade4-makedonski/definitions.mjs` and `exercises.mjs`. Run `npm run generate:grade4-makedonski` to regenerate the nine banks and `docs/grade4-makedonski-source-map.json`. The source map identifies the printed page, question type, and source definition for each item. PDF page numbers are printed page + 1. Run `npm run check:grade4-makedonski` to check generated files against their sources and `npm run check:data` for the repository-wide structural audit.
+
+All 37 excerpts were additionally compared with text extracted directly from the supplied local PDF, removing only whitespace for the comparison. To repeat that comparison, append `-- --textbook-pages <extracted-pages.json>` to `npm run check:grade4-makedonski`; the JSON format is an array of `{ "page": <one-based PDF page>, "text": "<extracted page text>" }`. The supplied PDF and full extracted text are not bundled in the app.
+
+Validation passed: generated-data consistency, all 37 PDF quotations, repository-wide data validation, production build, and 14 existing configuration/SEO tests. A browser check opened all nine revised category routes in multiple-choice and paper mode at phone width, checked for loading errors and horizontal overflow, advanced paper questions, and completed a ten-question multiple-choice attempt with a 100% score.
+
 Reviewed on 2026-11-07. The quiz banks live in `public/data`; `src/data` contains catalog and game content rather than the four-option quiz records.
 
 The inventory and structural audit covered all 97 quiz files and 7,588 questions. Targeted editorial revisions changed 1,121 questions in 59 files: 3,212 incorrect options, 719 correct-answer texts, and 766 question prompts. These counts overlap. Many correct-answer text changes come from converting padded true/false items into direct questions.
