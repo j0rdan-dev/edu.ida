@@ -1,24 +1,12 @@
 {
-  "source": {
-    "book": "makedonski_4.pdf",
-    "edition": 2022,
-    "printedPages": [
-      112,
-      113
-    ]
-  },
   "Questions": [
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за заменките од учебникот (стр. 113)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за заменките од учебникот?",
       "OptionA": "Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат заменки.",
       "OptionB": "Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат придавки.",
       "OptionC": "Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат глаголи.",
       "OptionD": "Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат самогласки.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за себе: „___ ќе ја решам задачата.“",
@@ -26,23 +14,15 @@
       "OptionB": "Јас",
       "OptionC": "Тие",
       "OptionD": "Ти",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 113): „Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Зборовите што означуваат или посочуваат лица, други суштества, предмети, појави се нарекуваат ___.“",
       "OptionA": "самогласки",
       "OptionB": "придавки",
       "OptionC": "заменки",
       "OptionD": "глаголи",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Му се обраќаш на еден другар: „___ црташ прекрасно.“",
@@ -50,23 +30,15 @@
       "OptionB": "Вие",
       "OptionC": "Тие",
       "OptionD": "Ти",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за личните заменки од учебникот (стр. 113)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за личните заменки од учебникот?",
       "OptionA": "Заменките што обично означуваат или посочуваат лица се викаат лични заменки.",
       "OptionB": "Заменките што обично означуваат или посочуваат дејства се викаат лични заменки.",
       "OptionC": "Заменките што обично означуваат или посочуваат слогови се викаат лични заменки.",
       "OptionD": "Заменките што обично означуваат или посочуваат особини се викаат лични заменки.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за себе и за својата сестра: „___ патуваме утре.“",
@@ -74,23 +46,15 @@
       "OptionB": "Ние",
       "OptionC": "Тие",
       "OptionD": "Јас",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 113): „Заменките што обично означуваат или посочуваат ___ се викаат лични заменки.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Заменките што обично означуваат или посочуваат ___ се викаат лични заменки.“",
       "OptionA": "особини",
       "OptionB": "дејства",
       "OptionC": "лица",
       "OptionD": "слогови",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Им се обраќаш на неколку другари: „___ ја завршивте задачата.“",
@@ -98,23 +62,15 @@
       "OptionB": "Јас",
       "OptionC": "Ние",
       "OptionD": "Вие",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за формите на личните заменки од учебникот (стр. 113)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за формите на личните заменки од учебникот?",
       "OptionA": "Личните заменки во македонскиот јазик имаат кратки и долги форми за сите лица.",
       "OptionB": "Личните заменки во македонскиот јазик имаат само множински форми за сите лица.",
       "OptionC": "Личните заменки во македонскиот јазик имаат само кратки форми за сите лица.",
       "OptionD": "Личните заменки во македонскиот јазик имаат само долги форми за сите лица.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за неколку отсутни ученици: „___ ќе дојдат подоцна.“",
@@ -122,23 +78,15 @@
       "OptionB": "Тие",
       "OptionC": "Ти",
       "OptionD": "Таа",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 113): „Личните заменки во македонскиот јазик имаат ___ форми за сите лица.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Личните заменки во македонскиот јазик имаат ___ форми за сите лица.“",
       "OptionA": "само долги",
       "OptionB": "само множински",
       "OptionC": "кратки и долги",
       "OptionD": "само кратки",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за сестра ти: „___ чита книга.“",
@@ -146,11 +94,7 @@
       "OptionB": "Тој",
       "OptionC": "Тоа",
       "OptionD": "Таа",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за брат ти: „___ вози велосипед.“",
@@ -158,11 +102,7 @@
       "OptionB": "Таа",
       "OptionC": "Тоа",
       "OptionD": "Ние",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која лична заменка одговара на ситуацијата? Зборуваш за малото маче: „___ спие.“",
@@ -170,11 +110,7 @@
       "OptionB": "Тоа",
       "OptionC": "Вие",
       "OptionD": "Тие",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 112
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Марија чита.“.",
@@ -182,11 +118,7 @@
       "OptionB": "Тој чита.",
       "OptionC": "Таа чита.",
       "OptionD": "Тоа чита.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Петар плива.“.",
@@ -194,11 +126,7 @@
       "OptionB": "Тоа плива.",
       "OptionC": "Тие пливаат.",
       "OptionD": "Тој плива.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Детето црта.“.",
@@ -206,11 +134,7 @@
       "OptionB": "Тој црта.",
       "OptionC": "Тие цртаат.",
       "OptionD": "Таа црта.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Учениците пеат.“.",
@@ -218,11 +142,7 @@
       "OptionB": "Тие пеат.",
       "OptionC": "Ние пееме.",
       "OptionD": "Вие пеете.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Јас и Елена учиме.“.",
@@ -230,11 +150,7 @@
       "OptionB": "Вие учите.",
       "OptionC": "Ние учиме.",
       "OptionD": "Таа учи.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Ти и Марко играте.“.",
@@ -242,11 +158,7 @@
       "OptionB": "Тој игра.",
       "OptionC": "Ние играме.",
       "OptionD": "Вие играте.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Девојчињата танцуваат.“.",
@@ -254,11 +166,7 @@
       "OptionB": "Вие танцувате.",
       "OptionC": "Таа танцува.",
       "OptionD": "Ние танцуваме.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Замени го подметот со соодветна лична заменка, задржувајќи ги лицето, бројот и родот: „Бебето спие.“.",
@@ -266,11 +174,7 @@
       "OptionB": "Тоа спие.",
       "OptionC": "Таа спие.",
       "OptionD": "Тие спијат.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Наставникот ___ даде книга нам.“",
@@ -278,11 +182,7 @@
       "OptionB": "им",
       "OptionC": "ни",
       "OptionD": "ми",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Баба ___ подари топка мене.“",
@@ -290,11 +190,7 @@
       "OptionB": "ти",
       "OptionC": "ни",
       "OptionD": "ми",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Ќе ___ испратам покана вам.“",
@@ -302,11 +198,7 @@
       "OptionB": "ни",
       "OptionC": "ми",
       "OptionD": "им",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Ќе ___ помогнам ним.“",
@@ -314,11 +206,7 @@
       "OptionB": "им",
       "OptionC": "ви",
       "OptionD": "ми",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Ќе ___ ја дадам тетратката тебе.“",
@@ -326,11 +214,7 @@
       "OptionB": "ми",
       "OptionC": "ти",
       "OptionD": "ни",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „На Петар ___ дадов молив.“",
@@ -338,11 +222,7 @@
       "OptionB": "им",
       "OptionC": "ни",
       "OptionD": "му",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „На Елена ___ дадов молив.“",
@@ -350,11 +230,7 @@
       "OptionB": "им",
       "OptionC": "ни",
       "OptionD": "му",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Наставничката ___ повика мене.“",
@@ -362,11 +238,7 @@
       "OptionB": "ме",
       "OptionC": "те",
       "OptionD": "ве",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Наставничката ___ повика тебе.“",
@@ -374,11 +246,7 @@
       "OptionB": "ве",
       "OptionC": "те",
       "OptionD": "ги",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Наставничката ___ повика вас.“",
@@ -386,11 +254,7 @@
       "OptionB": "ги",
       "OptionC": "ме",
       "OptionD": "ве",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Наставничката ___ повика нив.“",
@@ -398,11 +262,7 @@
       "OptionB": "ве",
       "OptionC": "ме",
       "OptionD": "те",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Ја видов Мила и ___ поздравив.“",
@@ -410,11 +270,7 @@
       "OptionB": "ја",
       "OptionC": "ги",
       "OptionD": "му",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Избери ја соодветната кратка заменска форма: „Го видов Иван и ___ поздравив.“",
@@ -422,11 +278,7 @@
       "OptionB": "ѝ",
       "OptionC": "го",
       "OptionD": "ја",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која заменка го вклучува и оној што зборува во група лица?",
@@ -434,11 +286,7 @@
       "OptionB": "вие",
       "OptionC": "тие",
       "OptionD": "ние",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во „Вие читате“, кое лице и број ги означува заменката?",
@@ -446,11 +294,7 @@
       "OptionB": "Прво лице множина.",
       "OptionC": "Трето лице множина.",
       "OptionD": "Второ лице еднина.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во „Тие играат“, кое лице и број ги означува заменката?",
@@ -458,11 +302,7 @@
       "OptionB": "Трето лице множина.",
       "OptionC": "Трето лице еднина.",
       "OptionD": "Прво лице множина.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Која реченица содржи лична заменка наместо име на вршителот?",
@@ -470,11 +310,7 @@
       "OptionB": "Мила сади цвеќе.",
       "OptionC": "Таа сади цвеќе.",
       "OptionD": "Баба сади цвеќе.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој пар содржи долга и кратка форма за истото лице во „Нему му помогнав“?",
@@ -482,11 +318,7 @@
       "OptionB": "нам – му",
       "OptionC": "вас – му",
       "OptionD": "нему – му",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кој пар содржи долга и кратка форма за истото лице во „Нејзе ѝ помогнав“?",
@@ -494,11 +326,7 @@
       "OptionB": "нам – ѝ",
       "OptionC": "нив – ѝ",
       "OptionD": "него – ѝ",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор е лична заменка во „Ние носиме шарени ранци“?",
@@ -506,11 +334,7 @@
       "OptionB": "Ние",
       "OptionC": "носиме",
       "OptionD": "шарени",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 113
-      }
+      "CorrectAnswer": "OptionB"
     }
   ]
 }

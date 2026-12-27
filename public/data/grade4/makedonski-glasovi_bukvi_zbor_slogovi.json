@@ -1,24 +1,12 @@
 {
-  "source": {
-    "book": "makedonski_4.pdf",
-    "edition": 2022,
-    "printedPages": [
-      37,
-      39
-    ]
-  },
   "Questions": [
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за врската меѓу гласовите и буквите од учебникот (стр. 37)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за врската меѓу гласовите и буквите од учебникот?",
       "OptionA": "Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме со букви.",
       "OptionB": "Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме со слогови.",
       "OptionC": "Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме со реченици.",
       "OptionD": "Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме со зборови.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која поделба на зборот „жаба“ на слогови е правилна?",
@@ -26,23 +14,15 @@
       "OptionB": "жа-ба",
       "OptionC": "ж-а-б-а",
       "OptionD": "ж-аба",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 37): „Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Зборовите се состојат од гласови. Кога пишуваме, гласовите ги запишуваме ___.“",
       "OptionA": "со зборови",
       "OptionB": "со слогови",
       "OptionC": "со букви",
       "OptionD": "со реченици",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која поделба на зборот „молив“ на слогови е правилна?",
@@ -50,23 +30,15 @@
       "OptionB": "моли-в",
       "OptionC": "мол-ив",
       "OptionD": "мо-лив",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за самогласките од учебникот (стр. 37)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за самогласките од учебникот?",
       "OptionA": "Гласовите што се изговараат без пречки во усната празнина се викаат самогласки.",
       "OptionB": "Гласовите што се изговараат без воздух во усната празнина се викаат самогласки.",
       "OptionC": "Гласовите што се изговараат со затворена уста во усната празнина се викаат самогласки.",
       "OptionD": "Гласовите што се изговараат со пречки во усната празнина се викаат самогласки.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која поделба на зборот „јаболко“ на слогови е правилна?",
@@ -74,23 +46,15 @@
       "OptionB": "ја-бол-ко",
       "OptionC": "јабо-лко",
       "OptionD": "ј-аболко",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 37): „Гласовите што се изговараат ___ во усната празнина се викаат самогласки.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Гласовите што се изговараат ___ во усната празнина се викаат самогласки.“",
       "OptionA": "со пречки",
       "OptionB": "без воздух",
       "OptionC": "без пречки",
       "OptionD": "со затворена уста",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која поделба на зборот „лисица“ на слогови е правилна?",
@@ -98,23 +62,15 @@
       "OptionB": "лисиц-а",
       "OptionC": "лис-ица",
       "OptionD": "ли-си-ца",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за самогласките во македонскиот јазик од учебникот (стр. 37)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за самогласките во македонскиот јазик од учебникот?",
       "OptionA": "Во македонскиот јазик самогласки се: а, е, и, о, у.",
       "OptionB": "Во македонскиот јазик самогласки се: п, р, с, т, ќ.",
       "OptionC": "Во македонскиот јазик самогласки се: б, в, г, д, ѓ.",
       "OptionD": "Во македонскиот јазик самогласки се: ј, л, љ, м, н.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која поделба на зборот „банана“ на слогови е правилна?",
@@ -122,23 +78,15 @@
       "OptionB": "ба-на-на",
       "OptionC": "б-анана",
       "OptionD": "банан-а",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 37): „Во македонскиот јазик самогласки се: ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Во македонскиот јазик самогласки се: ___.“",
       "OptionA": "ј, л, љ, м, н",
       "OptionB": "п, р, с, т, ќ",
       "OptionC": "а, е, и, о, у",
       "OptionD": "б, в, г, д, ѓ",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која поделба на зборот „пижама“ на слогови е правилна?",
@@ -146,23 +94,15 @@
       "OptionB": "пиж-ама",
       "OptionC": "п-ижама",
       "OptionD": "пи-жа-ма",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за слогот од учебникот (стр. 39)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за слогот од учебникот?",
       "OptionA": "Слог е дел од зборот, односно еден или повеќе гласови што се изговараат со едно издишување на воздухот и секогаш во себе содржи самогласка.",
       "OptionB": "Слог е дел од зборот, односно еден или повеќе гласови што се изговараат со повеќе одделни издишувања и секогаш во себе содржи самогласка.",
       "OptionC": "Слог е дел од зборот, односно еден или повеќе гласови што се изговараат со запишување на буквите и секогаш во себе содржи самогласка.",
       "OptionD": "Слог е дел од зборот, односно еден или повеќе гласови што се изговараат со читање на цела реченица и секогаш во себе содржи самогласка.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Која поделба на зборот „колиба“ на слогови е правилна?",
@@ -170,23 +110,15 @@
       "OptionB": "ко-ли-ба",
       "OptionC": "колиб-а",
       "OptionD": "кол-иба",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 39): „Слог е дел од зборот, односно еден или повеќе гласови што се изговараат ___ и секогаш во себе содржи самогласка.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Слог е дел од зборот, односно еден или повеќе гласови што се изговараат ___ и секогаш во себе содржи самогласка.“",
       "OptionA": "со читање на цела реченица",
       "OptionB": "со повеќе одделни издишувања",
       "OptionC": "со едно издишување на воздухот",
       "OptionD": "со запишување на буквите",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која поделба на зборот „работа“ на слогови е правилна?",
@@ -194,23 +126,15 @@
       "OptionB": "р-абота",
       "OptionC": "работ-а",
       "OptionD": "ра-бо-та",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за гласот од учебникот (стр. 39)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за гласот од учебникот?",
       "OptionA": "Глас е најмалиот дел од реченицата што може да се изговори.",
       "OptionB": "Глас е најмалиот дел од реченицата што може да се подели на зборови.",
       "OptionC": "Глас е најмалиот дел од реченицата што може да содржи повеќе реченици.",
       "OptionD": "Глас е најмалиот дел од реченицата што може само да се напише.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Ученик ги брои слоговите во „град“. Колку ќе изброи?",
@@ -218,23 +142,15 @@
       "OptionB": "1",
       "OptionC": "2",
       "OptionD": "3",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 39): „Глас е најмалиот дел од реченицата што може ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Глас е најмалиот дел од реченицата што може ___.“",
       "OptionA": "само да се напише",
       "OptionB": "да се подели на зборови",
       "OptionC": "да се изговори",
       "OptionD": "да содржи повеќе реченици",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „град“?",
@@ -242,11 +158,7 @@
       "OptionB": "6",
       "OptionC": "3",
       "OptionD": "4",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Ученик ги брои слоговите во „леб“. Колку ќе изброи?",
@@ -254,11 +166,7 @@
       "OptionB": "4",
       "OptionC": "2",
       "OptionD": "3",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „леб“?",
@@ -266,11 +174,7 @@
       "OptionB": "3",
       "OptionC": "4",
       "OptionD": "5",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Ученик ги брои слоговите во „ракета“. Колку ќе изброи?",
@@ -278,11 +182,7 @@
       "OptionB": "4",
       "OptionC": "3",
       "OptionD": "1",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „ракета“?",
@@ -290,11 +190,7 @@
       "OptionB": "5",
       "OptionC": "7",
       "OptionD": "6",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Ученик ги брои слоговите во „телефон“. Колку ќе изброи?",
@@ -302,11 +198,7 @@
       "OptionB": "1",
       "OptionC": "2",
       "OptionD": "4",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „телефон“?",
@@ -314,11 +206,7 @@
       "OptionB": "7",
       "OptionC": "9",
       "OptionD": "6",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Ученик ги брои слоговите во „училница“. Колку ќе изброи?",
@@ -326,11 +214,7 @@
       "OptionB": "1",
       "OptionC": "4",
       "OptionD": "2",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „училница“?",
@@ -338,11 +222,7 @@
       "OptionB": "9",
       "OptionC": "10",
       "OptionD": "8",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Ученик ги брои слоговите во „чоколадо“. Колку ќе изброи?",
@@ -350,11 +230,7 @@
       "OptionB": "2",
       "OptionC": "3",
       "OptionD": "1",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „чоколадо“?",
@@ -362,11 +238,7 @@
       "OptionB": "8",
       "OptionC": "7",
       "OptionD": "9",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Ученик ги брои слоговите во „библиотека“. Колку ќе изброи?",
@@ -374,11 +246,7 @@
       "OptionB": "2",
       "OptionC": "5",
       "OptionD": "3",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „библиотека“?",
@@ -386,11 +254,7 @@
       "OptionB": "12",
       "OptionC": "9",
       "OptionD": "10",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Ученик ги брои слоговите во „ливада“. Колку ќе изброи?",
@@ -398,11 +262,7 @@
       "OptionB": "4",
       "OptionC": "1",
       "OptionD": "2",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 38
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Колку букви ќе запишеш кога ќе го напишеш зборот „ливада“?",
@@ -410,11 +270,7 @@
       "OptionB": "6",
       "OptionC": "7",
       "OptionD": "8",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 37
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Ученичка ги подвлекува само самогласките во „лимон“. Кои букви ќе ги подвлече?",
@@ -422,11 +278,7 @@
       "OptionB": "о, н",
       "OptionC": "и, о",
       "OptionD": "л, м, н",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Во која група има само самогласки?",
@@ -434,11 +286,7 @@
       "OptionB": "б, е, о",
       "OptionC": "ј, л, м",
       "OptionD": "а, и, у",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во која група има само согласки?",
@@ -446,11 +294,7 @@
       "OptionB": "а, е, и",
       "OptionC": "о, у, м",
       "OptionD": "л, а, т",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Ученик вели дека „љубов“ има шест букви затоа што „љ“ го брои како две. Кое објаснување е точно?",
@@ -458,11 +302,7 @@
       "OptionB": "„љ“ е една буква; зборот има пет букви.",
       "OptionC": "Само самогласките се бројат како букви.",
       "OptionD": "„љ“ е две букви; зборот има шест букви.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Во зборот „куќа“, кои гласови се самогласки?",
@@ -470,11 +310,7 @@
       "OptionB": "к, ќ",
       "OptionC": "у, а",
       "OptionD": "к, у",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор треба да се стави во колоната „двосложни зборови“?",
@@ -482,11 +318,7 @@
       "OptionB": "ракета",
       "OptionC": "чоколадо",
       "OptionD": "река",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кој збор треба да се стави во колоната „трисложни зборови“?",
@@ -494,11 +326,7 @@
       "OptionB": "вода",
       "OptionC": "училница",
       "OptionD": "дом",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Зборот „мапа“ е поделен како „м-а-п-а“. Што е прикажано?",
@@ -506,11 +334,7 @@
       "OptionB": "Поделба на гласови.",
       "OptionC": "Поделба на слогови.",
       "OptionD": "Поделба на реченици.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Зборот „мапа“ е поделен како „ма-па“. Што е прикажано?",
@@ -518,11 +342,7 @@
       "OptionB": "Поделба на реченици.",
       "OptionC": "Поделба на слогови.",
       "OptionD": "Поделба на именки.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор има повеќе слогови од „маса“?",
@@ -530,11 +350,7 @@
       "OptionB": "ден",
       "OptionC": "дом",
       "OptionD": "ракета",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кои два збора имаат еднаков број слогови?",
@@ -542,11 +358,7 @@
       "OptionB": "река и училница",
       "OptionC": "мост и ливада",
       "OptionD": "дом и ракета",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Ученик изговара „о“ без пречка во устата. Во која група припаѓа гласот?",
@@ -554,11 +366,7 @@
       "OptionB": "Самогласки.",
       "OptionC": "Реченици.",
       "OptionD": "Интерпункциски знаци.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 39
-      }
+      "CorrectAnswer": "OptionB"
     }
   ]
 }

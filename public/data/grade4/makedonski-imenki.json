@@ -1,24 +1,12 @@
 {
-  "source": {
-    "book": "makedonski_4.pdf",
-    "edition": 2022,
-    "printedPages": [
-      73,
-      75
-    ]
-  },
   "Questions": [
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за именките од учебникот (стр. 73)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за именките од учебникот?",
       "OptionA": "Именките се зборови со кои се ИМЕНУВААТ лица, суштества, предмети, појави и поими.",
       "OptionB": "Именките се зборови со кои се ОПИШУВААТ лица, суштества, предмети, појави и поими.",
       "OptionC": "Именките се зборови со кои се ПРАШАТ лица, суштества, предмети, појави и поими.",
       "OptionD": "Именките се зборови со кои се ПОВРЗУВААТ лица, суштества, предмети, појави и поими.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор е именка во „Малиот зајак скока.“?",
@@ -26,23 +14,15 @@
       "OptionB": "зајак",
       "OptionC": "мал",
       "OptionD": "Малиот",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 73): „Именките се зборови со кои ___ лица, суштества, предмети, појави и поими.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Именките се зборови со кои ___ лица, суштества, предмети, појави и поими.“",
       "OptionA": "се ПОВРЗУВААТ",
       "OptionB": "се ОПИШУВААТ",
       "OptionC": "се ИМЕНУВААТ",
       "OptionD": "се ПРАШАТ",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор е именка во „Шарената топка отскокнува.“?",
@@ -50,23 +30,15 @@
       "OptionB": "отскокнува",
       "OptionC": "шарена",
       "OptionD": "топка",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за општите именки од учебникот (стр. 74)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за општите именки од учебникот?",
       "OptionA": "општи – именки што означуваат имиња на предмети или суштества кои имаат заеднички, општи карактеристики;",
       "OptionB": "општи – именки што означуваат имиња на предмети или суштества кои имаат секогаш спротивни карактеристики;",
       "OptionC": "општи – именки што означуваат имиња на предмети или суштества кои имаат само лични карактеристики;",
       "OptionD": "општи – именки што означуваат имиња на предмети или суштества кои имаат само единечни карактеристики;",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор е именка во „Високото дрво расте.“?",
@@ -74,23 +46,15 @@
       "OptionB": "дрво",
       "OptionC": "Високото",
       "OptionD": "расте",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 74): „општи – именки што означуваат имиња на предмети или суштества кои имаат ___ карактеристики;“",
+      "Question": "Дополни го извадокот точно како во учебникот: „општи – именки што означуваат имиња на предмети или суштества кои имаат ___ карактеристики;“",
       "OptionA": "само единечни",
       "OptionB": "секогаш спротивни",
       "OptionC": "заеднички, општи",
       "OptionD": "само лични",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор е именка во „Големата река тече.“?",
@@ -98,23 +62,15 @@
       "OptionB": "голема",
       "OptionC": "Големата",
       "OptionD": "река",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за сопствените именки од учебникот (стр. 74)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за сопствените именки од учебникот?",
       "OptionA": "сопствени – именки што означуваат единечни предмети и суштества:",
       "OptionB": "сопствени – именки што означуваат само множински предмети и суштества:",
       "OptionC": "сопствени – именки што означуваат сите слични предмети и суштества:",
       "OptionD": "сопствени – именки што означуваат само замислени предмети и суштества:",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор е именка во „Мирното бебе спие.“?",
@@ -122,23 +78,15 @@
       "OptionB": "бебе",
       "OptionC": "спие",
       "OptionD": "мирно",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 74): „сопствени – именки што означуваат ___ предмети и суштества:“",
+      "Question": "Дополни го извадокот точно како во учебникот: „сопствени – именки што означуваат ___ предмети и суштества:“",
       "OptionA": "само замислени",
       "OptionB": "само множински",
       "OptionC": "единечни",
       "OptionD": "сите слични",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор е именка во „Силниот ветер дува.“?",
@@ -146,23 +94,15 @@
       "OptionB": "Силниот",
       "OptionC": "дува",
       "OptionD": "ветер",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 73
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за пишувањето на сопствените именки од учебникот (стр. 74)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за пишувањето на сопствените именки од учебникот?",
       "OptionA": "Сопствените именки се пишуваат со голема буква.",
       "OptionB": "Сопствените именки се пишуваат со мала буква.",
       "OptionC": "Сопствените именки се пишуваат со последна буква.",
       "OptionD": "Сопствените именки се пишуваат со изоставена буква.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „стол“?",
@@ -170,23 +110,15 @@
       "OptionB": "машки род, еднина",
       "OptionC": "машки род, множина",
       "OptionD": "женски род, еднина",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 74): „Сопствените именки се пишуваат со ___ буква.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Сопствените именки се пишуваат со ___ буква.“",
       "OptionA": "изоставена",
       "OptionB": "мала",
       "OptionC": "голема",
       "OptionD": "последна",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „стол“?",
@@ -194,23 +126,15 @@
       "OptionB": "столот",
       "OptionC": "столчиња",
       "OptionD": "столови",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за конкретните именки од учебникот (стр. 74)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за конкретните именки од учебникот?",
       "OptionA": "конкретни именки – именуваат предмети и суштества што можат да се допрат и кои се материјални:",
       "OptionB": "конкретни именки – именуваат предмети и суштества што означуваат само чувства и кои се материјални:",
       "OptionC": "конкретни именки – именуваат предмети и суштества што се само замислени и кои се материјални:",
       "OptionD": "конкретни именки – именуваат предмети и суштества што не можат да се допрат и кои се материјални:",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „молив“?",
@@ -218,23 +142,15 @@
       "OptionB": "машки род, еднина",
       "OptionC": "женски род, еднина",
       "OptionD": "среден род, еднина",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 74): „конкретни именки – именуваат предмети и суштества што ___ и кои се материјални:“",
+      "Question": "Дополни го извадокот точно како во учебникот: „конкретни именки – именуваат предмети и суштества што ___ и кои се материјални:“",
       "OptionA": "не можат да се допрат",
       "OptionB": "означуваат само чувства",
       "OptionC": "можат да се допрат",
       "OptionD": "се само замислени",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „молив“?",
@@ -242,23 +158,15 @@
       "OptionB": "моливчиња",
       "OptionC": "молив",
       "OptionD": "моливи",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за апстрактните именки од учебникот (стр. 74)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за апстрактните именки од учебникот?",
       "OptionA": "апстрактни именки – именуваат нешта што не можат да се допрат ниту да се видат:",
       "OptionB": "апстрактни именки – именуваат нешта што секогаш означуваат животни:",
       "OptionC": "апстрактни именки – именуваат нешта што секогаш можат да се допрат:",
       "OptionD": "апстрактни именки – именуваат нешта што имаат само сопствено име:",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „ранец“?",
@@ -266,23 +174,15 @@
       "OptionB": "машки род, еднина",
       "OptionC": "среден род, еднина",
       "OptionD": "машки род, множина",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 74): „апстрактни именки – именуваат нешта што ___:“",
+      "Question": "Дополни го извадокот точно како во учебникот: „апстрактни именки – именуваат нешта што ___:“",
       "OptionA": "имаат само сопствено име",
       "OptionB": "секогаш означуваат животни",
       "OptionC": "не можат да се допрат ниту да се видат",
       "OptionD": "секогаш можат да се допрат",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „ранец“?",
@@ -290,23 +190,15 @@
       "OptionB": "ранец",
       "OptionC": "ранецот",
       "OptionD": "ранци",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за родот кај именките од учебникот (стр. 75)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за родот кај именките од учебникот?",
       "OptionA": "Именките во македонскиот јазик имаат три рода: машки, женски и среден.",
       "OptionB": "Именките во македонскиот јазик имаат три рода: прв, втор и трет.",
       "OptionC": "Именките во македонскиот јазик имаат три рода: еднина, двоина и множина.",
       "OptionD": "Именките во македонскиот јазик имаат три рода: сегашен, минат и иден.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „книга“?",
@@ -314,23 +206,15 @@
       "OptionB": "женски род, еднина",
       "OptionC": "женски род, множина",
       "OptionD": "машки род, еднина",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 75): „Именките во македонскиот јазик имаат три рода: ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Именките во македонскиот јазик имаат три рода: ___.“",
       "OptionA": "сегашен, минат и иден",
       "OptionB": "прв, втор и трет",
       "OptionC": "машки, женски и среден",
       "OptionD": "еднина, двоина и множина",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „книга“?",
@@ -338,23 +222,15 @@
       "OptionB": "книгата",
       "OptionC": "тетратки",
       "OptionD": "книги",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за бројот кај именките од учебникот (стр. 75)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за бројот кај именките од учебникот?",
       "OptionA": "Именките во македонскиот јазик имаат два броја: еднина и множина.",
       "OptionB": "Именките во македонскиот јазик имаат два броја: прво и второ лице.",
       "OptionC": "Именките во македонскиот јазик имаат два броја: сегашно и минато време.",
       "OptionD": "Именките во македонскиот јазик имаат два броја: машки и женски.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „клупа“?",
@@ -362,23 +238,15 @@
       "OptionB": "женски род, еднина",
       "OptionC": "машки род, еднина",
       "OptionD": "среден род, еднина",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 75): „Именките во македонскиот јазик имаат два броја: ___.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Именките во македонскиот јазик имаат два броја: ___.“",
       "OptionA": "машки и женски",
       "OptionB": "прво и второ лице",
       "OptionC": "еднина и множина",
       "OptionD": "сегашно и минато време",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „клупа“?",
@@ -386,11 +254,7 @@
       "OptionB": "маси",
       "OptionC": "клупа",
       "OptionD": "клупи",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „чаша“?",
@@ -398,11 +262,7 @@
       "OptionB": "женски род, множина",
       "OptionC": "машки род, еднина",
       "OptionD": "среден род, еднина",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „чаша“?",
@@ -410,11 +270,7 @@
       "OptionB": "чаши",
       "OptionC": "чашата",
       "OptionD": "шишиња",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „писмо“?",
@@ -422,11 +278,7 @@
       "OptionB": "среден род, множина",
       "OptionC": "среден род, еднина",
       "OptionD": "машки род, еднина",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „писмо“?",
@@ -434,11 +286,7 @@
       "OptionB": "писмо",
       "OptionC": "писмото",
       "OptionD": "писма",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „езеро“?",
@@ -446,11 +294,7 @@
       "OptionB": "машки род, еднина",
       "OptionC": "женски род, еднина",
       "OptionD": "среден род, множина",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „езеро“?",
@@ -458,11 +302,7 @@
       "OptionB": "езера",
       "OptionC": "реки",
       "OptionD": "езеро",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Во табела со род и број, каде ќе ја запишеш именката „село“?",
@@ -470,11 +310,7 @@
       "OptionB": "машки род, еднина",
       "OptionC": "среден род, еднина",
       "OptionD": "женски род, еднина",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кога зборуваш за повеќе, која е множината од именката „село“?",
@@ -482,11 +318,7 @@
       "OptionB": "селото",
       "OptionC": "градови",
       "OptionD": "села",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 75
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Како ќе го определиш зборот „Охрид“?",
@@ -494,11 +326,7 @@
       "OptionB": "Придавка.",
       "OptionC": "Глагол.",
       "OptionD": "Општа именка.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Како ќе го определиш зборот „Битола“?",
@@ -506,11 +334,7 @@
       "OptionB": "Сопствена именка.",
       "OptionC": "Општа именка.",
       "OptionD": "Придавка.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Како ќе го определиш зборот „Вардар“?",
@@ -518,11 +342,7 @@
       "OptionB": "Придавка.",
       "OptionC": "Сопствена именка.",
       "OptionD": "Глагол.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Како ќе го определиш зборот „планина“?",
@@ -530,11 +350,7 @@
       "OptionB": "Глагол.",
       "OptionC": "Сопствена именка.",
       "OptionD": "Општа именка.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Како ќе го определиш зборот „ученик“?",
@@ -542,11 +358,7 @@
       "OptionB": "Глагол.",
       "OptionC": "Сопствена именка.",
       "OptionD": "Придавка.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Како ќе го определиш зборот „град“?",
@@ -554,11 +366,7 @@
       "OptionB": "Општа именка.",
       "OptionC": "Придавка.",
       "OptionD": "Глагол.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „радост“?",
@@ -566,11 +374,7 @@
       "OptionB": "Глагол: означува дејство.",
       "OptionC": "Апстрактна именка: именува чувство.",
       "OptionD": "Конкретна именка: именува предмет.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „тага“?",
@@ -578,11 +382,7 @@
       "OptionB": "Конкретна именка: именува предмет.",
       "OptionC": "Сопствена именка: именува лице.",
       "OptionD": "Апстрактна именка: именува чувство.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „љубов“?",
@@ -590,11 +390,7 @@
       "OptionB": "Конкретна именка: именува животно.",
       "OptionC": "Сопствена именка: именува река.",
       "OptionD": "Глагол: означува дејство.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „топка“?",
@@ -602,11 +398,7 @@
       "OptionB": "Конкретна именка: именува предмет што може да се допре.",
       "OptionC": "Придавка: опишува предмет.",
       "OptionD": "Апстрактна именка: именува чувство.",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „лажица“?",
@@ -614,11 +406,7 @@
       "OptionB": "Апстрактна именка: именува чувство.",
       "OptionC": "Конкретна именка: именува предмет што може да се допре.",
       "OptionD": "Сопствена именка: именува град.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кое објаснување правилно ја класифицира именката „мачка“?",
@@ -626,11 +414,7 @@
       "OptionB": "Сопствена именка: именува река.",
       "OptionC": "Придавка: опишува суштество.",
       "OptionD": "Конкретна именка: именува суштество што може да се допре.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кој запис ги почитува правилата за пишување сопствени именки со голема почетна буква?",
@@ -638,11 +422,7 @@
       "OptionB": "Ивана живее во охрид.",
       "OptionC": "ивана живее во Охрид.",
       "OptionD": "ивана живее во охрид.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во „Сара ја посети Битола“, кои две именки се сопствени?",
@@ -650,11 +430,7 @@
       "OptionB": "Сара и Битола",
       "OptionC": "Сара и посети",
       "OptionD": "ја и Битола",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кој пар содржи општа и сопствена именка, по тој ред?",
@@ -662,11 +438,7 @@
       "OptionB": "Охрид – Битола",
       "OptionC": "река – Вардар",
       "OptionD": "река – езеро",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која група треба да стои во колоната „апстрактни именки“?",
@@ -674,11 +446,7 @@
       "OptionB": "мачка, коњ, зајак",
       "OptionC": "стол, молив, чаша",
       "OptionD": "радост, тага, љубов",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во „На масата има книги и писма“, кои именки се во множина?",
@@ -686,11 +454,7 @@
       "OptionB": "На и има",
       "OptionC": "масата и книги",
       "OptionD": "масата и писма",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор НЕ припаѓа во групата именки „молив, книга, црта, училиште“?",
@@ -698,11 +462,7 @@
       "OptionB": "црта",
       "OptionC": "книга",
       "OptionD": "училиште",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 74
-      }
+      "CorrectAnswer": "OptionB"
     }
   ]
 }

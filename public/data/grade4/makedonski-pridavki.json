@@ -1,24 +1,12 @@
 {
-  "source": {
-    "book": "makedonski_4.pdf",
-    "edition": 2022,
-    "printedPages": [
-      87,
-      90
-    ]
-  },
   "Questions": [
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за придавките од учебникот (стр. 87)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за придавките од учебникот?",
       "OptionA": "Придавки се зборови со кои опишуваме, односно именуваме некоја особина, својство или карактеристика на предметите и појавите.",
       "OptionB": "Придавки се зборови со кои опишуваме, односно именуваме некоја дејство, работа или случување на предметите и појавите.",
       "OptionC": "Придавки се зборови со кои опишуваме, односно именуваме некоја само име и презиме на предметите и појавите.",
       "OptionD": "Придавки се зборови со кои опишуваме, односно именуваме некоја само лице и време на предметите и појавите.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ јаболко“.",
@@ -26,23 +14,15 @@
       "OptionB": "црвено",
       "OptionC": "црвени",
       "OptionD": "црвен",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 87): „Придавки се зборови со кои опишуваме, односно именуваме некоја ___ на предметите и појавите.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Придавки се зборови со кои опишуваме, односно именуваме некоја ___ на предметите и појавите.“",
       "OptionA": "само лице и време",
       "OptionB": "дејство, работа или случување",
       "OptionC": "особина, својство или карактеристика",
       "OptionD": "само име и презиме",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ река“.",
@@ -50,23 +30,15 @@
       "OptionB": "длабоко",
       "OptionC": "длабоки",
       "OptionD": "длабока",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за описните придавки од учебникот (стр. 88)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за описните придавки од учебникот?",
       "OptionA": "Со описните придавки се означува некоја карактеристика на предметот или суштеството;",
       "OptionB": "Со описните придавки се означува само дејството на предметот или суштеството;",
       "OptionC": "Со описните придавки се означува само бројот на предметот или суштеството;",
       "OptionD": "Со описните придавки се означува само името на предметот или суштеството;",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 88
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ молив“.",
@@ -74,23 +46,15 @@
       "OptionB": "син",
       "OptionC": "сина",
       "OptionD": "сино",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 88): „Со описните придавки се означува ___ на предметот или суштеството;“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Со описните придавки се означува ___ на предметот или суштеството;“",
       "OptionA": "само името",
       "OptionB": "само дејството",
       "OptionC": "некоја карактеристика",
       "OptionD": "само бројот",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 88
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ езеро“.",
@@ -98,23 +62,15 @@
       "OptionB": "мирни",
       "OptionC": "мирен",
       "OptionD": "мирно",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
-      "Question": "Кој одговор го пренесува дословно објаснувањето за согласувањето на придавките со именките од учебникот (стр. 90)?",
+      "Question": "Кој одговор го пренесува дословно објаснувањето за согласувањето на придавките со именките од учебникот?",
       "OptionA": "Придавките имаат род и број. Тие го имаат истиот род и број со именката до која стојат и на која се однесуваат.",
       "OptionB": "Придавките имаат род и број. Тие го имаат истиот број слогови со именката до која стојат и на која се однесуваат.",
       "OptionC": "Придавките имаат род и број. Тие го имаат различен род и број со именката до која стојат и на која се однесуваат.",
       "OptionD": "Придавките имаат род и број. Тие го имаат истото лице и време со именката до која стојат и на која се однесуваат.",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ книга“.",
@@ -122,23 +78,15 @@
       "OptionB": "интересна",
       "OptionC": "интересно",
       "OptionD": "интересни",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
-      "Question": "Дополни го извадокот точно како во учебникот (стр. 90): „Придавките имаат род и број. Тие го имаат ___ со именката до која стојат и на која се однесуваат.“",
+      "Question": "Дополни го извадокот точно како во учебникот: „Придавките имаат род и број. Тие го имаат ___ со именката до која стојат и на која се однесуваат.“",
       "OptionA": "истото лице и време",
       "OptionB": "истиот број слогови",
       "OptionC": "истиот род и број",
       "OptionD": "различен род и број",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ ученик“.",
@@ -146,11 +94,7 @@
       "OptionB": "вредна",
       "OptionC": "вредно",
       "OptionD": "вреден",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ писма“.",
@@ -158,11 +102,7 @@
       "OptionB": "краток",
       "OptionC": "кратка",
       "OptionD": "кратко",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ деца“.",
@@ -170,11 +110,7 @@
       "OptionB": "весели",
       "OptionC": "весело",
       "OptionD": "весел",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ куќи“.",
@@ -182,11 +118,7 @@
       "OptionB": "висок",
       "OptionC": "високи",
       "OptionD": "висока",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ дрвја“.",
@@ -194,11 +126,7 @@
       "OptionB": "зелена",
       "OptionC": "зелено",
       "OptionD": "зелени",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ топка“.",
@@ -206,11 +134,7 @@
       "OptionB": "шарено",
       "OptionC": "шарени",
       "OptionD": "шарен",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Избери ја придавката што се согласува со именката: „___ стол“.",
@@ -218,11 +142,7 @@
       "OptionB": "низок",
       "OptionC": "ниска",
       "OptionD": "ниско",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Како ќе го промениш изразот „нов ранец“ ако зборуваш за повеќе?",
@@ -230,11 +150,7 @@
       "OptionB": "нова ранци",
       "OptionC": "нови ранци",
       "OptionD": "ново ранци",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Како ќе го промениш изразот „убава градина“ ако зборуваш за повеќе?",
@@ -242,11 +158,7 @@
       "OptionB": "убаво градини",
       "OptionC": "убава градини",
       "OptionD": "убави градини",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Како ќе го промениш изразот „мало село“ ако зборуваш за повеќе?",
@@ -254,11 +166,7 @@
       "OptionB": "мала села",
       "OptionC": "мало села",
       "OptionD": "мал села",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Како ќе го промениш изразот „жолта чаша“ ако зборуваш за повеќе?",
@@ -266,11 +174,7 @@
       "OptionB": "жолти чаши",
       "OptionC": "жолт чаши",
       "OptionD": "жолто чаши",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Како ќе го промениш изразот „голем прозорец“ ако зборуваш за повеќе?",
@@ -278,11 +182,7 @@
       "OptionB": "големо прозорци",
       "OptionC": "големи прозорци",
       "OptionD": "голем прозорци",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Како ќе го промениш изразот „бело маче“ ако зборуваш за повеќе?",
@@ -290,11 +190,7 @@
       "OptionB": "бело мачиња",
       "OptionC": "бел мачиња",
       "OptionD": "бели мачиња",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Како ќе го промениш изразот „топло јадење“ ако зборуваш за повеќе?",
@@ -302,11 +198,7 @@
       "OptionB": "топло јадења",
       "OptionC": "топол јадења",
       "OptionD": "топла јадења",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Како ќе го промениш изразот „долга патека“ ако зборуваш за повеќе?",
@@ -314,11 +206,7 @@
       "OptionB": "долги патеки",
       "OptionC": "долго патеки",
       "OptionD": "долга патеки",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кој збор е придавка во „Малото куче трча.“?",
@@ -326,11 +214,7 @@
       "OptionB": "куче",
       "OptionC": "Малото",
       "OptionD": "трча",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор е придавка во „Шарената пеперутка лета.“?",
@@ -338,11 +222,7 @@
       "OptionB": "лета",
       "OptionC": "пеперутка лета",
       "OptionD": "Шарената",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кој збор е придавка во „Топлиот ветер дува.“?",
@@ -350,11 +230,7 @@
       "OptionB": "дува",
       "OptionC": "ветер дува",
       "OptionD": "ветер",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Кој збор е придавка во „Црвените лисја паѓаат.“?",
@@ -362,11 +238,7 @@
       "OptionB": "Црвените",
       "OptionC": "лисја",
       "OptionD": "паѓаат",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кој збор е придавка во „Вредната ученичка чита.“?",
@@ -374,11 +246,7 @@
       "OptionB": "чита",
       "OptionC": "Вредната",
       "OptionD": "ученичка чита",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Кој збор е придавка во „Старото дрво расте.“?",
@@ -386,11 +254,7 @@
       "OptionB": "дрво расте",
       "OptionC": "дрво",
       "OptionD": "Старото",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 87
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Кој израз содржи две придавки и една именка?",
@@ -398,11 +262,7 @@
       "OptionB": "чашата е жолта",
       "OptionC": "мала чаша стои",
       "OptionD": "жолта чаша и молив",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во „Новата сина јакна виси“, кои зборови се придавки?",
@@ -410,11 +270,7 @@
       "OptionB": "Новата и сина",
       "OptionC": "јакна и виси",
       "OptionD": "Новата и виси",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Во „Високиот ученик носи тежок ранец“, на која именка се однесува „тежок“?",
@@ -422,11 +278,7 @@
       "OptionB": "Високиот",
       "OptionC": "ранец",
       "OptionD": "ученик",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Во „Малото девојче носи црвена капа“, на која именка се однесува „Малото“?",
@@ -434,11 +286,7 @@
       "OptionB": "капа",
       "OptionC": "носи",
       "OptionD": "девојче",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Поправи го само согласувањето во „убаво градина“.",
@@ -446,11 +294,7 @@
       "OptionB": "убав градина",
       "OptionC": "убави градина",
       "OptionD": "убаво градини",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Поправи го само согласувањето во „зелена дрво“.",
@@ -458,11 +302,7 @@
       "OptionB": "зелено дрво",
       "OptionC": "зелена дрвја",
       "OptionD": "зелен дрво",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     },
     {
       "Question": "Кое објаснување е точно за „сини моливи“?",
@@ -470,11 +310,7 @@
       "OptionB": "Именката е во еднина, а придавката во множина.",
       "OptionC": "Именката и придавката се во множина.",
       "OptionD": "Именката е во множина, а придавката во еднина.",
-      "CorrectAnswer": "OptionC",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionC"
     },
     {
       "Question": "Која реченица правилно го опишува јаболкото?",
@@ -482,11 +318,7 @@
       "OptionB": "Јаболкото е сочен.",
       "OptionC": "Јаболкото е сочни.",
       "OptionD": "Јаболкото е сочно.",
-      "CorrectAnswer": "OptionD",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionD"
     },
     {
       "Question": "Во кој израз придавката е во женски род, еднина?",
@@ -494,11 +326,7 @@
       "OptionB": "топло млеко",
       "OptionC": "топли кифли",
       "OptionD": "топол чај",
-      "CorrectAnswer": "OptionA",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionA"
     },
     {
       "Question": "Во кој израз придавката е во среден род, еднина?",
@@ -506,11 +334,7 @@
       "OptionB": "мирно езеро",
       "OptionC": "мирна река",
       "OptionD": "мирен поток",
-      "CorrectAnswer": "OptionB",
-      "source": {
-        "book": "makedonski_4.pdf",
-        "page": 90
-      }
+      "CorrectAnswer": "OptionB"
     }
   ]
 }

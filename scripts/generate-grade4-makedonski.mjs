@@ -34,13 +34,13 @@ function definitionItems(definition) {
   return [
     {
       page, definitionId: id, format: 'quotation',
-      prompt: `Кој одговор го пренесува дословно објаснувањето за ${concept} од учебникот (стр. ${page})?`,
+      prompt: `Кој одговор го пренесува дословно објаснувањето за ${concept} од учебникот?`,
       correct: quote,
       wrong: distractors.map(word => quote.replace(blank, word)),
     },
     {
       page, definitionId: id, format: 'completion',
-      prompt: `Дополни го извадокот точно како во учебникот (стр. ${page}): „${quote.replace(blank, '___')}“`,
+      prompt: `Дополни го извадокот точно како во учебникот: „${quote.replace(blank, '___')}“`,
       correct: blank, wrong: distractors,
     },
   ];
@@ -89,15 +89,11 @@ for (const topic of topics) {
     return {
       Question: item.prompt,
       ...Object.fromEntries(keys.map((key, j) => [key, options[j]])),
-      CorrectAnswer: keys[position], source: { book, page: item.page },
+      CorrectAnswer: keys[position],
     };
   });
   const file = `public/data/grade4/makedonski-${topic}.json`;
-  const pages = items.map(q => q.page);
-  const output = {
-    source: { book, edition: 2022, printedPages: [Math.min(...pages), Math.max(...pages)] },
-    Questions,
-  };
+  const output = { Questions };
   const contents = JSON.stringify(output, null, 2) + '\n';
   if (check) assert.equal(await readFile(new URL(file, root), 'utf8'), contents, `${file}: regenerate with npm run generate:grade4-makedonski`);
   else {
