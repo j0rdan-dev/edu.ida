@@ -1,6 +1,46 @@
 // Verbatim excerpts from the supplied 2022 edition. Page numbers are printed pages;
 // PDF page = printed page + 1. Only PDF layout whitespace is normalized.
 // Each blank replaces exactly one contiguous passage of the original wording.
+const directQuestions = {
+  'meaning-rule': 'Дали зборовите со различна форма можат да имаат исто или слично значење?',
+  'opposite-rule': 'Каков збор по значење можеме да кажеме за даден збор?',
+  'sound-letter': 'Од што се состојат зборовите и како ги запишуваме гласовите?',
+  vowels: 'Што се самогласки?',
+  'vowel-list': 'Кои се самогласките во македонскиот јазик?',
+  syllable: 'Што е слог?',
+  sound: 'Што е глас?',
+  nouns: 'Што се именки?',
+  'common-nouns': 'Што се општи именки?',
+  'proper-nouns': 'Што се сопствени именки?',
+  'proper-capital': 'Како се пишуваат сопствените именки?',
+  'concrete-nouns': 'Што се конкретни именки?',
+  'abstract-nouns': 'Што се апстрактни именки?',
+  'noun-gender': 'Кои родови ги имаат именките во македонскиот јазик?',
+  'noun-number': 'Кои броеви ги имаат именките во македонскиот јазик?',
+  adjectives: 'Што се придавки?',
+  'descriptive-adjectives': 'Што се означува со описните придавки?',
+  'adjective-agreement': 'Како се согласуваат придавките со именките?',
+  pronouns: 'Што се заменки?',
+  'personal-pronouns': 'Што се лични заменки?',
+  'pronoun-forms': 'Какви форми имаат личните заменки во македонскиот јазик?',
+  verbs: 'Што се глаголи?',
+  'verb-action': 'Со што се поврзува дејството означено со глаголот?',
+  'verb-persons': 'Кои лица ги разликуваме во говорната ситуација?',
+  'verb-change': 'Од што зависи менувањето на глаголите по лица?',
+  sentence: 'Што е реченица?',
+  'sentence-information': 'Што искажуваме со реченицата?',
+  declarative: 'Кога употребуваме расказна реченица?',
+  command: 'Што содржи заповедната реченица?',
+  'subject-predicate': 'Што се изразува со подметот, а што со прирокот?',
+  predicate: 'Кој е создавачкиот член на реченицата?',
+  subject: 'Што е подмет?',
+  'sentence-writing': 'Како почнува и како завршува секоја реченица при пишување?',
+  'punctuation-purpose': 'Од што зависи употребата на интерпункциските знаци?',
+  period: 'Кога се пишува точка?',
+  colon: 'Кога се употребуваат две точки?',
+  quotation: 'Кога се употребуваат наводници?',
+};
+
 export const definitions = [
   ['meaning-rule', 'isto_i_sprotivno_znacenje', 26, 'зборовите со исто или слично значење',
     'Понекогаш зборовите може да се различни, но да имаат слично, па дури и исто значење.',
@@ -113,4 +153,4 @@ export const definitions = [
   ['quotation', 'interpunkciski_znaci', 154, 'употребата на наводници',
     'При пренесување директен говор:',
     'директен говор', ['секој збор', 'секој слог', 'секоја расказна реченица']],
-].map(([id, topic, page, concept, quote, blank, distractors]) => ({ id, topic, page, concept, quote, blank, distractors }));
+].map(([id, topic, page, concept, quote, blank, distractors]) => ({ id, topic, page, concept, quote, blank, distractors, question: directQuestions[id] }));

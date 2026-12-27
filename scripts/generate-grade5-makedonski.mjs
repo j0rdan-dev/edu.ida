@@ -31,12 +31,13 @@ if (pagesFlag !== -1) {
   console.log(`Verified all ${definitions.length} quotations against the supplied textbook, ignoring only layout whitespace.`);
 }
 
-function definitionItems({ id, page, concept, quote, blank, distractors }) {
+function definitionItems({ id, page, question, quote, blank, distractors }) {
   assert.equal(quote.split(blank).length, 2, `${id}: completion must remove one unique passage`);
+  assert(typeof question === 'string' && question.endsWith('?'), `${id}: direct question required`);
   return [
     {
       page, definitionId: id, format: 'quotation',
-      prompt: `Кој одговор го пренесува дословно објаснувањето за ${concept} од учебникот?`,
+      prompt: question,
       correct: quote,
       wrong: distractors.map(word => quote.replace(blank, word)),
     },

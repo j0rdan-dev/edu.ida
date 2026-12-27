@@ -29,12 +29,13 @@ if (pagesFlag !== -1) {
 }
 
 function definitionItems(definition) {
-  const { id, page, concept, quote, blank, distractors } = definition;
+  const { id, page, question, quote, blank, distractors } = definition;
   assert.equal(quote.split(blank).length, 2, `Unique blank required: ${id}`);
+  assert(typeof question === 'string' && question.endsWith('?'), `${id}: direct question required`);
   return [
     {
       page, definitionId: id, format: 'quotation',
-      prompt: `Кој одговор го пренесува дословно објаснувањето за ${concept} од учебникот?`,
+      prompt: question,
       correct: quote,
       wrong: distractors.map(word => quote.replace(blank, word)),
     },
